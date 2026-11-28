@@ -757,6 +757,7 @@ body.reviewing .app{grid-template-columns:380px 1fr 470px}body.reviewing #report
 .cand{display:flex;gap:8px;align-items:center;text-align:left;border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:5px 8px;cursor:pointer;color:inherit;font:inherit}.cand b{min-width:22px;height:22px;border-radius:50%;background:#1d6fb8;color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px}.cand span{display:flex;flex-direction:column}.cand small{color:var(--muted);font-size:11px}.cand:hover{border-color:var(--accent)}
 .conf{margin-left:auto;font-size:12px;font-weight:600;padding:2px 8px;border-radius:10px;border:1px solid currentColor}.conf.ok{color:#2e7d32}.conf.mid{color:#b26a00}.conf.low{color:#c0392b}
 .soon{border:1px dashed var(--line);border-radius:6px;padding:10px;display:flex;flex-direction:column;gap:4px;font-size:13px;margin:6px 0}.soon span{color:var(--muted)}.cbar{height:5px;background:var(--line);border-radius:3px;overflow:hidden}.cbar i{display:block;height:100%;background:var(--accent)}
+.locrow{grid-template-columns:1fr auto}.locrow .conf{grid-column:2;grid-row:1 / 3;align-self:center;margin:0}.locevs{display:flex;flex-direction:column;gap:6px}.locev{display:grid;grid-template-columns:auto auto 1fr;gap:4px 8px;align-items:center;border-top:1px solid var(--line);padding-top:6px}.locev .conf{margin:0;font-size:11px;padding:0 6px}.locev .chip{justify-self:start}.locev .ls{grid-column:1 / -1;font-size:12px;color:var(--muted)}
 .revnum span{display:flex;width:22px;height:22px;border-radius:50%;background:#1d6fb8;color:#fff;font:700 12px/22px sans-serif;align-items:center;justify-content:center;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4)}
 @media (max-width:720px){body.reviewing .app{display:flex}body.reviewing #revpanel{display:none}body.reviewing.m-report #revpanel{display:block}}
 .vlist{display:flex;flex-direction:column;gap:6px;max-height:360px;overflow:auto}.wl{min-width:118px}.wv{min-width:38px;text-align:right}
@@ -1389,7 +1390,7 @@ function setMode(m){
   applyLayers();
 }
 map.on("click",e=>{
-  if (REV.pick){ revSetLoc({lat:e.latlng.lat,lon:e.latlng.lng,name:nearestName(e.latlng.lat,e.latlng.lng)}); return; }
+  if (REV.pick){ (REV.pickFn||revSetLoc)({lat:e.latlng.lat,lon:e.latlng.lng,name:REV.pickFn?null:nearestName(e.latlng.lat,e.latlng.lng)}); return; }
   if (document.body.classList.contains("reviewing")) return;
   if (S.mode==="region"){ const n={country:"countries",state:"admin1",district:"kreise"}[S.level]; const f=findFeature(n,e.latlng.lat,e.latlng.lng); if(f) selectRegion(f,n); return; }
   if (S.mode!=="radius") return;
@@ -2154,7 +2155,7 @@ function revAnalyse(){
 const confOf = e => (REV.ran||revAnalyse()) ? REV.conf.get(e._id) : null;
 const confCls = c => c==null?"":c>=75?"ok":c>=45?"mid":"low";
 let revTimer=null;
-function revSoon(){ clearTimeout(revTimer); revTimer=setTimeout(()=>{ REV.ran=false; if(document.body.classList.contains("reviewing")){ revAnalyse(); revRenderLeft(); revShow(true); } },400); }
+function revSoon(){ clearTimeout(revTimer); revTimer=setTimeout(()=>{ REV.ran=false; LOCS.list=[]; if(document.body.classList.contains("reviewing")){ revAnalyse(); revRenderLeft(); revShow(true); } },400); }
 
 function revOpen(){
   document.body.classList.add("reviewing"); $("#revpanel").hidden=false;
@@ -2165,7 +2166,7 @@ function revClose(){ document.body.classList.remove("reviewing"); $("#revpanel")
 
 function revRenderLeft(){
   const P=$("#p-rev"); const its=REV.items;
-  const bots=`<div class="bots"><button class="btn ${REV.bot==="loc"?"on":""}" data-bot="loc">Location checker</button><button class="btn ${REV.bot==="src"?"on":""}" data-bot="src">Source checker<small>preview</small></button><button class="btn ${REV.bot==="img"?"on":""}" data-bot="img">Aerial images<small>soon</small></button></div>`;
+  const bots=`<div class="bots"><button class="btn ${REV.bot==="loc"?"on":""}" data-bot="loc">Location checker</button><button class="btn ${REV.bot==="locs"?"on":""}" data-bot="locs">All locations<small>by confidence</small></button><button class="btn ${REV.bot==="src"?"on":""}" data-bot="src">Source checker<small>preview</small></button><button class="btn ${REV.bot==="img"?"on":""}" data-bot="img">Aerial images<small>soon</small></button></div>`;
   let h=`<div class="revhead"><b>Review dashboard</b><span class="hint">Only you can see this. Your corrections are saved and reused for every new document.</span></div>`+bots;
   if (REV.bot==="loc"){
     const tc={}; its.forEach(p=>p.issues.forEach(i=>tc[i]=(tc[i]||0)+1));
@@ -2178,22 +2179,25 @@ function revRenderLeft(){
     h+=`<span class="lbl">Sources · click to work through them</span><div class="srcq">`+[...bySrc.entries()].sort((a,b)=>b[1].n-a[1].n).map(([id,o])=>{ const s=S.sources[id]; const n=REV.type==="all"?o.n:(o.t[REV.type]||0); if(!n) return "";
       return `<button class="srcrow ${REV.src===id?"on":""}" data-rs="${esc(id)}"><span class="st">${esc(s?s.title:id)}</span><span class="hint">${(evCount[id]||0).toLocaleString("en-GB")} events · ${Object.entries(o.t).map(([k,v])=>`${ISSUE[k].short} ${v}`).join(" · ")}</span><span class="badge">${n}</span></button>`; }).join("")+`</div>`;
     if (!its.length) h+=`<span class="hint">No open problems. New documents are checked automatically.</span>`;
+  } else if (REV.bot==="locs"){
+    P.innerHTML=h; bindBots(P); locLeft(P); return;
   } else if (REV.bot==="src"){
     const rows=Object.entries(S.events.reduce((m,e)=>{ const c=REV.conf.get(e._id); if(c==null) return m; const o=m[e.sourceId]||(m[e.sourceId]={n:0,s:0,low:0}); o.n++; o.s+=c; if(c<45) o.low++; return m; },{})).sort((a,b)=>b[1].n-a[1].n);
     h+=`<div class="soon"><b>Source checker · coming next</b><span>Rates how reliable each source is and learns from your decisions in the location checker: sources whose points you often correct get a lower weight, sources that are confirmed by others get a higher one. It will also merge the same raid reported by several sources into one event that keeps every reference.</span></div><span class="lbl">Preview: confidence by source</span>`+rows.map(([id,o])=>`<div class="find"><b>${esc(S.sources[id]?.title||id)}</b><span class="hint">${o.n.toLocaleString("en-GB")} events · average confidence ${Math.round(o.s/o.n)} · ${o.low.toLocaleString("en-GB")} below 45</span><div class="cbar"><i style="width:${Math.round(o.s/o.n)}%"></i></div></div>`).join("");
   } else {
     h+=`<div class="soon"><b>Aerial images · planned</b><span>Upload georeferenced historical aerial photos and show them under the events. You mark craters and damaged areas; the marks are compared with the recorded attacks, so a crater field next to an attack confirms its location and an attack with no visible damage is flagged. Automatic crater detection can be added later.</span></div><button class="btn" disabled>Upload aerial image (GeoTIFF) · coming soon</button>`;
   }
-  P.innerHTML=h;
-  P.querySelectorAll("[data-bot]").forEach(b=>b.onclick=()=>{ REV.bot=b.dataset.bot; revRenderLeft(); revShow(); });
+  P.innerHTML=h; bindBots(P);
   P.querySelectorAll("[data-rt]").forEach(b=>b.onclick=()=>{ REV.type=b.dataset.rt; REV.idx=0; revRenderLeft(); revShow(); });
   P.querySelectorAll("[data-rs]").forEach(b=>b.onclick=()=>{ REV.src=b.dataset.rs; REV.idx=0; revRenderLeft(); revShow(); if(isPhone()) mview("report"); });
   $("#rev-all")&&($("#rev-all").onchange=e=>{ REV.showAll=e.target.checked; revShow(true); });
 }
+function bindBots(P){ P.querySelectorAll("[data-bot]").forEach(b=>b.onclick=()=>{ REV.bot=b.dataset.bot; REV.pick=false; revRenderLeft(); revShow(); }); }
 function revQueue(){ return REV.items.filter(p=>(!REV.src||p.e.sourceId===REV.src)&&(REV.type==="all"||p.issues.includes(REV.type))); }
 function revShow(keep){
   const R=$("#revpanel"); REV.layer.clearLayers();
   if (REV.showAll && REV.bot==="loc"){ for (const p of revQueue().slice(0,4000)) L.circleMarker([p.e.lat,p.e.lon],{radius:4,weight:1,color:"#fff",fillColor:p.sev>=3?"#c0392b":p.sev===2?"#e08e0b":"#8e8e8e",fillOpacity:.9}).on("click",()=>{ const q=revQueue(); REV.src=p.e.sourceId; REV.idx=Math.max(0,revQueue().indexOf(p)); revRenderLeft(); revShow(true); }).addTo(REV.layer); }
+  if (REV.bot==="locs"){ locShow(); return; }
   if (REV.bot!=="loc"){ R.innerHTML=`<div class="sec"><span class="hint">Pick “Location checker” to review problems.</span></div>`; return; }
   const q=revQueue(); REV.list=q;
   if (!REV.src){ R.innerHTML=`<div class="revcard"><h2>Location checker</h2><p class="hint">Choose a source on the left. You'll go through its problems one by one: each shows the source text, the point on the map and the possible places. Confirm, move or reject it; with “apply to all” the same decision fixes every event with that place name in the source and is reused for future documents.</p></div>`; return; }
@@ -2231,7 +2235,7 @@ function revShow(keep){
   $("#rv-src").onclick=()=>openSource(e);
   R.querySelectorAll("[data-cand]").forEach(b=>b.onclick=()=>{ const k=cands[+b.dataset.cand]; revSetLoc({lat:k.lat,lon:k.lon,name:k.name}); });
   R.querySelectorAll("[data-oth]").forEach(b=>b.onclick=()=>{ const o=others[+b.dataset.oth]; revSetLoc({lat:o.lat,lon:o.lon,name:o.place}); });
-  $("#rv-pick").onclick=()=>{ REV.pick=true; $("#map").style.cursor="crosshair"; $("#rv-loc").textContent="Click the right spot on the map…"; if(isPhone()) mview("map"); };
+  $("#rv-pick").onclick=()=>{ REV.pick=true; REV.pickFn=null; $("#map").style.cursor="crosshair"; $("#rv-loc").textContent="Click the right spot on the map…"; if(isPhone()) mview("map"); };
   $("#rv-save").onclick=()=>revResolve(REV.loc?"move":"confirm");
   $("#rv-rej").onclick=()=>revResolve("reject");
   $("#rv-skip").onclick=()=>{ REV.idx++; revShow(); };
@@ -2268,6 +2272,113 @@ async function revResolve(action){
   }catch(err){ msg.textContent="Could not save: "+(err.message||err.code||"error"); $("#rv-save").disabled=false; return; }
   REV.ran=false; // recomputed after the data update
 }
+/* ---------- review: all locations with confidence ---------- */
+const LOCS = {list:[], cmin:0, cmax:100, q:"", sort:"conf", shown:150, sel:null, newPt:null};
+function srcChip(e){
+  const s=S.sources[e.sourceId], t=(s?.title||e.sourceId).replace(/\s*[–(:].*$/,"").slice(0,30);
+  const ref = e.page ? `p. ${e.page}` : e.records?.length ? `#${e.records[0]}` : e.chapter ? `ch. ${e.chapter}` : e.sourceRef || "";
+  return `${t}${ref?" · "+ref:""}`;
+}
+function locBuild(){
+  const m=new Map();
+  for (const e of S.events){ if(e.lat==null) continue;
+    const b=baseName(e.place)||baseName(e.placeAsWritten); const k=b+"|"+e.lat.toFixed(2)+"|"+e.lon.toFixed(2);
+    let g=m.get(k); if(!g){ g={k,name:e.place,b,lat:e.lat,lon:e.lon,evs:[],src:new Set(),sum:0}; m.set(k,g); }
+    g.evs.push(e); g.src.add(e.sourceId); g.sum+=REV.conf.get(e._id)??50;
+  }
+  LOCS.list=[...m.values()].map(g=>({...g,conf:Math.round(g.sum/g.evs.length),min:Math.min(...g.evs.map(e=>REV.conf.get(e._id)??50))}));
+}
+function locFiltered(){
+  const q=norm(LOCS.q.trim());
+  let l=LOCS.list.filter(g=>g.conf>=LOCS.cmin&&g.conf<=LOCS.cmax&&(!q||norm(g.name).includes(q)));
+  const by={conf:(a,b)=>a.conf-b.conf, confd:(a,b)=>b.conf-a.conf, events:(a,b)=>b.evs.length-a.evs.length, name:(a,b)=>String(a.name).localeCompare(String(b.name),"de")}[LOCS.sort];
+  return l.sort(by);
+}
+function locLeft(P){
+  if (!LOCS.list.length) locBuild();
+  const l=locFiltered(), bands=[[0,44,"Low < 45"],[45,74,"Medium 45–74"],[75,100,"High ≥ 75"]];
+  const cnt=(a,b)=>LOCS.list.filter(g=>g.conf>=a&&g.conf<=b).length;
+  let h=`<span class="lbl">All locations · ${LOCS.list.length.toLocaleString("en-GB")}</span>
+  <div class="row" style="flex-wrap:wrap;gap:4px"><button class="btn chip ${LOCS.cmin===0&&LOCS.cmax===100?"on":""}" data-band="0,100">All</button>${bands.map(([a,b,t])=>`<button class="btn chip ${LOCS.cmin===a&&LOCS.cmax===b?"on":""}" data-band="${a},${b}">${t} · ${cnt(a,b).toLocaleString("en-GB")}</button>`).join("")}</div>
+  <div class="row"><label class="hint" for="lc-min">Confidence</label><input type="number" id="lc-min" min="0" max="100" value="${LOCS.cmin}" style="width:64px"><span class="hint">to</span><input type="number" id="lc-max" min="0" max="100" value="${LOCS.cmax}" style="width:64px"></div>
+  <div class="row"><input type="text" id="lc-q" placeholder="Search a place" value="${esc(LOCS.q)}" style="flex:1"><select id="lc-sort"><option value="conf">Lowest first</option><option value="confd">Highest first</option><option value="events">Most events</option><option value="name">A–Z</option></select></div>
+  <span class="hint">${l.length.toLocaleString("en-GB")} locations match. Click one to see every source that mentions it and to set the exact point.</span>
+  <div class="srcq">${l.slice(0,LOCS.shown).map((g,i)=>`<button class="srcrow locrow ${LOCS.sel===g.k?"on":""}" data-lk="${esc(g.k)}"><span class="st">${esc(g.name)}</span><span class="hint">${g.evs.length} event${g.evs.length>1?"s":""} · ${[...g.src].map(id=>esc((S.sources[id]?.title||id).replace(/\s*[–(:].*$/,"").slice(0,20))).join(", ")}</span><span class="conf ${confCls(g.conf)}">${g.conf}</span></button>`).join("")}</div>
+  ${l.length>LOCS.shown?`<button class="btn" id="lc-more">Show more (${(l.length-LOCS.shown).toLocaleString("en-GB")} left)</button>`:""}`;
+  P.insertAdjacentHTML("beforeend",h);
+  $("#lc-sort").value=LOCS.sort;
+  const re=()=>{ LOCS.shown=150; revRenderLeft(); };
+  P.querySelectorAll("[data-band]").forEach(b=>b.onclick=()=>{ [LOCS.cmin,LOCS.cmax]=b.dataset.band.split(",").map(Number); re(); });
+  $("#lc-min").onchange=()=>{ LOCS.cmin=Math.max(0,Math.min(100,+$("#lc-min").value||0)); re(); };
+  $("#lc-max").onchange=()=>{ LOCS.cmax=Math.max(0,Math.min(100,+$("#lc-max").value||100)); re(); };
+  let t; $("#lc-q").oninput=()=>{ clearTimeout(t); t=setTimeout(()=>{ LOCS.q=$("#lc-q").value; re(); setTimeout(()=>{ const i=$("#lc-q"); i.focus(); i.setSelectionRange(i.value.length,i.value.length); },0); },300); };
+  $("#lc-sort").onchange=()=>{ LOCS.sort=$("#lc-sort").value; re(); };
+  $("#lc-more")&&($("#lc-more").onclick=()=>{ LOCS.shown+=300; revRenderLeft(); });
+  P.querySelectorAll("[data-lk]").forEach(b=>b.onclick=()=>{ LOCS.sel=b.dataset.lk; LOCS.newPt=null; P.querySelectorAll(".locrow").forEach(x=>x.classList.toggle("on",x===b)); locShow(); if(isPhone()) mview("report"); });
+}
+function locShow(){
+  const R=$("#revpanel"); REV.layer.clearLayers();
+  const g=LOCS.list.find(x=>x.k===LOCS.sel);
+  if (!g){ R.innerHTML=`<div class="revcard"><h2>All locations</h2><p class="hint">Filter the places by confidence on the left and click one. You'll see every event and every source that mentions it; a click on a source opens the exact page. You can then confirm the point or set it more precisely, for all sources at once.</p></div>`; return; }
+  const cands=(revGaz()?.get(g.b)||[]).map(k=>({...k,d:km(g.lat,g.lon,k.lat,k.lon)})).sort((a,b)=>a.d-b.d).slice(0,6);
+  const evs=[...g.evs].sort((a,b)=>String(a.date).localeCompare(String(b.date)));
+  R.innerHTML=`<div class="revcard">
+    <div class="row" style="justify-content:space-between"><span class="lbl">Location</span><span class="conf ${confCls(g.conf)}" title="Average of its events; lowest ${g.min}">Confidence ${g.conf}</span></div>
+    <h2>${esc(g.name)}</h2>
+    <span class="hint mono">${g.lat.toFixed(5)}, ${g.lon.toFixed(5)} · ${evs.length} event${evs.length>1?"s":""} from ${g.src.size} source${g.src.size>1?"s":""}</span>
+    <span class="lbl">Make the point more precise</span>
+    <div class="row" style="flex-wrap:wrap"><button class="btn" id="lc-pick">Pick on map</button><button class="btn" id="lc-osm" title="Streets and buildings for exact placement">Detailed map</button><input type="text" id="lc-coord" placeholder="or type: 49.1427, 9.2109" style="flex:1;min-width:150px"><button class="btn" id="lc-setc">Set</button></div>
+    ${cands.length?`<div class="row" style="flex-wrap:wrap;gap:4px">${cands.map((k,i)=>`<button class="btn chip" data-lc="${i}" title="${k.pop?k.pop.toLocaleString("en-GB")+" inh.":""}">${i+1} · ${esc(k.name)} · ${k.d<1?"here":k.d.toFixed(0)+" km"}</button>`).join("")}</div>`:""}
+    <span class="hint" id="lc-new"></span>
+    <input type="text" id="lc-note" placeholder="Note (optional), e.g. 'railway yard south of the town, per aerial photo'">
+    <div class="row" style="flex-wrap:wrap"><button class="btn primary" id="lc-save">Confirm this point</button><span class="hint">applies to all ${evs.length} events here</span></div>
+    <span class="hint" id="lc-msg"></span>
+    <span class="lbl">Sources mentioning this place · click to open the page</span>
+    <div class="locevs">${evs.map((e,i)=>`<div class="locev"><span class="mono">${esc(e.date)}</span><span class="conf ${confCls(REV.conf.get(e._id))}">${REV.conf.get(e._id)??"–"}</span><button class="btn chip" data-le="${i}" title="Open the source at this page">${esc(srcChip(e))} ↗</button><span class="ls">${esc((e.summary||e.quote||"").slice(0,180))}</span></div>`).join("")}</div>
+  </div>`;
+  L.circleMarker([g.lat,g.lon],{radius:11,weight:3,color:"#c0392b",fillColor:"#c0392b",fillOpacity:.25}).bindTooltip("Current point").addTo(REV.layer);
+  cands.forEach((k,i)=>L.marker([k.lat,k.lon],{icon:L.divIcon({className:"revnum",html:`<span>${i+1}</span>`,iconSize:[22,22]})}).on("click",()=>locSetPt({lat:k.lat,lon:k.lon,name:k.name})).bindTooltip(k.name).addTo(REV.layer));
+  map.flyTo([g.lat,g.lon],13,{duration:.6});
+  R.querySelectorAll("[data-le]").forEach(b=>b.onclick=()=>openSource(evs[+b.dataset.le]));
+  R.querySelectorAll("[data-lc]").forEach(b=>b.onclick=()=>{ const k=cands[+b.dataset.lc]; locSetPt({lat:k.lat,lon:k.lon,name:k.name}); });
+  $("#lc-pick").onclick=()=>{ REV.pick=true; REV.pickFn=locSetPt; $("#map").style.cursor="crosshair"; $("#lc-new").textContent="Click the exact spot on the map (zoom in for detail)…"; if(isPhone()) mview("map"); };
+  $("#lc-setc").onclick=()=>{ const m=$("#lc-coord").value.match(/(-?\d+(?:[.,]\d+)?)\s*[,; ]\s*(-?\d+(?:[.,]\d+)?)/); if(!m){ $("#lc-new").textContent="Write it as latitude, longitude, e.g. 49.1427, 9.2109"; return; } const lat=+m[1].replace(",","."), lon=+m[2].replace(",","."); if(lat<40||lat>60||lon<-6||lon>25){ $("#lc-new").textContent="That point is outside Central Europe; check the order (latitude first)."; return; } locSetPt({lat,lon,name:g.name}); };
+  $("#lc-save").onclick=()=>locSave(g);
+  $("#lc-osm").onclick=()=>{ setMapStyle(S.mapStyle==="osm"?"schematic":"osm"); $("#lc-osm").textContent=S.mapStyle==="osm"?"Schematic map":"Detailed map"; };
+}
+function locSetPt(pt){
+  REV.pick=false; REV.pickFn=null; $("#map").style.cursor=""; LOCS.newPt=pt;
+  const g=LOCS.list.find(x=>x.k===LOCS.sel); if(!g||!$("#lc-new")) return;
+  $("#lc-new").textContent=`New point: ${pt.lat.toFixed(5)}, ${pt.lon.toFixed(5)} · ${km(g.lat,g.lon,pt.lat,pt.lon).toFixed(2)} km from the current one`;
+  $("#lc-save").textContent="Save new point";
+  if (LOCS.mk) REV.layer.removeLayer(LOCS.mk);
+  LOCS.mk=L.circleMarker([pt.lat,pt.lon],{radius:9,weight:3,color:"#1d6fb8",fillColor:"#1d6fb8",fillOpacity:.4}).bindTooltip("New point").addTo(REV.layer);
+  if (isPhone()) mview("report");
+}
+async function locSave(g){
+  const pt=LOCS.newPt, action=pt?"move":"confirm", note=$("#lc-note").value.trim().slice(0,500);
+  const msg=$("#lc-msg"); msg.textContent="Saving…"; $("#lc-save").disabled=true;
+  try{
+    const n=await revApply(g.evs, action, pt?{...pt,name:pt.name||g.name}:null, note, true);
+    msg.textContent=`Saved for ${n} event${n>1?"s":""}. The list updates in a moment.`;
+    LOCS.list=[]; if(pt){ LOCS.sel=g.b+"|"+pt.lat.toFixed(2)+"|"+pt.lon.toFixed(2); }
+  }catch(err){ msg.textContent="Could not save: "+(err.message||err.code||"error"); $("#lc-save").disabled=false; }
+}
+async function revApply(targets, action, loc, note, rules){
+  const at=new Date().toISOString(), strip=x=>Object.fromEntries(Object.entries(x).filter(([k])=>!k.startsWith("_")));
+  const entries=targets.map(t=>{
+    const ov={review:{status:action,at,note:note||null,prev:{lat:t.lat,lon:t.lon,place:t.place}}};
+    if (action==="move"){ ov.lat=loc.lat; ov.lon=loc.lon; if(loc.name) ov.place=loc.name; ov.locPrecision="verified"; }
+    if (action==="confirm" && t.locPrecision!=="site") ov.locPrecision="verified";
+    if (action==="reject") ov.deleted=true;
+    return [t._id, t._static ? ov : {...strip(t), ...ov}];
+  });
+  await KHM.putMany("events", entries);
+  if (rules){ const seen=new Set(); for (const t of targets){ const pw=t.placeAsWritten||t.place, b=baseName(pw), rid=t.sourceId+"__"+b.replace(/[^a-z0-9]+/g,"-"); if(seen.has(rid)) continue; seen.add(rid);
+    await S.db.doc("rules/"+rid).set({place:b, written:pw, sourceId:t.sourceId, action:action==="reject"?"ignore":"place", lat:action==="move"?loc.lat:t.lat, lon:action==="move"?loc.lon:t.lon, name:action==="move"?(loc.name||t.place):t.place, note:note||null, at}); } }
+  REV.ran=false; return entries.length;
+}
+
 function revSiblings(e){ const b=baseName(e.placeAsWritten||e.place); return S.events.filter(x=>x.sourceId===e.sourceId && x.lat!=null && baseName(x.placeAsWritten||x.place)===b && km(x.lat,x.lon,e.lat,e.lon)<2); }
 function revRule(written, sourceId){
   const r=S.rules||{}; const b=baseName(written).replace(/[^a-z0-9]+/g,"-");
