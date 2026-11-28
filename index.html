@@ -749,6 +749,16 @@ a.btn.primary{color:var(--panel)}
 body.osm .lbl-place{display:none}#mapstyle .btn.on{background:var(--ink);color:var(--panel)}
 .maplegend.senslg{left:auto;right:10px;bottom:28px;max-width:240px}.sgrad{height:10px;border-radius:5px;background:linear-gradient(90deg,#fff3b0,#ffd166,#f4a261,#e85d04,#9d0208,#6a040f)}
 .panel{border:1px solid var(--line);border-radius:6px;background:var(--panel)}.panel>summary{list-style:none;display:flex;align-items:center;gap:6px;padding:8px 10px;cursor:pointer;font-family:var(--f-display);font-size:15px;letter-spacing:.04em;text-transform:uppercase;user-select:none}.panel>summary::-webkit-details-marker{display:none}.panel>summary .chev{transition:transform .15s;display:inline-block;color:var(--muted)}.panel[open]>summary .chev{transform:rotate(90deg)}.panel>summary .mv{margin-left:auto;display:flex;gap:2px}.panel>summary .mv button,.sec .mv button{border:1px solid var(--line);background:var(--bg);border-radius:3px;width:22px;height:22px;line-height:18px;cursor:pointer;color:var(--muted);padding:0}.panel>.pbody{padding:2px 10px 10px;display:flex;flex-direction:column;gap:8px}.panel>.pbody>.group>.lbl:first-child,.panel>.pbody>.group>label:first-child{display:none}
+body.reviewing .app{grid-template-columns:380px 1fr 470px}body.reviewing #report{display:none}body.reviewing #legend,body.reviewing #senslegend{display:none}body.reviewing .leaflet-heatmap-layer{opacity:.35}.revpanel[hidden]{display:none}
+.revhead{display:flex;flex-direction:column;gap:2px;margin-bottom:6px}.bots{display:flex;gap:4px;flex-wrap:wrap;margin:6px 0}.bots .btn{display:flex;flex-direction:column;align-items:flex-start;line-height:1.2}.bots .btn small{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}.bots .btn.on{border-color:var(--accent);box-shadow:inset 0 -2px 0 var(--accent)}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:6px 0}.tile{border:1px solid var(--line);border-radius:6px;padding:6px 8px;display:flex;flex-direction:column}.tile b{font-size:20px;font-family:var(--f-display)}.tile span{font-size:11px;color:var(--muted)}
+.srcq{display:flex;flex-direction:column;gap:5px}.srcrow{display:grid;grid-template-columns:1fr auto;gap:2px 8px;text-align:left;border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:7px 9px;cursor:pointer;color:inherit;font:inherit}.srcrow .st{font-weight:600;grid-column:1}.srcrow .hint{grid-column:1;font-size:11px}.srcrow .badge{grid-column:2;grid-row:1 / 3;align-self:center;background:#c0392b;color:#fff;border-radius:12px;padding:2px 9px;font-weight:700;font-size:12px}.srcrow.on{border-color:var(--accent);box-shadow:inset 3px 0 0 var(--accent)}
+.revcard{display:flex;flex-direction:column;gap:8px;padding:12px}.revcard h2{margin:0;font-size:18px}.revcard h3{margin:4px 0 0;font-size:15px}.revcard .flag{border-left:3px solid #e08e0b;padding:4px 8px;display:flex;flex-direction:column;gap:2px;font-size:12.5px;background:color-mix(in srgb,var(--bg) 70%,transparent)}.revcard .flag.high{border-color:#c0392b}.revcard .flag.low{border-color:#8e8e8e}.revcard .flag span{color:var(--muted)}
+.cand{display:flex;gap:8px;align-items:center;text-align:left;border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:5px 8px;cursor:pointer;color:inherit;font:inherit}.cand b{min-width:22px;height:22px;border-radius:50%;background:#1d6fb8;color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px}.cand span{display:flex;flex-direction:column}.cand small{color:var(--muted);font-size:11px}.cand:hover{border-color:var(--accent)}
+.conf{margin-left:auto;font-size:12px;font-weight:600;padding:2px 8px;border-radius:10px;border:1px solid currentColor}.conf.ok{color:#2e7d32}.conf.mid{color:#b26a00}.conf.low{color:#c0392b}
+.soon{border:1px dashed var(--line);border-radius:6px;padding:10px;display:flex;flex-direction:column;gap:4px;font-size:13px;margin:6px 0}.soon span{color:var(--muted)}.cbar{height:5px;background:var(--line);border-radius:3px;overflow:hidden}.cbar i{display:block;height:100%;background:var(--accent)}
+.revnum span{display:flex;width:22px;height:22px;border-radius:50%;background:#1d6fb8;color:#fff;font:700 12px/22px sans-serif;align-items:center;justify-content:center;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4)}
+@media (max-width:720px){body.reviewing .app{display:flex}body.reviewing #revpanel{display:none}body.reviewing.m-report #revpanel{display:block}}
 .vlist{display:flex;flex-direction:column;gap:6px;max-height:360px;overflow:auto}.wl{min-width:118px}.wv{min-width:38px;text-align:right}
 .sec>h3{cursor:pointer;user-select:none}.sec>h3 .mv{margin-left:auto;display:flex;gap:2px}.sec>h3 .chev{color:var(--muted);transition:transform .15s;display:inline-block}.sec:not(.collapsed)>h3 .chev{transform:rotate(90deg)}.sec.collapsed>*:not(h3){display:none!important}
 .pv-head{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.pv-loc{font-family:var(--f-mono);font-size:12px;background:color-mix(in srgb,var(--sel) 14%,transparent);color:var(--sel);padding:2px 8px;border-radius:3px}
@@ -926,6 +936,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
       <button role="tab" id="t-area" aria-selected="true" data-pane="p-area">Area</button>
       <button role="tab" id="t-src" aria-selected="false" data-pane="p-src">Sources</button>
       <button role="tab" id="t-dict" aria-selected="false" data-pane="p-dict">Ordnance</button>
+      <button role="tab" id="t-rev" aria-selected="false" data-pane="p-rev" hidden>Review</button>
     </div>
     <div class="pane" id="p-area">
       <div class="group">
@@ -1015,6 +1026,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
       <div class="group" id="visitors" data-title="Visitors"></div>
       <div class="group" id="srclist" data-title="Documents"></div>
     </div>
+    <div class="pane" id="p-rev" hidden></div>
     <div class="pane" id="p-dict" hidden>
       <span class="hint">Every bomb, fuze or round the report can match. Entries come from the ordnance sources you add; each lists which aircraft classes carried it and which target types it was used on.</span>
       <input type="text" id="dq" placeholder="Filter, e.g. AN-M64, incendiary, fuze" aria-label="Filter ordnance">
@@ -1028,6 +1040,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
     <div class="maplegend senslg" id="senslegend" hidden></div>
   </main>
   <section class="report" id="report" aria-live="polite"></section>
+  <section class="report revpanel" id="revpanel" hidden></section>
 </div>
 
 <nav class="mnav" id="mnav"><button data-mv="side"><b>☰</b>Controls</button><button data-mv="map" class="on"><b>◎</b>Map</button><button data-mv="report"><b>▤</b>Report</button></nav>
@@ -1128,7 +1141,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261126-1400";</script>
+<script>window.APP_VERSION="20261128-2200";</script>
 <script src="config.js"></script>
 <script src="backend.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -1239,9 +1252,9 @@ async function exportPng(area){
 }
 function csvCell(v){ v = v==null ? "" : String(v); return /[";\n\r]/.test(v) ? '"'+v.replace(/"/g,'""')+'"' : v; }
 function exportCsv(evs,area){
-  const s=S.sel, cols=["No","Date","Place","Latitude","Longitude","Location","Distance_km","Event type","Target","Force","Unit","Mission","Aircraft","Aircraft type","HE_t","Incendiary_t","Frag_t","Summary","Source","Page"];
+  const s=S.sel, cols=["No","Date","Place","Latitude","Longitude","Location","Distance_km","Event type","Target","Force","Unit","Mission","Aircraft","Aircraft type","HE_t","Incendiary_t","Frag_t","Confidence","Summary","Source","Page"];
   const rows=evs.map((e,i)=>{ const src=S.sources[e.sourceId];
-    return [`E${i+1}`,e.date,e.place,e.lat?.toFixed(5),e.lon?.toFixed(5),e.locPrecision||"",s.type==="radius"?km(s.lat,s.lon,e.lat,e.lon).toFixed(1).replace(".",","):"",CLASSES[e.missionClass]?.label||e.missionClass,e.targetType,e.force,e.unit,e.mission,e.aircraftCount,e.aircraft,e.tonsHE,e.tonsIC,e.tonsFrag,e.summary,src?src.title:e.sourceId,e.page||e.sourceRef||""]; });
+    return [`E${i+1}`,e.date,e.place,e.lat?.toFixed(5),e.lon?.toFixed(5),e.locPrecision||"",s.type==="radius"?km(s.lat,s.lon,e.lat,e.lon).toFixed(1).replace(".",","):"",CLASSES[e.missionClass]?.label||e.missionClass,e.targetType,e.force,e.unit,e.mission,e.aircraftCount,e.aircraft,e.tonsHE,e.tonsIC,e.tonsFrag,confOf(e),e.summary,src?src.title:e.sourceId,e.page||e.sourceRef||""]; });
   const txt="﻿"+[cols,...rows].map(r=>r.map(csvCell).join(";")).join("\r\n");
   saveBlob(new Blob([txt],{type:"text/csv;charset=utf-8"}),expName(area)+".csv");
   const b=$("#exp-csv"); b.textContent="Downloaded"; setTimeout(()=>{ const x=$("#exp-csv"); if(x) x.textContent="Table CSV"; },1500);
@@ -1376,6 +1389,8 @@ function setMode(m){
   applyLayers();
 }
 map.on("click",e=>{
+  if (REV.pick){ revSetLoc({lat:e.latlng.lat,lon:e.latlng.lng,name:nearestName(e.latlng.lat,e.latlng.lng)}); return; }
+  if (document.body.classList.contains("reviewing")) return;
   if (S.mode==="region"){ const n={country:"countries",state:"admin1",district:"kreise"}[S.level]; const f=findFeature(n,e.latlng.lat,e.latlng.lng); if(f) selectRegion(f,n); return; }
   if (S.mode!=="radius") return;
   S.sel = {type:"radius", lat:e.latlng.lat, lon:e.latlng.lng, r:+$("#rad").value, label:nearestName(e.latlng.lat,e.latlng.lng)};
@@ -1525,7 +1540,7 @@ $("#classes").querySelectorAll("input").forEach(i=>i.onchange=()=>{ i.checked?S.
 const LAYERS={sens:"Sensitivity map (finds + war events)",finds:"Find reports – points (owner)",urban:"Built-up areas",rail:"Railways",roads:"Major roads",rivers:"Rivers and lakes",districts:"District borders (DE)"};
 $("#layers").innerHTML = Object.entries(LAYERS).map(([k,l])=>`<label class="chk"><input type="checkbox" data-ly="${k}" ${S.layers[k]?"checked":""}>${l}</label>`).join("");
 $("#layers").querySelectorAll("input").forEach(i=>i.onchange=()=>{S.layers[i.dataset.ly]=i.checked; if(i.dataset.ly==="sens"){ drawSens(); renderSoon(); } else if(i.dataset.ly==="finds") drawFindPts(); else applyLayers();});
-document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{ document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-selected",x===b)); document.querySelectorAll(".pane").forEach(p=>p.hidden=p.id!==b.dataset.pane); });
+document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{ document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-selected",x===b)); document.querySelectorAll(".pane").forEach(p=>p.hidden=p.id!==b.dataset.pane); if(b.dataset.pane==="p-rev") revOpen(); else if(document.body.classList.contains("reviewing")) revClose(); });
 function legend(){
   const armies=["US First Army","US Third Army","US Seventh Army","US Ninth Army","British Second Army","Canadian First Army","French First Army"];
   $("#legend").innerHTML = `<details open><summary class="lbl">Legend</summary><div class="lgbody"><span class="lbl">Air attacks</span>`+["heavy","medium","fighter-bomber","fighter","unit-move"].map(k=>`<span class="row" style="gap:6px"><span class="dot" style="background:var(${CLASSES[k].v})"></span>${esc(CLASSES[k].label.split(" (")[0])}</span>`).join("")
@@ -2035,8 +2050,9 @@ async function ruleExtract(id){
       const seen=new Set();
       for (let i=0;i<words.length;i++) for (let n=3;n>=1;n--){
         if(i+n>words.length) continue; const nm=words.slice(i,i+n).join(" "); const k=norm(nm).replace(/[^a-z]/g,"");
-        const c=placeIdx.get(k); if(!c||seen.has(k)) continue; seen.add(k);
-        const best=[...c].sort((a,b)=>b[3]-a[3])[0]; const unc=c.length>1&&best[3]<5000;
+        const rule=revRule(nm,id); if(rule?.action==="ignore"){ seen.add(k); continue; }
+        const c=rule?[[rule.name,rule.lat,rule.lon,1e9]]:placeIdx.get(k); if(!c||seen.has(k)) continue; seen.add(k);
+        const best=[...c].sort((a,b)=>b[3]-a[3])[0]; const unc=!rule&&c.length>1&&best[3]<5000;
         const key=cur+"|"+best[0]+"|"+(pi+1); if(out.has(key)) break;
         const cls=guessClass(line), x=forceInfo(line);
         out.set(key,{...x,date:cur,place:best[0],placeAsWritten:nm,lat:best[1],lon:best[2],locPrecision:unc?"uncertain":"town",summary:line.slice(0,320),quote:line.slice(0,220),page:pi+1,sourceId:id,missionClass:cls,targetType:cls==="ground"?"ground combat":guessTarget(line),role:"unknown",auto:true,method:"rule"});
@@ -2081,6 +2097,183 @@ async function renderContribs(){
     await KHM.deleteContribution(c.id); renderContribs(); });
   box.querySelectorAll("[data-cd]").forEach(b=>b.onclick=()=>confirmDlg("Discard this contribution?",async()=>{ await KHM.deleteContribution(list[+b.dataset.cd].id); renderContribs(); }));
 }
+/* ---------- review dashboard (owner): location checker, confidence, placeholders ---------- */
+const REV = {items:[], byId:new Map(), conf:new Map(), why:new Map(), src:null, type:"all", list:[], idx:0, bot:"loc", pick:false, cur:null, layer:L.layerGroup().addTo(map), gaz:null, done:0, ran:false};
+const ISSUE = {
+  mismatch:{label:"Point doesn't match the place name", short:"Wrong place?", sev:3, help:"The place name in the source exists in the town list, but the point on the map is more than 10 km from every place with that name. The point may have been taken from a different place."},
+  conflict:{label:"Sources disagree", short:"Sources disagree", sev:3, help:"Another source reports the same place on the same day, but more than 15 km away. One of the two points is probably wrong."},
+  uncertain:{label:"Location uncertain", short:"Uncertain", sev:2, help:"The point was placed from a name that could not be matched with confidence (several places, a region or a rough position)."},
+  ambiguous:{label:"Place name exists several times", short:"Name exists twice+", sev:1, help:"There are several places with this name more than 10 km apart. Check that the right one was chosen."}
+};
+const baseName = p => norm(String(p||"").replace(/^"+|"+$/g,"").split(/[,(\/]/)[0].trim());
+function revGaz(){
+  if (REV.gaz || !S.villages) return REV.gaz;
+  const m=new Map(), add=(n,lat,lon,pop)=>{ const k=norm(n); if(!m.has(k)) m.set(k,[]); const l=m.get(k); if(!l.some(x=>km(x.lat,x.lon,lat,lon)<3)) l.push({name:n,lat,lon,pop:pop||0}); };
+  (geo.places||[]).forEach(([n,lat,lon,pop])=>add(n,lat,lon,pop)); for (const [n,lat,lon,pop] of S.villages) add(n,lat,lon,pop);
+  return REV.gaz=m;
+}
+function revAnalyse(){
+  const gz=revGaz(); if(!gz || !S.events.length) return false;
+  const byDate=new Map(); for (const e of S.events){ if(e.lat==null) continue; if(!byDate.has(e.date)) byDate.set(e.date,[]); byDate.get(e.date).push(e); }
+  const items=[], conf=new Map(), why=new Map(); let done=0;
+  for (const e of S.events){
+    if (e.lat==null) continue;
+    const b=baseName(e.placeAsWritten||e.place), cands=gz.get(b)||[], same=byDate.get(e.date)||[];
+    const corr=new Set(), conflicts=[];
+    for (const o of same){ if(o===e||o.sourceId===e.sourceId) continue; const d=km(e.lat,e.lon,o.lat,o.lon);
+      if (d<=15) corr.add(o.sourceId); else if (baseName(o.placeAsWritten||o.place)===b) conflicts.push(o); }
+    const issues=[];
+    const reviewed=e.review && e.review.status!=="skip";
+    if (!reviewed){
+      if (e.locPrecision==="uncertain") issues.push("uncertain");
+      if (e.locPrecision!=="site" && e.locPrecision!=="verified" && cands.length){
+        const dmin=Math.min(...cands.map(c=>km(e.lat,e.lon,c.lat,c.lon)));
+        if (dmin>10) issues.push("mismatch");
+        else if (cands.some(c=>km(e.lat,e.lon,c.lat,c.lon)>10)) { const here=cands.reduce((a,c)=>km(e.lat,e.lon,c.lat,c.lon)<km(e.lat,e.lon,a.lat,a.lon)?c:a); if(here.pop<20000) issues.push("ambiguous"); }
+      }
+      if (conflicts.length) issues.push("conflict");
+    } else done++;
+    // confidence 0-100
+    let c=55; const w=[];
+    if (reviewed){ c=e.review.status==="confirm"||e.review.status==="move"?97:c; w.push("checked by the map owner"); }
+    else {
+      if (e.locPrecision==="site"){ c+=20; w.push("exact target coordinates"); } else if (e.locPrecision==="town"){ c+=8; w.push("placed at the town"); } else if (e.locPrecision==="uncertain"){ c-=25; w.push("uncertain location"); }
+      if (corr.size){ c+=Math.min(24,corr.size*12); w.push(`confirmed by ${corr.size} other source${corr.size>1?"s":""} the same day`); }
+      if (e.sourceId==="thor"){ c+=5; } if (/^contrib-/.test(e.sourceId)){ c-=15; w.push("visitor contribution"); }
+      if (issues.includes("mismatch")){ c-=30; w.push("point far from the named place"); }
+      if (issues.includes("conflict")){ c-=20; w.push("another source places it elsewhere"); }
+      if (issues.includes("ambiguous")){ c-=10; w.push("place name exists several times"); }
+    }
+    c=Math.max(3,Math.min(100,Math.round(c))); conf.set(e._id,c); why.set(e._id,w);
+    if (issues.length) items.push({e, issues, cands, conflicts, corr:[...corr], sev:Math.max(...issues.map(i=>ISSUE[i].sev))});
+  }
+  items.sort((a,b)=>b.sev-a.sev || String(a.e.date).localeCompare(String(b.e.date)));
+  REV.items=items; REV.conf=conf; REV.why=why; REV.done=done; REV.ran=true;
+  return true;
+}
+const confOf = e => (REV.ran||revAnalyse()) ? REV.conf.get(e._id) : null;
+const confCls = c => c==null?"":c>=75?"ok":c>=45?"mid":"low";
+let revTimer=null;
+function revSoon(){ clearTimeout(revTimer); revTimer=setTimeout(()=>{ REV.ran=false; if(document.body.classList.contains("reviewing")){ revAnalyse(); revRenderLeft(); revShow(true); } },400); }
+
+function revOpen(){
+  document.body.classList.add("reviewing"); $("#revpanel").hidden=false;
+  if (!revAnalyse()){ $("#p-rev").innerHTML=`<span class="hint">Loading the place list…</span>`; setTimeout(revOpen,800); return; }
+  revRenderLeft(); revShow(); setTimeout(()=>map.invalidateSize(),60);
+}
+function revClose(){ document.body.classList.remove("reviewing"); $("#revpanel").hidden=true; REV.layer.clearLayers(); REV.pick=false; $("#map").style.cursor=""; setTimeout(()=>map.invalidateSize(),60); }
+
+function revRenderLeft(){
+  const P=$("#p-rev"); const its=REV.items;
+  const bots=`<div class="bots"><button class="btn ${REV.bot==="loc"?"on":""}" data-bot="loc">Location checker</button><button class="btn ${REV.bot==="src"?"on":""}" data-bot="src">Source checker<small>preview</small></button><button class="btn ${REV.bot==="img"?"on":""}" data-bot="img">Aerial images<small>soon</small></button></div>`;
+  let h=`<div class="revhead"><b>Review dashboard</b><span class="hint">Only you can see this. Your corrections are saved and reused for every new document.</span></div>`+bots;
+  if (REV.bot==="loc"){
+    const tc={}; its.forEach(p=>p.issues.forEach(i=>tc[i]=(tc[i]||0)+1));
+    const avg=REV.conf.size?Math.round([...REV.conf.values()].reduce((a,b)=>a+b,0)/REV.conf.size):0;
+    const bySrc=new Map(); for (const p of its){ const k=p.e.sourceId; if(!bySrc.has(k)) bySrc.set(k,{n:0,t:{}}); const o=bySrc.get(k); o.n++; p.issues.forEach(i=>o.t[i]=(o.t[i]||0)+1); }
+    const evCount={}; S.events.forEach(e=>evCount[e.sourceId]=(evCount[e.sourceId]||0)+1);
+    h+=`<div class="tiles"><div class="tile"><b>${its.length.toLocaleString("en-GB")}</b><span>open problems</span></div><div class="tile"><b>${bySrc.size}</b><span>sources affected</span></div><div class="tile"><b>${REV.done.toLocaleString("en-GB")}</b><span>checked by you</span></div><div class="tile"><b>${avg}</b><span>average confidence</span></div></div>`;
+    h+=`<span class="lbl">Problem type</span><div class="row" style="flex-wrap:wrap;gap:4px"><button class="btn chip ${REV.type==="all"?"on":""}" data-rt="all">All ${its.length}</button>${Object.keys(ISSUE).map(k=>`<button class="btn chip ${REV.type===k?"on":""}" data-rt="${k}" title="${esc(ISSUE[k].help)}">${ISSUE[k].short} ${tc[k]||0}</button>`).join("")}</div>`;
+    h+=`<label class="chk"><input type="checkbox" id="rev-all" ${REV.showAll?"checked":""}>Show all open problems on the map</label>`;
+    h+=`<span class="lbl">Sources · click to work through them</span><div class="srcq">`+[...bySrc.entries()].sort((a,b)=>b[1].n-a[1].n).map(([id,o])=>{ const s=S.sources[id]; const n=REV.type==="all"?o.n:(o.t[REV.type]||0); if(!n) return "";
+      return `<button class="srcrow ${REV.src===id?"on":""}" data-rs="${esc(id)}"><span class="st">${esc(s?s.title:id)}</span><span class="hint">${(evCount[id]||0).toLocaleString("en-GB")} events · ${Object.entries(o.t).map(([k,v])=>`${ISSUE[k].short} ${v}`).join(" · ")}</span><span class="badge">${n}</span></button>`; }).join("")+`</div>`;
+    if (!its.length) h+=`<span class="hint">No open problems. New documents are checked automatically.</span>`;
+  } else if (REV.bot==="src"){
+    const rows=Object.entries(S.events.reduce((m,e)=>{ const c=REV.conf.get(e._id); if(c==null) return m; const o=m[e.sourceId]||(m[e.sourceId]={n:0,s:0,low:0}); o.n++; o.s+=c; if(c<45) o.low++; return m; },{})).sort((a,b)=>b[1].n-a[1].n);
+    h+=`<div class="soon"><b>Source checker · coming next</b><span>Rates how reliable each source is and learns from your decisions in the location checker: sources whose points you often correct get a lower weight, sources that are confirmed by others get a higher one. It will also merge the same raid reported by several sources into one event that keeps every reference.</span></div><span class="lbl">Preview: confidence by source</span>`+rows.map(([id,o])=>`<div class="find"><b>${esc(S.sources[id]?.title||id)}</b><span class="hint">${o.n.toLocaleString("en-GB")} events · average confidence ${Math.round(o.s/o.n)} · ${o.low.toLocaleString("en-GB")} below 45</span><div class="cbar"><i style="width:${Math.round(o.s/o.n)}%"></i></div></div>`).join("");
+  } else {
+    h+=`<div class="soon"><b>Aerial images · planned</b><span>Upload georeferenced historical aerial photos and show them under the events. You mark craters and damaged areas; the marks are compared with the recorded attacks, so a crater field next to an attack confirms its location and an attack with no visible damage is flagged. Automatic crater detection can be added later.</span></div><button class="btn" disabled>Upload aerial image (GeoTIFF) · coming soon</button>`;
+  }
+  P.innerHTML=h;
+  P.querySelectorAll("[data-bot]").forEach(b=>b.onclick=()=>{ REV.bot=b.dataset.bot; revRenderLeft(); revShow(); });
+  P.querySelectorAll("[data-rt]").forEach(b=>b.onclick=()=>{ REV.type=b.dataset.rt; REV.idx=0; revRenderLeft(); revShow(); });
+  P.querySelectorAll("[data-rs]").forEach(b=>b.onclick=()=>{ REV.src=b.dataset.rs; REV.idx=0; revRenderLeft(); revShow(); if(isPhone()) mview("report"); });
+  $("#rev-all")&&($("#rev-all").onchange=e=>{ REV.showAll=e.target.checked; revShow(true); });
+}
+function revQueue(){ return REV.items.filter(p=>(!REV.src||p.e.sourceId===REV.src)&&(REV.type==="all"||p.issues.includes(REV.type))); }
+function revShow(keep){
+  const R=$("#revpanel"); REV.layer.clearLayers();
+  if (REV.showAll && REV.bot==="loc"){ for (const p of revQueue().slice(0,4000)) L.circleMarker([p.e.lat,p.e.lon],{radius:4,weight:1,color:"#fff",fillColor:p.sev>=3?"#c0392b":p.sev===2?"#e08e0b":"#8e8e8e",fillOpacity:.9}).on("click",()=>{ const q=revQueue(); REV.src=p.e.sourceId; REV.idx=Math.max(0,revQueue().indexOf(p)); revRenderLeft(); revShow(true); }).addTo(REV.layer); }
+  if (REV.bot!=="loc"){ R.innerHTML=`<div class="sec"><span class="hint">Pick “Location checker” to review problems.</span></div>`; return; }
+  const q=revQueue(); REV.list=q;
+  if (!REV.src){ R.innerHTML=`<div class="revcard"><h2>Location checker</h2><p class="hint">Choose a source on the left. You'll go through its problems one by one: each shows the source text, the point on the map and the possible places. Confirm, move or reject it; with “apply to all” the same decision fixes every event with that place name in the source and is reused for future documents.</p></div>`; return; }
+  if (!q.length){ R.innerHTML=`<div class="revcard"><h2>${esc(S.sources[REV.src]?.title||REV.src)}</h2><p>No open problems of this type left. 🎉</p></div>`; return; }
+  if (REV.idx>=q.length) REV.idx=q.length-1; if (REV.idx<0) REV.idx=0;
+  const p=q[REV.idx], e=p.e; REV.cur=p; REV.loc=null;
+  const c=REV.conf.get(e._id), src=S.sources[e.sourceId];
+  const pw=e.placeAsWritten||e.place, sameName=revSiblings(e).length;
+  const cands=[...p.cands].map(k=>({...k,d:km(e.lat,e.lon,k.lat,k.lon)})).sort((a,b)=>a.d-b.d).slice(0,8);
+  const others=p.conflicts.slice(0,5); const bigC=cands.reduce((a,k)=>(k.pop||0)>(a?.pop||0)?k:a,null);
+  R.innerHTML=`<div class="revcard">
+    <div class="row" style="justify-content:space-between"><span class="lbl">${esc(src?.title||e.sourceId)}</span><span class="mono hint">Problem ${REV.idx+1} of ${q.length}</span></div>
+    <div class="row"><button class="btn" id="rv-prev" ${REV.idx?"":"disabled"}>‹ Previous</button><button class="btn" id="rv-next" ${REV.idx<q.length-1?"":"disabled"}>Next ›</button><span class="conf ${confCls(c)}" title="${esc((REV.why.get(e._id)||[]).join(" · "))}">Confidence ${c}</span></div>
+    ${p.issues.map(i=>`<div class="flag ${ISSUE[i].sev>=3?"high":ISSUE[i].sev===2?"medium":"low"}"><b>${ISSUE[i].label}</b><span>${ISSUE[i].help}</span></div>`).join("")}
+    <h3>${esc(e.date)} · ${esc(e.place)}</h3>
+    ${pw!==e.place?`<span class="hint">Written in the source as “${esc(pw)}”</span>`:""}
+    <div class="pagetext"><mark>${esc(e.quote||e.summary||"")}</mark></div>
+    <div class="row"><button class="btn" id="rv-src">Open source${e.page?` · page ${e.page}`:""}</button><span class="hint mono">Now at ${e.lat.toFixed(4)}, ${e.lon.toFixed(4)}</span></div>
+    ${cands.length?`<span class="lbl">Places called “${esc(cands[0].name)}” (numbers on the map)</span>${cands.map((k,i)=>`<button class="cand" data-cand="${i}"><b>${i+1}</b><span>${esc(k.name)}${k===bigC&&cands.length>1?" · largest":""}<small>${k.pop?k.pop.toLocaleString("en-GB")+" inh. · ":""}${k.d<1?"current point":k.d.toFixed(0)+" km from current point"}</small></span></button>`).join("")}`:""}
+    ${others.length?`<span class="lbl">Other sources, same day (green on the map)</span>${others.map((o,i)=>`<button class="cand" data-oth="${i}"><b>✓</b><span>${esc(S.sources[o.sourceId]?.title||o.sourceId)}<small>${esc(o.place)} · ${km(e.lat,e.lon,o.lat,o.lon).toFixed(0)} km away · use this point</small></span></button>`).join("")}`:""}
+    <div class="row" style="flex-wrap:wrap"><button class="btn" id="rv-pick">Pick on map</button><span class="hint" id="rv-loc"></span></div>
+    <label class="chk"><input type="checkbox" id="rv-allsame" ${sameName>1?"checked":""} ${sameName>1?"":"disabled"}>Apply to all ${sameName} event${sameName>1?"s":""} in this source with “${esc(pw)}” at this same point</label>
+    <input type="text" id="rv-note" placeholder="Note (optional), e.g. 'Neustadt a.d. Aisch per unit history'">
+    <div class="row" style="flex-wrap:wrap"><button class="btn primary" id="rv-save">Confirm current point</button><button class="btn" id="rv-rej">Reject event</button><button class="btn" id="rv-skip">Skip</button></div>
+    <span class="hint" id="rv-msg"></span>
+  </div>`;
+  // map
+  const pts=[[e.lat,e.lon]];
+  L.circleMarker([e.lat,e.lon],{radius:11,weight:3,color:"#c0392b",fillColor:"#c0392b",fillOpacity:.25}).bindTooltip("Current point").addTo(REV.layer);
+  cands.forEach((k,i)=>{ pts.push([k.lat,k.lon]); L.marker([k.lat,k.lon],{icon:L.divIcon({className:"revnum",html:`<span>${i+1}</span>`,iconSize:[22,22]})}).on("click",()=>revSetLoc({lat:k.lat,lon:k.lon,name:k.name})).bindTooltip(k.name).addTo(REV.layer); });
+  others.forEach(o=>{ pts.push([o.lat,o.lon]); L.circleMarker([o.lat,o.lon],{radius:7,weight:2,color:"#1e8449",fillColor:"#2ecc71",fillOpacity:.6}).on("click",()=>revSetLoc({lat:o.lat,lon:o.lon,name:o.place})).bindTooltip(`${S.sources[o.sourceId]?.title||o.sourceId}: ${o.place}`).addTo(REV.layer); });
+  if (!keep || !REV.showAll){ if(pts.length>1) map.flyToBounds(pts,{padding:[60,60],maxZoom:11,duration:.6}); else map.flyTo(pts[0],10,{duration:.6}); }
+  $("#rv-prev").onclick=()=>{ REV.idx--; revShow(); };
+  $("#rv-next").onclick=()=>{ REV.idx++; revShow(); };
+  $("#rv-src").onclick=()=>openSource(e);
+  R.querySelectorAll("[data-cand]").forEach(b=>b.onclick=()=>{ const k=cands[+b.dataset.cand]; revSetLoc({lat:k.lat,lon:k.lon,name:k.name}); });
+  R.querySelectorAll("[data-oth]").forEach(b=>b.onclick=()=>{ const o=others[+b.dataset.oth]; revSetLoc({lat:o.lat,lon:o.lon,name:o.place}); });
+  $("#rv-pick").onclick=()=>{ REV.pick=true; $("#map").style.cursor="crosshair"; $("#rv-loc").textContent="Click the right spot on the map…"; if(isPhone()) mview("map"); };
+  $("#rv-save").onclick=()=>revResolve(REV.loc?"move":"confirm");
+  $("#rv-rej").onclick=()=>revResolve("reject");
+  $("#rv-skip").onclick=()=>{ REV.idx++; revShow(); };
+}
+function revSetLoc(loc){
+  REV.loc=loc; REV.pick=false; $("#map").style.cursor="";
+  if (!$("#rv-loc")) return;
+  $("#rv-loc").textContent=`New point: ${loc.name||""} (${loc.lat.toFixed(4)}, ${loc.lon.toFixed(4)})`;
+  $("#rv-save").textContent="Save new location";
+  if (REV.newMk) REV.layer.removeLayer(REV.newMk);
+  REV.newMk=L.circleMarker([loc.lat,loc.lon],{radius:10,weight:3,color:"#1d6fb8",fillColor:"#1d6fb8",fillOpacity:.35}).bindTooltip("New point").addTo(REV.layer);
+  if (isPhone()) mview("report");
+}
+async function revResolve(action){
+  const p=REV.cur; if(!p) return; const e=p.e, loc=REV.loc;
+  const pw=e.placeAsWritten||e.place, b=baseName(pw);
+  const all=$("#rv-allsame")?.checked;
+  const targets = all ? revSiblings(e) : [e];
+  const note=$("#rv-note").value.trim().slice(0,500), at=new Date().toISOString();
+  const strip=x=>Object.fromEntries(Object.entries(x).filter(([k])=>!k.startsWith("_")));
+  const entries=targets.map(t=>{
+    const ov={review:{status:action,at,note:note||null,prev:{lat:t.lat,lon:t.lon,place:t.place}}};
+    if (action==="move"){ ov.lat=loc.lat; ov.lon=loc.lon; if(loc.name) ov.place=loc.name; ov.locPrecision="verified"; }
+    if (action==="confirm" && t.locPrecision!=="site") ov.locPrecision="verified";
+    if (action==="reject") ov.deleted=true;
+    return [t._id, t._static ? ov : {...strip(t), ...ov}];
+  });
+  const msg=$("#rv-msg"); msg.textContent="Saving…"; $("#rv-save").disabled=true;
+  try{
+    await KHM.putMany("events", entries);
+    const rid=(all?e.sourceId:"any")+"__"+b.replace(/[^a-z0-9]+/g,"-");
+    if (all || action!=="confirm") await S.db.doc("rules/"+rid).set({place:b, written:pw, sourceId:all?e.sourceId:null, action:action==="reject"?"ignore":"place", lat:action==="move"?loc.lat:e.lat, lon:action==="move"?loc.lon:e.lon, name:action==="move"?(loc.name||e.place):e.place, note:note||null, at});
+    msg.textContent=`Saved for ${entries.length} event${entries.length>1?"s":""}.`;
+  }catch(err){ msg.textContent="Could not save: "+(err.message||err.code||"error"); $("#rv-save").disabled=false; return; }
+  REV.ran=false; // recomputed after the data update
+}
+function revSiblings(e){ const b=baseName(e.placeAsWritten||e.place); return S.events.filter(x=>x.sourceId===e.sourceId && x.lat!=null && baseName(x.placeAsWritten||x.place)===b && km(x.lat,x.lon,e.lat,e.lon)<2); }
+function revRule(written, sourceId){
+  const r=S.rules||{}; const b=baseName(written).replace(/[^a-z0-9]+/g,"-");
+  return r[sourceId+"__"+b] || r["any__"+b] || null;
+}
+
 /* ---------- visitor gate: name + company before use ---------- */
 const VKEY="khm-visitor";
 function visitorKnown(){ try{ return !!JSON.parse(localStorage.getItem(VKEY)||"null")?.name; }catch{ return false; } }
@@ -2133,9 +2326,11 @@ async function importBundle(file){
 function renderAuth(){
   const box=$("#authbox");
   if (!KHM.configured) box.innerHTML=`<span class="pill" style="color:var(--warn)">Local only · set up config.js</span>`;
-  else if (KHM.isOwner) box.innerHTML=`<span class="pill" style="color:var(--ok)">Owner · ${esc(KHM.email)}</span><button class="btn" id="vis-btn">Visitors</button><button class="btn" id="logout">Sign out</button>`;
+  else if (KHM.isOwner) box.innerHTML=`<span class="pill" style="color:var(--ok)">Owner · ${esc(KHM.email)}</span><button class="btn" id="rev-btn">Review</button><button class="btn" id="vis-btn">Visitors</button><button class="btn" id="logout">Sign out</button>`;
   else box.innerHTML=`<span class="pill">Visitor</span><button class="btn" id="login">Owner sign-in</button>`;
   $("#logout")&&($("#logout").onclick=()=>KHM.signOut());
+  $("#t-rev").hidden=!KHM.isOwner;
+  $("#rev-btn")&&($("#rev-btn").onclick=()=>{ $("#t-rev").click(); if(isPhone()) mview("side"); });
   $("#vis-btn")&&($("#vis-btn").onclick=()=>{ openModal("#m-vis"); renderVisitors($("#m-vis-body")); });
   $("#login")&&($("#login").onclick=()=>{ openModal("#m-login"); $("#li-email").focus(); });
   const mb=$("#modebox");
@@ -2319,6 +2514,7 @@ async function openSource(e, pageOverride){
   $("#ms-title").textContent = src.title;
   const body=$("#ms-body"), foot=$("#ms-foot");
   let h = `<div class="meta-line">${esc(src.author||"")}</div><div class="find"><b>${esc(e.date)} · ${esc(e.place)}</b><span>${esc(e.summary)}</span>${e.placeAsWritten&&e.placeAsWritten!==e.place?`<span class="hint">Written in source as “${esc(e.placeAsWritten)}”</span>`:""}<span class="meta-line">${classPill(e)}<span class="mono">${e.lat?.toFixed(4)}, ${e.lon?.toFixed(4)} (${esc(e.locPrecision||"")})</span></span></div>`;
+  { const c=confOf(e); if(c!=null) h+=`<div class="row"><span class="conf ${confCls(c)}" style="margin-left:0">Confidence ${c} / 100</span><span class="hint">${esc((REV.why.get(e._id)||[]).join(" · "))}</span></div>`; }
   let links = "";
   const pv = src.pagesAssetId && page && canOpen(src.pagesAssetId);
   if (pv){
@@ -2836,7 +3032,7 @@ function mergeEvents(){
   S.events = out;
   S.loaded.events = S.loaded.db && S.loaded.static;
   typeof countF==="function" && $("#f-count") && countF();
-  buildGazetteer(); drawEvents(); renderSoon(); renderSources(); renderSrcFilter();
+  buildGazetteer(); drawEvents(); renderSoon(); renderSources(); renderSrcFilter(); REV.ran=false; revSoon();
 }
 function renderSrcFilter(){
   const counts={}; for (const e of S.events) counts[e.sourceId]=(counts[e.sourceId]||0)+1;
@@ -2861,6 +3057,7 @@ function subscribe(col, onDocs){
   subscribe("events", docs=>{ S.dbEvents=docs; S.loaded.db=true; mergeEvents(); });
   loadStatic();
   subscribe("sources", docs=>{ S.sources=Object.fromEntries(docs.map(d=>[d._id,d])); renderSources(); renderSoon(); });
+  subscribe("rules", docs=>{ S.rules=Object.fromEntries(docs.map(d=>[d._id,d])); });
   subscribe("ordnance", docs=>{ S.ord=docs; renderDict(); renderSources(); renderSoon(); });
   claude.use("sample").then(s=>{ S.sample=s; renderSoon(); renderSources(); renderAuth(); });
   initFilters(); makePanels($("#p-area"),"area"); makePanels($("#p-src"),"src"); renderAuth(); visitorGate();
