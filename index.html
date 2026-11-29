@@ -759,7 +759,7 @@ body.reviewing .app{grid-template-columns:380px 1fr 470px}body.reviewing #report
 .soon{border:1px dashed var(--line);border-radius:6px;padding:10px;display:flex;flex-direction:column;gap:4px;font-size:13px;margin:6px 0}.soon span{color:var(--muted)}.cbar{height:5px;background:var(--line);border-radius:3px;overflow:hidden}.cbar i{display:block;height:100%;background:var(--accent)}
 .locrow{grid-template-columns:1fr auto}.locrow .conf{grid-column:2;grid-row:1 / 3;align-self:center;margin:0}.locevs{display:flex;flex-direction:column;gap:6px}.locev{display:grid;grid-template-columns:auto auto 1fr;gap:4px 8px;align-items:center;border-top:1px solid var(--line);padding-top:6px}.locev .conf{margin:0;font-size:11px;padding:0 6px}.locev .chip{justify-self:start}.locev .ls{grid-column:1 / -1;font-size:12px;color:var(--muted)}
 .revnum span{display:flex;width:22px;height:22px;border-radius:50%;background:#1d6fb8;color:#fff;font:700 12px/22px sans-serif;align-items:center;justify-content:center;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4)}
-@media (max-width:720px){body.reviewing .app{display:flex}body.reviewing #revpanel{display:none}body.reviewing.m-report #revpanel{display:block}}
+@media (max-width:760px){#revpanel{display:none!important}body.reviewing.m-report #revpanel{display:block!important}body.reviewing.m-report #report{display:none!important}}
 .vlist{display:flex;flex-direction:column;gap:6px;max-height:360px;overflow:auto}.wl{min-width:118px}.wv{min-width:38px;text-align:right}
 .sec>h3{cursor:pointer;user-select:none}.sec>h3 .mv{margin-left:auto;display:flex;gap:2px}.sec>h3 .chev{color:var(--muted);transition:transform .15s;display:inline-block}.sec:not(.collapsed)>h3 .chev{transform:rotate(90deg)}.sec.collapsed>*:not(h3){display:none!important}
 .pv-head{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.pv-loc{font-family:var(--f-mono);font-size:12px;background:color-mix(in srgb,var(--sel) 14%,transparent);color:var(--sel);padding:2px 8px;border-radius:3px}
@@ -1142,7 +1142,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261128-2200";</script>
+<script>window.APP_VERSION="20261129-1430";</script>
 <script src="config.js"></script>
 <script src="backend.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -2107,6 +2107,7 @@ const ISSUE = {
   ambiguous:{label:"Place name exists several times", short:"Name exists twice+", sev:1, help:"There are several places with this name more than 10 km apart. Check that the right one was chosen."}
 };
 const baseName = p => norm(String(p||"").replace(/^"+|"+$/g,"").split(/[,(\/]/)[0].trim());
+const _bn=new WeakMap(); const evBase = e => { let b=_bn.get(e); if(b===undefined){ b=baseName(e.placeAsWritten||e.place); _bn.set(e,b); } return b; };
 function revGaz(){
   if (REV.gaz || !S.villages) return REV.gaz;
   const m=new Map(), add=(n,lat,lon,pop)=>{ const k=norm(n); if(!m.has(k)) m.set(k,[]); const l=m.get(k); if(!l.some(x=>km(x.lat,x.lon,lat,lon)<3)) l.push({name:n,lat,lon,pop:pop||0}); };
@@ -2119,10 +2120,10 @@ function revAnalyse(){
   const items=[], conf=new Map(), why=new Map(); let done=0;
   for (const e of S.events){
     if (e.lat==null) continue;
-    const b=baseName(e.placeAsWritten||e.place), cands=gz.get(b)||[], same=byDate.get(e.date)||[];
+    const b=evBase(e), cands=gz.get(b)||[], same=byDate.get(e.date)||[];
     const corr=new Set(), conflicts=[];
     for (const o of same){ if(o===e||o.sourceId===e.sourceId) continue; const d=km(e.lat,e.lon,o.lat,o.lon);
-      if (d<=15) corr.add(o.sourceId); else if (baseName(o.placeAsWritten||o.place)===b) conflicts.push(o); }
+      if (d<=15) corr.add(o.sourceId); else if (evBase(o)===b) conflicts.push(o); }
     const issues=[];
     const reviewed=e.review && e.review.status!=="skip";
     if (!reviewed){
@@ -2379,7 +2380,7 @@ async function revApply(targets, action, loc, note, rules){
   REV.ran=false; return entries.length;
 }
 
-function revSiblings(e){ const b=baseName(e.placeAsWritten||e.place); return S.events.filter(x=>x.sourceId===e.sourceId && x.lat!=null && baseName(x.placeAsWritten||x.place)===b && km(x.lat,x.lon,e.lat,e.lon)<2); }
+function revSiblings(e){ const b=evBase(e); return S.events.filter(x=>x.sourceId===e.sourceId && x.lat!=null && evBase(x)===b && km(x.lat,x.lon,e.lat,e.lon)<2); }
 function revRule(written, sourceId){
   const r=S.rules||{}; const b=baseName(written).replace(/[^a-z0-9]+/g,"-");
   return r[sourceId+"__"+b] || r["any__"+b] || null;
@@ -2441,7 +2442,7 @@ function renderAuth(){
   else box.innerHTML=`<span class="pill">Visitor</span><button class="btn" id="login">Owner sign-in</button>`;
   $("#logout")&&($("#logout").onclick=()=>KHM.signOut());
   $("#t-rev").hidden=!KHM.isOwner;
-  $("#rev-btn")&&($("#rev-btn").onclick=()=>{ $("#t-rev").click(); if(isPhone()) mview("side"); });
+  $("#rev-btn")&&($("#rev-btn").onclick=()=>{ if(document.body.classList.contains("reviewing")){ document.querySelector(".tabs button").click(); $("#rev-btn").textContent="Review"; return; } $("#t-rev").click(); $("#rev-btn").textContent="Close review"; if(isPhone()) mview("side"); });
   $("#vis-btn")&&($("#vis-btn").onclick=()=>{ openModal("#m-vis"); renderVisitors($("#m-vis-body")); });
   $("#login")&&($("#login").onclick=()=>{ openModal("#m-login"); $("#li-email").focus(); });
   const mb=$("#modebox");
