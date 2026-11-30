@@ -1143,7 +1143,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261130-1530"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261130-1540"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -1464,15 +1464,35 @@ function buildGazetteerNow(){
 }
 setTimeout(()=>fetch(V("data/gaz_de.json")).then(r=>r.json()).then(v=>{ S.villages=v; buildGazetteer(); if(map.getZoom()>=8) buildLabels(); }).catch(()=>{}),800);
 const norm = s => String(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/ß/g,"ss");
+function parseCoords(str){
+  const t=String(str||"").trim(); if(!t) return null;
+  // degrees, minutes, seconds: 50°31'38.5"N 6°28'35.9"E
+  const dms=[...t.matchAll(/(\d{1,3})\s*[°º]\s*(\d{1,2})?\s*['′’]?\s*(\d{1,2}(?:[.,]\d+)?)?\s*["″”]?\s*([NSEWO])?/gi)];
+  if (dms.length===2 && /[°º]/.test(t)){
+    const v=dms.map(m=>{ let x=+m[1]+(+(m[2]||0))/60+(+String(m[3]||0).replace(",","."))/3600; if(/[SW]/i.test(m[4]||"")) x=-x; return {x,h:(m[4]||"").toUpperCase()}; });
+    let [a,b]=v; if(/[EWO]/.test(a.h)||/[NS]/.test(b.h)) [a,b]=[b,a];
+    return okLL(a.x,b.x);
+  }
+  if (/[a-df-mp-zä-ü]/i.test(t.replace(/\b[NSEWO]\b/gi,""))) return null;
+  const nums=(t.match(/-?\d+(?:[.,]\d+)?/g)||[]).map(x=>+x.replace(",","."));
+  if (nums.length!==2 || !nums.every(n=>String(n).includes(".")||Math.abs(n)>=1)) return null;
+  let [lat,lon]=nums; if(/\bS\b/i.test(t)) lat=-Math.abs(lat); if(/\bW\b/i.test(t)) lon=-Math.abs(lon);
+  if (!(lat>=35&&lat<=72) && lon>=35 && lon<=72) [lat,lon]=[lon,lat];
+  return okLL(lat,lon);
+}
+function okLL(lat,lon,swapped){ if(!(Math.abs(lat)<=90&&Math.abs(lon)<=180)) return null; if(swapped && !(lon>=35&&lon<=72)) return null; return {lat,lon}; }
 $("#q").addEventListener("input",()=>{
   const q=norm($("#q").value.trim()), box=$("#sugg");
   $("#locate").hidden = q.length<3; $("#qhint").textContent="";
   if (q.length<2){ box.hidden=true; return; }
+  const cc=parseCoords($("#q").value);
+  if (cc){ box.innerHTML=`<button data-cc="1"><span>Go to ${cc.lat.toFixed(5)}, ${cc.lon.toFixed(5)}</span><small>coordinates (latitude, longitude)</small></button>`; box.hidden=false; box.querySelector("[data-cc]").onclick=()=>{ box.hidden=true; gotoCoords(cc); }; return; }
   const hits = gaz.filter(g=>norm(g.name).includes(q)).sort((a,b)=>(norm(a.name).startsWith(q)?0:1)-(norm(b.name).startsWith(q)?0:1) || (b.pop||0)-(a.pop||0)).slice(0,12);
   box.innerHTML = hits.map((g,i)=>`<button data-i="${i}"><span>${esc(g.name)}</span><small>${esc(g.kind)}${g.note?" · "+esc(g.note):""}</small></button>`).join("") || `<div class="empty" style="padding:6px 8px">No match in the map's place list. Press Enter to search it as an address.</div>`;
   box.hidden=false;
   box.querySelectorAll("button").forEach(b=>b.onclick=()=>pickGaz(hits[+b.dataset.i]));
 });
+function gotoCoords(cc){ const label=`${cc.lat.toFixed(5)}, ${cc.lon.toFixed(5)}`; $("#q").value=label; $("#qhint").textContent=""; gotoPoint(cc.lat,cc.lon,label,14); }
 function pickGaz(g){
   $("#sugg").hidden=true; $("#q").value=g.name;
   if (g.f){ setMode("region"); S.level={admin1:"state",kreise:"district",countries:"country"}[g.layer]; syncLevel(); selectRegion(g.f,g.layer); const b=S.sel.bbox; map.fitBounds([[b[1],b[0]],[b[3],b[2]]],{padding:[20,20]}); }
@@ -1518,6 +1538,7 @@ function showAddr(list,head){
 }
 $("#locate").onclick = async ()=>{
   const q=$("#q").value.trim(); if(q.length<3) return;
+  { const cc=parseCoords(q); if(cc){ gotoCoords(cc); return; } }
   $("#locate").disabled=true; $("#qhint").textContent="Searching the address…";
   try{
     const {r,how}=await geocode(q);
@@ -1545,10 +1566,11 @@ $("#locate").onclick = async ()=>{
 let acT=null, acQ="";
 $("#q").addEventListener("input",()=>{
   const q=$("#q").value.trim(); clearTimeout(acT);
+  if (parseCoords(q)) return;
   if (q.length<5 || !(/\d/.test(q) || /stra(ss|ß)e|str\.|weg|platz|allee|gasse|ring\b/i.test(q))) return;
   acT=setTimeout(async()=>{ acQ=q; try{ const r=await photon(cleanAddr(q)); if(acQ!==$("#q").value.trim()||!r.length) return; showAddr(r.slice(0,6),"Addresses"); }catch{} },450);
 });
-$("#q").addEventListener("keydown",e=>{ if(e.key!=="Enter") return; e.preventDefault(); const q=norm($("#q").value.trim()); const hit=gaz.find(g=>norm(g.name)===q && !g.f); if(hit) pickGaz(hit); else $("#locate").click(); });
+$("#q").addEventListener("keydown",e=>{ if(e.key!=="Enter") return; e.preventDefault(); const cc=parseCoords($("#q").value); if(cc){ $("#sugg").hidden=true; gotoCoords(cc); return; } const q=norm($("#q").value.trim()); const hit=gaz.find(g=>norm(g.name)===q && !g.f); if(hit) pickGaz(hit); else $("#locate").click(); });
 document.addEventListener("click",e=>{ if(!e.target.closest("#sugg")&&e.target.id!=="q") $("#sugg").hidden=true; });
 
 /* ---------- controls ---------- */
