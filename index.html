@@ -1143,7 +1143,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261130-1500b";</script>
+<script>window.APP_VERSION="20261130-1530"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -1163,6 +1163,7 @@ const CLASSES = {
   "transport":{label:"Transport, supply drops",v:"--c-other",bombs:0},
   "other":{label:"Other",v:"--c-other",bombs:0}
 };
+const locNoteOf = e => e.sourceId!=="thor" ? "" : ({uncertain:"THOR lists several targets but gives only one coordinate; the point stands for one of them at most.", area:"THOR coordinate given to 0.1° only, accurate to roughly ±6 km.", town:"THOR target coordinate at the town (0.01°, about ±1 km); intended target, not impact point.", site:"THOR coordinate for the target itself (0.01°, about ±1 km); intended target, not impact point."})[e.locPrecision]||"";
 const PREC = {site:"target coordinates, ±1 km", town:"town, ±1–3 km", area:"approximate area, ±6 km", uncertain:"uncertain", verified:"checked by the map owner"};
 const ASSUMED = {"heavy":12,"medium":12,"fighter-bomber":8};
 const TARGET_FINDS = {
@@ -1322,7 +1323,7 @@ function style(){
 }
 async function loadBase(){
   const names = ["countries","admin1","kreise","urban","lakes","rivers","rail","roads","places"];
-  const res = await Promise.all(names.map(n => fetch("basemap/"+n+".json").then(r=>r.json()).catch(()=>null)));
+  const res = await Promise.all(names.map(n => fetch(V("basemap/"+n+".json")).then(r=>r.json()).catch(()=>null)));
   names.forEach((n,i)=>geo[n]=res[i]);
   const st = style();
   for (const n of ["countries","urban","lakes","rivers","rail","roads","admin1","kreise"]) {
@@ -1367,7 +1368,7 @@ function buildLabels(){
   }
 }
 let lblT=null; map.on("moveend",()=>{ if(map.getZoom()>=8){ clearTimeout(lblT); lblT=setTimeout(buildLabels,120); } });
-setTimeout(()=>fetch("data/gaz_eu.json").then(r=>r.json()).then(v=>{ S.villagesEU=v; REV.gaz=null; REV.ran=false; revSoon(); if(map.getZoom()>=8) buildLabels(); }).catch(()=>{}),2500);
+setTimeout(()=>fetch(V("data/gaz_eu.json")).then(r=>r.json()).then(v=>{ S.villagesEU=v; REV.gaz=null; REV.ran=false; revSoon(); if(map.getZoom()>=8) buildLabels(); }).catch(()=>{}),2500);
 map.on("zoomend",()=>{buildLabels();applyLayers();});
 map.createPane("tiles").style.zIndex=150;
 const OSM_ATTR='© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors';
@@ -1449,8 +1450,9 @@ function nearestName(lat,lon){
 }
 
 /* ---------- gazetteer & search ---------- */
-let gaz = [];
-function buildGazetteer(){
+let gaz = [], gazT=null;
+function buildGazetteer(){ clearTimeout(gazT); gazT=setTimeout(buildGazetteerNow,400); }
+function buildGazetteerNow(){
   gaz = [];
   (geo.places||[]).forEach(([n,lat,lon,pop,iso])=>gaz.push({name:n,lat,lon,kind:"place",note:iso,pop}));
   (geo.admin1?.features||[]).forEach(f=>gaz.push({name:f.properties.name,kind:"state",note:f.properties.type||"",f,layer:"admin1"}));
@@ -1460,7 +1462,7 @@ function buildGazetteer(){
   S.events.forEach(e=>{ const k=e.place; if(!k||seen.has(k)) return; seen.add(k); gaz.push({name:k,lat:e.lat,lon:e.lon,kind:"event",note:"event place"}); });
   (S.villages||[]).forEach(([n,lat,lon,pop])=>{ if(!seen.has(n)) gaz.push({name:n,lat,lon,kind:"town / village",note:pop?pop.toLocaleString("en-GB")+" inh.":"",pop:pop||0}); });
 }
-fetch("data/gaz_de.json").then(r=>r.json()).then(v=>{ S.villages=v; buildGazetteer(); }).catch(()=>{});
+setTimeout(()=>fetch(V("data/gaz_de.json")).then(r=>r.json()).then(v=>{ S.villages=v; buildGazetteer(); if(map.getZoom()>=8) buildLabels(); }).catch(()=>{}),800);
 const norm = s => String(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/ß/g,"ss");
 $("#q").addEventListener("input",()=>{
   const q=norm($("#q").value.trim()), box=$("#sugg");
@@ -1830,7 +1832,7 @@ const sensClass = v => SENS_CLASSES.find(c=>v>=c[0]) || [0,"No data","#cccccc"];
 const FIND_LBL={bomb_large:"Bombs ≥ 250 kg / 500 lb",bomb_small:"Smaller bombs, frag bombs",incendiary:"Incendiaries",ground:"Shells, grenades, Panzerfaust, mines",small:"Infantry ammunition, fuzes, parts"};
 async function loadSens(){
   if (SENS.grid) return SENS.grid;
-  try{ SENS.grid = await fetch("data/finds_grid.json").then(r=>r.json()); }catch{ SENS.grid={cells:[],dlat:.02,dlon:.03,coverage:[0,0,0,0],total:0}; }
+  try{ SENS.grid = await fetch(V("data/finds_grid.json")).then(r=>r.json()); }catch{ SENS.grid={cells:[],dlat:.02,dlon:.03,coverage:[0,0,0,0],total:0}; }
   return SENS.grid;
 }
 function computeSens(){
@@ -2685,7 +2687,7 @@ async function openSource(e, pageOverride){
   const page = pageOverride || e.page;
   $("#ms-title").textContent = src.title;
   const body=$("#ms-body"), foot=$("#ms-foot");
-  let h = `<div class="meta-line">${esc(src.author||"")}</div><div class="find"><b>${esc(e.date)} · ${esc(e.place)}</b><span>${esc(e.summary)}</span>${e.placeAsWritten&&e.placeAsWritten!==e.place?`<span class="hint">Written in source as “${esc(e.placeAsWritten)}”</span>`:""}<span class="meta-line">${classPill(e)}<span class="mono">${e.lat?.toFixed(4)}, ${e.lon?.toFixed(4)} (${esc(PREC[e.locPrecision]||e.locPrecision||"")})</span></span>${e.locNote?`<span class="hint">${esc(e.locNote)}</span>`:""}</div>`;
+  let h = `<div class="meta-line">${esc(src.author||"")}</div><div class="find"><b>${esc(e.date)} · ${esc(e.place)}</b><span>${esc(e.summary)}</span>${e.placeAsWritten&&e.placeAsWritten!==e.place?`<span class="hint">Written in source as “${esc(e.placeAsWritten)}”</span>`:""}<span class="meta-line">${classPill(e)}<span class="mono">${e.lat?.toFixed(4)}, ${e.lon?.toFixed(4)} (${esc(PREC[e.locPrecision]||e.locPrecision||"")})</span></span>${(e.locNote||locNoteOf(e))?`<span class="hint">${esc(e.locNote||locNoteOf(e))}</span>`:""}</div>`;
   { const c=confOf(e); if(c!=null) h+=`<div class="row"><span class="conf ${confCls(c)}" style="margin-left:0">Confidence ${c} / 100</span><span class="hint">${esc((REV.why.get(e._id)||[]).join(" · "))}</span></div>`; }
   let links = "";
   const pv = src.pagesAssetId && page && canOpen(src.pagesAssetId);
@@ -3071,7 +3073,7 @@ const MONS=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","D
 const fmtDate = d => { const [y,m,dd]=d.split("-"); return `${+dd} ${MONS[+m-1]} ${y}`; };
 const sitUrl = (d,ink) => `sit/maps/${d.d}${ink?"_ink":""}.webp`;
 async function loadSit(){
-  try{ const d=await fetch("sit/data.json").then(r=>r.json()); SIT.days=d.days.map(x=>({...x,date:"19"+x.d})); SIT.groups=d.groups||[];
+  try{ const d=await fetch(V("sit/data.json")).then(r=>r.json()); SIT.days=d.days.map(x=>({...x,date:"19"+x.d})); SIT.groups=d.groups||[];
     $("#sit-i").max=SIT.days.length-1; showSit(0,false); renderSoon(); }
   catch{ $("#sitctl").hidden=true; }
 }
@@ -3145,16 +3147,19 @@ async function frontHits(c){
     if (n===undefined){
       n=0;
       try{
-        const im=await loadImage(sitUrl(d,true)), W=im.naturalWidth, H=im.naturalHeight;
+        const im=await (window.createImageBitmap ? fetch(sitUrl(d,true)).then(r=>r.blob()).then(b=>createImageBitmap(b)) : loadImage(sitUrl(d,true))), W=im.naturalWidth||im.width, H=im.naturalHeight||im.height;
         const x=(c.lon-lo1)/(lo2-lo1)*W, y=(merc(la2)-merc(c.lat))/(merc(la2)-merc(la1))*H;
         const rx=c.r/(111.32*Math.cos(c.lat*Math.PI/180))/(lo2-lo1)*W, ry=(merc(c.lat+c.r/110.57)-merc(c.lat))/(merc(la2)-merc(la1))*H;
         const x0=Math.max(0,Math.floor(x-rx)), y0=Math.max(0,Math.floor(y-ry)), w=Math.min(W,Math.ceil(x+rx))-x0, h=Math.min(H,Math.ceil(y+ry))-y0;
         if (w>0&&h>0){
-          const cv=document.createElement("canvas"); cv.width=w; cv.height=h;
-          const cx=cv.getContext("2d",{willReadFrequently:true}); cx.drawImage(im,x0,y0,w,h,0,0,w,h);
-          const px=cx.getImageData(0,0,w,h).data;
-          for (let yy=0;yy<h;yy++) for (let xx=0;xx<w;xx++){ const dx=(x0+xx-x)/rx, dy=(y0+yy-y)/ry; if(dx*dx+dy*dy<=1 && px[(yy*w+xx)*4+3]>120) n++; }
+          const sc=Math.min(1,180/Math.max(w,h)), cw=Math.max(1,Math.round(w*sc)), ch=Math.max(1,Math.round(h*sc));
+          const cv=document.createElement("canvas"); cv.width=cw; cv.height=ch;
+          const cx=cv.getContext("2d",{willReadFrequently:true}); const part=im.close?await createImageBitmap(im,x0,y0,w,h,{resizeWidth:cw,resizeHeight:ch}):null; part?cx.drawImage(part,0,0):cx.drawImage(im,x0,y0,w,h,0,0,cw,ch); part?.close?.();
+          const px=cx.getImageData(0,0,cw,ch).data; let k=0;
+          for (let yy=0;yy<ch;yy++) for (let xx=0;xx<cw;xx++){ const dx=(x0+xx/sc-x)/rx, dy=(y0+yy/sc-y)/ry; if(dx*dx+dy*dy<=1 && px[(yy*cw+xx)*4+3]>120) k++; }
+          n=Math.round(k/(sc*sc));
         }
+        im.close?.();
       }catch{}
       SIT.cache.set(key,n);
     }
@@ -3167,7 +3172,8 @@ async function fillFront(){
   if (!SIT.days.length){ box.innerHTML=""; return; }
   const c=selCenter(), key=`${c.lat.toFixed(3)}|${c.lon.toFixed(3)}|${c.r}`;
   if (SIT.key!==key){ box.innerHTML=`<div class="find"><span class="hint">Checking the 12th Army Group situation maps for this area…</span></div>`;
-    const tok=++SIT.tok; const res=await frontHits(c); if(tok!==SIT.tok) return; SIT.key=key; SIT.res=res; }
+    const tok=++SIT.tok; let res=null; try{ res=JSON.parse(localStorage.getItem("khm-front-"+APP_VERSION+"-"+key)||"null"); }catch{}
+    if (!res){ await new Promise(r=>(window.requestIdleCallback?requestIdleCallback(r,{timeout:3000}):setTimeout(r,800))); if(tok!==SIT.tok) return; res=await frontHits(c); try{ localStorage.setItem("khm-front-"+APP_VERSION+"-"+key,JSON.stringify(res)); }catch{} } if(tok!==SIT.tok) return; SIT.key=key; SIT.res=res; }
   const r=SIT.res, b=$("#frontbox"); if(!b) return;
   let h=`<div class="find" style="border-left:3px solid #c81e27"><b>Front line · ground fighting</b>`;
   if (!r.cov.length) h+=`<span>No situation map covers this point. The 98 sheets cover France, the Low Countries and western and southern Germany, June 1944 – May 1945.</span>`;
@@ -3190,8 +3196,8 @@ loadSit();
 S.dbEvents=[]; S.staticEvents=[]; S.hiddenSources=new Set();
 async function loadStatic(){
   try{
-    const idx = await fetch("data/index.json?v="+window.APP_VERSION).then(r=>r.json());
-    const sets = await Promise.all(idx.files.map(f=>fetch(f).then(r=>r.json()).catch(()=>null)));
+    const idx = await fetch(V("data/index.json")).then(r=>r.json());
+    const sets = await Promise.all(idx.files.map(f=>fetch(V(f)).then(r=>r.json()).catch(()=>null)));
     S.staticEvents = sets.filter(Boolean).flatMap(d=>d.events.map(e=>({...e,_id:e.id,_static:true})));
   }catch{ S.staticEvents=[]; }
   S.loaded.static=true; mergeEvents();
@@ -3219,15 +3225,15 @@ function subscribe(col, onDocs){
 }
 (async function init(){
   setMode("radius"); $("#mapmode").hidden=true;
+  loadStatic();
   loadBase().then(()=>{ drawSelection(); render(); });
   render();
   const db = await claude.use("db");
-  if (!db){ S.loaded.db=true; loadStatic(); $("#status").textContent="Sign in to load the stored sources."; return; }
+  if (!db){ S.loaded.db=true; mergeEvents(); $("#status").textContent="Sign in to load the stored sources."; return; }
   S.db=db;
   const user = await claude.use("user");
   try{ const c = user ? await user.can("data.write") : null; S.canWrite = c!==false; }catch{ S.canWrite=true; }
   subscribe("events", docs=>{ S.dbEvents=docs; S.loaded.db=true; mergeEvents(); });
-  loadStatic();
   subscribe("sources", docs=>{ S.sources=Object.fromEntries(docs.map(d=>[d._id,d])); renderSources(); renderSoon(); });
   subscribe("rules", docs=>{ S.rules=Object.fromEntries(docs.map(d=>[d._id,d])); });
   subscribe("ordnance", docs=>{ S.ord=docs; renderDict(); renderSources(); renderSoon(); });
