@@ -771,7 +771,7 @@ body.reviewing .app{grid-template-columns:380px 1fr 470px}body.reviewing #report
 .mapmode{position:absolute;left:50%;top:10px;transform:translateX(-50%);z-index:500;background:var(--ink);color:var(--panel);padding:5px 12px;border-radius:14px;font-size:12px;pointer-events:none}
 .mapmode[hidden]{display:none}
 .lbl-place{font-size:11px;color:var(--muted);white-space:nowrap;text-shadow:0 0 3px var(--land),0 0 3px var(--land);font-weight:500;pointer-events:none}
-.lbl-place.big{font-size:12.5px;color:var(--ink)}
+.lbl-place.big{font-size:12.5px;color:var(--ink)}.lbl-place.small{font-size:10.5px;font-weight:400}.lbl-place.small.town{font-size:11.5px;font-weight:600;color:var(--ink)}.lbl-place.small i{display:inline-block;width:4px;height:4px;border-radius:50%;background:currentColor;margin-right:3px;vertical-align:middle;opacity:.7}
 .leaflet-popup-content-wrapper,.leaflet-popup-tip{background:var(--panel);color:var(--ink);border-radius:6px}
 .leaflet-popup-content{margin:12px 14px;max-height:320px;overflow:auto;width:300px!important}
 .leaflet-bar a{background:var(--panel);color:var(--ink);border-color:var(--line)}
@@ -1142,7 +1142,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261130-1420";</script>
+<script>window.APP_VERSION="20261130-1445";</script>
 <script src="config.js"></script>
 <script src="backend.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -1346,7 +1346,27 @@ function buildLabels(){
     if (z < need) continue;
     L.marker([lat,lon],{interactive:false,pane:"labels",icon:L.divIcon({className:"lbl-place"+(pop>=3e5?" big":""),html:esc(name),iconSize:null,iconAnchor:[-7,14]})}).addTo(labelLayer);
   }
+  // towns and villages (Germany + neighbours) when zoomed in, only inside the view
+  if (z >= 8){
+    const minPop = z>=10?0:z>=9?15000:50000;
+    const b=map.getBounds().pad(0.1), shown=geo.places.filter(p=>b.contains([p[1],p[2]])).map(p=>norm(p[0]));
+    const cand=[];
+    for (const v of (S.villages||[])) if ((v[3]||0)>=minPop && b.contains([v[1],v[2]])) cand.push([v[0],v[1],v[2],v[3]||0]);
+    for (const v of (S.villagesEU||[])) if ((v[3]||0)>=minPop && b.contains([v[1],v[2]])) cand.push([v[0],v[1],v[2],v[3]||0]);
+    const hl=norm(S.lastQuery||""); cand.sort((a,c)=>(hl&&hl.includes(norm(c[0]))?1e9:c[3])-(hl&&hl.includes(norm(a[0]))?1e9:a[3]));
+    const max = z>=12?600:z>=11?300:150, taken=[];
+    for (const [name,lat,lon,pop] of cand){
+      if (taken.length>=max) break;
+      if (shown.includes(norm(name))) continue;
+      const pt=map.latLngToContainerPoint([lat,lon]), w=name.length*6+12;
+      if (taken.some(q=>pt.x<q.x+q.w+4&&q.x<pt.x+w+4&&Math.abs(q.y-pt.y)<13)) continue;
+      taken.push({x:pt.x,y:pt.y,w});
+      L.marker([lat,lon],{interactive:false,pane:"labels",icon:L.divIcon({className:"lbl-place small"+(pop>=20000?" town":""),html:`<i></i>${esc(name)}`,iconSize:null,iconAnchor:[-3,7]})}).addTo(labelLayer);
+    }
+  }
 }
+let lblT=null; map.on("moveend",()=>{ if(map.getZoom()>=8){ clearTimeout(lblT); lblT=setTimeout(buildLabels,120); } });
+setTimeout(()=>fetch("data/gaz_eu.json").then(r=>r.json()).then(v=>{ S.villagesEU=v; REV.gaz=null; if(map.getZoom()>=8) buildLabels(); }).catch(()=>{}),2500);
 map.on("zoomend",()=>{buildLabels();applyLayers();});
 map.createPane("tiles").style.zIndex=150;
 const OSM_ATTR='© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors';
@@ -1476,7 +1496,7 @@ function fuzzyTowns(q){ // nearest spellings from the local town/village list (f
   for (const w of words) for (const g of gaz){ if(g.f||!g.lat||g.kind==="event") continue; const n=norm(g.name).split(/[ ,(]/)[0]; if(n.length<4) continue; const d=lev(w,n); if(d>0&&d<=(w.length>6?2:1)) out.push({...g,d,word:w}); }
   return out.sort((a,b)=>a.d-b.d||(b.pop||0)-(a.pop||0)).filter((g,i,arr)=>arr.findIndex(x=>x.name===g.name)===i).slice(0,5);
 }
-async function geocode(q){
+async function geocode(q){ S.lastQuery=q;
   const qq=cleanAddr(q); let r=[], how="";
   try{ r=await nominatim(qq,"&countrycodes=de"); }catch{}
   if (!r.length){ try{ r=await photon(qq); how="similar"; }catch{} }
@@ -2112,7 +2132,7 @@ const _bn=new WeakMap(); const evBase = e => { let b=_bn.get(e); if(b===undefine
 function revGaz(){
   if (REV.gaz || !S.villages) return REV.gaz;
   const m=new Map(), add=(n,lat,lon,pop)=>{ const k=norm(n); if(!m.has(k)) m.set(k,[]); const l=m.get(k); if(!l.some(x=>km(x.lat,x.lon,lat,lon)<3)) l.push({name:n,lat,lon,pop:pop||0}); };
-  (geo.places||[]).forEach(([n,lat,lon,pop])=>add(n,lat,lon,pop)); for (const [n,lat,lon,pop] of S.villages) add(n,lat,lon,pop);
+  (geo.places||[]).forEach(([n,lat,lon,pop])=>add(n,lat,lon,pop)); for (const [n,lat,lon,pop] of S.villages) add(n,lat,lon,pop); for (const [n,lat,lon,pop] of (S.villagesEU||[])) add(n,lat,lon,pop||0);
   return REV.gaz=m;
 }
 function revAnalyse(){
