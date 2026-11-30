@@ -1142,7 +1142,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261130-1340";</script>
+<script>window.APP_VERSION="20261130-1420";</script>
 <script src="config.js"></script>
 <script src="backend.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -2151,7 +2151,7 @@ function revAnalyse(){
     if (issues.length) items.push({e, issues, cands, conflicts, corr:[...corr], sev:Math.max(...issues.map(i=>ISSUE[i].sev))});
   }
   items.sort((a,b)=>b.sev-a.sev || String(a.e.date).localeCompare(String(b.e.date)));
-  REV.items=items; REV.conf=conf; REV.why=why; REV.done=done; REV.ran=true;
+  REV.items=items; REV.conf=conf; REV.why=why; REV.done=(S.dbEvents||[]).filter(d=>d.review&&d.review.status!=="skip").length; REV.ran=true;
   return true;
 }
 const confOf = e => (REV.ran||revAnalyse()) ? REV.conf.get(e._id) : null;
@@ -2175,7 +2175,7 @@ function revRenderLeft(){
     const avg=REV.conf.size?Math.round([...REV.conf.values()].reduce((a,b)=>a+b,0)/REV.conf.size):0;
     const bySrc=new Map(); for (const p of its){ const k=p.e.sourceId; if(!bySrc.has(k)) bySrc.set(k,{n:0,t:{}}); const o=bySrc.get(k); o.n++; p.issues.forEach(i=>o.t[i]=(o.t[i]||0)+1); }
     const evCount={}; S.events.forEach(e=>evCount[e.sourceId]=(evCount[e.sourceId]||0)+1);
-    h+=`<div class="tiles"><div class="tile"><b>${its.length.toLocaleString("en-GB")}</b><span>open problems</span></div><div class="tile"><b>${bySrc.size}</b><span>sources affected</span></div><div class="tile"><b>${REV.done.toLocaleString("en-GB")}</b><span>checked by you</span></div><div class="tile"><b>${avg}</b><span>average confidence</span></div></div>`;
+    h+=`<div class="tiles"><div class="tile"><b>${its.length.toLocaleString("en-GB")}</b><span>open problems</span></div><div class="tile"><b>${bySrc.size}</b><span>sources affected</span></div><div class="tile"><b>${REV.done.toLocaleString("en-GB")}</b><span>events checked by you</span></div><div class="tile"><b>${avg}</b><span>average confidence</span></div></div>`;
     h+=`<span class="lbl">Problem type</span><div class="row" style="flex-wrap:wrap;gap:4px"><button class="btn chip ${REV.type==="all"?"on":""}" data-rt="all">All ${its.length}</button>${Object.keys(ISSUE).map(k=>`<button class="btn chip ${REV.type===k?"on":""}" data-rt="${k}" title="${esc(ISSUE[k].help)}">${ISSUE[k].short} ${tc[k]||0}</button>`).join("")}</div>`;
     h+=`<label class="chk"><input type="checkbox" id="rev-all" ${REV.showAll?"checked":""}>Show all open problems on the map</label>`;
     h+=`<span class="lbl">Sources · click to work through them</span><div class="srcq">`+[...bySrc.entries()].sort((a,b)=>b[1].n-a[1].n).map(([id,o])=>{ const s=S.sources[id]; const n=REV.type==="all"?o.n:(o.t[REV.type]||0); if(!n) return "";
@@ -2416,7 +2416,6 @@ async function renderVisitors(target){
   let list=[], err=""; try{ list=await KHM.listVisitors(); }catch(e){ err=e.message||String(e); }
   const csv=()=>{ const cols=["Date","Name","Company","Role","E-mail","Language"]; const t="\ufeff"+[cols,...list.map(v=>[new Date(v.created_at).toLocaleString("de-DE"),v.name,v.company,v.role,v.email,v.lang])].map(r=>r.map(csvCell).join(";")).join("\r\n"); saveBlob(new Blob([t],{type:"text/csv;charset=utf-8"}),"visitors_"+new Date().toISOString().slice(0,10)+".csv"); };
   box.innerHTML=`<span class="lbl">Visitors (${list.length})</span>`+(list.length?`<button class="btn" id="v-csv" style="width:max-content">Download list (CSV)</button><div class="vlist">${list.map((v,i)=>`<div class="find"><b>${esc(v.name)}${v.company&&v.company!=="–"?" · "+esc(v.company):""}</b><span class="hint">${new Date(v.created_at).toLocaleString("de-DE")}${v.role?" · "+esc(v.role):""}${v.email?" · "+esc(v.email):""}</span><button class="btn" data-vd="${i}" style="width:max-content">Delete</button></div>`).join("")}</div>`:err?`<span class="hint" style="color:var(--warn)">The visitor list could not be loaded: ${esc(err)}</span>`:`<span class="hint">Nobody yet. Visitors enter their name and company before using the map; they appear here (only you can see this list). If this stays empty, run supabase/update-3-visitors.sql in Supabase.</span>`);
-  const vb=$("#vis-btn"); if(vb&&!err) vb.textContent=`Visitors (${list.length})`;
   box.querySelector("#v-csv")&&(box.querySelector("#v-csv").onclick=csv);
   box.querySelectorAll("[data-vd]").forEach(b=>b.onclick=()=>confirmDlg("Delete this visitor entry?",async()=>{ await KHM.deleteVisitor(list[+b.dataset.vd].id); renderVisitors(target); }));
 }
