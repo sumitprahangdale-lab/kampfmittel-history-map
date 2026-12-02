@@ -757,7 +757,8 @@ body.reviewing .app{grid-template-columns:380px 1fr 470px}body.reviewing #report
 .cand{display:flex;gap:8px;align-items:center;text-align:left;border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:5px 8px;cursor:pointer;color:inherit;font:inherit}.cand b{min-width:22px;height:22px;border-radius:50%;background:#1d6fb8;color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px}.cand span{display:flex;flex-direction:column}.cand small{color:var(--muted);font-size:11px}.cand:hover{border-color:var(--accent)}
 .conf{margin-left:auto;font-size:12px;font-weight:600;padding:2px 8px;border-radius:10px;border:1px solid currentColor}.conf.ok{color:#2e7d32}.conf.mid{color:#b26a00}.conf.low{color:#c0392b}
 .soon{border:1px dashed var(--line);border-radius:6px;padding:10px;display:flex;flex-direction:column;gap:4px;font-size:13px;margin:6px 0}.soon span{color:var(--muted)}.cbar{height:5px;background:var(--line);border-radius:3px;overflow:hidden}.cbar i{display:block;height:100%;background:var(--accent)}
-.pill.mine{color:#8e44ad;border-color:#8e44ad;font-weight:600}.minenote{position:absolute;right:12px;top:12px;z-index:800;background:var(--bg);border:1.5px solid #8e44ad;color:#8e44ad;border-radius:14px;padding:3px 10px;font-size:12px;font-weight:600;box-shadow:0 2px 8px rgba(0,0,0,.15)}.minenote i{display:inline-block;width:9px;height:9px;border-radius:50%;background:#8e44ad;margin-right:6px;vertical-align:middle}
+.pill.mine{color:#8e44ad;border-color:#8e44ad;font-weight:600}.minebox{position:absolute;right:12px;top:12px;z-index:800;display:flex;flex-direction:column;align-items:flex-end;gap:4px}.minelist{background:var(--bg);border:1px solid var(--line);border-radius:8px;box-shadow:0 6px 18px rgba(0,0,0,.18);max-height:300px;overflow:auto;min-width:220px}.minelist button{display:flex;justify-content:space-between;gap:10px;width:100%;border:0;background:none;padding:6px 10px;cursor:pointer;color:inherit;font:inherit;text-align:left}.minelist button:hover{background:var(--line)}.minelist small{color:var(--muted)}
+.minenote{cursor:pointer;font-family:inherit;background:var(--bg);border:1.5px solid #8e44ad;color:#8e44ad;border-radius:14px;padding:3px 10px;font-size:12px;font-weight:600;box-shadow:0 2px 8px rgba(0,0,0,.15)}.minenote i{display:inline-block;width:9px;height:9px;border-radius:50%;background:#8e44ad;margin-right:6px;vertical-align:middle}
 .flagbtn{border:0;background:none;color:var(--muted);cursor:pointer;font-size:13px;padding:0 4px;margin-left:2px}.flagbtn:hover{color:#c0392b}
 .flagbox{display:flex;flex-direction:column;gap:8px;border:1px solid #c0392b;background:color-mix(in srgb,#c0392b 6%,transparent);border-radius:8px;padding:8px}.flagbox>div{display:flex;flex-direction:column;gap:3px}.flagmk span{color:#c0392b}.flagmk em{color:#c0392b}
 .refbox{display:flex;flex-direction:column;gap:6px;border:1px dashed #1e8449;border-radius:8px;padding:8px}.refsearch{position:relative}.refsearch input{width:100%}.rfsugg{position:absolute;left:0;right:0;top:100%;z-index:50;background:var(--bg);border:1px solid var(--line);border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,.18);max-height:280px;overflow:auto}.rfsugg button{display:flex;flex-direction:column;align-items:flex-start;width:100%;text-align:left;border:0;background:none;padding:6px 9px;cursor:pointer;color:inherit;font:inherit}.rfsugg button:hover{background:var(--line)}.rfsugg small{color:var(--muted);font-size:11px}
@@ -1156,7 +1157,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261202-2230"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261202-2240"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -1692,7 +1693,17 @@ function drawEvents(){
 function mineRing(ll){ L.circleMarker(ll,{radius:13,color:MINE_COL,weight:2,dashArray:"4 3",fill:false,interactive:false}).addTo(evLayer); }
 map.on("zoomend",()=>{ if (zoomLevel()!==S.zl) drawEvents(); else if (S.zl===0&&evHeat){ const r=Math.max(8,Math.min(26,4+map.getZoom()*2.6)); evHeat.setOptions({radius:r,blur:r*1.1}); } });
 const MINE_COL="#9b27b0";
-function mineNote(){ let n=$("#minenote"); if(!n){ n=document.createElement("div"); n.id="minenote"; n.className="minenote"; $("#mapwrap").appendChild(n); } const c=S.mineCount||0; n.hidden=!c; n.innerHTML=c?`<i></i>Your documents · ${c.toLocaleString("en-GB")} event${c>1?"s":""}`:""; }
+function mineNote(){
+  let n=$("#minenote"); if(!n){ n=document.createElement("div"); n.id="minenote"; n.className="minebox"; $("#mapwrap").appendChild(n); L.DomEvent.disableClickPropagation(n); L.DomEvent.disableScrollPropagation(n); }
+  const c=S.mineCount||0; n.hidden=!c; if(!c){ n.innerHTML=""; return; }
+  const open=n.dataset.open==="1";
+  const g=new Map(); for (const e of S.events){ if(!e._mine||e.lat==null) continue; const k=e.place+"|"+e.lat.toFixed(2)+"|"+e.lon.toFixed(2); (g.get(k)||g.set(k,{place:e.place,lat:e.lat,lon:e.lon,n:0}).get(k)).n++; }
+  const places=[...g.values()].sort((a,b)=>b.n-a.n);
+  n.innerHTML=`<button class="minenote" id="mine-btn" title="Zoom to your documents"><i></i>Your documents · ${c.toLocaleString("en-GB")} event${c>1?"s":""} ${open?"▴":"▾"}</button>`+(open?`<div class="minelist"><button data-mall="1"><b>Show all on the map</b><small>${places.length} place${places.length>1?"s":""}</small></button>${places.slice(0,60).map((p,i)=>`<button data-mp="${i}"><span>${esc(p.place)}</span><small>${p.n} event${p.n>1?"s":""}</small></button>`).join("")}</div>`:"");
+  $("#mine-btn").onclick=()=>{ n.dataset.open=open?"0":"1"; mineNote(); };
+  n.querySelector("[data-mall]")?.addEventListener("click",()=>{ const pts=places.map(p=>[p.lat,p.lon]); if(pts.length===1) map.flyTo(pts[0],12); else map.flyToBounds(pts,{padding:[60,60],maxZoom:12}); n.dataset.open="0"; mineNote(); });
+  n.querySelectorAll("[data-mp]").forEach(b=>b.onclick=()=>{ const p=places[+b.dataset.mp]; map.flyTo([p.lat,p.lon],12); n.dataset.open="0"; mineNote(); });
+}
 function legendNote(t){ let n=$("#lgnote"); if(!n){ n=document.createElement("div"); n.id="lgnote"; n.className="lgnote"; $("#mapwrap").appendChild(n); } n.textContent=t; n.hidden=!t; }
 legend();
 function popupHtml(list){
