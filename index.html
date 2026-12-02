@@ -757,6 +757,9 @@ body.reviewing .app{grid-template-columns:380px 1fr 470px}body.reviewing #report
 .cand{display:flex;gap:8px;align-items:center;text-align:left;border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:5px 8px;cursor:pointer;color:inherit;font:inherit}.cand b{min-width:22px;height:22px;border-radius:50%;background:#1d6fb8;color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px}.cand span{display:flex;flex-direction:column}.cand small{color:var(--muted);font-size:11px}.cand:hover{border-color:var(--accent)}
 .conf{margin-left:auto;font-size:12px;font-weight:600;padding:2px 8px;border-radius:10px;border:1px solid currentColor}.conf.ok{color:#2e7d32}.conf.mid{color:#b26a00}.conf.low{color:#c0392b}
 .soon{border:1px dashed var(--line);border-radius:6px;padding:10px;display:flex;flex-direction:column;gap:4px;font-size:13px;margin:6px 0}.soon span{color:var(--muted)}.cbar{height:5px;background:var(--line);border-radius:3px;overflow:hidden}.cbar i{display:block;height:100%;background:var(--accent)}
+.refbox{display:flex;flex-direction:column;gap:6px;border:1px dashed #1e8449;border-radius:8px;padding:8px}.refsearch{position:relative}.refsearch input{width:100%}.rfsugg{position:absolute;left:0;right:0;top:100%;z-index:50;background:var(--bg);border:1px solid var(--line);border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,.18);max-height:280px;overflow:auto}.rfsugg button{display:flex;flex-direction:column;align-items:flex-start;width:100%;text-align:left;border:0;background:none;padding:6px 9px;cursor:pointer;color:inherit;font:inherit}.rfsugg button:hover{background:var(--line)}.rfsugg small{color:var(--muted);font-size:11px}
+.refchip{display:inline-flex;align-items:center;gap:4px;border:1px solid #1e8449;color:#1e8449;border-radius:12px;padding:1px 4px 1px 8px;font-size:12px}.refchip button{border:0;background:none;color:inherit;cursor:pointer;font-size:14px;line-height:1}
+.cand.best{border-color:#1e8449;box-shadow:inset 3px 0 0 #1e8449}.refmk{white-space:nowrap}.refmk span{color:#1e8449;font-size:18px;text-shadow:0 0 3px #fff}.refmk em{font-style:normal;font-weight:600;font-size:11px;background:rgba(255,255,255,.85);padding:0 3px;border-radius:3px;margin-left:2px;color:#1e8449}
 .ments{display:flex;flex-direction:column;gap:6px;border:1px solid var(--line);border-radius:8px;padding:8px}.ment{display:flex;flex-direction:column;gap:5px}.ment .pagetext{max-height:140px;overflow:auto}
 .locrow{grid-template-columns:1fr auto}.locrow .conf{grid-column:2;grid-row:1 / 3;align-self:center;margin:0}.locevs{display:flex;flex-direction:column;gap:6px}.locev{display:grid;grid-template-columns:auto auto 1fr;gap:4px 8px;align-items:center;border-top:1px solid var(--line);padding-top:6px}.locev .conf{margin:0;font-size:11px;padding:0 6px}.locev .chip{justify-self:start}.locev .ls{grid-column:1 / -1;font-size:12px;color:var(--muted)}
 .revnum span{display:flex;width:22px;height:22px;border-radius:50%;background:#1d6fb8;color:#fff;font:700 12px/22px sans-serif;align-items:center;justify-content:center;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4)}
@@ -1143,7 +1146,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261130-1550"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261202-2140"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -2221,7 +2224,7 @@ function revRenderLeft(){
     const bySrc=new Map(); for (const p of itsQ){ const k=p.e.sourceId; if(!bySrc.has(k)) bySrc.set(k,{n:0,t:{}}); const o=bySrc.get(k); o.n++; p.issues.forEach(i=>o.t[i]=(o.t[i]||0)+1); }
     const evCount={}; S.events.forEach(e=>evCount[e.sourceId]=(evCount[e.sourceId]||0)+1);
     h+=`<div class="tiles"><div class="tile"><b>${its.length.toLocaleString("en-GB")}</b><span>open problems</span></div><div class="tile"><b>${bySrc.size}</b><span>sources affected</span></div><div class="tile"><b>${REV.done.toLocaleString("en-GB")}</b><span>events checked by you</span></div><div class="tile"><b>${avg}</b><span>average confidence</span></div></div>`;
-    h+=`<div class="row"><input type="search" id="rev-q" placeholder="Search a place, date, text or coordinates" value="${esc(REV.q||"")}" style="flex:1"></div>${REV.q?`<div class="row" style="flex-wrap:wrap"><span class="hint">${parseCoords(REV.q)?`${itsQ.length.toLocaleString("en-GB")} problems within <select id="rev-qr">${[2,5,10,20,50].map(r=>`<option ${r===(REV.qr||10)?"selected":""}>${r}</option>`).join("")}</select> km of this point`:`${itsQ.length.toLocaleString("en-GB")} problems match “${esc(REV.q)}”`}</span><button class="btn" id="rev-qall">Go through all ${itsQ.length}</button></div>`:""}`;
+    h+=`<div class="refsearch"><input type="search" id="rev-q" placeholder="Search a place, date, text or coordinates" value="${esc(REV.q||"")}" style="width:100%"><div id="rev-qs" class="rfsugg" hidden></div></div>${REV.q?`<div class="row" style="flex-wrap:wrap"><span class="hint">${parseCoords(REV.q)?`${itsQ.length.toLocaleString("en-GB")} problems within <select id="rev-qr">${[2,5,10,20,50].map(r=>`<option ${r===(REV.qr||10)?"selected":""}>${r}</option>`).join("")}</select> km of this point`:`${itsQ.length.toLocaleString("en-GB")} problems match “${esc(REV.q)}”`}</span><button class="btn" id="rev-qall">Go through all ${itsQ.length}</button></div>`:""}`;
     h+=`<span class="lbl">Problem type</span><div class="row" style="flex-wrap:wrap;gap:4px"><button class="btn chip ${REV.type==="all"?"on":""}" data-rt="all">All ${itsQ.length}</button>${Object.keys(ISSUE).map(k=>`<button class="btn chip ${REV.type===k?"on":""}" data-rt="${k}" title="${esc(ISSUE[k].help)}">${ISSUE[k].short} ${tc[k]||0}</button>`).join("")}</div>`;
     h+=`<label class="chk"><input type="checkbox" id="rev-all" ${REV.showAll?"checked":""}>Show all open problems on the map</label>`;
     h+=`<span class="lbl">Sources · click to work through them</span><div class="srcq">`+[...bySrc.entries()].sort((a,b)=>b[1].n-a[1].n).map(([id,o])=>{ const s=S.sources[id]; const n=REV.type==="all"?o.n:(o.t[REV.type]||0); if(!n) return "";
@@ -2238,7 +2241,16 @@ function revRenderLeft(){
   P.innerHTML=h; bindBots(P);
   P.querySelectorAll("[data-rt]").forEach(b=>b.onclick=()=>{ REV.type=b.dataset.rt; REV.idx=0; revRenderLeft(); revShow(); });
   P.querySelectorAll("[data-rs]").forEach(b=>b.onclick=()=>{ REV.src=b.dataset.rs; REV.idx=0; revRenderLeft(); revShow(); if(isPhone()) mview("report"); });
-  if ($("#rev-q")){ let t; $("#rev-q").oninput=()=>{ clearTimeout(t); t=setTimeout(()=>{ REV.q=$("#rev-q").value; REV.idx=0; if(REV.q&&REV.src&&REV.src!=="*"&&!revQueue().length) REV.src="*"; revRenderLeft(); revShow(); const i=$("#rev-q"); i.focus(); i.setSelectionRange(i.value.length,i.value.length); },300); }; }
+  if ($("#rev-q")){ let t; const qs=$("#rev-qs");
+    $("#rev-q").addEventListener("input",()=>{ const q=$("#rev-q").value; const l=placeSuggest(q).slice(0,5);
+      if(q.trim().length<2){ qs.hidden=true; return; }
+      qs.innerHTML=(l.length&&!parseCoords(q)?`<div class="hint" style="padding:4px 8px">Show on the map and measure distances:</div>`+l.map((g,i)=>`<button data-qs="${i}"><span>◆ ${esc(g.name)}</span><small>${esc(g.note||"")}${g.pop?" · "+g.pop.toLocaleString("en-GB")+" inh.":""}</small></button>`).join(""):"")+`<button data-qf="1"><span>Filter problems by “${esc(q)}”</span><small>or press Enter</small></button>`; qs.hidden=false;
+      qs.querySelector("[data-qf]").onmousedown=ev=>{ ev.preventDefault(); qs.hidden=true; REV.q=$("#rev-q").value; REV.idx=0; if(REV.q&&REV.src&&REV.src!=="*"&&!revQueue().length) REV.src="*"; revRenderLeft(); revShow(); };
+      qs.querySelectorAll("[data-qs]").forEach(b=>b.onmousedown=ev=>{ ev.preventDefault(); const g=l[+b.dataset.qs]; REV.refs.push({name:g.name.split(",")[0],lat:g.lat,lon:g.lon}); REV.q=""; qs.hidden=true; revRenderLeft(); revShow(); if(!REV.cur) map.flyTo([g.lat,g.lon],11); }); });
+    $("#rev-q").addEventListener("blur",()=>setTimeout(()=>{ if(qs) qs.hidden=true; },150));
+    const applyFilter=()=>{ REV.q=$("#rev-q").value; REV.idx=0; if(REV.q&&REV.src&&REV.src!=="*"&&!revQueue().length) REV.src="*"; revRenderLeft(); revShow(); };
+    $("#rev-q").addEventListener("keydown",ev=>{ if(ev.key==="Enter"){ ev.preventDefault(); qs.hidden=true; applyFilter(); } });
+    $("#rev-q").addEventListener("search",()=>{ if(!$("#rev-q").value && REV.q){ applyFilter(); } }); }
   $("#rev-qr")&&($("#rev-qr").onchange=()=>{ REV.qr=+$("#rev-qr").value; REV.idx=0; revRenderLeft(); revShow(); });
   { const cc=parseCoords(REV.q||""); if(cc && REV.qcKey!==REV.q+"|"+(REV.qr||10)){ REV.qcKey=REV.q+"|"+(REV.qr||10); map.flyTo([cc.lat,cc.lon],(REV.qr||10)>20?9:11,{duration:.6}); }
     if(REV.qcMk){ map.removeLayer(REV.qcMk); REV.qcMk=null; } if(cc){ REV.qcMk=L.layerGroup([L.circle([cc.lat,cc.lon],{radius:(REV.qr||10)*1000,color:"#1d6fb8",weight:2,dashArray:"6 4",fill:false,interactive:false}),L.circleMarker([cc.lat,cc.lon],{radius:5,color:"#1d6fb8",fillColor:"#1d6fb8",fillOpacity:1})]).addTo(map); } }
@@ -2261,7 +2273,9 @@ function revShow(keep){
   const p=q[REV.idx], e=p.e; REV.cur=p; REV.loc=null;
   const c=REV.conf.get(e._id), src=S.sources[e.sourceId];
   const pw=e.placeAsWritten||e.place, sameName=revSiblings(e).length;
-  const cands=[...p.cands].map(k=>({...k,d:km(e.lat,e.lon,k.lat,k.lon)})).sort((a,b)=>a.d-b.d).slice(0,8);
+  const refs=REV.refs||[];
+  const cands=[...p.cands].map(k=>({...k,d:km(e.lat,e.lon,k.lat,k.lon),rd:refs.map(r=>km(r.lat,r.lon,k.lat,k.lon))})).map(k=>({...k,rs:k.rd.reduce((a,b)=>a+b,0)})).sort((a,b)=>refs.length?a.rs-b.rs:a.d-b.d).slice(0,8);
+  const bestRef=refs.length&&cands.length?cands[0]:null;
   const others=p.conflicts.slice(0,5); const bigC=cands.reduce((a,k)=>(k.pop||0)>(a?.pop||0)?k:a,null);
   R.innerHTML=`<div class="revcard">
     <div class="row" style="justify-content:space-between"><span class="lbl">${REV.src==="*"?`All sources${REV.q?` · “${esc(REV.q)}”`:""} · `:""}${esc(src?.title||e.sourceId)}</span><span class="mono hint">Problem ${REV.idx+1} of ${q.length}</span></div>
@@ -2272,7 +2286,11 @@ function revShow(keep){
     <div class="pagetext"><mark>${esc(e.quote||e.summary||"")}</mark></div>
     <div class="row"><button class="btn" id="rv-src">Open source${e.page?` · page ${e.page}`:""}</button><span class="hint mono">Now at ${e.lat.toFixed(4)}, ${e.lon.toFixed(4)}</span></div>
     <div id="rv-ments" class="ments"></div>
-    ${cands.length?`<span class="lbl">Places called “${esc(cands[0].name)}” (numbers on the map)</span>${cands.map((k,i)=>`<button class="cand" data-cand="${i}"><b>${i+1}</b><span>${esc(k.name)}${k===bigC&&cands.length>1?" · largest":""}<small>${k.pop?k.pop.toLocaleString("en-GB")+" inh. · ":""}${k.d<1?"current point":k.d.toFixed(0)+" km from current point"}</small></span></button>`).join("")}`:""}
+    <div class="refbox"><span class="lbl">Places named in the source · find the nearest “${esc(cands[0]?.name||e.place)}”</span>
+      <div class="refsearch"><input type="search" id="rf-q" placeholder="Add a place, e.g. Coesfeld or Enschede" autocomplete="off"><div id="rf-sugg" class="rfsugg" hidden></div></div>
+      ${refs.length?`<div class="row" style="flex-wrap:wrap;gap:4px">${refs.map((r,i)=>`<span class="refchip">◆ ${esc(r.name)}<button data-rfx="${i}" aria-label="Remove ${esc(r.name)}">×</button></span>`).join("")}<button class="btn chip" id="rf-clear">Clear</button></div>`:`<span class="hint">Add towns or airfields the source mentions; each possible place below then shows its distance to them, closest first.</span>`}
+    </div>
+    ${cands.length?`<span class="lbl">Places called “${esc(cands[0].name)}” (numbers on the map)${refs.length?" · sorted by distance to your places":""}</span>${cands.map((k,i)=>`<button class="cand ${k===bestRef?"best":""}" data-cand="${i}"><b>${i+1}</b><span>${esc(k.name)}${k===bigC&&cands.length>1?" · largest":""}${k===bestRef?" · closest to your places":""}<small>${k.pop?k.pop.toLocaleString("en-GB")+" inh. · ":""}${k.d<1?"current point":k.d.toFixed(0)+" km from current point"}${refs.map((r,j)=>` · ${k.rd[j].toFixed(0)} km from ${esc(r.name)}`).join("")}</small></span></button>`).join("")}`:""}
     ${others.length?`<span class="lbl">Other sources, same day (green on the map)</span>${others.map((o,i)=>`<button class="cand" data-oth="${i}"><b>✓</b><span>${esc(S.sources[o.sourceId]?.title||o.sourceId)}<small>${esc(o.place)} · ${km(e.lat,e.lon,o.lat,o.lon).toFixed(0)} km away · use this point</small></span></button>`).join("")}`:""}
     <div class="row" style="flex-wrap:wrap"><button class="btn" id="rv-pick">Pick on map</button><span class="hint" id="rv-loc"></span></div>
     <label class="chk"><input type="checkbox" id="rv-allsame" ${sameName>1?"checked":""} ${sameName>1?"":"disabled"}>Apply to all ${sameName} event${sameName>1?"s":""} in this source with “${esc(pw)}” at this same point</label>
@@ -2284,11 +2302,16 @@ function revShow(keep){
   const pts=[[e.lat,e.lon]];
   L.circleMarker([e.lat,e.lon],{radius:11,weight:3,color:"#c0392b",fillColor:"#c0392b",fillOpacity:.25}).bindTooltip("Current point").addTo(REV.layer);
   cands.forEach((k,i)=>{ pts.push([k.lat,k.lon]); L.marker([k.lat,k.lon],{icon:L.divIcon({className:"revnum",html:`<span>${i+1}</span>`,iconSize:[22,22]})}).on("click",()=>revSetLoc({lat:k.lat,lon:k.lon,name:k.name})).bindTooltip(k.name).addTo(REV.layer); });
+  refs.forEach(r=>{ pts.push([r.lat,r.lon]); L.marker([r.lat,r.lon],{icon:L.divIcon({className:"refmk",html:`<span>◆</span><em>${esc(r.name)}</em>`,iconSize:null,iconAnchor:[7,9]})}).addTo(REV.layer);
+    if (bestRef) L.polyline([[r.lat,r.lon],[bestRef.lat,bestRef.lon]],{color:"#1e8449",weight:2,dashArray:"5 5",interactive:false}).addTo(REV.layer); });
   others.forEach(o=>{ pts.push([o.lat,o.lon]); L.circleMarker([o.lat,o.lon],{radius:7,weight:2,color:"#1e8449",fillColor:"#2ecc71",fillOpacity:.6}).on("click",()=>revSetLoc({lat:o.lat,lon:o.lon,name:o.place})).bindTooltip(`${S.sources[o.sourceId]?.title||o.sourceId}: ${o.place}`).addTo(REV.layer); });
   if (!keep || !REV.showAll){ if(pts.length>1) map.flyToBounds(pts,{padding:[60,60],maxZoom:11,duration:.6}); else map.flyTo(pts[0],10,{duration:.6}); }
   $("#rv-prev").onclick=()=>{ REV.idx--; revShow(); };
   $("#rv-next").onclick=()=>{ REV.idx++; revShow(); };
   $("#rv-src").onclick=()=>openSource(e);
+  wireRefSearch($("#rf-q"),$("#rf-sugg"),()=>revShow(true));
+  R.querySelectorAll("[data-rfx]").forEach(b=>b.onclick=()=>{ REV.refs.splice(+b.dataset.rfx,1); revShow(); });
+  $("#rf-clear")&&($("#rf-clear").onclick=()=>{ REV.refs=[]; revShow(); });
   if (REV.mFor!==e._id){ REV.mFor=e._id; REV.mSrc="all"; REV.mIdx=0; }
   revMentions(e);
   R.querySelectorAll("[data-cand]").forEach(b=>b.onclick=()=>{ const k=cands[+b.dataset.cand]; revSetLoc({lat:k.lat,lon:k.lon,name:k.name}); });
@@ -2298,7 +2321,23 @@ function revShow(keep){
   $("#rv-rej").onclick=()=>revResolve("reject");
   $("#rv-skip").onclick=()=>{ REV.idx++; revShow(); };
 }
-REV.mLayer=L.layerGroup().addTo(map);
+REV.mLayer=L.layerGroup().addTo(map); REV.refs=[];
+function placeSuggest(q){
+  const n=norm(q.trim()); if(n.length<2) return [];
+  const out=[], seen=new Set(), push=(name,lat,lon,pop,note)=>{ const k=norm(name)+"|"+lat.toFixed(2)+"|"+lon.toFixed(2); if(seen.has(k)) return; seen.add(k); out.push({name,lat,lon,pop:pop||0,note}); };
+  for (const g of gaz) if (g.lat!=null && norm(g.name).includes(n)) push(g.name,g.lat,g.lon,g.pop,g.kind);
+  for (const v of (S.villagesEU||[])) if (norm(v[0]).includes(n)) push(v[0],v[1],v[2],v[3],v[4]||"");
+  return out.sort((a,b)=>(norm(a.name).startsWith(n)?0:1)-(norm(b.name).startsWith(n)?0:1)||b.pop-a.pop).slice(0,8);
+}
+function wireRefSearch(inp,box,after){
+  if(!inp) return; let t, seq=0;
+  const show=list=>{ box.innerHTML=list.map((g,i)=>`<button data-rs="${i}"><span>${esc(g.name)}</span><small>${esc(g.note||"")}${g.pop?" · "+g.pop.toLocaleString("en-GB")+" inh.":""}</small></button>`).join("")||`<div class="hint" style="padding:6px">No place found</div>`; box.hidden=false;
+    box.querySelectorAll("[data-rs]").forEach(b=>b.onclick=()=>{ const g=list[+b.dataset.rs]; REV.refs.push({name:g.name.split(",")[0],lat:g.lat,lon:g.lon}); box.hidden=true; inp.value=""; after(); }); };
+  inp.oninput=()=>{ clearTimeout(t); const q=inp.value, my=++seq; if(q.trim().length<2){ box.hidden=true; return; }
+    const loc=placeSuggest(q); show(loc);
+    t=setTimeout(async()=>{ try{ const r=await photon(q); if(my!==seq) return; show([...loc,...r.slice(0,5).map(x=>({name:x.name,lat:x.lat,lon:x.lon,note:x.type||"OpenStreetMap"}))].slice(0,12)); }catch{} },500); };
+  inp.onkeydown=ev=>{ if(ev.key==="Enter"){ ev.preventDefault(); box.querySelector("[data-rs]")?.click(); } if(ev.key==="Escape") box.hidden=true; };
+}
 function revMentions(e){
   const box=$("#rv-ments"); if(!box) return; REV.mLayer.clearLayers();
   const b=evBase(e), all=S.events.filter(x=>x.lat!=null&&evBase(x)===b).sort((a,c)=>String(a.date).localeCompare(String(c.date))||String(a.sourceId).localeCompare(String(c.sourceId)));
