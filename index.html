@@ -757,6 +757,7 @@ body.reviewing .app{grid-template-columns:380px 1fr 470px}body.reviewing #report
 .cand{display:flex;gap:8px;align-items:center;text-align:left;border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:5px 8px;cursor:pointer;color:inherit;font:inherit}.cand b{min-width:22px;height:22px;border-radius:50%;background:#1d6fb8;color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px}.cand span{display:flex;flex-direction:column}.cand small{color:var(--muted);font-size:11px}.cand:hover{border-color:var(--accent)}
 .conf{margin-left:auto;font-size:12px;font-weight:600;padding:2px 8px;border-radius:10px;border:1px solid currentColor}.conf.ok{color:#2e7d32}.conf.mid{color:#b26a00}.conf.low{color:#c0392b}
 .soon{border:1px dashed var(--line);border-radius:6px;padding:10px;display:flex;flex-direction:column;gap:4px;font-size:13px;margin:6px 0}.soon span{color:var(--muted)}.cbar{height:5px;background:var(--line);border-radius:3px;overflow:hidden}.cbar i{display:block;height:100%;background:var(--accent)}
+.pill.mine{color:#8e44ad;border-color:#8e44ad;font-weight:600}.minenote{position:absolute;right:12px;top:12px;z-index:800;background:var(--bg);border:1.5px solid #8e44ad;color:#8e44ad;border-radius:14px;padding:3px 10px;font-size:12px;font-weight:600;box-shadow:0 2px 8px rgba(0,0,0,.15)}.minenote i{display:inline-block;width:9px;height:9px;border-radius:50%;background:#8e44ad;margin-right:6px;vertical-align:middle}
 .flagbtn{border:0;background:none;color:var(--muted);cursor:pointer;font-size:13px;padding:0 4px;margin-left:2px}.flagbtn:hover{color:#c0392b}
 .flagbox{display:flex;flex-direction:column;gap:8px;border:1px solid #c0392b;background:color-mix(in srgb,#c0392b 6%,transparent);border-radius:8px;padding:8px}.flagbox>div{display:flex;flex-direction:column;gap:3px}.flagmk span{color:#c0392b}.flagmk em{color:#c0392b}
 .refbox{display:flex;flex-direction:column;gap:6px;border:1px dashed #1e8449;border-radius:8px;padding:8px}.refsearch{position:relative}.refsearch input{width:100%}.rfsugg{position:absolute;left:0;right:0;top:100%;z-index:50;background:var(--bg);border:1px solid var(--line);border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,.18);max-height:280px;overflow:auto}.rfsugg button{display:flex;flex-direction:column;align-items:flex-start;width:100%;text-align:left;border:0;background:none;padding:6px 9px;cursor:pointer;color:inherit;font:inherit}.rfsugg button:hover{background:var(--line)}.rfsugg small{color:var(--muted);font-size:11px}
@@ -1155,7 +1156,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261202-2205"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261202-2230"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -1643,24 +1644,26 @@ let evHeat=null;
 const zoomLevel = () => map.getZoom()<8 ? 0 : map.getZoom()<FOOT_ZOOM ? 1 : 2;
 const HEAT_GRAD={0.2:"#0b3a5a",0.45:"#00b8d9",0.7:"#7cf6ff",0.85:"#ff4fd8",1:"#ffffff"};
 function drawEvents(){
-  evLayer.clearLayers(); if(evHeat){ map.removeLayer(evHeat); evHeat=null; }
+  evLayer.clearLayers(); if(evHeat){ map.removeLayer(evHeat); evHeat=null; } mineNote();
   const zl=zoomLevel(); S.zl=zl; const foot = zl===2; S.footOn=foot;
   if (zl===0){ // zoomed out: a glow of activity instead of hundreds of shapes
     if (S.layers.sens) { legendNote("Zoomed out: the sensitivity gradient is shown. Zoom in to see attacks."); return; }
     const pts=[]; for (const e of S.events){ if(!visible(e)||e.lat==null||(S.mapYear&&!e.date.startsWith(S.mapYear))) continue; const t=tonsOf(e); pts.push([e.lat,e.lon, e.missionClass==="ground"?0.25:t>0?Math.min(1,0.15+Math.log1p(t)/7):0.18]); }
     const r=Math.max(8,Math.min(26,4+map.getZoom()*2.6));
     evHeat=L.heatLayer(pts,{radius:r,blur:r*1.1,max:2.5,minOpacity:0.15,gradient:HEAT_GRAD}).addTo(map);
+    { const mine=new Map(); for (const e of S.events){ if(!e._mine||!visible(e)||e.lat==null) continue; const k=e.lat.toFixed(2)+","+e.lon.toFixed(2); (mine.get(k)||mine.set(k,[]).get(k)).push(e); }
+      for (const list of mine.values()){ const m=L.circleMarker([list[0].lat,list[0].lon],{bubblingMouseEvents:false,radius:6,color:"#fff",weight:1.5,fillColor:MINE_COL,fillOpacity:.95}); m.bindTooltip(`${esc(list[0].place)} · ${list.length} event${list.length>1?"s":""} from your documents`,{direction:"top"}); m.bindPopup(()=>popupHtml(list),{maxWidth:320}); m.on("popupopen",ev=>wireSrcButtons(ev.popup.getElement())); mineRing([list[0].lat,list[0].lon]); m.addTo(evLayer); } }
     legendNote("Zoomed out: brightness = density of recorded attacks and fighting. Zoom in for single events."); return;
   }
   legendNote("");
   const groups = new Map();
-  for (const e of S.events){ if(!visible(e)||e.lat==null||(S.mapYear&&!e.date.startsWith(S.mapYear))) continue; const k=(e.missionClass==="ground"?"g":"a")+e.lat.toFixed(3)+","+e.lon.toFixed(3); (groups.get(k)||groups.set(k,[]).get(k)).push(e); }
+  for (const e of S.events){ if(!visible(e)||e.lat==null||(S.mapYear&&!e.date.startsWith(S.mapYear))) continue; const k=(e.missionClass==="ground"?"g":"a")+(e._mine?"m":"")+e.lat.toFixed(3)+","+e.lon.toFixed(3); (groups.get(k)||groups.set(k,[]).get(k)).push(e); }
   for (const [k,list] of groups){
     const ll=[list[0].lat,list[0].lon];
     const tip = `${esc(list[0].place)} · ${list.length} event${list.length>1?"s":""}`;
     let m;
     if (k[0]==="g"){
-      const last=[...list].sort((a,b)=>b.date.localeCompare(a.date))[0], col=armyCol(last.army);
+      const last=[...list].sort((a,b)=>b.date.localeCompare(a.date))[0], col=list[0]._mine?MINE_COL:armyCol(last.army);
       if (foot) L.polygon(blob(ll[0],ll[1],700+120*Math.sqrt(list.length),hash(k)),{color:col,weight:1,dashArray:"3 3",fillColor:col,fillOpacity:.12,interactive:false}).addTo(evLayer);
       m = foot ? L.marker(ll,{icon:arrowIcon(col,last.dir,list.length),keyboard:false,riseOnHover:true})
                : L.circleMarker(ll,{bubblingMouseEvents:false,radius:3.2,stroke:false,fillColor:col,fillOpacity:.95,className:"glowdot"});
@@ -1668,29 +1671,34 @@ function drawEvents(){
     } else {
       const ac = list.reduce((s,e)=>s+(e.aircraftCount||ASSUMED[e.missionClass]||4),0);
       const dom = ["heavy","medium","fighter-bomber","fighter","unit-move","other"].find(c=>list.some(e=>e.missionClass===c))||"other";
-      const col = css(CLASSES[dom]?.v||"--c-other");
+      const col = list[0]._mine ? MINE_COL : css(CLASSES[dom]?.v||"--c-other");
       if (foot){
         const rl=list.filter(e=>RAILT.has(e.targetType)&&e.ori!=null), along = rl.length*2>=list.length;
-        m = L.polygon(blob(ll[0],ll[1],footR(list),hash(k),along?3.2:1,along?rl[0].ori:0),{bubblingMouseEvents:false,color:col,weight:1.2,fillColor:col,fillOpacity:.32});
+        m = L.polygon(blob(ll[0],ll[1],footR(list),hash(k),along?3.2:1,along?rl[0].ori:0),{bubblingMouseEvents:false,color:col,weight:list[0]._mine?2.5:1.2,fillColor:col,fillOpacity:list[0]._mine?.45:.32});
         m.bindTooltip(`${tip} · schematic footprint`,{direction:"top",sticky:true});
       } else {
         const t=list.reduce((a,e)=>a+tonsOf(e),0);
-        m = L.circleMarker(ll,{bubblingMouseEvents:false,radius:Math.min(9,2.2+(t>0?Math.sqrt(t)/7:Math.sqrt(ac)/5)),stroke:false,fillColor:col,fillOpacity:.75,className:"glowdot"});
+        m = list[0]._mine ? L.circleMarker(ll,{bubblingMouseEvents:false,radius:6,color:"#fff",weight:1.5,fillColor:col,fillOpacity:.95})
+          : L.circleMarker(ll,{bubblingMouseEvents:false,radius:Math.min(9,2.2+(t>0?Math.sqrt(t)/7:Math.sqrt(ac)/5)),stroke:false,fillColor:col,fillOpacity:.75,className:"glowdot"});
         m.bindTooltip(tip,{direction:"top"});
       }
     }
     m.bindPopup(()=>popupHtml(list),{maxWidth:320});
     m.on("popupopen",ev=>wireSrcButtons(ev.popup.getElement()));
+    if (list[0]._mine) mineRing(ll);
     m.addTo(evLayer);
   }
 }
+function mineRing(ll){ L.circleMarker(ll,{radius:13,color:MINE_COL,weight:2,dashArray:"4 3",fill:false,interactive:false}).addTo(evLayer); }
 map.on("zoomend",()=>{ if (zoomLevel()!==S.zl) drawEvents(); else if (S.zl===0&&evHeat){ const r=Math.max(8,Math.min(26,4+map.getZoom()*2.6)); evHeat.setOptions({radius:r,blur:r*1.1}); } });
+const MINE_COL="#9b27b0";
+function mineNote(){ let n=$("#minenote"); if(!n){ n=document.createElement("div"); n.id="minenote"; n.className="minenote"; $("#mapwrap").appendChild(n); } const c=S.mineCount||0; n.hidden=!c; n.innerHTML=c?`<i></i>Your documents · ${c.toLocaleString("en-GB")} event${c>1?"s":""}`:""; }
 function legendNote(t){ let n=$("#lgnote"); if(!n){ n=document.createElement("div"); n.id="lgnote"; n.className="lgnote"; $("#mapwrap").appendChild(n); } n.textContent=t; n.hidden=!t; }
 legend();
 function popupHtml(list){
   list = [...list].sort((a,b)=>a.date.localeCompare(b.date));
   const more = list.length>40 ? list.length-40 : 0; const shown = more ? list.slice(0,40) : list;
-  return `<div class="pop"><h3>${esc(list[0].place)} <span class="mono hint">${list.length}</span></h3>${more?`<span class="hint">First 40 of ${list.length}, by date. Select this area to see all in the report.</span>`:""}${shown.map(e=>`<div class="ev"><span class="mono hint">${esc(e.date)}</span><span>${esc(e.summary)}</span><span class="meta-line">${classPill(e)} ${srcChip(e)}</span></div>`).join("")}</div>`;
+  return `<div class="pop"><h3>${esc(list[0].place)} <span class="mono hint">${list.length}</span></h3>${more?`<span class="hint">First 40 of ${list.length}, by date. Select this area to see all in the report.</span>`:""}${shown.map(e=>`<div class="ev"><span class="mono hint">${esc(e.date)}</span><span>${esc(e.summary)}</span><span class="meta-line">${e._mine?'<span class="pill mine">your document</span> ':""}${classPill(e)} ${srcChip(e)}</span></div>`).join("")}</div>`;
 }
 function classPill(e){ const c=CLASSES[e.missionClass]||CLASSES.other; return `<span class="pill" style="color:var(${c.v})">${esc((e.missionClass||"other").replace("-"," "))}</span>`; }
 function srcChip(e){
@@ -1768,7 +1776,7 @@ function render(){
       <span class="p">${esc(e.place)}${e.locPrecision==="uncertain"?' <span class="pill" style="color:var(--warn)">location uncertain</span>':e.locPrecision==="area"?' <span class="pill" style="color:var(--warn)">approx. ±6 km</span>':""}${e.leaflets?' <span class="pill">leaflets, no bombs</span>':""}</span>
       <span class="s">${esc(e.summary)}</span>
       <span class="meta-line">${classPill(e)}<span>${esc(e.targetType)}</span>${e.role&&e.role!=="unknown"?`<span>· ${esc(e.role==="opportunity"?"target of opportunity":e.role)}</span>`:""}${e.aircraftCount?`<span class="mono">· ${e.aircraftCount} ${esc(e.aircraft||"a/c")}</span>`:e.aircraft?`<span>· ${esc(e.aircraft)}</span>`:""}${s.type==="radius"?`<span class="mono">· ${km(s.lat,s.lon,e.lat,e.lon).toFixed(1)} km</span>`:""}</span>
-      <span class="meta-line">${srcChip(e)}<span>${e.missionClass==="ground"?`<span style="color:${armyCol(e.army)}">${arrowSvg(armyCol(e.army),e.dir,10)}</span> `:""}${esc(e.force||"")}${e.mission?" · "+esc(e.mission):""}</span></span></div></div>`).join("");
+      <span class="meta-line">${e._mine?'<span class="pill mine">your document</span>':""}${srcChip(e)}<span>${e.missionClass==="ground"?`<span style="color:${armyCol(e.army)}">${arrowSvg(armyCol(e.army),e.dir,10)}</span> `:""}${esc(e.force||"")}${e.mission?" · "+esc(e.mission):""}</span></span></div></div>`).join("");
   h += `</div>`;
   // 2 ordnance
   h += `<div class="sec" id="sec2"><h3><span class="n">2</span>Ordnance likely used <span class="de">Eingesetzte Kampfmittel</span></h3>`;
@@ -3328,8 +3336,8 @@ function mergeEvents(){
   const db = new Map(S.dbEvents.map(e=>[e._id,e]));
   const out = [];
   for (const e of S.staticEvents){ const o=db.get(e._id); if(o){ db.delete(e._id); if(!o.deleted) out.push({...e,...o,_static:true}); } else out.push(e); }
-  for (const e of db.values()) if(!e.deleted) out.push(e);
-  S.events = out;
+  for (const e of db.values()) if(!e.deleted) out.push(KHM.isLocal?.("events",e._id)?{...e,_mine:true}:e);
+  S.events = out; S.mineCount = out.filter(e=>e._mine).length;
   S.loaded.events = S.loaded.db && S.loaded.static;
   typeof countF==="function" && $("#f-count") && countF();
   buildGazetteer(); drawEvents(); renderSoon(); renderSources(); renderSrcFilter(); REV.ran=false; revSoon();

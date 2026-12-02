@@ -242,6 +242,7 @@
     },
     async listVisitors() { if (!state.isOwner) return []; const { data, error } = await sb.from("visitors").select("*").order("created_at", { ascending: false }).limit(1000); if (error) throw new Error(error.message); return data || []; },
     async deleteVisitor(id) { if (!state.isOwner) return; await sb.from("visitors").delete().eq("id", id); },
+    isLocal: (col, id) => !state.isOwner && state.local[col] ? state.local[col].has(id) : false,
     localCount: () => COLS.reduce((n, c) => n + state.local[c].size, 0),
     ready: () => state.ready
   };
