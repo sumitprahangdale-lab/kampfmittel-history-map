@@ -757,6 +757,8 @@ body.reviewing .app{grid-template-columns:380px 1fr 470px}body.reviewing #report
 .cand{display:flex;gap:8px;align-items:center;text-align:left;border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:5px 8px;cursor:pointer;color:inherit;font:inherit}.cand b{min-width:22px;height:22px;border-radius:50%;background:#1d6fb8;color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px}.cand span{display:flex;flex-direction:column}.cand small{color:var(--muted);font-size:11px}.cand:hover{border-color:var(--accent)}
 .conf{margin-left:auto;font-size:12px;font-weight:600;padding:2px 8px;border-radius:10px;border:1px solid currentColor}.conf.ok{color:#2e7d32}.conf.mid{color:#b26a00}.conf.low{color:#c0392b}
 .soon{border:1px dashed var(--line);border-radius:6px;padding:10px;display:flex;flex-direction:column;gap:4px;font-size:13px;margin:6px 0}.soon span{color:var(--muted)}.cbar{height:5px;background:var(--line);border-radius:3px;overflow:hidden}.cbar i{display:block;height:100%;background:var(--accent)}
+.flagbtn{border:0;background:none;color:var(--muted);cursor:pointer;font-size:13px;padding:0 4px;margin-left:2px}.flagbtn:hover{color:#c0392b}
+.flagbox{display:flex;flex-direction:column;gap:8px;border:1px solid #c0392b;background:color-mix(in srgb,#c0392b 6%,transparent);border-radius:8px;padding:8px}.flagbox>div{display:flex;flex-direction:column;gap:3px}.flagmk span{color:#c0392b}.flagmk em{color:#c0392b}
 .refbox{display:flex;flex-direction:column;gap:6px;border:1px dashed #1e8449;border-radius:8px;padding:8px}.refsearch{position:relative}.refsearch input{width:100%}.rfsugg{position:absolute;left:0;right:0;top:100%;z-index:50;background:var(--bg);border:1px solid var(--line);border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,.18);max-height:280px;overflow:auto}.rfsugg button{display:flex;flex-direction:column;align-items:flex-start;width:100%;text-align:left;border:0;background:none;padding:6px 9px;cursor:pointer;color:inherit;font:inherit}.rfsugg button:hover{background:var(--line)}.rfsugg small{color:var(--muted);font-size:11px}
 .refchip{display:inline-flex;align-items:center;gap:4px;border:1px solid #1e8449;color:#1e8449;border-radius:12px;padding:1px 4px 1px 8px;font-size:12px}.refchip button{border:0;background:none;color:inherit;cursor:pointer;font-size:14px;line-height:1}
 .cand.best{border-color:#1e8449;box-shadow:inset 3px 0 0 #1e8449}.refmk{white-space:nowrap}.refmk span{color:#1e8449;font-size:18px;text-shadow:0 0 3px #fff}.refmk em{font-style:normal;font-weight:600;font-size:11px;background:rgba(255,255,255,.85);padding:0 3px;border-radius:3px;margin-left:2px;color:#1e8449}
@@ -1063,6 +1065,13 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
     <div class="df" style="justify-content:space-between"><button class="btn" id="g-owner">Owner sign-in</button><button class="btn primary" id="g-go">Start</button></div>
   </div>
 </div>
+<div class="modal" id="m-flag" hidden>
+  <div class="dlg" role="dialog" aria-modal="true" aria-labelledby="mf-title" style="max-width:480px">
+    <div class="dh"><h2 id="mf-title">Report a wrong location</h2><button class="btn x" data-close>Close</button></div>
+    <div class="db" id="mf-body"></div>
+    <div class="df"><span class="hint" id="mf-msg"></span><button class="btn primary" id="mf-send">Send report</button></div>
+  </div>
+</div>
 <div class="modal" id="m-vis" hidden>
   <div class="dlg" role="dialog" aria-modal="true" aria-labelledby="mv-title" style="max-width:520px">
     <div class="dh"><h2 id="mv-title">Who used the map</h2><button class="btn x" data-close>Close</button></div>
@@ -1146,7 +1155,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261202-2140"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261202-2205"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -1687,9 +1696,9 @@ function classPill(e){ const c=CLASSES[e.missionClass]||CLASSES.other; return `<
 function srcChip(e){
   const s=S.sources[e.sourceId]; const short = s ? (s.short || s.title.split(/[,(—–:]/)[0].trim().slice(0,24)) : "source";
   const where = e.page ? `p. ${e.page}` : (e.sourceRef||"");
-  return `<button class="src" data-ev="${esc(e._id)}" title="Open the source for this event">↗ ${esc(short)}${where?" · "+esc(where):""}</button>`;
+  return `<button class="src" data-ev="${esc(e._id)}" title="Open the source for this event">↗ ${esc(short)}${where?" · "+esc(where):""}</button><button class="flagbtn" data-flag="${esc(e._id)}" title="Report a wrong location or detail" aria-label="Report a wrong location">⚑</button>`;
 }
-function wireSrcButtons(root){ root.querySelectorAll("button.src[data-ev]").forEach(b=>b.onclick=()=>openSource(S.events.find(e=>e._id===b.dataset.ev))); }
+function wireSrcButtons(root){ root.querySelectorAll("button.src[data-ev]").forEach(b=>b.onclick=()=>openSource(S.events.find(e=>e._id===b.dataset.ev))); root.querySelectorAll("button.flagbtn[data-flag]").forEach(b=>b.onclick=ev=>{ ev.stopPropagation(); openFlag(S.events.find(e=>e._id===b.dataset.flag)); }); }
 
 /* ---------- report ---------- */
 let rt=null; function renderSoon(){ clearTimeout(rt); rt=setTimeout(render,120); }
@@ -2139,7 +2148,7 @@ async function searchTexts(q){
 }
 async function renderContribs(){
   const box=$("#contribs"); if(!box) return; if(!KHM.isOwner){ box.innerHTML=""; return; }
-  let list=[]; try{ list=await KHM.listContributions(); }catch{}
+  let list=[]; try{ list=(await KHM.listContributions()).filter(c=>c.doc_title!=="Location flag"); }catch{}
   box.innerHTML = `<span class="lbl">Visitor contributions (${list.length})</span>` + (list.length ? list.map((c,i)=>`<div class="find"><b>${esc(c.doc_title)}</b><span class="hint">${new Date(c.created_at).toLocaleString("de-DE")} · ${c.events.length} findings${c.note?" · from "+esc(c.note):""}</span><span class="hint" style="white-space:pre-wrap;max-height:120px;overflow:auto">${esc(c.events.slice(0,8).map(e=>`${e.date} · ${e.place}${e.force?" · "+e.force:""}${e.unit?" · "+e.unit:""} — ${e.quote||e.summary||""}`).join("\n"))}${c.events.length>8?"\n…":""}</span><div class="row"><button class="btn primary" data-ca="${i}">Add to my map</button><button class="btn" data-cd="${i}">Discard</button></div></div>`).join("") : `<span class="hint">None yet. When visitors add documents and agree to share, the dates, places and forces found arrive here for you to check.</span>`);
   box.querySelectorAll("[data-ca]").forEach(b=>b.onclick=async()=>{ const c=list[+b.dataset.ca]; b.disabled=true; const sid="contrib-"+c.id.slice(0,8);
     await S.db.doc("sources/"+sid).set({title:c.doc_title+" (visitor contribution)",author:"Visitor contribution",kind:"chronology",web:false,note:`Added from a visitor's document on ${new Date(c.created_at).toLocaleDateString("de-DE")}. Only the findings and short quotes were shared, not the file. Check before relying on it.`,createdAt:new Date().toISOString()});
@@ -2150,6 +2159,7 @@ async function renderContribs(){
 /* ---------- review dashboard (owner): location checker, confidence, placeholders ---------- */
 const REV = {items:[], byId:new Map(), conf:new Map(), why:new Map(), src:null, type:"all", list:[], idx:0, bot:"loc", pick:false, cur:null, layer:L.layerGroup().addTo(map), gaz:null, done:0, ran:false};
 const ISSUE = {
+  flagged:{label:"Flagged by a visitor", short:"Visitor flags", sev:3, help:"A visitor reported that something about this event is wrong. Their reason and suggested place are shown below."},
   mismatch:{label:"Point doesn't match the place name", short:"Wrong place?", sev:3, help:"The place name in the source exists in the town list, but the point on the map is more than 10 km from every place with that name. The point may have been taken from a different place."},
   conflict:{label:"Sources disagree", short:"Sources disagree", sev:3, help:"Another source reports the same place on the same day, but more than 15 km away. One of the two points is probably wrong."},
   uncertain:{label:"Location uncertain", short:"Uncertain", sev:2, help:"The point was placed from a name that could not be matched with confidence (several places, a region or a rough position)."},
@@ -2184,6 +2194,7 @@ function revAnalyse(){
       }
       if (conflicts.length) issues.push("conflict");
     } else done++;
+    if (S.flags && openFlagsFor(e).length) issues.unshift("flagged");
     // confidence 0-100
     let c=55; const w=[];
     if (reviewed){ c=e.review.status==="confirm"||e.review.status==="move"?97:c; w.push("checked by the map owner"); }
@@ -2208,6 +2219,7 @@ let revTimer=null;
 function revSoon(){ clearTimeout(revTimer); revTimer=setTimeout(()=>{ REV.ran=false; LOCS.list=[]; if(document.body.classList.contains("reviewing")){ revAnalyse(); revRenderLeft(); revShow(true); } },400); }
 
 function revOpen(){
+  if (!REV.flagsLoaded){ REV.flagsLoaded=true; loadFlags(); }
   document.body.classList.add("reviewing"); $("#revpanel").hidden=false;
   if (!revAnalyse()){ $("#p-rev").innerHTML=`<span class="hint">Loading the place list…</span>`; setTimeout(revOpen,800); return; }
   revRenderLeft(); revShow(); setTimeout(()=>map.invalidateSize(),60);
@@ -2281,6 +2293,7 @@ function revShow(keep){
     <div class="row" style="justify-content:space-between"><span class="lbl">${REV.src==="*"?`All sources${REV.q?` · “${esc(REV.q)}”`:""} · `:""}${esc(src?.title||e.sourceId)}</span><span class="mono hint">Problem ${REV.idx+1} of ${q.length}</span></div>
     <div class="row"><button class="btn" id="rv-prev" ${REV.idx?"":"disabled"}>‹ Previous</button><button class="btn" id="rv-next" ${REV.idx<q.length-1?"":"disabled"}>Next ›</button><span class="conf ${confCls(c)}" title="${esc((REV.why.get(e._id)||[]).join(" · "))}">Confidence ${c}</span></div>
     ${p.issues.map(i=>`<div class="flag ${ISSUE[i].sev>=3?"high":ISSUE[i].sev===2?"medium":"low"}"><b>${ISSUE[i].label}</b><span>${ISSUE[i].help}</span></div>`).join("")}
+    ${S.flags&&openFlagsFor(e).length?`<div class="flagbox">${openFlagsFor(e).map((f,i)=>`<div><b>⚑ ${esc((FLAG_REASONS.find(r=>r[0]===f.reason)||["","Something else"])[1])}</b><span class="hint">${esc(f.by||"anonymous")} · ${new Date(f.at).toLocaleDateString("de-DE")}</span>${f.comment?`<span>“${esc(f.comment)}”</span>`:""}${f.suggestion?`<div class="row"><span class="hint">Suggested: ${esc(f.suggestion.name)} · ${km(e.lat,e.lon,f.suggestion.lat,f.suggestion.lon).toFixed(0)} km away</span><button class="btn" data-fsug="${i}">Use suggestion</button></div>`:""}<button class="btn" data-fdis="${i}" style="width:max-content">Dismiss this flag</button></div>`).join("")}</div>`:""}
     <h3>${esc(e.date)} · ${esc(e.place)}</h3>
     ${pw!==e.place?`<span class="hint">Written in the source as “${esc(pw)}”</span>`:""}
     <div class="pagetext"><mark>${esc(e.quote||e.summary||"")}</mark></div>
@@ -2302,6 +2315,8 @@ function revShow(keep){
   const pts=[[e.lat,e.lon]];
   L.circleMarker([e.lat,e.lon],{radius:11,weight:3,color:"#c0392b",fillColor:"#c0392b",fillOpacity:.25}).bindTooltip("Current point").addTo(REV.layer);
   cands.forEach((k,i)=>{ pts.push([k.lat,k.lon]); L.marker([k.lat,k.lon],{icon:L.divIcon({className:"revnum",html:`<span>${i+1}</span>`,iconSize:[22,22]})}).on("click",()=>revSetLoc({lat:k.lat,lon:k.lon,name:k.name})).bindTooltip(k.name).addTo(REV.layer); });
+  const myFlags=S.flags?openFlagsFor(e):[];
+  myFlags.forEach(f=>{ if(!f.suggestion) return; pts.push([f.suggestion.lat,f.suggestion.lon]); L.marker([f.suggestion.lat,f.suggestion.lon],{icon:L.divIcon({className:"refmk flagmk",html:`<span>⚑</span><em>${esc(f.suggestion.name)}</em>`,iconSize:null,iconAnchor:[6,16]})}).on("click",()=>revSetLoc(f.suggestion)).addTo(REV.layer); });
   refs.forEach(r=>{ pts.push([r.lat,r.lon]); L.marker([r.lat,r.lon],{icon:L.divIcon({className:"refmk",html:`<span>◆</span><em>${esc(r.name)}</em>`,iconSize:null,iconAnchor:[7,9]})}).addTo(REV.layer);
     if (bestRef) L.polyline([[r.lat,r.lon],[bestRef.lat,bestRef.lon]],{color:"#1e8449",weight:2,dashArray:"5 5",interactive:false}).addTo(REV.layer); });
   others.forEach(o=>{ pts.push([o.lat,o.lon]); L.circleMarker([o.lat,o.lon],{radius:7,weight:2,color:"#1e8449",fillColor:"#2ecc71",fillOpacity:.6}).on("click",()=>revSetLoc({lat:o.lat,lon:o.lon,name:o.place})).bindTooltip(`${S.sources[o.sourceId]?.title||o.sourceId}: ${o.place}`).addTo(REV.layer); });
@@ -2310,6 +2325,8 @@ function revShow(keep){
   $("#rv-next").onclick=()=>{ REV.idx++; revShow(); };
   $("#rv-src").onclick=()=>openSource(e);
   wireRefSearch($("#rf-q"),$("#rf-sugg"),()=>revShow(true));
+  R.querySelectorAll("[data-fsug]").forEach(b=>b.onclick=()=>revSetLoc(myFlags[+b.dataset.fsug].suggestion));
+  R.querySelectorAll("[data-fdis]").forEach(b=>b.onclick=async()=>{ const f=myFlags[+b.dataset.fdis]; b.disabled=true; try{ await KHM.deleteContribution(f.id); }catch{} const l=S.flags.get(e._id)||[]; S.flags.set(e._id,l.filter(x=>x.id!==f.id)); REV.ran=false; revAnalyse(); revRenderLeft(); revShow(true); });
   R.querySelectorAll("[data-rfx]").forEach(b=>b.onclick=()=>{ REV.refs.splice(+b.dataset.rfx,1); revShow(); });
   $("#rf-clear")&&($("#rf-clear").onclick=()=>{ REV.refs=[]; revShow(); });
   if (REV.mFor!==e._id){ REV.mFor=e._id; REV.mSrc="all"; REV.mIdx=0; }
@@ -2402,7 +2419,7 @@ async function revResolve(action){
 }
 /* ---------- review: all locations with confidence ---------- */
 const LOCS = {list:[], cmin:0, cmax:100, q:"", sort:"conf", shown:150, sel:null, newPt:null};
-function srcChip(e){
+function revSrcLabel(e){
   const s=S.sources[e.sourceId], t=(s?.title||e.sourceId).replace(/\s*[–(:].*$/,"").slice(0,30);
   const ref = e.page ? `p. ${e.page}` : e.records?.length ? `#${e.records[0]}` : e.chapter ? `ch. ${e.chapter}` : e.sourceRef || "";
   return `${t}${ref?" · "+ref:""}`;
@@ -2464,7 +2481,7 @@ function locShow(){
     <div class="row" style="flex-wrap:wrap"><button class="btn primary" id="lc-save">Confirm this point</button><span class="hint">applies to all ${evs.length} events here</span></div>
     <span class="hint" id="lc-msg"></span>
     <span class="lbl">Sources mentioning this place · click to open the page</span>
-    <div class="locevs">${evs.map((e,i)=>`<div class="locev"><span class="mono">${esc(e.date)}</span><span class="conf ${confCls(REV.conf.get(e._id))}">${REV.conf.get(e._id)??"–"}</span><button class="btn chip" data-le="${i}" title="Open the source at this page">${esc(srcChip(e))} ↗</button><span class="ls">${esc((e.summary||e.quote||"").slice(0,180))}</span></div>`).join("")}</div>
+    <div class="locevs">${evs.map((e,i)=>`<div class="locev"><span class="mono">${esc(e.date)}</span><span class="conf ${confCls(REV.conf.get(e._id))}">${REV.conf.get(e._id)??"–"}</span><button class="btn chip" data-le="${i}" title="Open the source at this page">${esc(revSrcLabel(e))} ↗</button><span class="ls">${esc((e.summary||e.quote||"").slice(0,180))}</span></div>`).join("")}</div>
   </div>`;
   L.circleMarker([g.lat,g.lon],{radius:11,weight:3,color:"#c0392b",fillColor:"#c0392b",fillOpacity:.25}).bindTooltip("Current point").addTo(REV.layer);
   cands.forEach((k,i)=>L.marker([k.lat,k.lon],{icon:L.divIcon({className:"revnum",html:`<span>${i+1}</span>`,iconSize:[22,22]})}).on("click",()=>locSetPt({lat:k.lat,lon:k.lon,name:k.name})).bindTooltip(k.name).addTo(REV.layer));
@@ -2509,6 +2526,44 @@ async function revApply(targets, action, loc, note, rules){
   REV.ran=false; return entries.length;
 }
 
+/* ---------- visitor flags: report a wrong location ---------- */
+const FLAG_REASONS=[["place","Wrong place: the point is not where this happened"],["date","Wrong date"],["type","Not an attack, or wrong type of event"],["dup","Duplicate of another event"],["other","Something else"]];
+function openFlag(e){
+  if(!e) return; const body=$("#mf-body"); $("#mf-msg").textContent=""; $("#mf-send").disabled=false; $("#mf-send").hidden=false;
+  if (KHM.isOwner){ body.innerHTML=`<p>You're signed in as the owner. Correct this event directly in the Review dashboard.</p>`; $("#mf-send").hidden=true; openModal("#m-flag"); return; }
+  FLAG.e=e; FLAG.sug=null;
+  body.innerHTML=`<div class="find"><b>${esc(e.date)} · ${esc(e.place)}</b><span>${esc(e.summary||"")}</span><span class="hint mono">${e.lat?.toFixed(4)}, ${e.lon?.toFixed(4)} · ${esc(S.sources[e.sourceId]?.title||e.sourceId)}</span></div>
+    <span class="lbl">What is wrong?</span>${FLAG_REASONS.map(([k,t],i)=>`<label class="chk"><input type="radio" name="fl-r" value="${k}" ${i===0?"checked":""}>${t}</label>`).join("")}
+    <span class="lbl">Where should it be? (optional)</span>
+    <div class="refsearch"><input type="search" id="fl-q" placeholder="Town, village or coordinates, e.g. Münster or 51.96, 7.63" autocomplete="off"><div id="fl-sugg" class="rfsugg" hidden></div></div>
+    <span class="hint" id="fl-sel"></span>
+    <span class="lbl">Source or reason (optional)</span><textarea id="fl-note" rows="3" maxlength="800" placeholder="e.g. Unit diary of the 9th Armored Division names Münster in Westphalia"></textarea>
+    <span class="hint">Your report goes to the map owner for review; nothing on the map changes until it has been checked.</span>`;
+  const inp=$("#fl-q"), box=$("#fl-sugg");
+  const pick=g=>{ FLAG.sug={name:g.name.split(",")[0],lat:g.lat,lon:g.lon}; box.hidden=true; inp.value=g.name; $("#fl-sel").textContent=`Suggested: ${FLAG.sug.name} (${g.lat.toFixed(4)}, ${g.lon.toFixed(4)}) · ${km(e.lat,e.lon,g.lat,g.lon).toFixed(0)} km from the current point`; };
+  inp.oninput=()=>{ const q=inp.value; FLAG.sug=null; $("#fl-sel").textContent=""; const cc=parseCoords(q);
+    if(cc){ box.innerHTML=`<button data-fs="c"><span>Use ${cc.lat.toFixed(5)}, ${cc.lon.toFixed(5)}</span><small>coordinates</small></button>`; box.hidden=false; box.querySelector("[data-fs]").onclick=()=>pick({name:`${cc.lat.toFixed(5)}, ${cc.lon.toFixed(5)}`,lat:cc.lat,lon:cc.lon}); return; }
+    const l=placeSuggest(q); if(!l.length){ box.hidden=true; return; }
+    box.innerHTML=l.map((g,i)=>`<button data-fs="${i}"><span>${esc(g.name)}</span><small>${esc(g.note||"")}${g.pop?" · "+g.pop.toLocaleString("en-GB")+" inh.":""} · ${km(e.lat,e.lon,g.lat,g.lon).toFixed(0)} km away</small></button>`).join(""); box.hidden=false;
+    box.querySelectorAll("[data-fs]").forEach(b=>b.onclick=()=>pick(l[+b.dataset.fs])); };
+  openModal("#m-flag");
+}
+const FLAG={e:null,sug:null};
+$("#mf-send").onclick=async()=>{
+  const e=FLAG.e; if(!e) return; const msg=$("#mf-msg"), btn=$("#mf-send");
+  const reason=document.querySelector('input[name="fl-r"]:checked')?.value||"other", note=$("#fl-note").value.trim().slice(0,800);
+  if (reason==="place" && !FLAG.sug && !note){ msg.textContent="Please add where it should be, or a short reason."; return; }
+  btn.disabled=true; msg.textContent="Sending…";
+  const flag={type:"flag", eventId:e._id, sourceId:e.sourceId, date:e.date, place:e.place, lat:e.lat, lon:e.lon, reason, suggestion:FLAG.sug, comment:note||null};
+  try{ await KHM.contribute({doc_title:"Location flag", note:(visitorTag()||"anonymous").slice(0,1000), events:[flag]}); msg.textContent="Thank you, your report was sent."; setTimeout(()=>{ $("#m-flag").hidden=true; },1300); }
+  catch(err){ msg.textContent="Could not send: "+(err.message||"error"); btn.disabled=false; }
+};
+async function loadFlags(){
+  if(!KHM.isOwner) return; let list=[]; try{ list=await KHM.listContributions(); }catch{}
+  const m=new Map(); for (const c of list){ if(c.doc_title!=="Location flag") continue; for (const f of (c.events||[])){ if(f.type!=="flag"||!f.eventId) continue; if(!m.has(f.eventId)) m.set(f.eventId,[]); m.get(f.eventId).push({...f, id:c.id, at:c.created_at, by:c.note}); } }
+  S.flags=m; REV.ran=false; if(document.body.classList.contains("reviewing")){ revAnalyse(); revRenderLeft(); revShow(true); }
+}
+function openFlagsFor(e){ const l=(S.flags&&S.flags.get(e._id))||[]; return l.filter(f=>!e.review||e.review.status==="skip"||new Date(f.at)>new Date(e.review.at)); }
 function revSiblings(e){ const b=evBase(e); return S.events.filter(x=>x.sourceId===e.sourceId && x.lat!=null && evBase(x)===b && km(x.lat,x.lon,e.lat,e.lon)<2); }
 function revRule(written, sourceId){
   const r=S.rules||{}; const b=baseName(written).replace(/[^a-z0-9]+/g,"-");
@@ -2706,7 +2761,7 @@ function focusMini(list){
 /* ---------- source viewer ---------- */
 function openModal(id){ $(id).hidden=false; $(id).querySelector("[data-close],.btn")?.focus(); }
 document.querySelectorAll("[data-close]").forEach(b=>b.onclick=()=>b.closest(".modal").hidden=true);
-document.addEventListener("keydown",e=>{ if(e.key==="Escape") document.querySelectorAll(".modal").forEach(m=>{ if(m.id==="m-dup") return; if(m.id!=="m-upload"||!running) m.hidden=true; }); });
+document.addEventListener("keydown",e=>{ if(e.key==="Escape") document.querySelectorAll(".modal").forEach(m=>{ if(m.id==="m-dup"||m.id==="m-gate") return; if(m.id!=="m-upload"||!running) m.hidden=true; }); });
 async function loadPages(src){
   if (!src.pagesAssetId) return null;
   if (pagesCache[src.pagesAssetId]) return pagesCache[src.pagesAssetId];
@@ -2768,7 +2823,8 @@ async function openSource(e, pageOverride){
   if (fileUrl(src,page)) links += `<a class="btn primary" href="${esc(fileUrl(src,page))}" target="_blank" rel="noopener">Open PDF${page?" at page "+page:""} ↗</a>`;
   else if (src.externalUrl) links += `<a class="btn" href="${esc(src.externalUrl)}${page?"#page="+page:""}" target="_blank" rel="noopener">Open original${page?" at page "+page:""} ↗</a>`;
   if (S.canWrite) links = `<button class="btn" id="ev-edit">Edit event</button>` + links;
-  body.innerHTML = h; foot.innerHTML = links || `<span class="hint">No link stored for this source.</span>`;
+  body.innerHTML = h; foot.innerHTML = (links || `<span class="hint">No link stored for this source.</span>`) + (KHM.isOwner?"":`<button class="btn" id="ms-flag" style="margin-left:auto">⚑ Report a wrong location</button>`);
+  $("#ms-flag")&&($("#ms-flag").onclick=()=>{ $("#m-source").hidden=true; openFlag(e); });
   openModal("#m-source");
   if (pv){
     try{
