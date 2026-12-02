@@ -764,6 +764,8 @@ body.reviewing .app{grid-template-columns:380px 1fr 470px}body.reviewing #report
 .refbox{display:flex;flex-direction:column;gap:6px;border:1px dashed #1e8449;border-radius:8px;padding:8px}.refsearch{position:relative}.refsearch input{width:100%}.rfsugg{position:absolute;left:0;right:0;top:100%;z-index:50;background:var(--bg);border:1px solid var(--line);border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,.18);max-height:280px;overflow:auto}.rfsugg button{display:flex;flex-direction:column;align-items:flex-start;width:100%;text-align:left;border:0;background:none;padding:6px 9px;cursor:pointer;color:inherit;font:inherit}.rfsugg button:hover{background:var(--line)}.rfsugg small{color:var(--muted);font-size:11px}
 .refchip{display:inline-flex;align-items:center;gap:4px;border:1px solid #1e8449;color:#1e8449;border-radius:12px;padding:1px 4px 1px 8px;font-size:12px}.refchip button{border:0;background:none;color:inherit;cursor:pointer;font-size:14px;line-height:1}
 .cand.best{border-color:#1e8449;box-shadow:inset 3px 0 0 #1e8449}.refmk{white-space:nowrap}.refmk span{color:#1e8449;font-size:18px;text-shadow:0 0 3px #fff}.refmk em{font-style:normal;font-weight:600;font-size:11px;background:rgba(255,255,255,.85);padding:0 3px;border-radius:3px;margin-left:2px;color:#1e8449}
+.shlist{display:flex;flex-direction:column;gap:6px}.shev{display:grid;grid-template-columns:auto 1fr;gap:8px;border:1px solid var(--line);border-radius:6px;padding:6px 8px;cursor:pointer}.shev>div{display:flex;flex-direction:column;gap:2px}.shev.off{opacity:.45}.shev.on{border-color:#9b27b0;box-shadow:inset 3px 0 0 #9b27b0}.shev .pagetext{font-size:12px;max-height:80px;overflow:auto}
+.shnum span{display:flex;width:22px;height:22px;border-radius:50%;background:#9b27b0;color:#fff;font:700 11px/22px sans-serif;align-items:center;justify-content:center;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4)}.shnum.off span{background:#999}.shnum.on span{transform:scale(1.3);background:#6a1b7a}
 .ments{display:flex;flex-direction:column;gap:6px;border:1px solid var(--line);border-radius:8px;padding:8px}.ment{display:flex;flex-direction:column;gap:5px}.ment .pagetext{max-height:140px;overflow:auto}
 .locrow{grid-template-columns:1fr auto}.locrow .conf{grid-column:2;grid-row:1 / 3;align-self:center;margin:0}.locevs{display:flex;flex-direction:column;gap:6px}.locev{display:grid;grid-template-columns:auto auto 1fr;gap:4px 8px;align-items:center;border-top:1px solid var(--line);padding-top:6px}.locev .conf{margin:0;font-size:11px;padding:0 6px}.locev .chip{justify-self:start}.locev .ls{grid-column:1 / -1;font-size:12px;color:var(--muted)}
 .revnum span{display:flex;width:22px;height:22px;border-radius:50%;background:#1d6fb8;color:#fff;font:700 12px/22px sans-serif;align-items:center;justify-content:center;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4)}
@@ -1157,7 +1159,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261202-2240"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261202-2250"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -2247,7 +2249,7 @@ function revClose(){ if(REV.qcMk){ map.removeLayer(REV.qcMk); REV.qcMk=null; } d
 
 function revRenderLeft(){
   const P=$("#p-rev"); const its=REV.items;
-  const bots=`<div class="bots"><button class="btn ${REV.bot==="loc"?"on":""}" data-bot="loc">Location checker</button><button class="btn ${REV.bot==="locs"?"on":""}" data-bot="locs">All locations<small>by confidence</small></button><button class="btn ${REV.bot==="src"?"on":""}" data-bot="src">Source checker<small>preview</small></button><button class="btn ${REV.bot==="img"?"on":""}" data-bot="img">Aerial images<small>soon</small></button></div>`;
+  const bots=`<div class="bots"><button class="btn ${REV.bot==="loc"?"on":""}" data-bot="loc">Location checker</button><button class="btn ${REV.bot==="locs"?"on":""}" data-bot="locs">All locations<small>by confidence</small></button><button class="btn ${REV.bot==="shared"?"on":""}" data-bot="shared">Shared with me<small>${SH.loaded?SH.list.length+" waiting":"visitors"}</small></button><button class="btn ${REV.bot==="src"?"on":""}" data-bot="src">Source checker<small>preview</small></button><button class="btn ${REV.bot==="img"?"on":""}" data-bot="img">Aerial images<small>soon</small></button></div>`;
   let h=`<div class="revhead"><b>Review dashboard</b><span class="hint">Only you can see this. Your corrections are saved and reused for every new document.</span></div>`+bots;
   if (REV.bot==="loc"){
     const itsQ=its.filter(revMatch); const tc={}; itsQ.forEach(p=>p.issues.forEach(i=>tc[i]=(tc[i]||0)+1));
@@ -2263,6 +2265,8 @@ function revRenderLeft(){
     if (!its.length) h+=`<span class="hint">No open problems. New documents are checked automatically.</span>`;
   } else if (REV.bot==="locs"){
     P.innerHTML=h; bindBots(P); locLeft(P); return;
+  } else if (REV.bot==="shared"){
+    P.innerHTML=h; bindBots(P); shLeft(P); return;
   } else if (REV.bot==="src"){
     const rows=Object.entries(S.events.reduce((m,e)=>{ const c=REV.conf.get(e._id); if(c==null) return m; const o=m[e.sourceId]||(m[e.sourceId]={n:0,s:0,low:0}); o.n++; o.s+=c; if(c<45) o.low++; return m; },{})).sort((a,b)=>b[1].n-a[1].n);
     h+=`<div class="soon"><b>Source checker · coming next</b><span>Rates how reliable each source is and learns from your decisions in the location checker: sources whose points you often correct get a lower weight, sources that are confirmed by others get a higher one. It will also merge the same raid reported by several sources into one event that keeps every reference.</span></div><span class="lbl">Preview: confidence by source</span>`+rows.map(([id,o])=>`<div class="find"><b>${esc(S.sources[id]?.title||id)}</b><span class="hint">${o.n.toLocaleString("en-GB")} events · average confidence ${Math.round(o.s/o.n)} · ${o.low.toLocaleString("en-GB")} below 45</span><div class="cbar"><i style="width:${Math.round(o.s/o.n)}%"></i></div></div>`).join("");
@@ -2296,6 +2300,7 @@ function revShow(keep){
   const R=$("#revpanel"); REV.layer.clearLayers(); REV.mLayer?.clearLayers();
   if (REV.showAll && REV.bot==="loc"){ for (const p of revQueue().slice(0,4000)) L.circleMarker([p.e.lat,p.e.lon],{radius:4,weight:1,color:"#fff",fillColor:p.sev>=3?"#c0392b":p.sev===2?"#e08e0b":"#8e8e8e",fillOpacity:.9}).on("click",()=>{ const q=revQueue(); REV.src=p.e.sourceId; REV.idx=Math.max(0,revQueue().indexOf(p)); revRenderLeft(); revShow(true); }).addTo(REV.layer); }
   if (REV.bot==="locs"){ locShow(); return; }
+  if (REV.bot==="shared"){ shShow(); return; }
   if (REV.bot!=="loc"){ R.innerHTML=`<div class="sec"><span class="hint">Pick “Location checker” to review problems.</span></div>`; return; }
   const q=revQueue(); REV.list=q;
   if (!REV.src){ R.innerHTML=`<div class="revcard"><h2>Location checker</h2><p class="hint">Choose a source on the left. You'll go through its problems one by one: each shows the source text, the point on the map and the possible places. Confirm, move or reject it; with “apply to all” the same decision fixes every event with that place name in the source and is reused for future documents.</p></div>`; return; }
@@ -2543,6 +2548,59 @@ async function revApply(targets, action, loc, note, rules){
   if (rules){ const seen=new Set(); for (const t of targets){ const pw=t.placeAsWritten||t.place, b=baseName(pw), rid=t.sourceId+"__"+b.replace(/[^a-z0-9]+/g,"-"); if(seen.has(rid)) continue; seen.add(rid);
     await S.db.doc("rules/"+rid).set({place:b, written:pw, sourceId:t.sourceId, action:action==="reject"?"ignore":"place", lat:action==="move"?loc.lat:t.lat, lon:action==="move"?loc.lon:t.lon, name:action==="move"?(loc.name||t.place):t.place, note:note||null, at}); } }
   REV.ran=false; return entries.length;
+}
+
+/* ---------- review: sources shared by visitors ---------- */
+const SH={list:[], sel:null, keep:new Set(), loaded:false, focus:-1};
+async function shLoad(){ try{ SH.list=(await KHM.listContributions()).filter(c=>c.doc_title!=="Location flag"); }catch{ SH.list=[]; } SH.loaded=true; }
+function shLeft(P){
+  if (!SH.loaded){ P.insertAdjacentHTML("beforeend",`<span class="hint">Loading shared sources…</span>`); shLoad().then(()=>{ if(REV.bot==="shared"){ revRenderLeft(); revShow(); } }); return; }
+  const acc=Object.entries(S.sources).filter(([id])=>id.startsWith("contrib-"));
+  const evCount={}; S.events.forEach(e=>evCount[e.sourceId]=(evCount[e.sourceId]||0)+1);
+  let h=`<span class="lbl">Waiting for your check · ${SH.list.length}</span>`;
+  h+= SH.list.length ? `<div class="srcq">${SH.list.map((c,i)=>`<button class="srcrow ${SH.sel===c.id?"on":""}" data-sh="${i}"><span class="st">${esc(c.doc_title)}</span><span class="hint">${esc(c.note||"anonymous")} · ${new Date(c.created_at).toLocaleDateString("de-DE")}</span><span class="badge" style="background:#9b27b0">${c.events.length}</span></button>`).join("")}</div>`
+     : `<span class="hint">Nothing waiting. When a visitor uploads a document and shares what it found, it appears here.</span>`;
+  h+=`<button class="btn" id="sh-reload" style="width:max-content">Refresh</button>`;
+  h+=`<span class="lbl">Accepted from visitors · ${acc.length}</span>`;
+  h+= acc.length ? acc.map(([id,s])=>`<div class="find"><b>${esc(s.title)}</b><span class="hint">${(evCount[id]||0).toLocaleString("en-GB")} events on the map · ${esc(s.note||"").slice(0,90)}</span><div class="row"><button class="btn" data-shsrc="${esc(id)}">Review its locations</button><button class="btn" data-shdel="${esc(id)}">Remove source</button></div></div>`).join("") : `<span class="hint">None yet.</span>`;
+  P.insertAdjacentHTML("beforeend",h);
+  P.querySelectorAll("[data-sh]").forEach(b=>b.onclick=()=>{ const c=SH.list[+b.dataset.sh]; SH.sel=c.id; SH.keep=new Set(c.events.map((_,k)=>k)); SH.focus=-1; revRenderLeft(); revShow(); if(isPhone()) mview("report"); });
+  $("#sh-reload").onclick=async()=>{ SH.loaded=false; revRenderLeft(); };
+  P.querySelectorAll("[data-shsrc]").forEach(b=>b.onclick=()=>{ REV.bot="loc"; REV.src=b.dataset.shsrc; REV.type="all"; REV.idx=0; revRenderLeft(); revShow(); });
+  P.querySelectorAll("[data-shdel]").forEach(b=>b.onclick=()=>{ const id=b.dataset.shdel, ids=S.events.filter(e=>e.sourceId===id).map(e=>e._id);
+    confirmDlg(`Remove “${S.sources[id]?.title||id}” and its ${ids.length} events from the map? This cannot be undone.`,async()=>{ await KHM.putMany("events",ids.map(x=>[x,{deleted:true}])); await S.db.doc("sources/"+id).delete(); revRenderLeft(); }); });
+}
+function shShow(){
+  const R=$("#revpanel"); REV.layer.clearLayers(); REV.mLayer.clearLayers();
+  const c=SH.list.find(x=>x.id===SH.sel);
+  if (!c){ R.innerHTML=`<div class="revcard"><h2>Shared by visitors</h2><p class="hint">When visitors upload their own documents, the dates, places, attacking forces and short quotes the site finds are sent to you. Pick one on the left to check it: untick findings that are wrong, then add the rest to the map as a new source, or remove the whole contribution.</p></div>`; return; }
+  const evs=c.events, kept=SH.keep.size;
+  R.innerHTML=`<div class="revcard">
+    <span class="lbl">Shared by ${esc(c.note||"anonymous")} · ${new Date(c.created_at).toLocaleString("de-DE")}</span>
+    <h2>${esc(c.doc_title)}</h2>
+    <span class="hint">${evs.length} findings. Only the findings and short quotes were shared, not the file itself.</span>
+    <div class="row" style="flex-wrap:wrap"><button class="btn primary" id="sh-acc" ${kept?"":"disabled"}>Add ${kept} to the map as a new source</button><button class="btn" id="sh-all">${kept===evs.length?"Untick all":"Tick all"}</button><button class="btn" id="sh-rm">Remove contribution</button></div>
+    <span class="hint" id="sh-msg"></span>
+    <div class="shlist">${evs.map((e,k)=>`<div class="shev ${SH.keep.has(k)?"":"off"} ${SH.focus===k?"on":""}" data-shf="${k}">
+      <label class="chk"><input type="checkbox" data-shk="${k}" ${SH.keep.has(k)?"checked":""}><b>${k+1}</b></label>
+      <div><b>${esc(e.date||"no date")} · ${esc(e.place||"no place")}</b>${e.lat!=null?`<span class="hint mono">${(+e.lat).toFixed(4)}, ${(+e.lon).toFixed(4)}${e.locPrecision?" · "+esc(PREC[e.locPrecision]||e.locPrecision):""}</span>`:`<span class="hint" style="color:var(--warn)">no location</span>`}
+      <span>${esc(e.summary||"")}</span>${e.quote?`<span class="pagetext">“${esc(e.quote)}”</span>`:""}${e.force?`<span class="hint">${esc(e.force)}${e.aircraft?" · "+esc(e.aircraft):""}</span>`:""}</div></div>`).join("")}</div>
+  </div>`;
+  const pts=[];
+  evs.forEach((e,k)=>{ if(e.lat==null) return; pts.push([+e.lat,+e.lon]); const on=SH.keep.has(k);
+    L.marker([+e.lat,+e.lon],{icon:L.divIcon({className:"shnum"+(on?"":" off")+(SH.focus===k?" on":""),html:`<span>${k+1}</span>`,iconSize:[22,22]})}).on("click",()=>{ SH.focus=k; shShow(); R.querySelector(`[data-shf="${k}"]`)?.scrollIntoView({block:"nearest"}); }).bindTooltip(`${esc(e.date||"")} · ${esc(e.place||"")}`).addTo(REV.layer); });
+  if (SH.focus>=0 && evs[SH.focus]?.lat!=null) map.flyTo([+evs[SH.focus].lat,+evs[SH.focus].lon],11,{duration:.5});
+  else if (pts.length>1) map.flyToBounds(pts,{padding:[50,50],maxZoom:11,duration:.5}); else if (pts.length) map.flyTo(pts[0],11);
+  R.querySelectorAll("[data-shk]").forEach(b=>b.onchange=ev=>{ ev.stopPropagation(); const k=+b.dataset.shk; b.checked?SH.keep.add(k):SH.keep.delete(k); shShow(); });
+  R.querySelectorAll("[data-shf]").forEach(d=>d.onclick=ev=>{ if(ev.target.closest("label")) return; SH.focus=+d.dataset.shf; shShow(); });
+  $("#sh-all").onclick=()=>{ SH.keep = kept===evs.length ? new Set() : new Set(evs.map((_,k)=>k)); shShow(); };
+  $("#sh-rm").onclick=()=>confirmDlg("Remove this contribution? The findings will not be added to the map.",async()=>{ await KHM.deleteContribution(c.id); SH.list=SH.list.filter(x=>x.id!==c.id); SH.sel=null; revRenderLeft(); shShow(); });
+  $("#sh-acc").onclick=async()=>{ const b=$("#sh-acc"), msg=$("#sh-msg"); b.disabled=true; msg.textContent="Adding…";
+    try{ const sid="contrib-"+c.id.slice(0,8);
+      await S.db.doc("sources/"+sid).set({title:c.doc_title+" (visitor contribution)",author:"Visitor contribution",kind:"chronology",web:false,note:`Shared by ${c.note||"a visitor"} on ${new Date(c.created_at).toLocaleDateString("de-DE")}; ${SH.keep.size} of ${evs.length} findings accepted after review. Only findings and short quotes were shared, not the file.`,createdAt:new Date().toISOString()});
+      await KHM.putMany("events", evs.map((e,k)=>[e,k]).filter(([,k])=>SH.keep.has(k)).map(([e,k])=>[`${sid}-${String(k).padStart(4,"0")}`,{...e,sourceId:sid,auto:true,method:"contribution",role:"unknown",review:{status:"confirm",at:new Date().toISOString(),note:"accepted from visitor contribution"}}]));
+      await KHM.deleteContribution(c.id); SH.list=SH.list.filter(x=>x.id!==c.id); SH.sel=null; msg.textContent="Added."; revRenderLeft(); shShow();
+    }catch(err){ msg.textContent="Could not add: "+(err.message||err.code||"error"); b.disabled=false; } };
 }
 
 /* ---------- visitor flags: report a wrong location ---------- */
