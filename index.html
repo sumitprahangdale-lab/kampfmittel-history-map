@@ -766,6 +766,7 @@ body.reviewing .app{grid-template-columns:380px 1fr 470px}body.reviewing #report
 .cand.best{border-color:#1e8449;box-shadow:inset 3px 0 0 #1e8449}.refmk{white-space:nowrap}.refmk span{color:#1e8449;font-size:18px;text-shadow:0 0 3px #fff}.refmk em{font-style:normal;font-weight:600;font-size:11px;background:rgba(255,255,255,.85);padding:0 3px;border-radius:3px;margin-left:2px;color:#1e8449}
 .shlist{display:flex;flex-direction:column;gap:6px}.shev{display:grid;grid-template-columns:auto 1fr;gap:8px;border:1px solid var(--line);border-radius:6px;padding:6px 8px;cursor:pointer}.shev>div{display:flex;flex-direction:column;gap:2px}.shev.off{opacity:.45}.shev.on{border-color:#9b27b0;box-shadow:inset 3px 0 0 #9b27b0}.shev .pagetext{font-size:12px;max-height:80px;overflow:auto}
 .shnum span{display:flex;width:22px;height:22px;border-radius:50%;background:#9b27b0;color:#fff;font:700 11px/22px sans-serif;align-items:center;justify-content:center;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4)}.shnum.off span{background:#999}.shnum.on span{transform:scale(1.3);background:#6a1b7a}
+.msnav{display:flex;flex-direction:column;gap:6px;border:1px solid var(--line);border-radius:8px;padding:8px;margin:6px 0}
 .ments{display:flex;flex-direction:column;gap:6px;border:1px solid var(--line);border-radius:8px;padding:8px}.ment{display:flex;flex-direction:column;gap:5px}.ment .pagetext{max-height:140px;overflow:auto}
 .locrow{grid-template-columns:1fr auto}.locrow .conf{grid-column:2;grid-row:1 / 3;align-self:center;margin:0}.locevs{display:flex;flex-direction:column;gap:6px}.locev{display:grid;grid-template-columns:auto auto 1fr;gap:4px 8px;align-items:center;border-top:1px solid var(--line);padding-top:6px}.locev .conf{margin:0;font-size:11px;padding:0 6px}.locev .chip{justify-self:start}.locev .ls{grid-column:1 / -1;font-size:12px;color:var(--muted)}
 .revnum span{display:flex;width:22px;height:22px;border-radius:50%;background:#1d6fb8;color:#fff;font:700 12px/22px sans-serif;align-items:center;justify-content:center;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.4)}
@@ -1159,7 +1160,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261202-2250"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261203-1230"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -2842,7 +2843,9 @@ document.addEventListener("keydown",e=>{ if(e.key==="Escape") document.querySele
 async function loadPages(src){
   if (!src.pagesAssetId) return null;
   if (pagesCache[src.pagesAssetId]) return pagesCache[src.pagesAssetId];
-  const j = JSON.parse(await (await KHM.blob(src.pagesAssetId)).text()); pagesCache[src.pagesAssetId]=j.pages; return j.pages;
+  let j; if (canOpen(src.pagesAssetId)) { try{ j=JSON.parse(await (await KHM.blob(src.pagesAssetId)).text()); }catch{} }
+  if (!j && PUBLIC_PAGES.has(src.pagesAssetId)) j = await (await fetch(V("data/pages/"+src.pagesAssetId+".json"))).json();
+  if (!j) throw new Error("pages not available"); pagesCache[src.pagesAssetId]=j.pages; return j.pages;
 }
 function findQuote(text, quote){
   if(!quote||!text) return null;
@@ -2886,9 +2889,15 @@ async function openSource(e, pageOverride){
   $("#ms-title").textContent = src.title;
   const body=$("#ms-body"), foot=$("#ms-foot");
   let h = `<div class="meta-line">${esc(src.author||"")}</div><div class="find"><b>${esc(e.date)} · ${esc(e.place)}</b><span>${esc(e.summary)}</span>${e.placeAsWritten&&e.placeAsWritten!==e.place?`<span class="hint">Written in source as “${esc(e.placeAsWritten)}”</span>`:""}<span class="meta-line">${classPill(e)}<span class="mono">${e.lat?.toFixed(4)}, ${e.lon?.toFixed(4)} (${esc(PREC[e.locPrecision]||e.locPrecision||"")})</span></span>${(e.locNote||locNoteOf(e))?`<span class="hint">${esc(e.locNote||locNoteOf(e))}</span>`:""}</div>`;
+  { const b=evBase(e), all=S.events.filter(x=>x.lat!=null&&evBase(x)===b).sort((a,c)=>String(a.date).localeCompare(String(c.date))||String(a.sourceId).localeCompare(String(c.sourceId)));
+    if (all.length>1){ const i=all.indexOf(e), bySrc={}; all.forEach(x=>bySrc[x.sourceId]=(bySrc[x.sourceId]||0)+1);
+      h+=`<div class="msnav"><div class="row" style="justify-content:space-between"><button class="btn" id="mn2-prev" ${i>0?"":"disabled"}>‹ Earlier</button><span class="hint">Mention ${i+1} of ${all.length} of “${esc(e.placeAsWritten||e.place)}” in ${Object.keys(bySrc).length} source${Object.keys(bySrc).length>1?"s":""}</span><button class="btn" id="mn2-next" ${i<all.length-1?"":"disabled"}>Later ›</button></div>
+        <div class="row" style="flex-wrap:wrap;gap:4px">${Object.entries(bySrc).map(([id,n])=>`<button class="btn chip ${id===e.sourceId?"on":""}" data-mn2="${esc(id)}">${esc((S.sources[id]?.title||id).replace(/\s*[–(:].*$/,"").slice(0,26))} ${n}</button>`).join("")}</div></div>`;
+      setTimeout(()=>{ $("#mn2-prev")&&($("#mn2-prev").onclick=()=>openSource(all[i-1])); $("#mn2-next")&&($("#mn2-next").onclick=()=>openSource(all[i+1]));
+        document.querySelectorAll("[data-mn2]").forEach(bt=>bt.onclick=()=>{ const id=bt.dataset.mn2; if(id===e.sourceId) return; const nx=all.find(x=>x.sourceId===id&&x.date>=e.date)||all.find(x=>x.sourceId===id); openSource(nx); }); },0); } }
   { const c=confOf(e); if(c!=null) h+=`<div class="row"><span class="conf ${confCls(c)}" style="margin-left:0">Confidence ${c} / 100</span><span class="hint">${esc((REV.why.get(e._id)||[]).join(" · "))}</span></div>`; }
   let links = "";
-  const pv = src.pagesAssetId && page && canOpen(src.pagesAssetId);
+  const pv = src.pagesAssetId && page && canRead(src.pagesAssetId);
   if (pv){
     h += `<div class="row"><button class="btn" id="pv-prev" ${page<=1?"disabled":""}>‹ Page ${Math.max(1,page-1)}</button><span class="lbl">PDF page ${page}</span><button class="btn" id="pv-next">Page ${page+1} ›</button></div><div class="pv-head" id="pv-head"></div><div class="pagetext" id="pv">Loading page…</div>`;
   } else if (e.quote){ h += `<div class="pagetext"><mark>${esc(e.quote)}</mark></div>`; }
@@ -2956,6 +2965,8 @@ function confirmDlg(html, fn){
 
 /* ---------- sources & dictionary panes ---------- */
 const canOpen = id => !!id && (KHM.isOwner || String(id).startsWith("local:"));
+let PUBLIC_PAGES=new Set(); fetch(V("data/pages/index.json")).then(r=>r.json()).then(l=>{ PUBLIC_PAGES=new Set(l); }).catch(()=>{});
+const canRead = id => canOpen(id) || PUBLIC_PAGES.has(id);
 function fileUrl(s, page){
   if (s.parts?.length){ const pt = (page && s.parts.find(p=>page>=p.from&&page<=p.to)) || s.parts[0]; return canOpen(pt.id) ? "#file="+encodeURIComponent(pt.id)+(page?"&page="+(page-pt.from+1):"") : null; }
   if (s.pdfAssetId) return canOpen(s.pdfAssetId) ? "#file="+encodeURIComponent(s.pdfAssetId)+(page?"&page="+page:"") : null;
