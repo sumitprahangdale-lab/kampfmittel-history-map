@@ -843,6 +843,7 @@ ul.steps{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:3px;f
 .dlg .dh h2{font-size:20px}
 .dlg .dh .x{margin-left:auto}
 .dlg .db{padding:14px 16px;overflow:auto;display:flex;flex-direction:column;gap:12px}
+.dlg .db>*{flex-shrink:0}#m-source .dlg{width:min(980px,100%);height:92vh;max-height:92vh}#m-source .lines{min-height:45vh;max-height:none;flex:1 0 auto}#m-source .pagetext{min-height:20vh}
 .dlg .df{padding:10px 16px;border-top:1px solid var(--line);display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
 .pagetext{white-space:pre-wrap;font-family:var(--f-mono);font-size:12.5px;line-height:1.55;background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:12px;max-height:55vh;overflow:auto}
 mark{background:color-mix(in srgb,var(--warn) 40%,transparent);color:inherit;padding:0 1px}
@@ -1160,7 +1161,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261203-1230"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261203-1240"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -2921,7 +2922,7 @@ async function openSource(e, pageOverride){
       if (Lc.hit){
         const where=`p. ${page}${Lc.paras>1?`, para. ${Lc.para}`:""}, line${Lc.l2>Lc.l1?`s ${Lc.l1+1}–${Lc.l2+1}`:` ${Lc.l1+1}`}`;
         head.innerHTML=`<span class="pv-loc">📍 Page ${page}${Lc.paras>1?` · paragraph ${Lc.para} of ${Lc.paras}`:""} · line${Lc.l2>Lc.l1?`s ${Lc.l1+1}–${Lc.l2+1}`:` ${Lc.l1+1}`} of ${Lc.lines.length}</span><button class="btn" id="pv-all">Show whole page</button><button class="btn" id="pv-cite">Copy citation</button>`;
-        const from=Math.max(0,Lc.l1-6), to=Math.min(Lc.lines.length-1,Lc.l2+6);
+        const from=Math.max(0,Lc.l1-12), to=Math.min(Lc.lines.length-1,Lc.l2+14);
         pvh.innerHTML=(from>0?`<div class="gap">… lines 1–${from} above …</div>`:"")+linesHtml(Lc,from,to)+(to<Lc.lines.length-1?`<div class="gap">… lines ${to+2}–${Lc.lines.length} below …</div>`:"");
         $("#pv-all").onclick=()=>{ pvh.innerHTML=linesHtml(Lc,0,Lc.lines.length-1); $("#pv-all").remove(); $("#hit")?.scrollIntoView({block:"center"}); };
         $("#pv-cite").onclick=async()=>{ const q=txt.slice(Lc.hit[0],Lc.hit[1]).replace(/\s+/g," ").trim(); const c=`${src.title}${src.author?" ("+src.author+")":""}, ${where}: “${q}”`; try{ await navigator.clipboard.writeText(c); $("#pv-cite").textContent="Copied"; }catch{ prompt("Citation",c); } };
