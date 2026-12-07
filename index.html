@@ -747,7 +747,8 @@ a.btn.primary{color:var(--panel)}
 .tlwrap{border:1px solid var(--line);border-radius:6px;padding:8px 10px;margin:0 0 12px;display:flex;flex-direction:column;gap:6px;background:var(--bg)}
 #tl svg{display:block;width:100%;overflow:visible}.tlax{stroke:var(--ink);stroke-width:1.5}.tltk{stroke:var(--muted)}.tltx{font:10px var(--f-body);fill:var(--muted)}.tltx.yr{font-weight:700;fill:var(--ink)}
 .tlm{cursor:pointer}.tlm circle,.tlm path{stroke:var(--panel);stroke-width:1;opacity:.9}.tlm:hover circle,.tlm:hover path,.tlm.on circle,.tlm.on path{stroke:var(--ink);stroke-width:2;opacity:1}
-#minimap{height:230px;border-radius:4px;border:1px solid var(--line);background:var(--sea)}#mmslot:empty{display:none}
+.mmhead{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:space-between;margin-top:6px}.mmview .btn{padding:3px 9px;font-size:12px}.mmview .btn.on{background:var(--ink);color:var(--panel)}.mmleg{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;font-size:12px;color:var(--muted);margin-top:6px}.mmleg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:-1px}.mmleg .grad{width:110px;height:8px;border-radius:4px;display:inline-block}.mmstats{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px}.mmstats .st{border:1px solid var(--line);border-radius:5px;padding:6px 8px;background:var(--panel);cursor:pointer}.mmstats .st b{display:block;font-size:15px;color:var(--ink)}.mmstats .st span{font-size:11.5px;color:var(--muted)}.mmstats .st small{display:block;font-size:11.5px;color:var(--muted)}.mmlbl span{background:color-mix(in srgb,var(--panel) 88%,transparent);border:1px solid var(--line);border-radius:3px;padding:0 4px;font-size:11px;font-weight:600;color:var(--ink);white-space:nowrap}.mmring span{font-size:10.5px;font-weight:600;color:var(--ink);background:color-mix(in srgb,var(--panel) 85%,transparent);padding:0 3px;border-radius:2px;white-space:nowrap}
+#minimap{height:300px;border-radius:4px;border:1px solid var(--line);background:var(--sea)}#mmslot:empty{display:none}
 .mmnum span{display:inline-block;min-width:16px;padding:0 3px;border-radius:8px;color:#fff;font:600 10px/16px var(--f-body);text-align:center;border:1px solid #fff;transform:translate(-50%,-50%)}
 body.osm .lbl-place{display:none}#mapstyle{flex-wrap:wrap}#mapstyle .btn.on{background:var(--ink);color:var(--panel)}
 .maplegend.senslg{left:auto;right:10px;bottom:28px;max-width:240px}.sgrad{height:10px;border-radius:5px;background:linear-gradient(90deg,#fff3b0,#ffd166,#f4a261,#e85d04,#9d0208,#6a040f)}
@@ -1170,7 +1171,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261207-0225"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261207-0250"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -1845,7 +1846,7 @@ function render(){
     </div><div id="narrbox" class="narr" style="margin:12px 16px 0" ${S.narrKey===areaTxt&&S.narrHtml?"":"hidden"}>${S.narrKey===areaTxt?S.narrHtml||"":""}</div>
     ${S.sample&&evs.length?`<div class="chat"><span class="lbl">Ask about this area</span><div class="row" style="flex-wrap:wrap;gap:4px">${CHAT_PRESETS.map((q,i)=>`<button class="btn chip" data-cp="${i}">${esc(q[0])}</button>`).join("")}</div><div id="chatlog">${(S.chat[areaTxt]||[]).map(chatHtml).join("")}</div><div class="row"><input type="text" id="chatq" placeholder="e.g. Which units fought here in April 1945?" style="flex:1"><button class="btn primary" id="chatgo">Ask</button></div></div>`:!S.sample&&evs.length?`<div class="chat"><span class="hint">Report text and questions are available to the map owner. ${KHM.isOwner?"":"Sign in as owner to use them."}</span></div>`:""}`;
   // 1 sequence
-  h += `<div class="sec" id="sec1"><h3><span class="n">1</span>Sequence of events <span class="de">Ereignischronologie</span></h3>${evs.length?`<div class="tlwrap"><div class="row" style="justify-content:space-between"><span class="lbl">Timeline <span class="de">Zeitstrahl</span></span><span class="hint" id="tlinfo">Click a mark to show it on the small map and in the list</span></div><div id="tl"></div><span class="hint" id="mmnote"></span><div id="mmslot"></div></div>`:""}<div id="frontbox"></div>`;
+  h += `<div class="sec" id="sec1"><h3><span class="n">1</span>Sequence of events <span class="de">Ereignischronologie</span></h3>${evs.length?`<div class="tlwrap"><div class="row" style="justify-content:space-between"><span class="lbl">Timeline <span class="de">Zeitstrahl</span></span><span class="hint" id="tlinfo">Click a mark to show it on the small map and in the list</span></div><div id="tl"></div><div class="mmhead"><span class="hint" id="mmnote"></span><div class="seg mmview" role="group" aria-label="Small map view"><button class="btn" data-mmv="events">Events</button><button class="btn" data-mmv="heat">Intensity</button><button class="btn" data-mmv="years">By year</button><button class="btn" data-mmv="rings">Distance</button></div></div><div id="mmslot"></div><div id="mmleg" class="mmleg"></div><div id="mmstats" class="mmstats"></div></div>`:""}<div id="frontbox"></div>`;
   if (!S.loaded.events) h += `<div class="empty">Loading events…</div>`;
   else if (!evs.length) h += `<div class="empty">No recorded events in this area for the period and event types chosen. Widen the radius, change the filters, or add sources that cover this area.</div>`;
   else h += (evs.length>400?`<div class="find" style="border-left:3px solid var(--warn)"><span>Showing the first 400 of ${evs.length.toLocaleString("en-GB")} events. Sections 2 and 3 use all of them. Narrow the area, the period or the sources to list everything.</span></div>`:"") + evs.slice(0,400).map((e,i)=>`<div class="evrow" id="row-${esc(e._id)}"><div class="d">${esc(e.date)}<br><span class="mono">E${i+1}</span></div><div class="t">
@@ -2868,8 +2869,11 @@ function placeMini(all){
   if (s.type==="radius") L.circle([s.lat,s.lon],{radius:s.r*1000,color:css("--ink"),weight:1.5,fill:false,dashArray:"5 4",interactive:false}).addTo(miniLayer);
   else if (s.type==="region" && s.feature) L.geoJSON(s.feature,{style:{color:css("--ink"),weight:1.5,fill:false},interactive:false}).addTo(miniLayer);
   const idx=new Map(all.map((e,i)=>[e._id,i+1]));
+  if (!S.mmView || (S.mmView==="rings" && s.type!=="radius")) S.mmView="events";
+  document.querySelectorAll("[data-mmv]").forEach(b=>{ b.classList.toggle("on",b.dataset.mmv===S.mmView); if(b.dataset.mmv==="rings") b.hidden=s.type!=="radius"; b.onclick=()=>{ S.mmView=b.dataset.mmv; placeMini(all); }; });
+  miniExtra(all,evs,idx);
   const groups=new Map();
-  for (const e of evs.slice(0,3000)){ if(e.lat==null) continue; const k=(e.missionClass==="ground"?"g":"a")+e.lat.toFixed(3)+","+e.lon.toFixed(3); (groups.get(k)||groups.set(k,[]).get(k)).push(e); }
+  if (S.mmView==="events") for (const e of evs.slice(0,3000)){ if(e.lat==null) continue; const k=(e.missionClass==="ground"?"g":"a")+e.lat.toFixed(3)+","+e.lon.toFixed(3); (groups.get(k)||groups.set(k,[]).get(k)).push(e); }
   const label = groups.size<=60;
   for (const [k,list] of groups){
     const e=list[0], ll=[e.lat,e.lon], nums=list.map(x=>"E"+idx.get(x._id)).join(", ");
@@ -2891,6 +2895,52 @@ function placeMini(all){
   else if (s.bbox) mini.fitBounds([[s.bbox[1],s.bbox[0]],[s.bbox[3],s.bbox[2]]],{animate:false});
   else { const bb=L.latLngBounds(evs.filter(e=>e.lat!=null).map(e=>[e.lat,e.lon])); if(bb.isValid()) mini.fitBounds(bb.pad(.1),{animate:false}); }
 }
+const MINI_GRAD={0.2:"#fde68a",0.45:"#f59e0b",0.7:"#dc2626",1:"#7f1d1d"};
+const YEAR_COL={"1939":"#8a9490","1940":"#5f86b0","1941":"#2f8a9a","1942":"#5a8a1c","1943":"#d08a10","1944":"#b42318","1945":"#7a3fc0"};
+function ringPoly(lat,lon,r1,r2){ const c=(r)=>{ const out=[]; for(let i=0;i<=72;i++){ const a=i/72*2*Math.PI; out.push([lat+(r/111.32)*Math.cos(a), lon+(r/(111.32*Math.cos(lat*Math.PI/180)))*Math.sin(a)]); } return out; }; return r1>0?[c(r2),c(r1).reverse()]:[c(r2)]; }
+function miniExtra(all,evs,idx){
+  const s=S.sel, v=S.mmView, leg=$("#mmleg"), st=$("#mmstats"), pts=evs.filter(e=>e.lat!=null);
+  if (!leg||!st) return;
+  const ink=css("--ink");
+  if (v==="heat"){
+    const hp=pts.map(e=>[e.lat,e.lon, e.missionClass==="ground"?0.25:Math.max(.15,Math.min(1,Math.sqrt(tonsOf(e)||((e.aircraftCount||ASSUMED[e.missionClass]||4)/4))/18))]);
+    if (hp.length) L.heatLayer(hp,{radius:24,blur:18,max:1,minOpacity:.25,gradient:MINI_GRAD}).addTo(miniLayer);
+    leg.innerHTML=`<span>Bombing intensity</span><span class="grad" style="background:linear-gradient(90deg,${Object.values(MINI_GRAD).join(",")})"></span><span>low → high (tonnage, or aircraft where tonnage is missing)</span>`;
+  } else if (v==="years"){
+    const by={};
+    for (const e of [...pts].sort((a,b)=>(tonsOf(b)||0)-(tonsOf(a)||0))){ const y=e.date.slice(0,4); by[y]=(by[y]||0)+1; const r=e.missionClass==="ground"?4:Math.max(3.5,Math.min(13,3+Math.sqrt(tonsOf(e)||0)/2.2));
+      L.circleMarker([e.lat,e.lon],{radius:r,color:"#fff",weight:.8,fillColor:YEAR_COL[y]||"#888",fillOpacity:.85}).bindTooltip(`${esc(e.place)} · ${esc(e.date)} · E${idx.get(e._id)}`,{direction:"top"}).on("click",()=>jumpRow(e)).addTo(miniLayer); }
+    leg.innerHTML=Object.keys(by).sort().map(y=>`<span><i style="background:${YEAR_COL[y]||"#888"}"></i>${y} (${by[y]})</span>`).join("")+`<span>· dot size = tonnage</span>`;
+  } else if (v==="rings" && s.type==="radius"){
+    const step = s.r<=8?2:s.r<=25?5:10, n=Math.ceil(s.r/step), cnt=Array(n).fill(0);
+    for (const e of pts){ const d=km(s.lat,s.lon,e.lat,e.lon); if(d<=s.r) cnt[Math.min(n-1,Math.floor(d/step))]++; }
+    const dens=cnt.map((c,i)=>c/(Math.PI*((Math.min(s.r,(i+1)*step))**2-(i*step)**2))), mx=Math.max(...dens)||1;
+    cnt.forEach((c,i)=>{ const r1=i*step, r2=Math.min(s.r,(i+1)*step);
+      L.polygon(ringPoly(s.lat,s.lon,r1,r2),{color:ink,weight:.8,opacity:.5,fillColor:"#b42318",fillOpacity:.04+.5*dens[i]/mx,interactive:false}).addTo(miniLayer);
+      L.marker([s.lat+((r1+r2)/2)/111.32,s.lon],{icon:L.divIcon({className:"mmring",iconSize:null,iconAnchor:[10,8],html:`<span>${c}</span>`}),interactive:false}).addTo(miniLayer); });
+    for (const e of pts) L.circleMarker([e.lat,e.lon],{radius:2.2,weight:0,fillColor:ink,fillOpacity:.7,interactive:false}).addTo(miniLayer);
+    leg.innerHTML=`<span><i style="background:#b42318;opacity:.55;border-radius:2px"></i>Darker ring = more events per km²</span><span>Rings every ${step} km · number = events in that ring</span>`;
+  } else {
+    leg.innerHTML=`<span><i style="background:${css("--c-heavy")}"></i>Heavy</span><span><i style="background:${css("--c-medium")}"></i>Medium</span><span><i style="background:${css("--c-fb")}"></i>Fighter-bomber</span><span><i style="background:${css("--c-fighter")}"></i>Fighter</span><span>▲ Ground units</span><span>· number = event in the list</span>`;
+  }
+  const byPlace=new Map();
+  for (const e of pts){ if(!e.place) continue; const o=byPlace.get(e.place)||{n:0,t:0,lat:e.lat,lon:e.lon,list:[]}; o.n++; o.t+=tonsOf(e)||0; o.list.push(e); byPlace.set(e.place,o); }
+  const top=[...byPlace.entries()].sort((a,b)=>b[1].n-a[1].n);
+  if (v!=="events") top.slice(0,3).forEach(([p,o])=>L.marker([o.lat,o.lon],{icon:L.divIcon({className:"mmlbl",iconSize:null,iconAnchor:[-6,8],html:`<span>${esc(p)} · ${o.n}</span>`}),interactive:false}).addTo(miniLayer));
+  const tiles=[];
+  if (top.length){ const [p,o]=top[0]; tiles.push({b:esc(p),sp:"Most-hit place",sm:`${o.n} events${o.t?` · ${Math.round(o.t).toLocaleString("en-GB")} t`:""}`,e:o.list[0]}); }
+  const yc={}; for (const e of pts) yc[e.date.slice(0,4)]=(yc[e.date.slice(0,4)]||0)+1;
+  const py=Object.entries(yc).sort((a,b)=>b[1]-a[1])[0];
+  if (py) tiles.push({b:py[0],sp:"Busiest year",sm:`${py[1]} of ${pts.length} events (${Math.round(py[1]/pts.length*100)}%)`,y:py[0]});
+  const heavy=[...pts].sort((a,b)=>(tonsOf(b)||0)-(tonsOf(a)||0))[0];
+  if (heavy && tonsOf(heavy)>0) tiles.push({b:`${Math.round(tonsOf(heavy)).toLocaleString("en-GB")} t`,sp:"Heaviest single attack",sm:`${esc(heavy.place)} · ${esc(heavy.date)}`,e:heavy});
+  const tT=pts.reduce((a,e)=>a+(tonsOf(e)||0),0), tH=pts.reduce((a,e)=>a+(e.tonsHE||0),0), tI=pts.reduce((a,e)=>a+(e.tonsIC||0),0);
+  if (tT>0) tiles.push({b:`${Math.round(tT).toLocaleString("en-GB")} t`,sp:"Bombs dropped in total",sm:(tH||tI)?`${Math.round(tH/tT*100)}% high explosive · ${Math.round(tI/tT*100)}% incendiary`:`in ${byPlace.size} places`});
+  else tiles.push({b:String(byPlace.size),sp:"Places with events",sm:"named locations in the area"});
+  st.innerHTML=tiles.map((t,i)=>`<div class="st" data-i="${i}" title="${t.y?"Show only this year":"Show in the list"}"><span>${t.sp}</span><b>${t.b}</b><small>${t.sm}</small></div>`).join("");
+  st.querySelectorAll(".st").forEach(d=>d.onclick=()=>{ const t=tiles[+d.dataset.i]; if(t.e){ jumpRow(t.e); focusMini([t.e]); } else if(t.y){ document.querySelector(`.tlyears [data-y="${t.y}"]`)?.click(); } });
+}
+function jumpRow(e){ const r=document.getElementById("row-"+e._id); if(r){ r.scrollIntoView({block:"center",behavior:"smooth"}); r.classList.add("flash"); setTimeout(()=>r.classList.remove("flash"),1600);} }
 function focusMini(list){
   if(!mini) return; miniSel?.remove();
   const pts=list.filter(e=>e.lat!=null).map(e=>[e.lat,e.lon]); if(!pts.length) return;
