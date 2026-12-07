@@ -1,4 +1,4 @@
-/* Backend for the Kampfmittel History Map website.
+/* Backend for the KAMI (Kampfmittel) website.
    Gives the page the same small API it had as a Claude artifact (db, assets, sample, user),
    but stores data in Supabase (owner) or in this browser only (visitors).
 
