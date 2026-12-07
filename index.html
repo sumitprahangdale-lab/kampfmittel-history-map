@@ -7,7 +7,7 @@
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=Source+Sans+3:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <meta name="theme-color" content="#05080d">
 <style>
 /* required styles */
@@ -680,7 +680,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
   --land:#e3e6de; --sea:#c4d3d9; --water:#93b1bf; --rail:#3f4542; --road:#cbc4b2; --urban:#d5d0c3; --border:#7f8882; --kreis:#bfc6c0;
   --c-heavy:#b42318; --c-medium:#c46a05; --c-fb:#6d3fc0; --c-fighter:#5b6b7c; --c-move:#0f766e; --c-ground:#4d7c0f; --c-other:#6b7280;
   --ok:#2f7d32; --warn:#b26a00; --crit:#b42318;
-  --f-display:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --f-display:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;
   --f-ui:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;
   --f-body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;
   --f-mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
@@ -706,7 +706,7 @@ html,body{height:100%;margin:0}
 body{background:var(--bg);color:var(--ink);font:14px/1.45 var(--f-body);display:flex;flex-direction:column}
 button,input,select,textarea{font:inherit;color:inherit}
 h1,h2,h3{font-family:var(--f-display);font-weight:600;letter-spacing:0;margin:0;text-wrap:balance}
-.mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+.mono{font-family:var(--f-body);font-variant-numeric:tabular-nums}
 header.top{display:flex;align-items:center;gap:16px;padding:10px 16px;border-bottom:1px solid var(--line);background:var(--panel);flex-wrap:wrap}
 header.top h1{font-family:var(--f-ui);font-size:21px;font-weight:700;letter-spacing:.04em;text-transform:none;display:flex;align-items:baseline;gap:7px}header.top h1 .logo{align-self:center;margin-right:2px;flex:none}header.top h1 .h1sub{font-size:12.5px;font-weight:400;letter-spacing:.02em;color:var(--muted)}header.top h1 .h1sub b{font-weight:700;color:var(--ink)}
 header.top .sub{color:var(--muted);font-size:13px}
@@ -776,7 +776,7 @@ body.reviewing .app{grid-template-columns:380px 1fr 470px}body.reviewing #report
 @media (max-width:760px){#revpanel{display:none!important}body.reviewing.m-report #revpanel{display:block!important}body.reviewing.m-report #report{display:none!important}}
 .vlist{display:flex;flex-direction:column;gap:6px;max-height:360px;overflow:auto}.wl{min-width:118px}.wv{min-width:38px;text-align:right}
 .sec>h3{cursor:pointer;user-select:none}.sec>h3 .mv{margin-left:auto;display:flex;gap:2px}.sec>h3 .chev{color:var(--muted);transition:transform .15s;display:inline-block}.sec:not(.collapsed)>h3 .chev{transform:rotate(90deg)}.sec.collapsed>*:not(h3){display:none!important}
-.pv-head{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.pv-loc{font-family:var(--f-mono);font-size:12px;background:color-mix(in srgb,var(--sel) 14%,transparent);color:var(--sel);padding:2px 8px;border-radius:3px}
+.pv-head{display:flex;flex-wrap:wrap;gap:6px;align-items:center}.pv-loc{font-family:var(--f-body);font-size:12px;background:color-mix(in srgb,var(--sel) 14%,transparent);color:var(--sel);padding:2px 8px;border-radius:3px}
 .lines{font-family:var(--f-mono);font-size:12.5px;line-height:1.55;background:var(--bg);border:1px solid var(--line);border-radius:4px;max-height:55vh;overflow:auto;padding:6px 0}.lines .ln{display:grid;grid-template-columns:44px 1fr;gap:8px;padding:0 10px 0 0;white-space:pre-wrap}.lines .ln i{font-style:normal;color:var(--muted);text-align:right;user-select:none}.lines .ln.hit{background:color-mix(in srgb,var(--warn) 14%,transparent)}.lines .gap{color:var(--muted);text-align:center;font-size:11px;padding:2px}.lines .pbreak{height:8px}
 .authbox{display:flex;gap:6px;align-items:center;margin-left:8px}.chip{padding:2px 8px;font-size:12px}.chip.on{background:var(--ink);color:var(--panel)}.yearchips{flex-wrap:wrap;gap:4px}
 .chat{margin:12px 16px 0;padding:10px;border:1px solid var(--line);border-radius:6px;display:flex;flex-direction:column;gap:6px;background:var(--bg)}
@@ -797,15 +797,15 @@ body.reviewing .app{grid-template-columns:380px 1fr 470px}body.reviewing #report
 .report .head .meta{font-size:12px;color:var(--muted)}
 .sec{padding:14px 16px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
 .sec > h3{font-size:17px;display:flex;align-items:baseline;gap:8px;text-transform:uppercase}
-.sec > h3 .n{font-family:var(--f-mono);font-size:12px;color:var(--panel);background:var(--ink);border-radius:3px;padding:1px 6px}
+.sec > h3 .n{font-family:var(--f-body);font-size:12px;color:var(--panel);background:var(--ink);border-radius:3px;padding:1px 6px}
 .sec > h3 .de{font-family:var(--f-body);text-transform:none;font-weight:400;font-size:12px;color:var(--muted);letter-spacing:0}
 .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .tile{border:1px solid var(--line);border-radius:4px;padding:8px}
-.tile .v{font-family:var(--f-mono);font-size:19px;font-variant-numeric:tabular-nums}
+.tile .v{font-family:var(--f-body);font-size:19px;font-variant-numeric:tabular-nums}
 .tile .k{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
 .evrow{display:grid;grid-template-columns:76px 1fr;gap:4px 10px;padding:8px 0;border-top:1px solid var(--line)}
 .evrow:first-of-type{border-top:0}
-.evrow .d{font-family:var(--f-mono);font-size:12px;color:var(--muted);padding-top:2px}
+.evrow .d{font-family:var(--f-body);font-size:12px;color:var(--muted);padding-top:2px}
 .evrow .t{display:flex;flex-direction:column;gap:3px}
 .evrow .p{font-weight:600}
 .evrow .s{font-size:13px}
@@ -813,7 +813,7 @@ body.reviewing .app{grid-template-columns:380px 1fr 470px}body.reviewing #report
 .pill{display:inline-flex;align-items:center;gap:4px;font-size:11px;padding:1px 7px;border-radius:10px;border:1px solid currentColor;white-space:nowrap;line-height:1.5}
 .pill.solid{color:var(--panel)!important;border:0}
 .meta-line{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:12px;color:var(--muted)}
-.src{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;padding:1px 7px;border-radius:3px;background:color-mix(in srgb,var(--sel) 12%,transparent);color:var(--sel);border:0;cursor:pointer;font-family:var(--f-mono)}
+.src{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;padding:1px 7px;border-radius:3px;background:color-mix(in srgb,var(--sel) 12%,transparent);color:var(--sel);border:0;cursor:pointer;font-family:var(--f-body)}
 .src:hover{background:color-mix(in srgb,var(--sel) 22%,transparent)}
 table.ord{width:100%;border-collapse:collapse;font-size:13px}
 table.ord th{text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted);font-weight:500;padding:4px 6px;border-bottom:1px solid var(--line)}
@@ -829,7 +829,7 @@ table.ord tr.main:hover td{background:color-mix(in srgb,var(--ink) 4%,transparen
 .find b{font-weight:600}
 ul.steps{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:3px;font-size:13px}
 .narr{white-space:pre-wrap;font-size:13.5px;line-height:1.55;border:1px solid var(--line);border-radius:4px;padding:10px;background:var(--bg)}
-.narr .cite{color:var(--sel);cursor:pointer;font-family:var(--f-mono);font-size:12px}
+.narr .cite{color:var(--sel);cursor:pointer;font-family:var(--f-body);font-size:12px}
 .disc{font-size:11.5px;color:var(--muted);border-top:1px dashed var(--line);padding-top:8px}
 .srcitem{border:1px solid var(--line);border-radius:4px;padding:10px;display:flex;flex-direction:column;gap:6px}
 .srcitem .tt{font-weight:600}
@@ -1170,7 +1170,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261207-0220"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261207-0225"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
