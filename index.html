@@ -6,7 +6,7 @@
 <title>Kampfmittel History Map</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&family=Source+Sans+3:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <meta name="theme-color" content="#05080d">
 <style>
 /* required styles */
@@ -679,9 +679,10 @@ svg.leaflet-image-layer.leaflet-interactive path {
   --land:#e3e6de; --sea:#c4d3d9; --water:#93b1bf; --rail:#3f4542; --road:#cbc4b2; --urban:#d5d0c3; --border:#7f8882; --kreis:#bfc6c0;
   --c-heavy:#b42318; --c-medium:#c46a05; --c-fb:#6d3fc0; --c-fighter:#5b6b7c; --c-move:#0f766e; --c-ground:#4d7c0f; --c-other:#6b7280;
   --ok:#2f7d32; --warn:#b26a00; --crit:#b42318;
-  --f-display:"Barlow Condensed","Arial Narrow",system-ui,sans-serif;
-  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  --f-display:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --f-ui:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-body:"Source Sans 3",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace;
   color-scheme:light;
 }
 @media (prefers-color-scheme: dark){
@@ -703,7 +704,7 @@ svg.leaflet-image-layer.leaflet-interactive path {
 html,body{height:100%;margin:0}
 body{background:var(--bg);color:var(--ink);font:14px/1.45 var(--f-body);display:flex;flex-direction:column}
 button,input,select,textarea{font:inherit;color:inherit}
-h1,h2,h3{font-family:var(--f-display);font-weight:600;letter-spacing:.02em;margin:0;text-wrap:balance}
+h1,h2,h3{font-family:var(--f-display);font-weight:600;letter-spacing:0;margin:0;text-wrap:balance}
 .mono{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
 header.top{display:flex;align-items:center;gap:16px;padding:10px 16px;border-bottom:1px solid var(--line);background:var(--panel);flex-wrap:wrap}
 header.top h1{font-size:22px;text-transform:uppercase}
@@ -714,12 +715,13 @@ header.top .status{margin-left:auto;font-size:12px;color:var(--muted)}
 @media (max-width:720px){.app{display:flex;flex-direction:column;overflow:auto}#mapwrap{height:60vh;flex:none}.side,.report{overflow:visible;max-height:none}}
 .side{background:var(--panel);border-right:1px solid var(--line);overflow:auto;display:flex;flex-direction:column}
 .tabs{display:flex;border-bottom:1px solid var(--line)}
-.tabs button{flex:1;padding:9px 6px;background:none;border:0;border-bottom:2px solid transparent;cursor:pointer;font-family:var(--f-display);font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.tabs button{flex:1;padding:9px 6px;background:none;border:0;border-bottom:2px solid transparent;cursor:pointer;font-family:var(--f-ui);font-weight:600;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .tabs button[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
 .pane{padding:14px;display:flex;flex-direction:column;gap:14px}
 .pane[hidden]{display:none}
 .group{display:flex;flex-direction:column;gap:8px}
 .group > label,.lbl{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.group > label.chk{font-size:13px;color:var(--ink);text-transform:none;letter-spacing:0}
 .row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 input[type=text],input[type=url],input[type=number],input[type=date],select,textarea{background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:6px 8px;min-width:0}
 input:focus-visible,select:focus-visible,button:focus-visible,textarea:focus-visible,a:focus-visible{outline:2px solid var(--sel);outline-offset:1px}
@@ -746,9 +748,9 @@ a.btn.primary{color:var(--panel)}
 .tlm{cursor:pointer}.tlm circle,.tlm path{stroke:var(--panel);stroke-width:1;opacity:.9}.tlm:hover circle,.tlm:hover path,.tlm.on circle,.tlm.on path{stroke:var(--ink);stroke-width:2;opacity:1}
 #minimap{height:230px;border-radius:4px;border:1px solid var(--line);background:var(--sea)}#mmslot:empty{display:none}
 .mmnum span{display:inline-block;min-width:16px;padding:0 3px;border-radius:8px;color:#fff;font:600 10px/16px var(--f-body);text-align:center;border:1px solid #fff;transform:translate(-50%,-50%)}
-body.osm .lbl-place{display:none}#mapstyle .btn.on{background:var(--ink);color:var(--panel)}
+body.osm .lbl-place{display:none}#mapstyle{flex-wrap:wrap}#mapstyle .btn.on{background:var(--ink);color:var(--panel)}
 .maplegend.senslg{left:auto;right:10px;bottom:28px;max-width:240px}.sgrad{height:10px;border-radius:5px;background:linear-gradient(90deg,#fff3b0,#ffd166,#f4a261,#e85d04,#9d0208,#6a040f)}
-.panel{border:1px solid var(--line);border-radius:6px;background:var(--panel)}.panel>summary{list-style:none;display:flex;align-items:center;gap:6px;padding:8px 10px;cursor:pointer;font-family:var(--f-display);font-size:15px;letter-spacing:.04em;text-transform:uppercase;user-select:none}.panel>summary::-webkit-details-marker{display:none}.panel>summary .chev{transition:transform .15s;display:inline-block;color:var(--muted)}.panel[open]>summary .chev{transform:rotate(90deg)}.panel>summary .mv{margin-left:auto;display:flex;gap:2px}.panel>summary .mv button,.sec .mv button{border:1px solid var(--line);background:var(--bg);border-radius:3px;width:22px;height:22px;line-height:18px;cursor:pointer;color:var(--muted);padding:0}.panel>.pbody{padding:2px 10px 10px;display:flex;flex-direction:column;gap:8px}.panel>.pbody>.group>.lbl:first-child,.panel>.pbody>.group>label:first-child{display:none}
+.panel{border:1px solid var(--line);border-radius:6px;background:var(--panel)}.panel>summary{list-style:none;display:flex;align-items:center;gap:6px;padding:8px 10px;cursor:pointer;font-family:var(--f-ui);font-weight:600;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;user-select:none}.panel>summary::-webkit-details-marker{display:none}.panel>summary .chev{transition:transform .15s;display:inline-block;color:var(--muted)}.panel[open]>summary .chev{transform:rotate(90deg)}.panel>summary .mv{margin-left:auto;display:flex;gap:2px}.panel>summary .mv button,.sec .mv button{border:1px solid var(--line);background:var(--bg);border-radius:3px;width:22px;height:22px;line-height:18px;cursor:pointer;color:var(--muted);padding:0}.panel>.pbody{padding:2px 10px 10px;display:flex;flex-direction:column;gap:8px}.panel>.pbody>.group>.lbl:first-child,.panel>.pbody>.group>label:first-child{display:none}
 body.reviewing .app{grid-template-columns:380px 1fr 470px}body.reviewing #report{display:none}body.reviewing #legend,body.reviewing #senslegend{display:none}body.reviewing .leaflet-heatmap-layer{opacity:.35}.revpanel[hidden]{display:none}
 .revhead{display:flex;flex-direction:column;gap:2px;margin-bottom:6px}.bots{display:flex;gap:4px;flex-wrap:wrap;margin:6px 0}.bots .btn{display:flex;flex-direction:column;align-items:flex-start;line-height:1.2}.bots .btn small{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}.bots .btn.on{border-color:var(--accent);box-shadow:inset 0 -2px 0 var(--accent)}
 .tiles{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:6px 0}.tile{border:1px solid var(--line);border-radius:6px;padding:6px 8px;display:flex;flex-direction:column}.tile b{font-size:20px;font-family:var(--f-display)}.tile span{font-size:11px;color:var(--muted)}
@@ -861,7 +863,7 @@ mark{background:color-mix(in srgb,var(--warn) 40%,transparent);color:inherit;pad
   --land:#0c1822; --sea:#03070c; --water:#0d3347; --rail:#2a7189; --road:#163746; --urban:#13293a; --border:#22566c; --kreis:#12293a;
   --c-heavy:#ff3b5c; --c-medium:#ffae00; --c-fb:#b47cff; --c-fighter:#7ea9c9; --c-move:#00ffc6; --c-ground:#7dff6a; --c-other:#6c8899;
   --ok:#37f29a; --warn:#ffb020; --crit:#ff3b5c;
-  --f-display:"Rajdhani","Barlow Condensed","Arial Narrow",sans-serif; color-scheme:dark;
+  --f-display:"Source Sans 3",system-ui,sans-serif; color-scheme:dark;
 }
 :root[data-theme="hud"] body{background:radial-gradient(1200px 600px at 70% -10%,rgba(0,229,255,.07),transparent 60%),var(--bg)}
 :root[data-theme="hud"] header.top{background:linear-gradient(180deg,rgba(0,229,255,.06),transparent),var(--panel-solid);border-bottom:1px solid transparent;border-image:linear-gradient(90deg,transparent,var(--accent),transparent) 1;box-shadow:0 1px 18px rgba(0,229,255,.12)}
@@ -914,7 +916,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
   body.m-side .side{display:flex!important}
   body.m-report .report{display:block!important}
   .mnav{display:flex;position:fixed;left:0;right:0;bottom:0;height:58px;z-index:1500;background:var(--panel-solid,var(--panel));border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
-  .mnav button{flex:1;background:none;border:0;color:var(--muted);font-family:var(--f-display);font-size:14px;letter-spacing:.06em;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+  .mnav button{flex:1;background:none;border:0;color:var(--muted);font-family:var(--f-ui);font-weight:600;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
   .mnav button b{font-size:18px;line-height:1}
   .mnav button.on{color:var(--accent);text-shadow:0 0 8px rgba(0,229,255,.5)}
   .maplegend{max-width:calc(100% - 20px);font-size:11px}
@@ -1025,10 +1027,17 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
       <div class="group">
         <span class="lbl">Map layers</span>
         <div class="seg" role="group" aria-label="Map style" id="mapstyle">
-          <button class="btn on" data-ms="schematic">Schematic map</button>
+          <button class="btn on" data-ms="schematic">Schematic</button>
           <button class="btn" data-ms="osm">OpenStreetMap</button>
+          <button class="btn" data-ms="topo">Terrain</button>
+          <button class="btn" data-ms="sat">Satellite</button>
         </div>
         <div class="group" id="layers"></div>
+        <span class="lbl" style="margin-top:4px">EU regions (NUTS)</span>
+        <div class="group" id="nutsly"></div>
+        <span class="lbl" style="margin-top:4px">Terrain and infrastructure (online)</span>
+        <div class="group" id="olly"></div>
+        <span class="hint" id="ly-note"></span>
       </div>
     </div>
     <div class="pane" id="p-src" hidden>
@@ -1161,7 +1170,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261203-1240"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261207-0200"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -1263,7 +1272,7 @@ async function mapCanvas(area){
   g.fillStyle=dark?"#8fb4c4":"#5b6672"; g.font=`${12.5*pr}px "IBM Plex Sans",Arial,sans-serif`;
   g.fillText(`Period ${S.from} – ${S.to}${S.layers.sens?" · Sensitivity: "+wTxt():""}${$("#sit-on")?.checked&&SIT.days?.[SIT.i]?" · Front line "+fmtDate(SIT.days[SIT.i].date):""}`, 16*pr, 44*pr);
   g.font=`${11*pr}px "IBM Plex Sans",Arial,sans-serif`;
-  g.fillText("Kampfmittel History Map · Historisch-genetische Rekonstruktion · Locations approximate, not a clearance certificate · Basemap: Natural Earth, deutschlandGeoJSON"+(S.mapStyle==="osm"?", © OpenStreetMap contributors":""), 16*pr, m.height+head+20*pr);
+  g.fillText("Kampfmittel History Map · Historisch-genetische Rekonstruktion · Locations approximate, not a clearance certificate · Basemap: Natural Earth, deutschlandGeoJSON"+({osm:", © OpenStreetMap contributors",topo:", © OpenTopoMap, OpenStreetMap contributors",sat:", imagery © Esri, Maxar"}[S.mapStyle]||"")+(Object.keys(NL).some(l=>S.ovl["n"+l])?", NUTS © EuroGeographics":""), 16*pr, m.height+head+20*pr);
   return c;
 }
 async function exportPng(area){
@@ -1351,15 +1360,16 @@ async function loadBase(){
   ["countries","urban","lakes","rivers","rail","admin1","kreise"].forEach(n=>L_[n]&&L_[n].addTo(map));
   buildLabels(); applyLayers(); buildGazetteer();
   document.querySelectorAll("[data-ms]").forEach(b=>b.onclick=()=>setMapStyle(b.dataset.ms));
-  if (S.mapStyle==="osm") setMapStyle("osm");
+  if (isTiled()) setMapStyle(S.mapStyle);
+  buildLayerUI();
 }
-function restyle(){ const st=style(); for (const n in L_) if (L_[n].setStyle && st[n]) L_[n].setStyle(st[n]); drawSelection(); drawEvents(); }
+function restyle(){ const st=style(); for (const n in L_) if (L_[n].setStyle && st[n]) L_[n].setStyle(st[n]); nutsRestyle?.(); drawSelection(); drawEvents(); }
 const mq = matchMedia("(prefers-color-scheme: dark)"); mq.addEventListener?.("change",restyle);
 new MutationObserver(restyle).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
 
 let labelLayer = L.layerGroup().addTo(map);
 function buildLabels(){
-  labelLayer.clearLayers(); if(!geo.places || S.mapStyle==="osm") return;
+  labelLayer.clearLayers(); if(!geo.places || isTiled()) return;
   const z = map.getZoom();
   for (const [name,lat,lon,pop] of geo.places){
     const need = pop>=1e6?4:pop>=3e5?6:pop>=1e5?7.5:pop>=3e4?9:10;
@@ -1391,17 +1401,68 @@ map.on("zoomend",()=>{buildLabels();applyLayers();});
 map.createPane("tiles").style.zIndex=150;
 const OSM_ATTR='© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors';
 const osmTiles = () => L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:OSM_ATTR,pane:"tiles",crossOrigin:true});
+const ESRI="https://server.arcgisonline.com/ArcGIS/rest/services/";
+const BASES={
+  osm:osmTiles,
+  topo:()=>L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png",{maxZoom:17,subdomains:"abc",pane:"tiles",crossOrigin:true,attribution:'Terrain: © <a href="https://opentopomap.org" target="_blank" rel="noopener">OpenTopoMap</a> (CC-BY-SA), SRTM; '+OSM_ATTR}),
+  sat:()=>L.tileLayer(ESRI+"World_Imagery/MapServer/tile/{z}/{y}/{x}",{maxZoom:19,pane:"tiles",crossOrigin:true,attribution:"Imagery © Esri, Maxar, Earthstar Geographics"})
+};
+const isTiled=()=>S.mapStyle!=="schematic";
+map.createPane("relief").style.zIndex=205; map.getPane("relief").style.pointerEvents="none"; map.getPane("relief").style.mixBlendMode="multiply";
+map.createPane("ovl").style.zIndex=235; map.getPane("ovl").style.pointerEvents="none";
+map.createPane("nuts").style.zIndex=255;
+const OVERLAYS={
+  hill:{label:"Terrain relief (hillshade)",make:()=>L.tileLayer(ESRI+"Elevation/World_Hillshade/MapServer/tile/{z}/{y}/{x}",{maxZoom:16,maxNativeZoom:15,pane:"relief",opacity:.55,crossOrigin:true,attribution:"Relief © Esri"})},
+  roads:{label:"Roads and motorways (detailed)",make:()=>L.tileLayer(ESRI+"Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}",{maxZoom:19,pane:"ovl",crossOrigin:true,attribution:"Roads © Esri, HERE"})},
+  rail:{label:"Railways, stations and yards",make:()=>L.tileLayer("https://{s}.tiles.openrailwaymap.org/standard/{z}/{x}/{y}.png",{maxZoom:19,subdomains:"abc",pane:"ovl",crossOrigin:true,attribution:'Railways: <a href="https://www.openrailwaymap.org" target="_blank" rel="noopener">OpenRailwayMap</a> (CC-BY-SA)'})},
+  names:{label:"Place and road names",make:()=>L.tileLayer(ESRI+"Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",{maxZoom:19,pane:"ovl",crossOrigin:true,attribution:"Labels © Esri"})}
+};
+const NUTS={0:"NUTS 0 – countries",1:"NUTS 1 – major regions (e.g. Bundesländer)",2:"NUTS 2 – regions (e.g. Regierungsbezirke)",3:"NUTS 3 – districts (Kreise)"};
+const NUTS_ST={0:{weight:2.2,dashArray:null},1:{weight:1.6,dashArray:null},2:{weight:1.1,dashArray:"6 3"},3:{weight:.8,dashArray:"2 3"}};
+const NUTS_ATTR='NUTS 2021 boundaries: © <a href="https://ec.europa.eu/eurostat/web/gisco" target="_blank" rel="noopener">EuroGeographics</a> for the administrative boundaries, Eurostat GISCO';
+var OL={}, NL={};
+S.ovl=(()=>{ try{ return JSON.parse(localStorage.getItem("khm-ovl")||"{}"); }catch{ return {}; } })();
+function saveOvl(){ try{ localStorage.setItem("khm-ovl",JSON.stringify(S.ovl)); }catch{} }
+async function setNuts(l,on){
+  S.ovl["n"+l]=on; saveOvl();
+  if (!on){ NL[l]&&map.removeLayer(NL[l]); return; }
+  if (!NL[l]){
+    const note=$("#ly-note"); note.textContent="Loading NUTS "+l+" boundaries…";
+    try{
+      const g=await fetch(V("basemap/nuts/nuts"+l+".json")).then(r=>r.json());
+      NL[l]=L.geoJSON(g,{pane:"nuts",style:()=>({color:css("--ink"),opacity:l===0?.75:.55,fill:false,...NUTS_ST[l]}),bubblingMouseEvents:true,attribution:NUTS_ATTR,
+        onEachFeature:(f,ly)=>ly.bindTooltip(`<b>${esc(f.properties.na)}</b> <span class="mono">${esc(f.properties.id)}</span><br><span style="opacity:.7">NUTS ${l}</span>`,{sticky:true,direction:"top",opacity:.95})});
+      note.textContent="";
+    }catch{ note.textContent="NUTS "+l+" boundaries could not be loaded."; return; }
+  }
+  if (S.ovl["n"+l]) NL[l].addTo(map);
+}
+function nutsRestyle(){ for (const l in NL) NL[l].setStyle({color:css("--ink")}); }
+function setOverlay(k,on){
+  S.ovl[k]=on; saveOvl();
+  if (on){ OL[k]=OL[k]||OVERLAYS[k].make(); OL[k].addTo(map); } else if (OL[k]) map.removeLayer(OL[k]);
+}
+function buildLayerUI(){
+  $("#nutsly").innerHTML=Object.entries(NUTS).map(([l,t])=>`<label class="chk"><input type="checkbox" data-nuts="${l}" ${S.ovl["n"+l]?"checked":""}>${t}</label>`).join("");
+  $("#olly").innerHTML=Object.entries(OVERLAYS).map(([k,o])=>`<label class="chk"><input type="checkbox" data-ol="${k}" ${S.ovl[k]?"checked":""}>${o.label}</label>`).join("");
+  $("#nutsly").querySelectorAll("input").forEach(i=>i.onchange=()=>setNuts(+i.dataset.nuts,i.checked));
+  $("#olly").querySelectorAll("input").forEach(i=>i.onchange=()=>setOverlay(i.dataset.ol,i.checked));
+  for (const l of [0,1,2,3]) if (S.ovl["n"+l]) setNuts(l,true);
+  for (const k in OVERLAYS) if (S.ovl[k]) setOverlay(k,true);
+}
 S.mapStyle = (()=>{ try{ return localStorage.getItem("khm-style")||"schematic"; }catch{ return "schematic"; } })();
-let osmMain=null;
+const baseTiles={};
 function setMapStyle(st){
+  if (st!=="schematic" && !BASES[st]) st="schematic";
   S.mapStyle=st; try{ localStorage.setItem("khm-style",st); }catch{}
   document.querySelectorAll("[data-ms]").forEach(b=>b.classList.toggle("on",b.dataset.ms===st));
-  document.body.classList.toggle("osm",st==="osm");
-  if (st==="osm"){ osmMain=osmMain||osmTiles(); osmMain.addTo(map); } else if (osmMain) map.removeLayer(osmMain);
+  document.body.classList.toggle("osm",st!=="schematic");
+  for (const k in baseTiles) if (k!==st) map.removeLayer(baseTiles[k]);
+  if (BASES[st]){ baseTiles[st]=baseTiles[st]||BASES[st](); baseTiles[st].addTo(map); }
   applyLayers(); buildLabels(); setMiniStyle?.();
 }
 function applyLayers(){
-  const z = map.getZoom(), lv = S.layers, osm = S.mapStyle==="osm";
+  const z = map.getZoom(), lv = S.layers, osm = isTiled();
   const tog = (n,on)=>{ if(!L_[n]) return; on ? L_[n].addTo(map) : map.removeLayer(L_[n]); };
   tog("countries",!osm);
   tog("urban",lv.urban&&!osm); tog("rail",lv.rail&&!osm); tog("roads",lv.roads&&!osm); tog("rivers",lv.rivers&&!osm); tog("lakes",lv.rivers&&!osm);
@@ -2517,7 +2578,7 @@ function locShow(){
   $("#lc-pick").onclick=()=>{ REV.pick=true; REV.pickFn=locSetPt; $("#map").style.cursor="crosshair"; $("#lc-new").textContent="Click the exact spot on the map (zoom in for detail)…"; if(isPhone()) mview("map"); };
   $("#lc-setc").onclick=()=>{ const m=$("#lc-coord").value.match(/(-?\d+(?:[.,]\d+)?)\s*[,; ]\s*(-?\d+(?:[.,]\d+)?)/); if(!m){ $("#lc-new").textContent="Write it as latitude, longitude, e.g. 49.1427, 9.2109"; return; } const lat=+m[1].replace(",","."), lon=+m[2].replace(",","."); if(lat<40||lat>60||lon<-6||lon>25){ $("#lc-new").textContent="That point is outside Central Europe; check the order (latitude first)."; return; } locSetPt({lat,lon,name:g.name}); };
   $("#lc-save").onclick=()=>locSave(g);
-  $("#lc-osm").onclick=()=>{ setMapStyle(S.mapStyle==="osm"?"schematic":"osm"); $("#lc-osm").textContent=S.mapStyle==="osm"?"Schematic map":"Detailed map"; };
+  $("#lc-osm").onclick=()=>{ setMapStyle(isTiled()?"schematic":"osm"); $("#lc-osm").textContent=isTiled()?"Schematic map":"Detailed map"; };
 }
 function locSetPt(pt){
   REV.pick=false; REV.pickFn=null; $("#map").style.cursor=""; LOCS.newPt=pt;
@@ -2785,7 +2846,7 @@ function drawTimeline(all){
   });
 }
 let mini=null, miniLayer=null, miniSel=null, miniMarks=new Map(), miniBase=null, miniOsm=null;
-function setMiniStyle(){ if(!mini) return; const osm=S.mapStyle==="osm";
+function setMiniStyle(){ if(!mini) return; const osm=isTiled();
   if (osm){ miniOsm=miniOsm||osmTiles(); miniOsm.addTo(mini); mini.removeLayer(miniBase); } else { miniOsm&&mini.removeLayer(miniOsm); miniBase.addTo(mini); } }
 function ensureMini(){
   if (mini) return mini;
