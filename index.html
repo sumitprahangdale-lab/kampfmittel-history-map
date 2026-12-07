@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KAMI Atlas – Kampfmittel-Recherche auf der Karte</title>
+<title>KAMI – Kampfmittel-Recherche auf der Karte</title>
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -708,7 +708,7 @@ button,input,select,textarea{font:inherit;color:inherit}
 h1,h2,h3{font-family:var(--f-display);font-weight:600;letter-spacing:0;margin:0;text-wrap:balance}
 .mono{font-family:var(--f-body);font-variant-numeric:tabular-nums}
 header.top{display:flex;align-items:center;gap:16px;padding:10px 16px;border-bottom:1px solid var(--line);background:var(--panel);flex-wrap:wrap}
-header.top h1{font-family:var(--f-ui);font-size:21px;font-weight:700;letter-spacing:.04em;text-transform:none;display:flex;align-items:baseline;gap:7px}header.top h1 .logo{align-self:center;margin-right:2px;flex:none}header.top h1 .h1sub{font-size:21px;font-weight:400;letter-spacing:.02em;color:var(--muted)}header.top h1 .h1sub b{font-weight:700;color:var(--ink)}
+header.top h1{font-family:var(--f-ui);font-size:21px;font-weight:700;letter-spacing:.04em;text-transform:none;display:flex;align-items:baseline;gap:7px}header.top h1 .logo{align-self:center;margin-right:2px;flex:none}header.top h1 .h1sub{font-size:12.5px;font-weight:400;letter-spacing:.02em;color:var(--muted)}header.top h1 .h1sub b{font-weight:700;color:var(--ink)}
 header.top .sub{color:var(--muted);font-size:13px}
 header.top .status{margin-left:auto;font-size:12px;color:var(--muted)}
 .app{flex:1;min-height:0;display:grid;grid-template-columns:300px 1fr 440px}
@@ -941,7 +941,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </head>
 <body>
 <header class="top">
-  <h1 title="KAMI Atlas – Kampfmittel"><svg class="logo" width="35" height="36" viewBox="-1 -1 42 44" aria-hidden="true"><path d="M10.36 8.51A15 15 0 0 1 29.64 8.51 M34.96 18.95A15 15 0 0 1 26.81 33.37 M13.19 33.37A15 15 0 0 1 5.04 18.95" fill="none" stroke="#22c983" stroke-width="3.4" stroke-linecap="round"/><circle cx="6.41" cy="13.66" r="4.2" fill="currentColor"/><circle cx="33.59" cy="13.66" r="3.6" fill="currentColor"/><circle cx="20.0" cy="34.0" r="6.2" fill="#b42318"/></svg>KAMI <span class="h1sub">Atlas</span></h1>
+  <h1 title="KAMI – Kampfmittel"><svg class="logo" width="31" height="28" viewBox="0 0 40 36" aria-hidden="true"><circle cx="9" cy="11" r="4" fill="currentColor"/><circle cx="28" cy="9" r="3" fill="currentColor"/><circle cx="21" cy="25" r="6" fill="#b42318"/></svg>KAMI <span class="h1sub"><b>Ka</b>mpf<b>mi</b>ttel</span></h1>
   <span class="status" id="status">Loading…</span>
   <button class="btn themebtn" id="themebtn" title="Switch design (dark / light)" aria-label="Switch design"><svg width="14" height="14" viewBox="0 0 16 16" style="display:block"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button>
   <span class="authbox" id="authbox"></span>
@@ -1069,7 +1069,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 <nav class="mnav" id="mnav"><button data-mv="side"><b>☰</b>Controls</button><button data-mv="map" class="on"><b>◎</b>Map</button><button data-mv="report"><b>▤</b>Report</button></nav>
 <div class="modal gate" id="m-gate" hidden>
   <div class="dlg" role="dialog" aria-modal="true" aria-labelledby="mg-title" style="max-width:440px">
-    <div class="dh"><h2 id="mg-title">Welcome to KAMI Atlas</h2></div>
+    <div class="dh"><h2 id="mg-title">Welcome to KAMI</h2></div>
     <div class="db"><span class="hint">Before you start, please tell me your name. It helps me see who uses the tool and who to talk to about feedback.</span>
       <div class="group"><label for="g-name">Name *</label><input type="text" id="g-name" autocomplete="name" maxlength="120"></div>
       <div class="group"><label for="g-comp">Company / organisation <span class="hint">(optional)</span></label><input type="text" id="g-comp" autocomplete="organization" maxlength="160"></div>
@@ -1171,7 +1171,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261207-1215"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261207-0250"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -1273,7 +1273,7 @@ async function mapCanvas(area){
   g.fillStyle=dark?"#8fb4c4":"#5b6672"; g.font=`${12.5*pr}px "IBM Plex Sans",Arial,sans-serif`;
   g.fillText(`Period ${S.from} – ${S.to}${S.layers.sens?" · Sensitivity: "+wTxt():""}${$("#sit-on")?.checked&&SIT.days?.[SIT.i]?" · Front line "+fmtDate(SIT.days[SIT.i].date):""}`, 16*pr, 44*pr);
   g.font=`${11*pr}px "IBM Plex Sans",Arial,sans-serif`;
-  g.fillText("KAMI Atlas · Historisch-genetische Rekonstruktion · Locations approximate, not a clearance certificate · Basemap: Natural Earth, deutschlandGeoJSON"+({osm:", © OpenStreetMap contributors",topo:", © OpenTopoMap, OpenStreetMap contributors",sat:", imagery © Esri, Maxar"}[S.mapStyle]||"")+(Object.keys(NL).some(l=>S.ovl["n"+l])?", NUTS © EuroGeographics":""), 16*pr, m.height+head+20*pr);
+  g.fillText("KAMI (Kampfmittel) · Historisch-genetische Rekonstruktion · Locations approximate, not a clearance certificate · Basemap: Natural Earth, deutschlandGeoJSON"+({osm:", © OpenStreetMap contributors",topo:", © OpenTopoMap, OpenStreetMap contributors",sat:", imagery © Esri, Maxar"}[S.mapStyle]||"")+(Object.keys(NL).some(l=>S.ovl["n"+l])?", NUTS © EuroGeographics":""), 16*pr, m.height+head+20*pr);
   return c;
 }
 async function exportPng(area){
@@ -1323,7 +1323,7 @@ async function exportPdf(evs,A,area){
   <h2>Sources</h2><ul>${srcIds.map(id=>{ const s=S.sources[id]; return `<li>${esc(s?s.title:id)}${s?.author?" – "+esc(s.author):""}</li>`; }).join("")}</ul>
   <h2>Method</h2><p class="meta">Events are taken from the loaded chronologies, diaries and databases and placed with a gazetteer of German towns and villages; air attacks are drawn as footprints sized by the scale of the attack, ground fighting by unit. Front lines come from 12th Army Group situation maps, georeferenced with an accuracy of about 0.5–3 km. The same raid can appear in several sources, so counts over several sources overstate.${S.layers.sens?` Sensitivity map (Bavaria only): ${wTxt()}, scaled per ~2 km cell.`:""}</p>
   <div class="disc"><b>Disclaimer – treat with caution.</b> This is a desk-study aid, not a clearance certificate. Locations are approximate and the sources are incomplete; areas without recorded events are not free of ordnance. Always check with the responsible Kampfmittelbeseitigungsdienst and a qualified specialist.</div>
-  <p class="meta">KAMI Atlas · ${esc(location.host||"")}</p>
+  <p class="meta">KAMI (Kampfmittel) · ${esc(location.host||"")}</p>
   <script>window.onload=()=>setTimeout(()=>print(),400)<\/script></body></html>`;
   w.document.open(); w.document.write(html); w.document.close();
 }
