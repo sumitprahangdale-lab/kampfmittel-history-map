@@ -711,6 +711,8 @@ header.top{display:flex;align-items:center;gap:16px;padding:10px 16px;border-bot
 header.top h1{font-family:var(--f-ui);font-size:21px;font-weight:700;letter-spacing:.04em;text-transform:none;display:flex;align-items:baseline;gap:7px}header.top h1 .logo{align-self:center;margin-right:2px;flex:none}header.top h1 .h1atlas{font-size:15px;font-weight:400;color:var(--muted);letter-spacing:.02em}header.top h1 .h1sub{font-size:15px;font-weight:400;letter-spacing:.02em;color:var(--muted)}header.top h1 .h1sub b{font-weight:700;color:var(--ink)}
 header.top .sub{color:var(--muted);font-size:13px}
 header.top .status{margin-left:auto;font-size:12px;color:var(--muted)}
+.locbtn{width:34px;height:34px;display:flex;align-items:center;justify-content:center;background:var(--panel);border:2px solid rgba(0,0,0,.2);border-radius:4px;cursor:pointer;color:var(--ink);background-clip:padding-box}.locbtn:hover{background:var(--bg)}.locbtn.busy svg{animation:sp-pulse 1s infinite}@keyframes sp-pulse{50%{opacity:.35}}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--ink);color:var(--panel);padding:8px 14px;border-radius:6px;font-size:13px;z-index:2500;box-shadow:0 4px 14px rgba(0,0,0,.18);opacity:0;transition:opacity .25s;pointer-events:none;max-width:90vw;text-align:center}.toast.on{opacity:1}
 #splash{position:fixed;inset:0;z-index:3000;background:#f7f8f5;display:flex;align-items:center;justify-content:center;transition:opacity .55s ease,visibility .55s}#splash.out{opacity:0;visibility:hidden}
 #splash .sp-in{display:flex;flex-direction:column;align-items:center;gap:8px;font-family:var(--f-ui)}#splash .sd{opacity:0;transform:scale(.3);transform-box:fill-box;transform-origin:center;animation:sp-pop .35s forwards}#splash .d1{animation-delay:.25s}#splash .d2{animation-delay:.5s}#splash .d3{animation-delay:.8s;animation-duration:.45s}
 #splash .sp-wm{font-weight:800;font-size:40px;letter-spacing:.14em;color:#1c2220;opacity:0;animation:sp-fade .5s 1.1s forwards}#splash .sp-sub{font-size:17px;color:#5b6560;letter-spacing:.04em;opacity:0;animation:sp-fade .5s 1.35s forwards}#splash .sp-sub b{color:#1c2220}
@@ -1183,7 +1185,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261208-2235"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261208-2245"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -1510,7 +1512,7 @@ map.on("click",e=>{
   if (S.mode==="region"){ const n={country:"countries",state:"admin1",district:"kreise"}[S.level]; const f=findFeature(n,e.latlng.lat,e.latlng.lng); if(f) selectRegion(f,n); return; }
   if (S.mode!=="radius") return;
   S.sel = {type:"radius", lat:e.latlng.lat, lon:e.latlng.lng, r:+$("#rad").value, label:nearestName(e.latlng.lat,e.latlng.lng)};
-  drawSelection(); render();
+  S.userPicked=true; drawSelection(); render();
 });
 map.on("moveend",()=>{ if (S.sel.type==="view") render(); });
 function findFeature(n,lat,lon){
@@ -1590,7 +1592,8 @@ function pickGaz(g){
   if (g.f){ setMode("region"); S.level={admin1:"state",kreise:"district",countries:"country"}[g.layer]; syncLevel(); selectRegion(g.f,g.layer); const b=S.sel.bbox; map.fitBounds([[b[1],b[0]],[b[3],b[2]]],{padding:[20,20]}); }
   else gotoPoint(g.lat,g.lon,g.name);
 }
-function gotoPoint(lat,lon,label,zoom){
+function gotoPoint(lat,lon,label,zoom,auto){
+  if (!auto) S.userPicked=true;
   if (typeof isPhone==="function" && isPhone()) mview("map");
   setMode("radius"); S.sel={type:"radius",lat,lon,r:+$("#rad").value,label};
   map.setView([lat,lon], zoom || Math.max(map.getZoom(), S.sel.r>25?9:10)); drawSelection(); render();
@@ -3322,6 +3325,35 @@ const SPLASH=(()=>{ const el=document.getElementById("splash"); if(!el) return {
   setTimeout(finish,9000); // never block longer than this
   el.addEventListener("click",finish);
   return { status:st, ready(){ ready=true; tryEnd(); } };
+})();
+
+/* ---------- open the map where the visitor is (asked once per session, never stored or sent) ---------- */
+function toast(t,ms=3500){ let el=document.getElementById("toast"); if(!el){ el=document.createElement("div"); el.id="toast"; el.className="toast"; el.setAttribute("role","status"); document.body.appendChild(el); } el.textContent=t; el.classList.add("on"); clearTimeout(el._t); el._t=setTimeout(()=>el.classList.remove("on"),ms); }
+const COVER={s:42,n:58,w:-6,e:24};
+function locateMe(manual){
+  if (!navigator.geolocation){ if(manual) toast("Your browser can't share a location."); return; }
+  const b=document.querySelector(".locbtn"); b&&b.classList.add("busy");
+  navigator.geolocation.getCurrentPosition(pos=>{ b&&b.classList.remove("busy");
+    const {latitude:lat, longitude:lon}=pos.coords;
+    if (!manual && S.userPicked) return; // the visitor already chose a place
+    if (lat<COVER.s||lat>COVER.n||lon<COVER.w||lon>COVER.e){ toast("Your location is outside the area KAMI Atlas covers (Germany and neighbouring countries)."); return; }
+    gotoPoint(lat,lon,nearestName(lat,lon)||"your location",10,!manual);
+    toast("Showing the area around your location. Click anywhere on the map to choose another place.");
+  }, err=>{ b&&b.classList.remove("busy"); if(manual) toast(err.code===1?"Location access was not allowed. You can allow it in the browser's site settings.":"Your location could not be found."); },
+  {enableHighAccuracy:false, timeout:10000, maximumAge:3600000});
+}
+L.Control.Locate=L.Control.extend({ onAdd(){ const b=L.DomUtil.create("button","locbtn"); b.type="button"; b.title="Show the area around my location"; b.setAttribute("aria-label","Show the area around my location");
+  b.innerHTML='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.5" fill="currentColor"/><path d="M12 1v4M12 19v4M1 12h4M19 12h4"/></svg>';
+  L.DomEvent.disableClickPropagation(b); b.onclick=()=>locateMe(true); return b; } });
+new L.Control.Locate({position:"topleft"}).addTo(map);
+(function(){ let asked=false; try{ asked=!!sessionStorage.getItem("khm-geo"); sessionStorage.setItem("khm-geo","1"); }catch{}
+  if (asked) return;
+  const start=Date.now();
+  const wait=()=>{ const busy=document.getElementById("splash")||document.querySelector(".modal.gate:not([hidden])");
+    if (S.userPicked||Date.now()-start>60000) return;
+    if (busy) return setTimeout(wait,500);
+    setTimeout(()=>{ if(!S.userPicked) locateMe(false); },400); };
+  setTimeout(wait,800);
 })();
 const hlLayer=L.layerGroup().addTo(map);
 function highlightEvent(e,row){
