@@ -9,7 +9,7 @@
   const CFG = window.APP_CONFIG || {};
   const configured = !!(CFG.supabaseUrl && CFG.supabaseAnonKey && !/YOUR-/.test(CFG.supabaseUrl));
   const sb = configured && window.supabase ? window.supabase.createClient(CFG.supabaseUrl, CFG.supabaseAnonKey) : null;
-  const COLS = ["events", "sources", "ordnance", "rules"];
+  const COLS = ["events", "sources", "ordnance", "rules", "glossary"];
   const state = { session: null, isOwner: false, remote: {}, local: {}, seed: {}, listeners: {}, ready: null };
   COLS.forEach(c => { state.remote[c] = new Map(); state.local[c] = new Map(); state.seed[c] = new Map(); state.listeners[c] = []; });
 
