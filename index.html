@@ -794,7 +794,7 @@ body.reviewing .app{grid-template-columns:var(--lwr,380px) 1fr var(--rwr,470px)}
 .pop h3{font-size:17px;margin-bottom:6px}
 .pop .ev{border-top:1px solid var(--line);padding:6px 0;display:flex;flex-direction:column;gap:2px}
 .report{background:var(--panel);border-left:1px solid var(--line);overflow:auto}
-.report .head{padding:14px 16px 10px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:6px;position:sticky;top:0;background:var(--panel);z-index:2}
+.report .head{padding:14px 16px 10px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:6px;position:sticky;top:0;background:var(--panel);z-index:2;transition:transform .22s ease,box-shadow .22s}.report .head.hid{transform:translateY(-102%);pointer-events:none}
 .report .head h2{font-size:22px}
 .report .head .meta{font-size:12px;color:var(--muted)}
 .sec{padding:14px 16px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
@@ -1174,7 +1174,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261208-2210"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261208-2215"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -3291,6 +3291,15 @@ function miniExtra(all,evs,idx){
     h.addEventListener("pointermove",move); h.addEventListener("pointerup",up); h.addEventListener("pointercancel",up); });
   document.addEventListener("dblclick",ev=>{ if(!ev.target.closest(".vsplit")) return; set(128,300); save(); });
   document.addEventListener("keydown",ev=>{ if(!ev.target.closest?.(".vsplit")||(ev.key!=="ArrowUp"&&ev.key!=="ArrowDown")) return; ev.preventDefault(); const d=ev.key==="ArrowDown"?20:-20; set((S.tlH||128)+d, mmH()-d); save(); });
+})();
+
+/* ---------- report header hides when scrolling down, comes back when scrolling up ---------- */
+(function(){
+  const r=document.getElementById("report"); if(!r) return; let last=0, tick=false;
+  r.addEventListener("scroll",()=>{ if(tick) return; tick=true; requestAnimationFrame(()=>{ tick=false;
+    const h=r.querySelector(".head"); if(!h) return; const y=r.scrollTop;
+    if (y>h.offsetHeight && y>last+6) h.classList.add("hid"); else if (y<last-6 || y<=h.offsetHeight) h.classList.remove("hid");
+    last=y; }); },{passive:true});
 })();
 const hlLayer=L.layerGroup().addTo(map);
 function highlightEvent(e,row){
