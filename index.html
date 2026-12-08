@@ -747,7 +747,7 @@ a.btn.primary{color:var(--panel)}
 .tlwrap{border:1px solid var(--line);border-radius:6px;padding:8px 10px;margin:0 0 12px;display:flex;flex-direction:column;gap:6px;background:var(--bg)}
 #tl svg{display:block;width:100%;overflow:visible}.tlax{stroke:var(--ink);stroke-width:1.5}.tltk{stroke:var(--muted)}.tltx{font:10px var(--f-body);fill:var(--muted)}.tltx.yr{font-weight:700;fill:var(--ink)}
 .tlm{cursor:pointer}.tlm circle,.tlm path{stroke:var(--panel);stroke-width:1;opacity:.9}.tlm:hover circle,.tlm:hover path,.tlm.on circle,.tlm.on path{stroke:var(--ink);stroke-width:2;opacity:1}
-.mmhead{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:space-between;margin-top:6px}.mmview .btn{padding:3px 9px;font-size:12px}.mmview .btn.on{background:var(--ink);color:var(--panel)}.mmleg{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;font-size:12px;color:var(--muted);margin-top:6px}.mmleg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:-1px}.mmleg .grad{width:110px;height:8px;border-radius:4px;display:inline-block}.mmstats{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px}.mmstats .st{border:1px solid var(--line);border-radius:5px;padding:6px 8px;background:var(--panel);cursor:pointer}.mmstats .st b{display:block;font-size:15px;color:var(--ink)}.mmstats .st span{font-size:11.5px;color:var(--muted)}.mmstats .st small{display:block;font-size:11.5px;color:var(--muted)}.mmlbl span{background:color-mix(in srgb,var(--panel) 88%,transparent);border:1px solid var(--line);border-radius:3px;padding:0 4px;font-size:11px;font-weight:600;color:var(--ink);white-space:nowrap}.mmring span{font-size:10.5px;font-weight:600;color:var(--ink);background:color-mix(in srgb,var(--panel) 85%,transparent);padding:0 3px;border-radius:2px;white-space:nowrap}
+.mmhead{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:space-between;margin-top:6px}.mmview .btn{padding:3px 9px;font-size:12px}.mmview .btn.on{background:var(--ink);color:var(--panel)}.mmleg{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;font-size:12px;color:var(--muted);margin-top:6px}.mmleg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:-1px}.mmleg .grad{width:110px;height:8px;border-radius:4px;display:inline-block}.pill.agree{color:#1e7a46;border-color:#1e7a46}.mmstats{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px}.mmstats .st{border:1px solid var(--line);border-radius:5px;padding:6px 8px;background:var(--panel);cursor:pointer}.mmstats .st b{display:block;font-size:15px;color:var(--ink)}.mmstats .st span{font-size:11.5px;color:var(--muted)}.mmstats .st small{display:block;font-size:11.5px;color:var(--muted)}.mmlbl span{background:color-mix(in srgb,var(--panel) 88%,transparent);border:1px solid var(--line);border-radius:3px;padding:0 4px;font-size:11px;font-weight:600;color:var(--ink);white-space:nowrap}.mmring span{font-size:10.5px;font-weight:600;color:var(--ink);background:color-mix(in srgb,var(--panel) 85%,transparent);padding:0 3px;border-radius:2px;white-space:nowrap}
 #minimap{height:300px;border-radius:4px;border:1px solid var(--line);background:var(--sea)}#mmslot:empty{display:none}
 .mmnum span{display:inline-block;min-width:16px;padding:0 3px;border-radius:8px;color:#fff;font:600 10px/16px var(--f-body);text-align:center;border:1px solid #fff;transform:translate(-50%,-50%)}
 body.osm .lbl-place{display:none}#mapstyle{flex-wrap:wrap}#mapstyle .btn.on{background:var(--ink);color:var(--panel)}
@@ -1006,6 +1006,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
         <div class="row"><label class="hint" for="f-tons">Min. bombs</label><input type="number" id="f-tons" min="0" step="10" value="0" style="width:84px"><span class="hint">t recorded</span></div>
         <label class="chk"><input type="checkbox" id="f-unc">Hide uncertain locations</label>
         <label class="chk"><input type="checkbox" id="f-mapyear" checked>Map follows the timeline year</label>
+        <label class="chk" title="Reports of the same attack from different sources become one event. Its location comes from the most precise source."><input type="checkbox" id="f-merge"> Merge reports of the same attack</label>
         <div class="row"><button class="btn" id="f-reset">Reset filters</button><span class="hint" id="f-count"></span></div>
       </div>
       <div class="group" id="wctl" data-title="Analysis weights">
@@ -1171,7 +1172,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261207-1250"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261208-1950"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -1698,6 +1699,51 @@ function blob(lat,lon,R,seed,aspect=1,ori=0){
   return pts;
 }
 const tonsOf = e => e.tonsTotal ?? ((e.tonsHE||0)+(e.tonsIC||0)+(e.tonsFrag||0));
+/* ---------- one event per attack: reports of the same attack from several sources are merged ---------- */
+const PREC_RANK={verified:5,site:4,town:3,area:2,uncertain:1};
+const precRank=e=>(e.review&&(e.review.status==="confirm"||e.review.status==="move"))?5:(PREC_RANK[e.locPrecision]||2);
+const detailScore=e=>precRank(e)*10+(tonsOf(e)>0?4:0)+(e.aircraftCount?3:0)+(e.force?1:0)+(e.mission?1:0)+(e.targetType&&e.targetType!=="other"?1:0);
+S.mergeOn=(()=>{ try{ return localStorage.getItem("khm-merge")!=="0"; }catch{ return true; } })();
+S.evVer=0; let MV={key:"",list:[]};
+function canJoin(c,e){
+  if (c.srcs.has(e.sourceId)) return false;
+  const d=km(e.lat,e.lon,c.anchor.lat,c.anchor.lon), same=evBase(e)===c.base;
+  if (c.fam==="g") return same && d<=10 && (!e.army||!c.anchor.army||e.army===c.anchor.army);
+  return (same && d<=25) || d<=5;
+}
+function buildAttacks(list){
+  const solo=[], keyed=new Map();
+  const sorted=[...list].sort((a,b)=>precRank(b)-precRank(a)||detailScore(b)-detailScore(a));
+  for (const e of sorted){
+    if (e.lat==null || e._mine){ solo.push(e); continue; }
+    const fam=e.missionClass==="ground"?"g":"a", k=e.date+"|"+fam;
+    const cl=keyed.get(k)||keyed.set(k,[]).get(k);
+    const c=cl.find(c=>canJoin(c,e));
+    if (c){ c.m.push(e); c.srcs.add(e.sourceId); } else cl.push({fam,anchor:e,base:evBase(e),m:[e],srcs:new Set([e.sourceId])});
+  }
+  const out=[...solo];
+  for (const cl of keyed.values()) for (const c of cl){
+    if (c.m.length===1){ out.push(c.m[0]); continue; }
+    const top=Math.max(...c.m.map(precRank)), best=c.m.filter(e=>precRank(e)===top);
+    const rich=[...c.m].sort((a,b)=>detailScore(b)-detailScore(a));
+    const heavy=[...c.m].sort((a,b)=>tonsOf(b)-tonsOf(a))[0];
+    const pick=f=>{ for (const e of rich) if (e[f]!=null && e[f]!=="" && e[f]!=="other" && e[f]!=="unknown") return e[f]; return rich[0][f]; };
+    const loc = top===5 ? best[0] : {lat:best.reduce((s,e)=>s+e.lat,0)/best.length, lon:best.reduce((s,e)=>s+e.lon,0)/best.length};
+    out.push({...rich[0], _id:rich[0]._id, lat:loc.lat, lon:loc.lon, locPrecision: top===5?"verified":(best[0].locPrecision||rich[0].locPrecision), place:(()=>{ const n={}; for (const e of c.m) if(e.place) n[e.place]=(n[e.place]||0)+1+(e.sourceId==="thor"?0:0.5); return Object.entries(n).sort((x,y)=>y[1]-x[1])[0]?.[0]||rich[0].place; })(),
+      tonsTotal:tonsOf(heavy)||undefined, tonsHE:heavy.tonsHE, tonsIC:heavy.tonsIC, tonsFrag:heavy.tonsFrag,
+      aircraftCount:Math.max(0,...c.m.map(e=>+e.aircraftCount||0))||undefined,
+      force:pick("force"), mission:pick("mission"), unit:pick("unit"), aircraft:pick("aircraft"), targetType:pick("targetType"), role:pick("role"),
+      _members:rich, _merged:c.m.length});
+  }
+  return out;
+}
+function mergedVisible(){
+  const key=[S.evVer,S.events.length,S.mergeOn,S.from,S.to,[...S.classes].join(),[...S.hiddenSources].join(),JSON.stringify(F)].join("|");
+  if (MV.key===key) return MV.list;
+  const vis=S.events.filter(visible);
+  MV={key,list:S.mergeOn?buildAttacks(vis):vis};
+  return MV.list;
+}
 function footR(list){
   const t=list.reduce((s,e)=>s+tonsOf(e),0), ac=list.reduce((s,e)=>s+(e.aircraftCount||ASSUMED[e.missionClass]||4),0);
   return t>0 ? Math.min(3500,250+110*Math.sqrt(t)) : Math.min(2500,200+80*Math.sqrt(ac));
@@ -1715,7 +1761,7 @@ function drawEvents(){
   const zl=zoomLevel(); S.zl=zl; const foot = zl===2; S.footOn=foot;
   if (zl===0){ // zoomed out: a glow of activity instead of hundreds of shapes
     if (S.layers.sens) { legendNote("Zoomed out: the sensitivity gradient is shown. Zoom in to see attacks."); return; }
-    const pts=[]; for (const e of S.events){ if(!visible(e)||e.lat==null||(S.mapYear&&!e.date.startsWith(S.mapYear))) continue; const t=tonsOf(e); pts.push([e.lat,e.lon, e.missionClass==="ground"?0.25:t>0?Math.min(1,0.15+Math.log1p(t)/7):0.18]); }
+    const pts=[]; for (const e of mergedVisible()){ if(!visible(e)||e.lat==null||(S.mapYear&&!e.date.startsWith(S.mapYear))) continue; const t=tonsOf(e); pts.push([e.lat,e.lon, e.missionClass==="ground"?0.25:t>0?Math.min(1,0.15+Math.log1p(t)/7):0.18]); }
     const r=Math.max(8,Math.min(26,4+map.getZoom()*2.6));
     evHeat=L.heatLayer(pts,{radius:r,blur:r*1.1,max:2.5,minOpacity:0.15,gradient:HEAT_GRAD}).addTo(map);
     { const mine=new Map(); for (const e of S.events){ if(!e._mine||!visible(e)||e.lat==null) continue; const k=e.lat.toFixed(2)+","+e.lon.toFixed(2); (mine.get(k)||mine.set(k,[]).get(k)).push(e); }
@@ -1724,7 +1770,7 @@ function drawEvents(){
   }
   legendNote("");
   const groups = new Map();
-  for (const e of S.events){ if(!visible(e)||e.lat==null||(S.mapYear&&!e.date.startsWith(S.mapYear))) continue; const k=(e.missionClass==="ground"?"g":"a")+(e._mine?"m":"")+e.lat.toFixed(3)+","+e.lon.toFixed(3); (groups.get(k)||groups.set(k,[]).get(k)).push(e); }
+  for (const e of mergedVisible()){ if(!visible(e)||e.lat==null||(S.mapYear&&!e.date.startsWith(S.mapYear))) continue; const k=(e.missionClass==="ground"?"g":"a")+(e._mine?"m":"")+e.lat.toFixed(3)+","+e.lon.toFixed(3); (groups.get(k)||groups.set(k,[]).get(k)).push(e); }
   for (const [k,list] of groups){
     const ll=[list[0].lat,list[0].lon];
     const tip = `${esc(list[0].place)} · ${list.length} event${list.length>1?"s":""}`;
@@ -1779,6 +1825,10 @@ function popupHtml(list){
 }
 function classPill(e){ const c=CLASSES[e.missionClass]||CLASSES.other; return `<span class="pill" style="color:var(${c.v})">${esc((e.missionClass||"other").replace("-"," "))}</span>`; }
 function srcChip(e){
+  if (e._members && e._members.length>1) return `<span class="pill agree" title="${e._merged} reports of the same attack, merged. Location from the most precise source, details from the most detailed.">${e._merged} sources</span>`+e._members.map(m=>srcChip1(m)).join("");
+  return srcChip1(e);
+}
+function srcChip1(e){
   const s=S.sources[e.sourceId]; const short = s ? (s.short || s.title.split(/[,(—–:]/)[0].trim().slice(0,24)) : "source";
   const where = e.page ? `p. ${e.page}` : (e.sourceRef||"");
   return `<button class="src" data-ev="${esc(e._id)}" title="Open the source for this event">↗ ${esc(short)}${where?" · "+esc(where):""}</button><button class="flagbtn" data-flag="${esc(e._id)}" title="Report a wrong location or detail" aria-label="Report a wrong location">⚑</button>`;
@@ -1799,7 +1849,7 @@ function ordFor(e){
   }
   return out;
 }
-function selEvents(){ return S.events.filter(e=>visible(e)&&inSel(e)).sort((a,b)=>a.date.localeCompare(b.date)||String(a.place).localeCompare(b.place)); }
+function selEvents(){ return mergedVisible().filter(e=>inSel(e)).sort((a,b)=>a.date.localeCompare(b.date)||String(a.place).localeCompare(b.place)); }
 function analyse(evs){
   let attacks=0, ac=0, acAssumed=false, bombs=0, tHE=0, tIC=0, tFR=0, tonnageEvents=0;
   const byTarget={}, ordAgg=new Map();
@@ -2267,7 +2317,7 @@ function revAnalyse(){
     const b=evBase(e), cands=gz.get(b)||[], same=byDate.get(e.date)||[];
     const corr=new Set(), conflicts=[];
     for (const o of same){ if(o===e||o.sourceId===e.sourceId) continue; const d=km(e.lat,e.lon,o.lat,o.lon);
-      if (d<=15) corr.add(o.sourceId); else if (evBase(o)===b) conflicts.push(o); }
+      if (d<=15) corr.add(o.sourceId); else if (evBase(o)===b && precRank(o)>=precRank(e)) conflicts.push(o); }
     const issues=[];
     const reviewed=e.review && e.review.status!=="skip";
     if (!reviewed){
@@ -2298,7 +2348,7 @@ function revAnalyse(){
   REV.items=items; REV.conf=conf; REV.why=why; REV.done=(S.dbEvents||[]).filter(d=>d.review&&d.review.status!=="skip").length; REV.ran=true;
   return true;
 }
-const confOf = e => (REV.ran||revAnalyse()) ? REV.conf.get(e._id) : null;
+const confOf = e => (REV.ran||revAnalyse()) ? (e._members ? Math.max(...e._members.map(m=>REV.conf.get(m._id)??0)) : REV.conf.get(e._id)) : null;
 const confCls = c => c==null?"":c>=75?"ok":c>=45?"mid":"low";
 let revTimer=null;
 function revSoon(){ clearTimeout(revTimer); revTimer=setTimeout(()=>{ REV.ran=false; LOCS.list=[]; if(document.body.classList.contains("reviewing")){ revAnalyse(); revRenderLeft(); revShow(true); } },400); }
@@ -2796,7 +2846,7 @@ function initFilters(){
   $("#f-mapyear").onchange=()=>{ S.mapYear=$("#f-mapyear").checked?S.tlYear:null; drawEvents(); };
   $("#f-reset").onclick=()=>{ $("#f-q").value=""; $("#f-target").value=""; $("#f-army").value=""; $("#f-tons").value=0; $("#f-unc").checked=false; S.mapYear=null; S.tlYear=null; $("#yearchips .chip").click(); upd(); };
 }
-function countF(){ const n=S.events.filter(e=>visible(e)).length; $("#f-count").textContent=`${n.toLocaleString("en-GB")} of ${S.events.length.toLocaleString("en-GB")} events shown`; }
+function countF(){ const n=S.events.filter(e=>visible(e)).length, na=mergedVisible().length; const fm=$("#f-merge"); if(fm&&!fm.dataset.w){ fm.dataset.w=1; fm.checked=S.mergeOn; fm.onchange=()=>{ S.mergeOn=fm.checked; try{ localStorage.setItem("khm-merge",fm.checked?"1":"0"); }catch{} drawEvents(); render(); countF(); }; } $("#f-count").textContent=`${n.toLocaleString("en-GB")} of ${S.events.length.toLocaleString("en-GB")} reports shown`+(S.mergeOn&&na<n?` · merged into ${na.toLocaleString("en-GB")} events`:""); }
 
 /* ---------- timeline + mini map ---------- */
 const dnum = d => Date.UTC(+d.slice(0,4),+d.slice(5,7)-1,+d.slice(8,10))/864e5;
@@ -3529,7 +3579,7 @@ function mergeEvents(){
   const out = [];
   for (const e of S.staticEvents){ const o=db.get(e._id); if(o){ db.delete(e._id); if(!o.deleted) out.push({...e,...o,_static:true}); } else out.push(e); }
   for (const e of db.values()) if(!e.deleted) out.push(KHM.isLocal?.("events",e._id)?{...e,_mine:true}:e);
-  S.events = out; S.mineCount = out.filter(e=>e._mine).length;
+  S.events = out; S.evVer++; S.mineCount = out.filter(e=>e._mine).length;
   S.loaded.events = S.loaded.db && S.loaded.static;
   typeof countF==="function" && $("#f-count") && countF();
   buildGazetteer(); drawEvents(); renderSoon(); renderSources(); renderSrcFilter(); REV.ran=false; revSoon();
