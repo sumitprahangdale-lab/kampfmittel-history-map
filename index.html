@@ -810,6 +810,7 @@ body.reviewing .app{grid-template-columns:380px 1fr 470px}body.reviewing #report
 .evrow .t{display:flex;flex-direction:column;gap:3px}
 .evrow .p{font-weight:600}
 .evrow .s{font-size:13px}
+.evrow{cursor:pointer}.evrow:hover{background:color-mix(in srgb,var(--sel) 6%,transparent)}.evrow.hl{background:color-mix(in srgb,var(--sel) 16%,transparent);box-shadow:inset 3px 0 0 var(--sel)}.hlpulse{pointer-events:none}.hlpulse span{position:absolute;left:-18px;top:-18px;width:36px;height:36px;border-radius:50%;border:3.5px solid var(--sel);animation:hlp 1.4s ease-out infinite}.hlpulse span+span{animation-delay:.7s}.hlpulse i{position:absolute;left:-5px;top:-5px;width:10px;height:10px;border-radius:50%;background:var(--sel);border:2px solid #fff}@keyframes hlp{0%{transform:scale(.4);opacity:1}100%{transform:scale(2.4);opacity:0}}.hlnote{font-size:12px;color:var(--muted)}
 .evrow.flash{background:color-mix(in srgb,var(--sel) 14%,transparent)}
 .pill{display:inline-flex;align-items:center;gap:4px;font-size:11px;padding:1px 7px;border-radius:10px;border:1px solid currentColor;white-space:nowrap;line-height:1.5}
 .pill.solid{color:var(--panel)!important;border:0}
@@ -1172,7 +1173,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261208-1950"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261208-2000"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -1944,6 +1945,9 @@ function render(){
   h += sensSection();
   $("#report").innerHTML = h;
   wireSrcButtons($("#report"));
+  { const byId=new Map(evs.map(e=>[e._id,e]));
+    $("#report").querySelectorAll(".evrow").forEach(r=>{ r.onclick=ev=>{ if(ev.target.closest("button,a,input")) return; const e=byId.get(r.id.slice(4)); if(e) highlightEvent(e,r); }; });
+    if (S.hlId && byId.has(S.hlId)) document.getElementById("row-"+S.hlId)?.classList.add("hl"); }
   wireSens(); applySecUI();
   { const rb=document.querySelector('[data-mv="report"]'); if(rb) rb.innerHTML=`<b>▤</b>Report${evs.length?` (${evs.length})`:""}`; }
   $("#report").querySelectorAll("tr.main").forEach(tr=>{ const t=()=>{ const d=$(`#report tr[data-d="${tr.dataset.i}"]`); d.hidden=!d.hidden; }; tr.onclick=t; tr.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();t();}}; });
@@ -2989,6 +2993,24 @@ function miniExtra(all,evs,idx){
   else tiles.push({b:String(byPlace.size),sp:"Places with events",sm:"named locations in the area"});
   st.innerHTML=tiles.map((t,i)=>`<div class="st" data-i="${i}" title="${t.y?"Show only this year":"Show in the list"}"><span>${t.sp}</span><b>${t.b}</b><small>${t.sm}</small></div>`).join("");
   st.querySelectorAll(".st").forEach(d=>d.onclick=()=>{ const t=tiles[+d.dataset.i]; if(t.e){ jumpRow(t.e); focusMini([t.e]); } else if(t.y){ document.querySelector(`.tlyears [data-y="${t.y}"]`)?.click(); } });
+}
+const hlLayer=L.layerGroup().addTo(map);
+function highlightEvent(e,row){
+  document.querySelectorAll(".evrow.hl").forEach(x=>x.classList.remove("hl"));
+  hlLayer.clearLayers();
+  if (S.hlId===e._id){ S.hlId=null; return; }
+  S.hlId=e._id; row?.classList.add("hl");
+  if (e.lat==null) return;
+  const col=css("--sel");
+  L.circle([e.lat,e.lon],{radius:footR([e]),color:col,weight:2,dashArray:"5 4",fillColor:col,fillOpacity:.12,interactive:false,pane:"selp"}).addTo(hlLayer);
+  for (const m of (e._members||[])) if (m.lat!=null && km(m.lat,m.lon,e.lat,e.lon)>0.2){
+    L.polyline([[e.lat,e.lon],[m.lat,m.lon]],{color:col,weight:1.5,dashArray:"2 4",interactive:false,pane:"selp"}).addTo(hlLayer);
+    L.circleMarker([m.lat,m.lon],{radius:4,color:col,weight:2,fillColor:"#fff",fillOpacity:1,pane:"selp"}).bindTooltip(`${esc(S.sources[m.sourceId]?.short||S.sources[m.sourceId]?.title||m.sourceId)}: ${esc(m.place)} (${esc(m.locPrecision||"")})`,{direction:"top"}).addTo(hlLayer);
+  }
+  L.marker([e.lat,e.lon],{interactive:false,keyboard:false,zIndexOffset:2000,icon:L.divIcon({className:"hlpulse",iconSize:[0,0],html:"<span></span><span></span><i></i>"})}).addTo(hlLayer);
+  const z=Math.max(map.getZoom(),11);
+  map.flyTo([e.lat,e.lon],z,{duration:.6});
+  try{ focusMini([e]); }catch{}
 }
 function jumpRow(e){ const r=document.getElementById("row-"+e._id); if(r){ r.scrollIntoView({block:"center",behavior:"smooth"}); r.classList.add("flash"); setTimeout(()=>r.classList.remove("flash"),1600);} }
 function focusMini(list){
