@@ -711,8 +711,8 @@ header.top{display:flex;align-items:center;gap:16px;padding:10px 16px;border-bot
 header.top h1{font-family:var(--f-ui);font-size:21px;font-weight:700;letter-spacing:.04em;text-transform:none;display:flex;align-items:baseline;gap:7px}header.top h1 .logo{align-self:center;margin-right:2px;flex:none}header.top h1 .h1atlas{font-size:15px;font-weight:400;color:var(--muted);letter-spacing:.02em}header.top h1 .h1sub{font-size:15px;font-weight:400;letter-spacing:.02em;color:var(--muted)}header.top h1 .h1sub b{font-weight:700;color:var(--ink)}
 header.top .sub{color:var(--muted);font-size:13px}
 header.top .status{margin-left:auto;font-size:12px;color:var(--muted)}
-.app{flex:1;min-height:0;display:grid;grid-template-columns:300px 1fr 440px}
-@media (max-width:1100px){.app{grid-template-columns:280px 1fr;grid-template-rows:1fr auto}.report{grid-column:1 / -1;max-height:none;border-left:0;border-top:1px solid var(--line)}}
+.app{flex:1;min-height:0;display:grid;grid-template-columns:var(--lw,300px) 1fr var(--rw,440px);position:relative}.split{position:absolute;top:0;bottom:0;width:10px;margin-left:-5px;cursor:col-resize;z-index:1200;touch-action:none}.split::after{content:"";position:absolute;left:4px;top:0;bottom:0;width:2px;background:transparent;transition:background .15s}.split:hover::after,.split.drag::after{background:var(--sel)}.split .grip{position:absolute;top:50%;left:1px;width:8px;height:38px;margin-top:-19px;border-radius:4px;background:var(--panel);border:1px solid var(--line);box-shadow:0 1px 3px rgba(0,0,0,.12)}.split .grip::before{content:"";position:absolute;left:2px;top:9px;bottom:9px;width:2px;border-left:1px dotted var(--muted);border-right:1px dotted var(--muted)}.split.l{left:var(--lw,300px)}.split.r{left:calc(100% - var(--rw,440px))}body.reviewing .split.l{left:var(--lwr,380px)}body.reviewing .split.r{left:calc(100% - var(--rwr,470px))}body.dragging{cursor:col-resize;user-select:none}body.dragging iframe,body.dragging #map{pointer-events:none}
+@media (max-width:1100px){.split{display:none}.app{grid-template-columns:280px 1fr;grid-template-rows:1fr auto}.report{grid-column:1 / -1;max-height:none;border-left:0;border-top:1px solid var(--line)}}
 @media (max-width:720px){.app{display:flex;flex-direction:column;overflow:auto}#mapwrap{height:60vh;flex:none}.side,.report{overflow:visible;max-height:none}}
 .side{background:var(--panel);border-right:1px solid var(--line);overflow:auto;display:flex;flex-direction:column}
 .tabs{display:flex;border-bottom:1px solid var(--line)}
@@ -753,7 +753,7 @@ a.btn.primary{color:var(--panel)}
 body.osm .lbl-place{display:none}#mapstyle{flex-wrap:wrap}#mapstyle .btn.on{background:var(--ink);color:var(--panel)}
 .maplegend.senslg{left:auto;right:10px;bottom:28px;max-width:240px}.sgrad{height:10px;border-radius:5px;background:linear-gradient(90deg,#fff3b0,#ffd166,#f4a261,#e85d04,#9d0208,#6a040f)}
 .panel{border:1px solid var(--line);border-radius:6px;background:var(--panel)}.panel>summary{list-style:none;display:flex;align-items:center;gap:6px;padding:8px 10px;cursor:pointer;font-family:var(--f-ui);font-weight:600;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;user-select:none}.panel>summary::-webkit-details-marker{display:none}.panel>summary .chev{transition:transform .15s;display:inline-block;color:var(--muted)}.panel[open]>summary .chev{transform:rotate(90deg)}.panel>summary .mv{margin-left:auto;display:flex;gap:2px}.panel>summary .mv button,.sec .mv button{border:1px solid var(--line);background:var(--bg);border-radius:3px;width:22px;height:22px;line-height:18px;cursor:pointer;color:var(--muted);padding:0}.panel>.pbody{padding:2px 10px 10px;display:flex;flex-direction:column;gap:8px}.panel>.pbody>.group>.lbl:first-child,.panel>.pbody>.group>label:first-child{display:none}
-body.reviewing .app{grid-template-columns:380px 1fr 470px}body.reviewing #report{display:none}body.reviewing #legend,body.reviewing #senslegend{display:none}body.reviewing .leaflet-heatmap-layer{opacity:.35}.revpanel[hidden]{display:none}
+body.reviewing .app{grid-template-columns:var(--lwr,380px) 1fr var(--rwr,470px)}body.reviewing #report{display:none}body.reviewing #legend,body.reviewing #senslegend{display:none}body.reviewing .leaflet-heatmap-layer{opacity:.35}.revpanel[hidden]{display:none}
 .revhead{display:flex;flex-direction:column;gap:2px;margin-bottom:6px}.bots{display:flex;gap:4px;flex-wrap:wrap;margin:6px 0}.bots .btn{display:flex;flex-direction:column;align-items:flex-start;line-height:1.2}.bots .btn small{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}.bots .btn.on{border-color:var(--accent);box-shadow:inset 0 -2px 0 var(--accent)}
 .tiles{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:6px 0}.tile{border:1px solid var(--line);border-radius:6px;padding:6px 8px;display:flex;flex-direction:column}.tile b{font-size:20px;font-family:var(--f-display)}.tile span{font-size:11px;color:var(--muted)}
 .srcq{display:flex;flex-direction:column;gap:5px}.srcrow{display:grid;grid-template-columns:1fr auto;gap:2px 8px;text-align:left;border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:7px 9px;cursor:pointer;color:inherit;font:inherit}.srcrow .st{font-weight:600;grid-column:1}.srcrow .hint{grid-column:1;font-size:11px}.srcrow .badge{grid-column:2;grid-row:1 / 3;align-self:center;background:#c0392b;color:#fff;border-radius:12px;padding:2px 9px;font-weight:700;font-size:12px}.srcrow.on{border-color:var(--accent);box-shadow:inset 3px 0 0 var(--accent)}
@@ -947,7 +947,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
   <button class="btn themebtn" id="themebtn" title="Switch design (dark / light)" aria-label="Switch design"><svg width="14" height="14" viewBox="0 0 16 16" style="display:block"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button>
   <span class="authbox" id="authbox"></span>
 </header>
-<div class="app">
+<div class="app"><div class="split l" title="Drag to resize · double-click to reset" aria-label="Resize the left panel" role="separator"><span class="grip"></span></div><div class="split r" title="Drag to resize · double-click to reset" aria-label="Resize the report panel" role="separator"><span class="grip"></span></div>
   <aside class="side">
     <div class="tabs" role="tablist">
       <button role="tab" id="t-area" aria-selected="true" data-pane="p-area">Area</button>
@@ -1173,7 +1173,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261208-2145"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261208-2145b"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -3245,6 +3245,29 @@ function miniExtra(all,evs,idx){
   st.innerHTML=tiles.map((t,i)=>`<div class="st" data-i="${i}" title="${t.y?"Show only this year":"Show in the list"}"><span>${t.sp}</span><b>${t.b}</b><small>${t.sm}</small></div>`).join("");
   st.querySelectorAll(".st").forEach(d=>d.onclick=()=>{ const t=tiles[+d.dataset.i]; if(t.e){ jumpRow(t.e); focusMini([t.e]); } else if(t.y){ document.querySelector(`.tlyears [data-y="${t.y}"]`)?.click(); } });
 }
+
+/* ---------- resizable panels ---------- */
+(function(){
+  const app=document.querySelector(".app"); if(!app) return;
+  const key=()=>document.body.classList.contains("reviewing")?["--lwr","--rwr"]:["--lw","--rw"];
+  const LIM={l:[220,560],r:[300,960]};
+  try{ const sv=JSON.parse(localStorage.getItem("khm-panels")||"{}"); for (const [k,v] of Object.entries(sv)) app.style.setProperty(k,v+"px"); }catch{}
+  const save=()=>{ const o={}; for (const k of ["--lw","--rw","--lwr","--rwr"]){ const v=parseInt(app.style.getPropertyValue(k)); if(v) o[k]=v; } try{ localStorage.setItem("khm-panels",JSON.stringify(o)); }catch{} };
+  let raf=0; const refresh=()=>{ cancelAnimationFrame(raf); raf=requestAnimationFrame(()=>{ map.invalidateSize({pan:false}); try{ mini&&mini.invalidateSize({pan:false}); }catch{} }); };
+  app.querySelectorAll(".split").forEach(h=>{
+    const side=h.classList.contains("l")?"l":"r";
+    h.addEventListener("pointerdown",ev=>{ ev.preventDefault(); h.setPointerCapture(ev.pointerId); h.classList.add("drag"); document.body.classList.add("dragging");
+      const box=app.getBoundingClientRect(), [kl,kr]=key();
+      const move=e=>{ let w = side==="l" ? e.clientX-box.left : box.right-e.clientX; const [a,b]=LIM[side]; w=Math.max(a,Math.min(b,Math.min(w,box.width-360-(side==="l"?(parseInt(getComputedStyle(app).getPropertyValue(kr))||440):(parseInt(getComputedStyle(app).getPropertyValue(kl))||300)))));
+        app.style.setProperty(side==="l"?kl:kr, Math.round(w)+"px"); refresh(); };
+      const up=()=>{ h.classList.remove("drag"); document.body.classList.remove("dragging"); h.removeEventListener("pointermove",move); h.removeEventListener("pointerup",up); h.removeEventListener("pointercancel",up); save(); refresh(); };
+      h.addEventListener("pointermove",move); h.addEventListener("pointerup",up); h.addEventListener("pointercancel",up); });
+    h.addEventListener("dblclick",()=>{ const [kl,kr]=key(); app.style.removeProperty(side==="l"?kl:kr); save(); refresh(); });
+    h.addEventListener("keydown",e=>{ if(e.key!=="ArrowLeft"&&e.key!=="ArrowRight") return; const [kl,kr]=key(), k=side==="l"?kl:kr; const cur=parseInt(getComputedStyle(app).getPropertyValue(k))||(side==="l"?300:440); const d=(e.key==="ArrowRight"?1:-1)*(side==="l"?20:-20); const [a,b]=LIM[side]; app.style.setProperty(k,Math.max(a,Math.min(b,cur+d))+"px"); save(); refresh(); });
+    h.tabIndex=0;
+  });
+  window.addEventListener("resize",refresh);
+})();
 const hlLayer=L.layerGroup().addTo(map);
 function highlightEvent(e,row){
   document.querySelectorAll(".evrow.hl").forEach(x=>x.classList.remove("hl"));
