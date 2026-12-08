@@ -1173,7 +1173,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261208-2145b"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261208-2200"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -2320,8 +2320,12 @@ const baseName = p => norm(String(p||"").replace(/^"+|"+$/g,"").split(/[,(\/]/)[
 const _bn=new WeakMap(); const evBase = e => { let b=_bn.get(e); if(b===undefined){ b=baseName(e.placeAsWritten||e.place); _bn.set(e,b); } return b; };
 /* ---------- review helpers: places named nearby, better sources, one problem per attack ---------- */
 const CTX_SKIP=new Set(["usaaf","raf","eighth","ninth","fifteenth","twelfth","bomber","command","air","force","army","division","corps","group","wing","mission","fighter","fighters","bombers","targets","target","primary","secondary","german","germany","allied","american","british","french","city","area","marshalling","yard","yards","airfield","factory","plant","rail","railway","bridge","the","and","hit","attack","attacked","attacks","total","others","jan","feb","mar","apr","may","jun","jul","aug","sep","oct","nov","dec","january","february","march","april","june","july","august","september","october","november","december","monday","tuesday","wednesday","thursday","friday","saturday","sunday"]);
+const _gzp=new Map();
 function gzPoint(gz,name){
   const b=baseName(name); if(!b||b.length<4||CTX_SKIP.has(b)) return null;
+  if (_gzp.has(b)) return _gzp.get(b); const r=gzPoint0(gz,b); _gzp.set(b,r); return r;
+}
+function gzPoint0(gz,b){
   const c=gz.get(b); if(!c||!c.length) return null;
   const big=[...c].sort((x,y)=>(y.pop||0)-(x.pop||0));
   const spread=c.every(k=>km(k.lat,k.lon,c[0].lat,c[0].lon)<=10);
@@ -2402,11 +2406,12 @@ function revPost(items,conf,why,gz){
   return out;
 }
 async function revAcceptCtx(list){
-  let n=0;
+  const at=new Date().toISOString(), strip=x=>Object.fromEntries(Object.entries(x).filter(([k])=>!k.startsWith("_"))), entries=[];
   for (const p of list){ const sg=p.ctx; if(!sg?.strong||sg.here) continue;
-    const targets=p.group?p.group._members:[p.e];
-    n+=await revApply(targets,"move",{lat:sg.best.lat,lon:sg.best.lon,name:sg.best.name},"placed by places named nearby: "+sg.places.slice(0,4).map(x=>x.name).join(", "),false); }
-  return n;
+    const note="placed by places named nearby: "+sg.places.slice(0,4).map(x=>x.name).join(", ");
+    for (const t of (p.group?p.group._members:[p.e])){ const ov={review:{status:"move",at,note,prev:{lat:t.lat,lon:t.lon,place:t.place}},lat:sg.best.lat,lon:sg.best.lon,place:sg.best.name,locPrecision:"verified"};
+      entries.push([t._id, t._static?ov:{...strip(t),...ov}]); } }
+  await KHM.putMany("events", entries); REV.ran=false; return entries.length;
 }
 /* ---------- glossary: abbreviations and terms used in the sources ---------- */
 const GLOSS_CATS={target:"Target",aircraft:"Aircraft / unit type",action:"Action",unit:"Unit / organisation",other:"Other"};
@@ -2479,14 +2484,15 @@ async function glossSave(id,patch){ await S.db.doc("glossary/"+id).set({...(S.gl
 async function glossRuleExtract(id){
   const src=S.sources[id]; if(!src?.pagesAssetId) return 0;
   let pages; try{ pages=await loadPages(src); }catch{ return 0; }
-  let n=0;
+  let n=0; const batch=new Map();
   for (const [pi,txt] of pages.entries()) for (const raw of String(txt).split(/\n/)){
     const m=raw.trim().match(/^([A-Za-z][A-Za-z0-9/&.'\-]{0,11})\s*(?:[-—–:=]\s*|\s{2,}|\.{2,}\s*)([A-Za-z(][^]{2,90})$/);
     if (!m) continue; const term=m[1].replace(/\.$/,""), meaning=m[2].replace(/\s+/g," ").replace(/\.$/,"").trim();
     if (term.length>12||meaning.split(" ").length>14||/^\d/.test(meaning)) continue;
-    const gid=glossId(term); if (S.gloss[gid]?.status==="confirmed") continue;
-    await glossSave(gid,{term,meaning,category:"other",effects:{},status:"source",sourceId:id,page:pi+1}); n++;
+    const gid=glossId(term); if (S.gloss[gid]?.status==="confirmed"||batch.has(gid)) continue;
+    batch.set(gid,{term,meaning,category:"other",effects:{},status:"source",sourceId:id,page:pi+1,at:new Date().toISOString()}); n++;
   }
+  await KHM.putMany("glossary",[...batch.entries()]);
   await S.db.doc("sources/"+id).update({glossEntries:n, glossAt:new Date().toISOString()});
   return n;
 }
@@ -2507,13 +2513,13 @@ function glossLeft(P){
   P.querySelectorAll("[data-glf]").forEach(b=>b.onclick=()=>{ GLV.filter=b.dataset.glf; revRenderLeft(); });
   P.querySelectorAll("[data-gl]").forEach(b=>b.onclick=()=>{ GLV.sel=b.dataset.gl; revRenderLeft(); glossShow(); if(isPhone()) mview("report"); });
   $("#gl-add").onclick=()=>{ GLV.sel="__new"; glossShow(); if(isPhone()) mview("report"); };
-  $("#gl-okall")&&($("#gl-okall").onclick=()=>confirmDlg(`Confirm all ${c.builtin} built-in terms? They will then be used when documents are read.`,async()=>{ for (const g of all.filter(g=>g.status==="builtin")) await glossSave(g._id,{term:g.term,meaning:g.meaning,category:g.category,effects:g.effects,status:"confirmed"}); }));
+  $("#gl-okall")&&($("#gl-okall").onclick=()=>confirmDlg(`Confirm all ${c.builtin} built-in terms? They will then be used when documents are read.`,async()=>{ const at=new Date().toISOString(); await KHM.putMany("glossary", all.filter(g=>g.status==="builtin").map(g=>[g._id,{term:g.term,meaning:g.meaning,category:g.category,effects:g.effects,status:"confirmed",at}])); }));
   $("#gl-scan").onclick=async()=>{ const b=$("#gl-scan"); b.disabled=true; b.textContent="Searching…"; const found=glossScan();
-    for (const f of found){ const id=glossId(f.term); if(S.gloss[id]) continue; await glossSave(id,{term:f.term,meaning:"",category:"other",effects:{},status:"suggested",n:f.n,examples:f.ex}); }
+    { const at=new Date().toISOString(); await KHM.putMany("glossary", found.filter(f=>!S.gloss[glossId(f.term)]).map(f=>[glossId(f.term),{term:f.term,meaning:"",category:"other",effects:{},status:"suggested",n:f.n,examples:f.ex,at}])); }
     if (S.sample && found.length){ b.textContent="Asking for meanings…";
       try{ const ex=found.slice(0,60).map(f=>`${f.term} (${f.n}×): ${(S.events.find(e=>e._id===f.ex[0])?.quote||"").slice(0,160)}`).join("\n");
         const r=await S.sample.json(`These abbreviations appear in WWII US/RAF air and ground chronologies. For each, give the most likely meaning in this context, or "" if unsure. Reply only JSON {"items":[{"term":"","meaning":""}]}.\n${ex}`,{modelTier:"default"});
-        for (const it of (r.items||[])){ const id=glossId(it.term||""); if(S.gloss[id]?.status==="suggested"&&it.meaning) await glossSave(id,{meaning:String(it.meaning).slice(0,120),aiMeaning:true}); } }catch{} }
+        const at=new Date().toISOString(); await KHM.putMany("glossary",(r.items||[]).map(it=>[glossId(it.term||""),it]).filter(([id,it])=>S.gloss[id]?.status==="suggested"&&it.meaning).map(([id,it])=>[id,{...S.gloss[id],meaning:String(it.meaning).slice(0,120),aiMeaning:true,at}])); }catch{} }
     b.textContent=`${found.length} found`; GLV.filter="suggested"; setTimeout(revRenderLeft,600); };
 }
 function glossShow(){

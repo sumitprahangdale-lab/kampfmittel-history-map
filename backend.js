@@ -107,7 +107,7 @@
   }
   const current = (col, id) => state.local[col].get(id) ?? state.remote[col].get(id) ?? state.seed[col].get(id);
   const timers = {};
-  function emitSoon(col) { clearTimeout(timers[col]); timers[col] = setTimeout(() => emit(col), 60); }
+  function emitSoon(col) { clearTimeout(timers[col]); timers[col] = setTimeout(() => emit(col), 250); }
 
   const db = {
     collection: col => ({ onSnapshot: (next, err) => { state.listeners[col].push(next); state.ready.then(() => emit(col)).catch(e => err && err({ code: "unavailable" })); return () => {}; } }),
