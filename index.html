@@ -747,7 +747,7 @@ a.btn.primary{color:var(--panel)}
 .tlwrap{border:1px solid var(--line);border-radius:6px;padding:8px 10px;margin:0 0 12px;display:flex;flex-direction:column;gap:6px;background:var(--bg)}
 #tl svg{display:block;width:100%;overflow:visible}.tlax{stroke:var(--ink);stroke-width:1.5}.tltk{stroke:var(--muted)}.tltx{font:10px var(--f-body);fill:var(--muted)}.tltx.yr{font-weight:700;fill:var(--ink)}
 .tlm{cursor:pointer}.tlm circle,.tlm path{stroke:var(--panel);stroke-width:1;opacity:.9}.tlm:hover circle,.tlm:hover path,.tlm.on circle,.tlm.on path{stroke:var(--ink);stroke-width:2;opacity:1}
-.mmhead{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:space-between;margin-top:6px}.mmview .btn{padding:3px 9px;font-size:12px}.mmview .btn.on{background:var(--ink);color:var(--panel)}.mmleg{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;font-size:12px;color:var(--muted);margin-top:6px}.mmleg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:-1px}.mmleg .grad{width:110px;height:8px;border-radius:4px;display:inline-block}.pill.agree{color:#1e7a46;border-color:#1e7a46}.mmstats{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px}.mmstats .st{border:1px solid var(--line);border-radius:5px;padding:6px 8px;background:var(--panel);cursor:pointer}.mmstats .st b{display:block;font-size:15px;color:var(--ink)}.mmstats .st span{font-size:11.5px;color:var(--muted)}.mmstats .st small{display:block;font-size:11.5px;color:var(--muted)}.mmlbl span{background:color-mix(in srgb,var(--panel) 88%,transparent);border:1px solid var(--line);border-radius:3px;padding:0 4px;font-size:11px;font-weight:600;color:var(--ink);white-space:nowrap}.mmring span{font-size:10.5px;font-weight:600;color:var(--ink);background:color-mix(in srgb,var(--panel) 85%,transparent);padding:0 3px;border-radius:2px;white-space:nowrap}
+.mmhead{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:space-between;margin-top:6px}.mmview .btn{padding:3px 9px;font-size:12px}.mmview .btn.on{background:var(--ink);color:var(--panel)}.mmleg{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;font-size:12px;color:var(--muted);margin-top:6px}.mmleg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:-1px}.mmleg .grad{width:110px;height:8px;border-radius:4px;display:inline-block}.autofix{display:flex;flex-direction:column;gap:2px;font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:5px;padding:6px 8px;margin:6px 0}.autofix b{color:#1e7a46}.attackbox,.ctxbox{display:flex;flex-direction:column;gap:3px;border:1px solid var(--line);border-radius:5px;padding:7px 9px;margin:6px 0;font-size:12.5px}.attackbox{border-color:#1e7a46}.ctxbox.strong{border-color:#1d6fb8;background:color-mix(in srgb,#1d6fb8 6%,transparent)}.ctxbox .btn{align-self:flex-start;margin-top:3px}.ctxmk span{color:#1d6fb8!important}.ctxmk em{color:#1d6fb8!important}.pill.agree{color:#1e7a46;border-color:#1e7a46}.mmstats{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px}.mmstats .st{border:1px solid var(--line);border-radius:5px;padding:6px 8px;background:var(--panel);cursor:pointer}.mmstats .st b{display:block;font-size:15px;color:var(--ink)}.mmstats .st span{font-size:11.5px;color:var(--muted)}.mmstats .st small{display:block;font-size:11.5px;color:var(--muted)}.mmlbl span{background:color-mix(in srgb,var(--panel) 88%,transparent);border:1px solid var(--line);border-radius:3px;padding:0 4px;font-size:11px;font-weight:600;color:var(--ink);white-space:nowrap}.mmring span{font-size:10.5px;font-weight:600;color:var(--ink);background:color-mix(in srgb,var(--panel) 85%,transparent);padding:0 3px;border-radius:2px;white-space:nowrap}
 #minimap{height:300px;border-radius:4px;border:1px solid var(--line);background:var(--sea)}#mmslot:empty{display:none}
 .mmnum span{display:inline-block;min-width:16px;padding:0 3px;border-radius:8px;color:#fff;font:600 10px/16px var(--f-body);text-align:center;border:1px solid #fff;transform:translate(-50%,-50%)}
 body.osm .lbl-place{display:none}#mapstyle{flex-wrap:wrap}#mapstyle .btn.on{background:var(--ink);color:var(--panel)}
@@ -1172,7 +1172,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261208-2005"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261208-2030"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -2244,12 +2244,15 @@ async function ruleExtract(id){
       for (const [re,f] of RE_DATES){ re.lastIndex=0; let m; while((m=re.exec(line))){ const [y,mo,d]=f(m); if(y>=1939&&y<=1945&&mo>=1&&mo<=12&&d>=1&&d<=31) cur=`${y}-${pad(mo)}-${pad(d)}`; } }
       if(!cur) continue;
       const words=line.match(/[A-ZÄÖÜ][\p{L}\-']+/gu)||[];
+      const lctx=[]; for (const w of words){ const kk=norm(w).replace(/[^a-z]/g,""); const cc=placeIdx.get(kk); if(!cc||kk.length<4||CTX_SKIP.has(norm(w))) continue; const bg=[...cc].sort((a,b)=>b[3]-a[3]); if(cc.every(x=>km(x[1],x[2],cc[0][1],cc[0][2])<=10)||(bg[0][3]>=50000&&(bg[1]?.[3]||0)<bg[0][3]/5)) lctx.push(bg[0]); }
+      const lc = lctx.length>=2 ? [lctx.reduce((s,x)=>s+x[1],0)/lctx.length, lctx.reduce((s,x)=>s+x[2],0)/lctx.length] : null;
       const seen=new Set();
       for (let i=0;i<words.length;i++) for (let n=3;n>=1;n--){
         if(i+n>words.length) continue; const nm=words.slice(i,i+n).join(" "); const k=norm(nm).replace(/[^a-z]/g,"");
         const rule=revRule(nm,id); if(rule?.action==="ignore"){ seen.add(k); continue; }
         const c=rule?[[rule.name,rule.lat,rule.lon,1e9]]:placeIdx.get(k); if(!c||seen.has(k)) continue; seen.add(k);
-        const best=[...c].sort((a,b)=>b[3]-a[3])[0]; const unc=!rule&&c.length>1&&best[3]<5000;
+        let best=[...c].sort((a,b)=>b[3]-a[3])[0]; let unc=!rule&&c.length>1&&best[3]<5000;
+        if (!rule && lc && c.length>1){ const r=[...c].map(x=>[x,km(lc[0],lc[1],x[1],x[2])]).sort((a,b)=>a[1]-b[1]); if(r[0][1]<=60 && (!r[1]||r[1][1]-r[0][1]>=40)){ best=r[0][0]; unc=false; } }
         const key=cur+"|"+best[0]+"|"+(pi+1); if(out.has(key)) break;
         const cls=guessClass(line), x=forceInfo(line);
         out.set(key,{...x,date:cur,place:best[0],placeAsWritten:nm,lat:best[1],lon:best[2],locPrecision:unc?"uncertain":"town",summary:line.slice(0,320),quote:line.slice(0,220),page:pi+1,sourceId:id,missionClass:cls,targetType:cls==="ground"?"ground combat":guessTarget(line),role:"unknown",auto:true,method:"rule"});
@@ -2305,6 +2308,96 @@ const ISSUE = {
 };
 const baseName = p => norm(String(p||"").replace(/^"+|"+$/g,"").split(/[,(\/]/)[0].trim());
 const _bn=new WeakMap(); const evBase = e => { let b=_bn.get(e); if(b===undefined){ b=baseName(e.placeAsWritten||e.place); _bn.set(e,b); } return b; };
+/* ---------- review helpers: places named nearby, better sources, one problem per attack ---------- */
+const CTX_SKIP=new Set(["usaaf","raf","eighth","ninth","fifteenth","twelfth","bomber","command","air","force","army","division","corps","group","wing","mission","fighter","fighters","bombers","targets","target","primary","secondary","german","germany","allied","american","british","french","city","area","marshalling","yard","yards","airfield","factory","plant","rail","railway","bridge","the","and","hit","attack","attacked","attacks","total","others","jan","feb","mar","apr","may","jun","jul","aug","sep","oct","nov","dec","january","february","march","april","june","july","august","september","october","november","december","monday","tuesday","wednesday","thursday","friday","saturday","sunday"]);
+function gzPoint(gz,name){
+  const b=baseName(name); if(!b||b.length<4||CTX_SKIP.has(b)) return null;
+  const c=gz.get(b); if(!c||!c.length) return null;
+  const big=[...c].sort((x,y)=>(y.pop||0)-(x.pop||0));
+  const spread=c.every(k=>km(k.lat,k.lon,c[0].lat,c[0].lon)<=10);
+  if (spread) return {name:big[0].name,lat:big[0].lat,lon:big[0].lon};
+  if ((big[0].pop||0)>=50000 && (big[1]?.pop||0)<(big[0].pop||0)/5) return {name:big[0].name,lat:big[0].lat,lon:big[0].lon};
+  return null;
+}
+function ctxPoints(e,gz,bySrcDate){
+  const own=evBase(e), pts=new Map();
+  const add=(n,p)=>{ if(p && !pts.has(n)) pts.set(n,p); };
+  // other places named in the same sentence
+  const txt=String(e.quote||e.summary||"");
+  const words=txt.match(/[A-ZÄÖÜ][\p{L}\-']+(?:\s(?:am|an|im|in|ob|bei|a\.|an der|am Main|[A-ZÄÖÜ][\p{L}\-']+))?/gu)||[];
+  for (const w of words){ const b=baseName(w); if(b===own) continue; add(b,gzPoint(gz,w)); }
+  // other places the same source reports on the same day and page
+  for (const o of (bySrcDate.get(e.sourceId+"|"+e.date)||[])){
+    if (o===e || evBase(o)===own || (e.page&&o.page&&Math.abs(o.page-e.page)>1)) continue;
+    const p = (o.locPrecision==="site"||o.locPrecision==="verified"||(o.review&&o.review.status!=="skip")) ? {name:o.place,lat:o.lat,lon:o.lon} : gzPoint(gz,o.placeAsWritten||o.place);
+    add(evBase(o),p);
+  }
+  let list=[...pts.entries()].map(([n,p])=>({...p,key:n}));
+  if (list.length<2) return null;
+  const med=a=>{ const s=[...a].sort((x,y)=>x-y); return s[Math.floor(s.length/2)]; };
+  let c={lat:med(list.map(p=>p.lat)),lon:med(list.map(p=>p.lon))};
+  list=list.filter(p=>km(p.lat,p.lon,c.lat,c.lon)<=200);
+  if (list.length<2) return null;
+  c={lat:list.reduce((s,p)=>s+p.lat,0)/list.length,lon:list.reduce((s,p)=>s+p.lon,0)/list.length};
+  return {c,list};
+}
+function ctxSuggest(e,cands,gz,bySrcDate){
+  if (!cands||cands.length<2) return null;
+  const cx=ctxPoints(e,gz,bySrcDate); if(!cx) return null;
+  const r=[...cands].map(k=>({...k,dc:km(cx.c.lat,cx.c.lon,k.lat,k.lon)})).sort((a,b)=>a.dc-b.dc);
+  const best=r[0], next=r[1];
+  const strong = best.dc<=60 && (!next || next.dc-best.dc>=40);
+  return {best,next,c:cx.c,places:cx.list,strong,here:km(e.lat,e.lon,best.lat,best.lon)<=3};
+}
+function revPost(items,conf,why,gz){
+  const byDate=new Map(); for (const e of S.events){ if(e.lat==null) continue; const k=e.sourceId+"|"+e.date; if(!byDate.has(k)) byDate.set(k,[]); byDate.get(k).push(e); }
+  REV.ctx=new Map(); let ctxOk=0;
+  // 1. places named nearby
+  const kept=[];
+  for (const it of items){
+    if (it.issues.some(i=>i==="ambiguous"||i==="mismatch"||i==="uncertain")){
+      const sg=ctxSuggest(it.e,it.cands,gz,byDate);
+      if (sg){ it.ctx=sg; REV.ctx.set(it.e._id,sg);
+        if (sg.strong && sg.here){ // the nearby places confirm the current point
+          it.issues=it.issues.filter(i=>i!=="ambiguous"&&i!=="uncertain"&&i!=="mismatch");
+          conf.set(it.e._id,Math.min(100,(conf.get(it.e._id)||55)+20)); why.get(it.e._id)?.push(`confirmed by places named nearby (${sg.places.slice(0,3).map(p=>p.name).join(", ")})`); ctxOk++;
+          if (!it.issues.length) continue;
+          it.sev=Math.max(...it.issues.map(i=>ISSUE[i].sev));
+        }
+      }
+    }
+    kept.push(it);
+  }
+  // 2. problems already solved by a more precise source reporting the same attack
+  const groups=buildAttacks(S.events.filter(e=>e.lat!=null)); const gOf=new Map();
+  for (const g of groups) if (g._members) for (const m of g._members) gOf.set(m._id,g);
+  REV.gOf=gOf;
+  const open=[], solved=[];
+  for (const it of kept){
+    const g=gOf.get(it.e._id);
+    const better=g&&!it.issues.includes("flagged")&&g._members.find(o=>o!==it.e&&precRank(o)>=4&&precRank(o)>precRank(it.e));
+    if (better){ it.solvedBy=better; solved.push(it); conf.set(it.e._id,Math.max(conf.get(it.e._id)||0,conf.get(better._id)||0)); why.get(it.e._id)?.push(`solved by a more precise source (${S.sources[better.sourceId]?.short||S.sources[better.sourceId]?.title||better.sourceId})`); }
+    else open.push(it);
+  }
+  // 3. one problem per attack: reports of the same attack are checked together
+  const byG=new Map(), out=[];
+  for (const it of open){
+    const g=gOf.get(it.e._id);
+    if (!g){ out.push(it); continue; }
+    const ex=byG.get(g._id);
+    if (ex){ ex.reports.push(it); for (const i of it.issues) if(!ex.issues.includes(i)) ex.issues.push(i); ex.sev=Math.max(ex.sev,it.sev); ex.conflicts=[...ex.conflicts,...it.conflicts.filter(o=>!g._members.includes(o))]; if(!ex.ctx&&it.ctx) ex.ctx=it.ctx; }
+    else { const n={...it,reports:[it],group:g,issues:[...it.issues],conflicts:it.conflicts.filter(o=>!g._members.includes(o))}; byG.set(g._id,n); out.push(n); }
+  }
+  REV.solved=solved; REV.ctxOk=ctxOk;
+  return out;
+}
+async function revAcceptCtx(list){
+  let n=0;
+  for (const p of list){ const sg=p.ctx; if(!sg?.strong||sg.here) continue;
+    const targets=p.group?p.group._members:[p.e];
+    n+=await revApply(targets,"move",{lat:sg.best.lat,lon:sg.best.lon,name:sg.best.name},"placed by places named nearby: "+sg.places.slice(0,4).map(x=>x.name).join(", "),false); }
+  return n;
+}
 function revGaz(){
   if (REV.gaz || !S.villages) return REV.gaz;
   const m=new Map(), add=(n,lat,lon,pop)=>{ const k=norm(n); if(!m.has(k)) m.set(k,[]); const l=m.get(k); if(!l.some(x=>km(x.lat,x.lon,lat,lon)<3)) l.push({name:n,lat,lon,pop:pop||0}); };
@@ -2347,8 +2440,9 @@ function revAnalyse(){
     c=Math.max(3,Math.min(100,Math.round(c))); conf.set(e._id,c); why.set(e._id,w);
     if (issues.length) items.push({e, issues, cands, conflicts, corr:[...corr], sev:Math.max(...issues.map(i=>ISSUE[i].sev))});
   }
-  items.sort((a,b)=>b.sev-a.sev || String(a.e.date).localeCompare(String(b.e.date)));
-  REV.items=items; REV.conf=conf; REV.why=why; REV.done=(S.dbEvents||[]).filter(d=>d.review&&d.review.status!=="skip").length; REV.ran=true;
+  const items2=revPost(items,conf,why,gz);
+  items2.sort((a,b)=>b.sev-a.sev || String(a.e.date).localeCompare(String(b.e.date)));
+  REV.items=items2; REV.conf=conf; REV.why=why; REV.done=(S.dbEvents||[]).filter(d=>d.review&&d.review.status!=="skip").length; REV.ran=true;
   return true;
 }
 const confOf = e => (REV.ran||revAnalyse()) ? (e._members ? Math.max(...e._members.map(m=>REV.conf.get(m._id)??0)) : REV.conf.get(e._id)) : null;
@@ -2376,6 +2470,9 @@ function revRenderLeft(){
     h+=`<div class="tiles"><div class="tile"><b>${its.length.toLocaleString("en-GB")}</b><span>open problems</span></div><div class="tile"><b>${bySrc.size}</b><span>sources affected</span></div><div class="tile"><b>${REV.done.toLocaleString("en-GB")}</b><span>events checked by you</span></div><div class="tile"><b>${avg}</b><span>average confidence</span></div></div>`;
     h+=`<div class="refsearch"><input type="search" id="rev-q" placeholder="Search a place, date, text or coordinates" value="${esc(REV.q||"")}" style="width:100%"><div id="rev-qs" class="rfsugg" hidden></div></div>${REV.q?`<div class="row" style="flex-wrap:wrap"><span class="hint">${parseCoords(REV.q)?`${itsQ.length.toLocaleString("en-GB")} problems within <select id="rev-qr">${[2,5,10,20,50].map(r=>`<option ${r===(REV.qr||10)?"selected":""}>${r}</option>`).join("")}</select> km of this point`:`${itsQ.length.toLocaleString("en-GB")} problems match “${esc(REV.q)}”`}</span><button class="btn" id="rev-qall">Go through all ${itsQ.length}</button></div>`:""}`;
     h+=`<span class="lbl">Problem type</span><div class="row" style="flex-wrap:wrap;gap:4px"><button class="btn chip ${REV.type==="all"?"on":""}" data-rt="all">All ${itsQ.length}</button>${Object.keys(ISSUE).map(k=>`<button class="btn chip ${REV.type===k?"on":""}" data-rt="${k}" title="${esc(ISSUE[k].help)}">${ISSUE[k].short} ${tc[k]||0}</button>`).join("")}</div>`;
+    { const sug=itsQ.filter(p=>p.ctx?.strong&&!p.ctx.here);
+      h+=`<div class="autofix"><span>✓ <b>${(REV.solved?.length||0).toLocaleString("en-GB")}</b> solved by a more precise source reporting the same attack</span><span>✓ <b>${(REV.ctxOk||0).toLocaleString("en-GB")}</b> confirmed by places named nearby in the source</span><span>Reports of the same attack are checked together as one problem.</span></div>`;
+      if (sug.length) h+=`<div class="row" style="flex-wrap:wrap;gap:4px"><button class="btn chip ${REV.type==="ctx"?"on":""}" data-rt="ctx" title="The places named in the same sentence or on the same day point clearly to one of the places with this name">Suggestions from nearby places ${sug.length}</button><button class="btn" id="rev-ctxall">Accept all ${sug.length} suggestions</button></div>`; }
     h+=`<label class="chk"><input type="checkbox" id="rev-all" ${REV.showAll?"checked":""}>Show all open problems on the map</label>`;
     h+=`<span class="lbl">Sources · click to work through them</span><div class="srcq">`+[...bySrc.entries()].sort((a,b)=>b[1].n-a[1].n).map(([id,o])=>{ const s=S.sources[id]; const n=REV.type==="all"?o.n:(o.t[REV.type]||0); if(!n) return "";
       return `<button class="srcrow ${REV.src===id?"on":""}" data-rs="${esc(id)}"><span class="st">${esc(s?s.title:id)}</span><span class="hint">${(evCount[id]||0).toLocaleString("en-GB")} events · ${Object.entries(o.t).map(([k,v])=>`${ISSUE[k].short} ${v}`).join(" · ")}</span><span class="badge">${n}</span></button>`; }).join("")+`</div>`;
@@ -2408,10 +2505,12 @@ function revRenderLeft(){
     if(REV.qcMk){ map.removeLayer(REV.qcMk); REV.qcMk=null; } if(cc){ REV.qcMk=L.layerGroup([L.circle([cc.lat,cc.lon],{radius:(REV.qr||10)*1000,color:"#1d6fb8",weight:2,dashArray:"6 4",fill:false,interactive:false}),L.circleMarker([cc.lat,cc.lon],{radius:5,color:"#1d6fb8",fillColor:"#1d6fb8",fillOpacity:1})]).addTo(map); } }
   $("#rev-qall")&&($("#rev-qall").onclick=()=>{ REV.src="*"; REV.idx=0; revRenderLeft(); revShow(); if(isPhone()) mview("report"); });
   $("#rev-all")&&($("#rev-all").onchange=e=>{ REV.showAll=e.target.checked; revShow(true); });
+  $("#rev-ctxall")&&($("#rev-ctxall").onclick=()=>{ const sug=REV.items.filter(p=>p.ctx?.strong&&!p.ctx.here&&revMatch(p));
+    confirmDlg(`Move ${sug.length} events to the place their nearby places point to? Each change is saved as your review and can be checked later under “All locations”.`,async()=>{ const b=$("#rev-ctxall"); if(b){ b.disabled=true; b.textContent="Saving…"; } const n=await revAcceptCtx(sug); if(b) b.textContent=`Saved ${n} events`; }); });
 }
 function bindBots(P){ P.querySelectorAll("[data-bot]").forEach(b=>b.onclick=()=>{ REV.bot=b.dataset.bot; REV.pick=false; revRenderLeft(); revShow(); }); }
 function revMatch(p){ const cc=parseCoords(REV.q||""); if(cc) return km(cc.lat,cc.lon,p.e.lat,p.e.lon)<=(REV.qr||10); const q=norm((REV.q||"").trim()); if(!q) return true; const e=p.e; return norm(e.place).includes(q)||norm(e.placeAsWritten||"").includes(q)||norm(e.summary||"").includes(q)||String(e.date).includes(q); }
-function revQueue(){ const l=REV.items.filter(p=>(!REV.src||REV.src==="*"||p.e.sourceId===REV.src)&&(REV.type==="all"||p.issues.includes(REV.type))&&revMatch(p)); const cc=parseCoords(REV.q||""); if(cc) return l.sort((a,b)=>km(cc.lat,cc.lon,a.e.lat,a.e.lon)-km(cc.lat,cc.lon,b.e.lat,b.e.lon)); const q=norm((REV.q||"").trim()); if(!q) return l;
+function revQueue(){ const l=REV.items.filter(p=>(!REV.src||REV.src==="*"||p.e.sourceId===REV.src)&&(REV.type==="all"||(REV.type==="ctx"?(p.ctx?.strong&&!p.ctx.here):p.issues.includes(REV.type)))&&revMatch(p)); const cc=parseCoords(REV.q||""); if(cc) return l.sort((a,b)=>km(cc.lat,cc.lon,a.e.lat,a.e.lon)-km(cc.lat,cc.lon,b.e.lat,b.e.lon)); const q=norm((REV.q||"").trim()); if(!q) return l;
   const rank=p=>norm(p.e.place).startsWith(q)||norm(p.e.placeAsWritten||"").startsWith(q)?0:norm(p.e.place).includes(q)||norm(p.e.placeAsWritten||"").includes(q)?1:2; return l.map((p,i)=>[rank(p),i,p]).sort((a,b)=>a[0]-b[0]||a[1]-b[1]).map(x=>x[2]); }
 function revShow(keep){
   const R=$("#revpanel"); REV.layer.clearLayers(); REV.mLayer?.clearLayers();
@@ -2427,7 +2526,7 @@ function revShow(keep){
   const c=REV.conf.get(e._id), src=S.sources[e.sourceId];
   const pw=e.placeAsWritten||e.place, sameName=revSiblings(e).length;
   const refs=REV.refs||[];
-  const cands=[...p.cands].map(k=>({...k,d:km(e.lat,e.lon,k.lat,k.lon),rd:refs.map(r=>km(r.lat,r.lon,k.lat,k.lon))})).map(k=>({...k,rs:k.rd.reduce((a,b)=>a+b,0)})).sort((a,b)=>refs.length?a.rs-b.rs:a.d-b.d).slice(0,8);
+  const cands=[...p.cands].map(k=>({...k,d:km(e.lat,e.lon,k.lat,k.lon),rd:refs.map(r=>km(r.lat,r.lon,k.lat,k.lon))})).map(k=>({...k,rs:k.rd.reduce((a,b)=>a+b,0)})).sort((a,b)=>refs.length?a.rs-b.rs:(p.ctx?km(p.ctx.c.lat,p.ctx.c.lon,a.lat,a.lon)-km(p.ctx.c.lat,p.ctx.c.lon,b.lat,b.lon):a.d-b.d)).slice(0,8);
   const bestRef=refs.length&&cands.length?cands[0]:null;
   const others=p.conflicts.slice(0,5); const bigC=cands.reduce((a,k)=>(k.pop||0)>(a?.pop||0)?k:a,null);
   R.innerHTML=`<div class="revcard">
@@ -2438,6 +2537,8 @@ function revShow(keep){
     <h3>${esc(e.date)} · ${esc(e.place)}</h3>
     ${pw!==e.place?`<span class="hint">Written in the source as “${esc(pw)}”</span>`:""}
     <div class="pagetext"><mark>${esc(e.quote||e.summary||"")}</mark></div>
+    ${p.group?`<div class="attackbox"><b>Same attack in ${p.group._merged} sources</b><span>${p.group._members.map(m=>`${esc(S.sources[m.sourceId]?.short||S.sources[m.sourceId]?.title||m.sourceId)}: ${esc(m.place)}${m.locPrecision?` (${esc(m.locPrecision)})`:""}`).join(" · ")}</span><span class="hint">Confirming or moving fixes all ${p.group._merged} reports at once.</span></div>`:""}
+    ${p.ctx?`<div class="ctxbox ${p.ctx.strong?"strong":""}"><b>${p.ctx.here?"Places named nearby agree with the current point":p.ctx.strong?`Most likely: ${esc(p.ctx.best.name)}`:`Possible: ${esc(p.ctx.best.name)}`}</b><span>Nearby in the source: ${p.ctx.places.slice(0,6).map(x=>esc(x.name)).join(", ")}. ${esc(p.ctx.best.name)} is ${Math.round(p.ctx.best.dc)} km from them${p.ctx.next?`, the next “${esc(p.ctx.next.name)}” ${Math.round(p.ctx.next.dc)} km`:""}.</span>${!p.ctx.here?`<button class="btn" id="rv-ctx">Use ${esc(p.ctx.best.name)}</button>`:""}</div>`:""}
     <div class="row"><button class="btn" id="rv-src">Open source${e.page?` · page ${e.page}`:""}</button><span class="hint mono">Now at ${e.lat.toFixed(4)}, ${e.lon.toFixed(4)}</span></div>
     <div id="rv-ments" class="ments"></div>
     <div class="refbox"><span class="lbl">Places named in the source · find the nearest “${esc(cands[0]?.name||e.place)}”</span>
@@ -2465,6 +2566,8 @@ function revShow(keep){
   $("#rv-prev").onclick=()=>{ REV.idx--; revShow(); };
   $("#rv-next").onclick=()=>{ REV.idx++; revShow(); };
   $("#rv-src").onclick=()=>openSource(e);
+  $("#rv-ctx")&&($("#rv-ctx").onclick=()=>revSetLoc({lat:p.ctx.best.lat,lon:p.ctx.best.lon,name:p.ctx.best.name}));
+  if (p.ctx) for (const x of p.ctx.places.slice(0,8)) L.marker([x.lat,x.lon],{icon:L.divIcon({className:"refmk ctxmk",html:`<span>◇</span><em>${esc(x.name)}</em>`,iconSize:null,iconAnchor:[7,9]})}).bindTooltip("Named nearby in the source").addTo(REV.layer);
   wireRefSearch($("#rf-q"),$("#rf-sugg"),()=>revShow(true));
   R.querySelectorAll("[data-fsug]").forEach(b=>b.onclick=()=>revSetLoc(myFlags[+b.dataset.fsug].suggestion));
   R.querySelectorAll("[data-fdis]").forEach(b=>b.onclick=async()=>{ const f=myFlags[+b.dataset.fdis]; b.disabled=true; try{ await KHM.deleteContribution(f.id); }catch{} const l=S.flags.get(e._id)||[]; S.flags.set(e._id,l.filter(x=>x.id!==f.id)); REV.ran=false; revAnalyse(); revRenderLeft(); revShow(true); });
@@ -2539,7 +2642,8 @@ async function revResolve(action){
   const p=REV.cur; if(!p) return; const e=p.e, loc=REV.loc;
   const pw=e.placeAsWritten||e.place, b=baseName(pw);
   const all=$("#rv-allsame")?.checked;
-  const targets = all ? revSiblings(e) : [e];
+  let targets = all ? revSiblings(e) : [e];
+  if (action!=="reject" && p.group) targets=[...new Set([...targets,...p.group._members])];
   const note=$("#rv-note").value.trim().slice(0,500), at=new Date().toISOString();
   const strip=x=>Object.fromEntries(Object.entries(x).filter(([k])=>!k.startsWith("_")));
   const entries=targets.map(t=>{
