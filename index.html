@@ -2523,6 +2523,7 @@ function glossShow(){
   const exIds=g.examples||[], rx=new RegExp(`(^|[^\\p{L}\\d/])${g.term.replace(/[.*+?^${}()|[\]\\\/]/g,"\\$&")}(?=$|[^\\p{L}\\d/])`,"u");
   const ex=(exIds.length?exIds.map(id=>S.events.find(e=>e._id===id)):S.events.filter(e=>g.term&&rx.test(String(e.quote||e.summary||""))).slice(0,4)).filter(Boolean);
   const eff=g.effects||{};
+  const readAs=e=>glossExpand(String(e.quote||e.summary||"")).replace(new RegExp(rx.source,"gu"),(m,pre)=>pre+(g.meaning||g.term)).slice(0,220);
   R.innerHTML=`<div class="revcard"><h2>${g.status==="new"?"New term":esc(g.term)}</h2>
     <span class="hint">${({confirmed:"Confirmed by you",source:`From ${esc(S.sources[g.sourceId]?.title||"a glossary document")}${g.page?`, page ${g.page}`:""}`,builtin:"Built-in, not verified yet",suggested:`Found ${g.n||"several"} times in your documents${g.aiMeaning?" · meaning suggested by AI":""}`,new:""})[g.status]||""}</span>
     <div class="group"><label>Term as written</label><input type="text" id="gl-term" value="${esc(g.term)}" placeholder="e.g. A/F"></div>
@@ -2531,7 +2532,7 @@ function glossShow(){
     <span class="lbl">What it means for the map (optional)</span>
     <div class="row" style="flex-wrap:wrap"><label class="hint">Target type <select id="gl-tt">${GLOSS_TARGETS.map(v=>`<option value="${v}" ${eff.targetType===v?"selected":""}>${v||"—"}</option>`).join("")}</select></label>
     <label class="hint">Event type <select id="gl-mc">${GLOSS_CLASSES.map(v=>`<option value="${v}" ${eff.missionClass===v?"selected":""}>${v||"—"}</option>`).join("")}</select></label></div>
-    ${ex.length?`<span class="lbl">Used in your documents</span>${ex.map(e=>`<div class="find"><span class="hint">${esc(e.date)} · ${esc(S.sources[e.sourceId]?.short||S.sources[e.sourceId]?.title||e.sourceId)}</span><span>${esc(String(e.quote||e.summary||"").slice(0,220))}</span><span class="hint">Read as: ${esc(glossExpand(String(e.quote||e.summary||"")).replace(new RegExp(rx.source,"gu"),(m,pre)=>pre+(g.meaning||g.term))).slice(0,220))}</span></div>`).join("")}`:""}
+    ${ex.length?`<span class="lbl">Used in your documents</span>${ex.map(e=>`<div class="find"><span class="hint">${esc(e.date)} · ${esc(S.sources[e.sourceId]?.short||S.sources[e.sourceId]?.title||e.sourceId)}</span><span>${esc(String(e.quote||e.summary||"").slice(0,220))}</span><span class="hint">Read as: ${esc(readAs(e))}</span></div>`).join("")}`:""}
     <div class="row" style="flex-wrap:wrap"><button class="btn primary" id="gl-save">${g.status==="confirmed"?"Save":"Confirm"}</button>${g.status!=="new"?`<button class="btn" id="gl-del">Remove</button>`:""}</div>
     <span class="hint" id="gl-msg">Confirmed terms are used the next time documents are read (Sources → Re-map or Read in detail).</span></div>`;
   $("#gl-save").onclick=async()=>{ const term=$("#gl-term").value.trim(), meaning=$("#gl-mean").value.trim(); if(!term||!meaning){ $("#gl-msg").textContent="Enter the term and its meaning."; return; }
