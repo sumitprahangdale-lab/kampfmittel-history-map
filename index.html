@@ -748,7 +748,8 @@ a.btn.primary{color:var(--panel)}
 #tl svg{display:block;width:100%;overflow:visible}.tlax{stroke:var(--ink);stroke-width:1.5}.tltk{stroke:var(--muted)}.tltx{font:10px var(--f-body);fill:var(--muted)}.tltx.yr{font-weight:700;fill:var(--ink)}
 .tlm{cursor:pointer}.tlm circle,.tlm path{stroke:var(--panel);stroke-width:1;opacity:.9}.tlm:hover circle,.tlm:hover path,.tlm.on circle,.tlm.on path{stroke:var(--ink);stroke-width:2;opacity:1}
 .mmhead{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:space-between;margin-top:6px}.mmview .btn{padding:3px 9px;font-size:12px}.mmview .btn.on{background:var(--ink);color:var(--panel)}.mmleg{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;font-size:12px;color:var(--muted);margin-top:6px}.mmleg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px;vertical-align:-1px}.mmleg .grad{width:110px;height:8px;border-radius:4px;display:inline-block}.srcrow .st .mono{font-weight:700}.autofix{display:flex;flex-direction:column;gap:2px;font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:5px;padding:6px 8px;margin:6px 0}.autofix b{color:#1e7a46}.attackbox,.ctxbox{display:flex;flex-direction:column;gap:3px;border:1px solid var(--line);border-radius:5px;padding:7px 9px;margin:6px 0;font-size:12.5px}.attackbox{border-color:#1e7a46}.ctxbox.strong{border-color:#1d6fb8;background:color-mix(in srgb,#1d6fb8 6%,transparent)}.ctxbox .btn{align-self:flex-start;margin-top:3px}.ctxmk span{color:#1d6fb8!important}.ctxmk em{color:#1d6fb8!important}.pill.agree{color:#1e7a46;border-color:#1e7a46}.mmstats{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px}.mmstats .st{border:1px solid var(--line);border-radius:5px;padding:6px 8px;background:var(--panel);cursor:pointer}.mmstats .st b{display:block;font-size:15px;color:var(--ink)}.mmstats .st span{font-size:11.5px;color:var(--muted)}.mmstats .st small{display:block;font-size:11.5px;color:var(--muted)}.mmlbl span{background:color-mix(in srgb,var(--panel) 88%,transparent);border:1px solid var(--line);border-radius:3px;padding:0 4px;font-size:11px;font-weight:600;color:var(--ink);white-space:nowrap}.mmring span{font-size:10.5px;font-weight:600;color:var(--ink);background:color-mix(in srgb,var(--panel) 85%,transparent);padding:0 3px;border-radius:2px;white-space:nowrap}
-#minimap{height:300px;border-radius:4px;border:1px solid var(--line);background:var(--sea)}#mmslot:empty{display:none}
+.vsplit{height:12px;margin:-2px 0;cursor:row-resize;position:relative;touch-action:none}.vsplit::before{content:"";position:absolute;left:0;right:0;top:5px;height:2px;background:transparent;transition:background .15s}.vsplit:hover::before,.vsplit.drag::before{background:var(--sel)}.vsplit span{position:absolute;left:50%;top:2px;width:42px;height:8px;margin-left:-21px;border-radius:4px;background:var(--panel);border:1px solid var(--line);box-shadow:0 1px 2px rgba(0,0,0,.1)}.vsplit span::before{content:"";position:absolute;left:12px;right:12px;top:2px;height:2px;border-top:1px dotted var(--muted);border-bottom:1px dotted var(--muted)}
+#minimap{height:var(--mmh,300px);border-radius:4px;border:1px solid var(--line);background:var(--sea)}#mmslot:empty{display:none}
 .mmnum span{display:inline-block;min-width:16px;padding:0 3px;border-radius:8px;color:#fff;font:600 10px/16px var(--f-body);text-align:center;border:1px solid #fff;transform:translate(-50%,-50%)}
 body.osm .lbl-place{display:none}#mapstyle{flex-wrap:wrap}#mapstyle .btn.on{background:var(--ink);color:var(--panel)}
 .maplegend.senslg{left:auto;right:10px;bottom:28px;max-width:240px}.sgrad{height:10px;border-radius:5px;background:linear-gradient(90deg,#fff3b0,#ffd166,#f4a261,#e85d04,#9d0208,#6a040f)}
@@ -1173,7 +1174,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261208-2200"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261208-2210"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -1897,7 +1898,7 @@ function render(){
     </div><div id="narrbox" class="narr" style="margin:12px 16px 0" ${S.narrKey===areaTxt&&S.narrHtml?"":"hidden"}>${S.narrKey===areaTxt?S.narrHtml||"":""}</div>
     ${S.sample&&evs.length?`<div class="chat"><span class="lbl">Ask about this area</span><div class="row" style="flex-wrap:wrap;gap:4px">${CHAT_PRESETS.map((q,i)=>`<button class="btn chip" data-cp="${i}">${esc(q[0])}</button>`).join("")}</div><div id="chatlog">${(S.chat[areaTxt]||[]).map(chatHtml).join("")}</div><div class="row"><input type="text" id="chatq" placeholder="e.g. Which units fought here in April 1945?" style="flex:1"><button class="btn primary" id="chatgo">Ask</button></div></div>`:!S.sample&&evs.length?`<div class="chat"><span class="hint">Report text and questions are available to the map owner. ${KHM.isOwner?"":"Sign in as owner to use them."}</span></div>`:""}`;
   // 1 sequence
-  h += `<div class="sec" id="sec1"><h3><span class="n">1</span>Sequence of events <span class="de">Ereignischronologie</span></h3>${evs.length?`<div class="tlwrap"><div class="row" style="justify-content:space-between"><span class="lbl">Timeline <span class="de">Zeitstrahl</span></span><span class="hint" id="tlinfo">Click a mark to show it on the small map and in the list</span></div><div id="tl"></div><div class="mmhead"><span class="hint" id="mmnote"></span><div class="seg mmview" role="group" aria-label="Small map view"><button class="btn" data-mmv="events">Events</button><button class="btn" data-mmv="heat">Intensity</button><button class="btn" data-mmv="years">By year</button><button class="btn" data-mmv="rings">Distance</button></div></div><div id="mmslot"></div><div id="mmleg" class="mmleg"></div><div id="mmstats" class="mmstats"></div></div>`:""}<div id="frontbox"></div>`;
+  h += `<div class="sec" id="sec1"><h3><span class="n">1</span>Sequence of events <span class="de">Ereignischronologie</span></h3>${evs.length?`<div class="tlwrap"><div class="row" style="justify-content:space-between"><span class="lbl">Timeline <span class="de">Zeitstrahl</span></span><span class="hint" id="tlinfo">Click a mark to show it on the small map and in the list</span></div><div id="tl"></div><div class="vsplit" role="separator" tabindex="0" title="Drag to share space between the timeline and the small map · double-click to reset" aria-label="Resize timeline and small map"><span></span></div><div class="mmhead"><span class="hint" id="mmnote"></span><div class="seg mmview" role="group" aria-label="Small map view"><button class="btn" data-mmv="events">Events</button><button class="btn" data-mmv="heat">Intensity</button><button class="btn" data-mmv="years">By year</button><button class="btn" data-mmv="rings">Distance</button></div></div><div id="mmslot"></div><div id="mmleg" class="mmleg"></div><div id="mmstats" class="mmstats"></div></div>`:""}<div id="frontbox"></div>`;
   if (!S.loaded.events) h += `<div class="empty">Loading events…</div>`;
   else if (!evs.length) h += `<div class="empty">No recorded events in this area for the period and event types chosen. Widen the radius, change the filters, or add sources that cover this area.</div>`;
   else h += (evs.length>400?`<div class="find" style="border-left:3px solid var(--warn)"><span>Showing the first 400 of ${evs.length.toLocaleString("en-GB")} events. Sections 2 and 3 use all of them. Narrow the area, the period or the sources to list everything.</span></div>`:"") + evs.slice(0,400).map((e,i)=>`<div class="evrow" id="row-${esc(e._id)}"><div class="d">${esc(e.date)}<br><span class="mono">E${i+1}</span></div><div class="t">
@@ -3119,7 +3120,8 @@ function drawTimeline(all){
   if (S.tlYear && !years.includes(S.tlYear)) S.tlYear=null;
   const evs = S.tlYear ? all.filter(e=>e.date.startsWith(S.tlYear)) : all;
   const yb = years.length>1 ? `<div class="row tlyears"><span class="hint">Years:</span><button class="btn${S.tlYear?"":" on"}" data-y="">All</button>${years.map(y=>`<button class="btn${S.tlYear===y?" on":""}" data-y="${y}">${y} <span class="mono hint">${all.filter(e=>e.date.startsWith(y)).length}</span></button>`).join("")}</div>` : "";
-  const W=Math.max(280,box.clientWidth||520), H=128, AX=70, P=14;
+  S.tlAll=all;
+  const W=Math.max(280,box.clientWidth||520), H=S.tlH||128, AX=Math.round(H*0.55), P=14;
   const days=new Map();
   for (const e of evs){ const k=(e.missionClass==="ground"?"g":"a")+e.date; const d=days.get(k)||{date:e.date,g:e.missionClass==="ground",list:[]}; d.list.push(e); days.set(k,d); }
   const t0=dnum(evs[0].date), t1=dnum(evs.at(-1).date), span=Math.max(1,t1-t0), pad=Math.max(2,span*.03);
@@ -3273,6 +3275,22 @@ function miniExtra(all,evs,idx){
     h.tabIndex=0;
   });
   window.addEventListener("resize",refresh);
+})();
+
+/* ---------- drag handle between the timeline and the small map ---------- */
+(function(){
+  try{ const v=JSON.parse(localStorage.getItem("khm-tlmm")||"{}"); if(v.tl) S.tlH=v.tl; if(v.mm) document.documentElement.style.setProperty("--mmh",v.mm+"px"); }catch{}
+  const mmH=()=>parseInt(getComputedStyle(document.documentElement).getPropertyValue("--mmh"))||300;
+  let raf=0; const redraw=()=>{ cancelAnimationFrame(raf); raf=requestAnimationFrame(()=>{ if(S.tlAll) drawTimeline(S.tlAll); try{ mini&&mini.invalidateSize({pan:false}); }catch{} }); };
+  const save=()=>{ try{ localStorage.setItem("khm-tlmm",JSON.stringify({tl:S.tlH||128,mm:mmH()})); }catch{} };
+  const set=(tl,mm)=>{ S.tlH=Math.max(90,Math.min(420,Math.round(tl))); document.documentElement.style.setProperty("--mmh",Math.max(150,Math.min(800,Math.round(mm)))+"px"); redraw(); };
+  document.addEventListener("pointerdown",ev=>{ const h=ev.target.closest(".vsplit"); if(!h) return; ev.preventDefault(); h.setPointerCapture(ev.pointerId); h.classList.add("drag");
+    const y0=ev.clientY, tl0=S.tlH||128, mm0=mmH();
+    const move=e=>{ const dy=e.clientY-y0; set(tl0+dy, mm0-dy); };
+    const up=()=>{ h.classList.remove("drag"); h.removeEventListener("pointermove",move); h.removeEventListener("pointerup",up); h.removeEventListener("pointercancel",up); save(); };
+    h.addEventListener("pointermove",move); h.addEventListener("pointerup",up); h.addEventListener("pointercancel",up); });
+  document.addEventListener("dblclick",ev=>{ if(!ev.target.closest(".vsplit")) return; set(128,300); save(); });
+  document.addEventListener("keydown",ev=>{ if(!ev.target.closest?.(".vsplit")||(ev.key!=="ArrowUp"&&ev.key!=="ArrowDown")) return; ev.preventDefault(); const d=ev.key==="ArrowDown"?20:-20; set((S.tlH||128)+d, mmH()-d); save(); });
 })();
 const hlLayer=L.layerGroup().addTo(map);
 function highlightEvent(e,row){
