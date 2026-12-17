@@ -720,6 +720,7 @@ header.top .status{margin-left:auto;font-size:12px;color:var(--muted)}
 #splash .sp-st{font-size:12px;color:#8a949e;height:16px;opacity:0;transition:opacity .3s}#splash.slow .sp-st{opacity:1}
 @keyframes sp-pop{to{opacity:1;transform:scale(1)}}@keyframes sp-fade{to{opacity:1}}@keyframes sp-run{0%{transform:translateX(-100%)}100%{transform:translateX(340%)}}
 @media (prefers-reduced-motion:reduce){#splash .sd,#splash .sp-wm,#splash .sp-sub{animation:none;opacity:1;transform:none}#splash .sp-bar i{animation:none;width:100%}}
+body:not(.owner) .ownonly{display:none!important}
 .app{flex:1;min-height:0;display:grid;grid-template-columns:var(--lw,300px) 1fr var(--rw,440px);position:relative}.split{position:absolute;top:0;bottom:0;width:10px;margin-left:-5px;cursor:col-resize;z-index:1200;touch-action:none}.split::after{content:"";position:absolute;left:4px;top:0;bottom:0;width:2px;background:transparent;transition:background .15s}.split:hover::after,.split.drag::after{background:var(--sel)}.split .grip{position:absolute;top:50%;left:1px;width:8px;height:38px;margin-top:-19px;border-radius:4px;background:var(--panel);border:1px solid var(--line);box-shadow:0 1px 3px rgba(0,0,0,.12)}.split .grip::before{content:"";position:absolute;left:2px;top:9px;bottom:9px;width:2px;border-left:1px dotted var(--muted);border-right:1px dotted var(--muted)}.split.l{left:var(--lw,300px)}.split.r{left:calc(100% - var(--rw,440px))}body.reviewing .split.l{left:var(--lwr,380px)}body.reviewing .split.r{left:calc(100% - var(--rwr,470px))}body.dragging{cursor:col-resize;user-select:none}body.dragging iframe,body.dragging #map{pointer-events:none}
 @media (max-width:1100px){.split{display:none}.app{grid-template-columns:280px 1fr;grid-template-rows:1fr auto}.report{grid-column:1 / -1;max-height:none;border-left:0;border-top:1px solid var(--line)}}
 @media (max-width:720px){.app{display:flex;flex-direction:column;overflow:auto}#mapwrap{height:60vh;flex:none}.side,.report{overflow:visible;max-height:none}}
@@ -1024,10 +1025,10 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
       </div>
       <div class="group" id="wctl" data-title="Analysis weights">
         <span class="lbl">Analysis weights · your own conditions</span>
-        <span class="hint">Sensitivity score (Bavaria): how much each source counts</span>
-        <div class="row"><label class="hint wl" for="w-f">Finds</label><input type="range" id="w-f" min="0" max="100" step="5" style="flex:1"><span class="mono wv" id="w-fv"></span></div>
-        <div class="row"><label class="hint wl" for="w-a">Air attacks</label><input type="range" id="w-a" min="0" max="100" step="5" style="flex:1"><span class="mono wv" id="w-av"></span></div>
-        <div class="row"><label class="hint wl" for="w-g">Ground fighting</label><input type="range" id="w-g" min="0" max="100" step="5" style="flex:1"><span class="mono wv" id="w-gv"></span></div>
+        <span class="hint ownonly">Sensitivity score (Bavaria): how much each source counts</span>
+        <div class="row ownonly"><label class="hint wl" for="w-f">Finds</label><input type="range" id="w-f" min="0" max="100" step="5" style="flex:1"><span class="mono wv" id="w-fv"></span></div>
+        <div class="row ownonly"><label class="hint wl" for="w-a">Air attacks</label><input type="range" id="w-a" min="0" max="100" step="5" style="flex:1"><span class="mono wv" id="w-av"></span></div>
+        <div class="row ownonly"><label class="hint wl" for="w-g">Ground fighting</label><input type="range" id="w-g" min="0" max="100" step="5" style="flex:1"><span class="mono wv" id="w-gv"></span></div>
         <span class="hint">Rate an area <b>high</b> when</span>
         <div class="row"><label class="hint wl" for="w-he">High explosive (t) ≥</label><input type="number" id="w-he" min="0" step="10" style="width:84px"></div>
         <div class="row"><label class="hint wl" for="w-hv">Heavy-bomber attacks ≥</label><input type="number" id="w-hv" min="1" step="1" style="width:84px"></div>
@@ -1185,7 +1186,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261208-2245"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261217-1850"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -1680,7 +1681,7 @@ $("#to").onchange=()=>{S.to=$("#to").value||"2100-01-01"; drawEvents(); render()
 $("#classes").innerHTML = Object.entries(CLASSES).filter(([k])=>!["recon","transport"].includes(k)).map(([k,c])=>`<label class="chk"><input type="checkbox" data-cl="${k}" checked><span class="dot" style="background:var(${c.v})"></span>${esc(c.label)}</label>`).join("");
 $("#classes").querySelectorAll("input").forEach(i=>i.onchange=()=>{ i.checked?S.classes.add(i.dataset.cl):S.classes.delete(i.dataset.cl); if(i.dataset.cl==="other"){["recon","transport"].forEach(k=>i.checked?S.classes.add(k):S.classes.delete(k));} drawEvents(); render(); });
 const LAYERS={sens:"Sensitivity map (finds + war events)",finds:"Find reports – points (owner)",urban:"Built-up areas",rail:"Railways",roads:"Major roads",rivers:"Rivers and lakes",districts:"District borders (DE)"};
-$("#layers").innerHTML = Object.entries(LAYERS).map(([k,l])=>`<label class="chk"><input type="checkbox" data-ly="${k}" ${S.layers[k]?"checked":""}>${l}</label>`).join("");
+$("#layers").innerHTML = Object.entries(LAYERS).map(([k,l])=>`<label class="chk${k==="sens"?" ownonly":""}"><input type="checkbox" data-ly="${k}" ${S.layers[k]?"checked":""}>${l}</label>`).join("");
 $("#layers").querySelectorAll("input").forEach(i=>i.onchange=()=>{S.layers[i.dataset.ly]=i.checked; if(i.dataset.ly==="sens"){ drawSens(); renderSoon(); } else if(i.dataset.ly==="finds") drawFindPts(); else applyLayers();});
 document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{ document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-selected",x===b)); document.querySelectorAll(".pane").forEach(p=>p.hidden=p.id!==b.dataset.pane); if(b.dataset.pane==="p-rev") revOpen(); else if(document.body.classList.contains("reviewing")) revClose(); });
 function legend(){
@@ -1905,7 +1906,7 @@ function render(){
   const srcIds=[...new Set(evs.map(e=>e.sourceId))];
   let h = `<div class="head"><span class="lbl">Historisch-genetische Rekonstruktion</span><h2>${areaTxt}</h2>
     <div class="meta">${coords}${esc(S.from)} – ${esc(S.to)} · ${evs.length} recorded event${evs.length===1?"":"s"} from ${srcIds.length} source${srcIds.length===1?"":"s"}</div>
-    <div class="row"><button class="btn" data-jump="sec1">Events</button><button class="btn" data-jump="sec2">Ordnance</button><button class="btn" data-jump="sec3">Finds</button><button class="btn" data-jump="sec4">Sensitivity</button></div>
+    <div class="row"><button class="btn" data-jump="sec1">Events</button><button class="btn" data-jump="sec2">Ordnance</button><button class="btn" data-jump="sec3">Finds</button>${KHM.isOwner?`<button class="btn" data-jump="sec4">Sensitivity</button>`:""}</div>
     <div class="row"><button class="btn" id="copyrep">Copy report</button><button class="btn" id="exp-png" title="Download the map as an image">Map PNG</button><button class="btn" id="exp-pdf" title="Map, timeline and tables as a printable report">Report PDF</button><button class="btn" id="exp-csv" title="All events of this area as a table for Excel">Table CSV</button>${S.sample?`<select id="nlang" aria-label="Language"><option value="German">Deutsch</option><option value="English">English</option></select><button class="btn primary" id="narrate">Write report text</button>`:""}</div>
     </div><div id="narrbox" class="narr" style="margin:12px 16px 0" ${S.narrKey===areaTxt&&S.narrHtml?"":"hidden"}>${S.narrKey===areaTxt?S.narrHtml||"":""}</div>
     ${S.sample&&evs.length?`<div class="chat"><span class="lbl">Ask about this area</span><div class="row" style="flex-wrap:wrap;gap:4px">${CHAT_PRESETS.map((q,i)=>`<button class="btn chip" data-cp="${i}">${esc(q[0])}</button>`).join("")}</div><div id="chatlog">${(S.chat[areaTxt]||[]).map(chatHtml).join("")}</div><div class="row"><input type="text" id="chatq" placeholder="e.g. Which units fought here in April 1945?" style="flex:1"><button class="btn primary" id="chatgo">Ask</button></div></div>`:!S.sample&&evs.length?`<div class="chat"><span class="hint">Report text and questions are available to the map owner. ${KHM.isOwner?"":"Sign in as owner to use them."}</span></div>`:""}`;
@@ -2049,7 +2050,7 @@ let sensMask=null;
 async function drawSens(){
   if (sensHeat){ map.removeLayer(sensHeat); sensHeat=null; }
   if (sensMask){ map.removeLayer(sensMask); sensMask=null; }
-  if (!S.layers.sens){ $("#senslegend").hidden=true; return; }
+  if (!S.layers.sens || !KHM.isOwner){ $("#senslegend").hidden=true; return; }
   await loadSens(); const cells=computeSens(); const G=SENS.grid;
   if (SENS.bav){ // dim everything outside Bavaria and outline the covered area
     const g=SENS.bav.geometry, rings=g.type==="Polygon"?[g.coordinates[0]]:g.coordinates.map(p=>p[0]);
@@ -2104,6 +2105,7 @@ async function importFinds(file){
   }catch(e){ $("#fmsg").textContent="Could not import: "+(e.message||e.code||"error"); }
 }
 function sensSection(){
+  if (!KHM.isOwner) return "";
   const G=SENS.grid;
   let h=`<div class="sec" id="sec4"><h3><span class="n">4</span>Sensitivity map <span class="de">Sensibilität aus Fundmunition und Kriegsereignissen</span></h3>`;
   if (!G||!SENS.cells){ return h+`<div class="empty">Loading…</div></div>`; }
@@ -3085,6 +3087,8 @@ async function importBundle(file){
 /* ---------- account, visitor mode, filters UI ---------- */
 function renderAuth(){
   const box=$("#authbox");
+  document.body.classList.toggle("owner",!!KHM.isOwner);
+  if (!KHM.isOwner && S.layers.sens){ S.layers.sens=false; const l=document.querySelector('[data-ly="sens"]'); if(l) l.checked=false; drawSens(); }
   if (!KHM.configured) box.innerHTML=`<span class="pill" style="color:var(--warn)">Local only · set up config.js</span>`;
   else if (KHM.isOwner) box.innerHTML=`<span class="pill" style="color:var(--ok)">Owner · ${esc(KHM.email)}</span><button class="btn" id="rev-btn">Review</button><button class="btn" id="vis-btn">Visitors</button><button class="btn" id="logout">Sign out</button>`;
   else box.innerHTML=`<span class="pill">Visitor</span><button class="btn" id="login">Owner sign-in</button>`;
