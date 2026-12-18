@@ -1111,10 +1111,12 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
   <div class="dlg" role="dialog" aria-modal="true" aria-labelledby="mg-title" style="max-width:440px">
     <div class="dh"><h2 id="mg-title">Welcome to KAMI Kampfmittel Atlas</h2></div>
     <div class="db"><span class="hint">Before you start, please tell me your name. It helps me see who uses the tool and who to talk to about feedback.</span>
+      <div class="find" id="g-soon" style="border-left:3px solid var(--accent)"><b>Open to everyone until 23 December 2026</b><span>From 24 December, KAMI Atlas is available on request. Tick the box below with your e-mail and company, and you'll get a personal access link for the time after that.</span></div>
       <div class="group"><label for="g-name">Name *</label><input type="text" id="g-name" autocomplete="name" maxlength="120"></div>
       <div class="group"><label for="g-comp">Company / organisation <span class="hint">(optional)</span></label><input type="text" id="g-comp" autocomplete="organization" maxlength="160"></div>
       <div class="group"><label for="g-role">Role <span class="hint">(optional)</span></label><input type="text" id="g-role" autocomplete="organization-title" maxlength="120" placeholder="e.g. Fachplaner Kampfmittel, GIS analyst"></div>
       <div class="group"><label for="g-mail">E-mail <span class="hint">(optional, only if you'd like me to reply)</span></label><input type="text" id="g-mail" autocomplete="email" maxlength="200"></div>
+      <label class="chk" id="g-later-l"><input type="checkbox" id="g-later">Send me a personal access link for after 24 December (needs e-mail and company)</label>
       <label class="chk"><input type="checkbox" id="g-ok">I agree that my name (and company, if given) is stored so the map owner can see who uses the tool.</label>
       <span class="hint">Stored only for this purpose, never shared or sold. To have your entry deleted, message Sumit Rahangdale on LinkedIn.</span>
       <span class="hint" id="g-msg" style="color:var(--warn)"></span></div>
@@ -1212,7 +1214,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261218-1430"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261218-1420"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -3161,6 +3163,7 @@ async function visitorGate(){
   if (KHM.isOwner || !KHM.configured) return;
   if (accessNeeded()){ const a=await accessCheck(); if(!a.ok){ showAccessGate(a); return; } if(a.fresh) setTimeout(()=>toast(`Welcome${a.name?", "+a.name:""}. Your access is valid until ${fmtDay(a.until)}.`,5000),600); }
   if (visitorKnown()) return;
+  if (Date.now()>=ACCESS_FROM.getTime()){ $("#g-soon")&&($("#g-soon").hidden=true); $("#g-later-l")&&($("#g-later-l").hidden=true); }
   const m=$("#m-gate"); m.hidden=false; setTimeout(()=>$("#g-name").focus(),50);
   $("#g-owner").onclick=()=>{ m.hidden=true; openModal("#m-login"); $("#li-email").focus(); $("#m-login").querySelector("[data-close]").addEventListener("click",()=>{ if(!KHM.isOwner) m.hidden=false; },{once:true}); };
   const go=async()=>{
@@ -3168,10 +3171,13 @@ async function visitorGate(){
     const msg=$("#g-msg");
     if (name.length<2) { msg.textContent="Please enter your name."; $("#g-name").focus(); return; }
     if (email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { msg.textContent="The e-mail address doesn't look right (or leave it empty)."; $("#g-mail").focus(); return; }
+    const later=$("#g-later")?.checked;
+    if (later && (!email || company.length<2)) { msg.textContent="For an access link after 24 December, please add your e-mail and company."; (email?$("#g-comp"):$("#g-mail")).focus(); return; }
     if (!$("#g-ok").checked) { msg.textContent="Please tick the box to agree."; return; }
     const b=$("#g-go"); b.disabled=true; b.textContent="Starting…"; msg.textContent="";
     const row={name,company:company||null,role:role||null,email:email||null,lang:(navigator.language||"").slice(0,20)};
     try{ await KHM.registerVisitor(row); }catch(e){ console.warn("visitor not stored",e); }
+    if (later) try{ await KHM.requestAccess({name,email,company,role:role||null,reason:"Asked on the welcome screen before 24 Dec"}); toast("Thank you. You'll get a personal access link by e-mail for the time after 24 December.",5000); }catch(e){ console.warn("access request not stored",e); }
     try{ localStorage.setItem(VKEY,JSON.stringify({name,company:company||"",at:new Date().toISOString()})); }catch{}
     m.hidden=true;
   };
