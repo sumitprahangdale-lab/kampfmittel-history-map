@@ -853,7 +853,7 @@ ul.steps{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:3px;f
 .empty{color:var(--muted);font-size:13px;padding:6px 0}
 /* dialogs */
 .modal{position:fixed;inset:0;z-index:2000;background:color-mix(in srgb,#000 45%,transparent);display:flex;align-items:center;justify-content:center;padding:16px}
-.modal[hidden]{display:none}.modal.gate{z-index:2100;backdrop-filter:blur(3px)}
+.modal[hidden]{display:none}.modal.gate{z-index:2100;backdrop-filter:blur(3px)}.modal.access{background:#f7f8f5;backdrop-filter:none}.modal.access .dlg{box-shadow:0 8px 30px rgba(0,0,0,.12)}#ac-why{width:100%;font:inherit;resize:vertical}.acrow .row{margin-top:4px}
 .dlg{background:var(--panel);border:1px solid var(--line);border-radius:6px;width:min(760px,100%);max-height:90vh;display:flex;flex-direction:column}
 .dlg .dh{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line)}
 .dlg .dh h2{font-size:20px}
@@ -1081,6 +1081,30 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <nav class="mnav" id="mnav"><button data-mv="side"><b>☰</b>Controls</button><button data-mv="map" class="on"><b>◎</b>Map</button><button data-mv="report"><b>▤</b>Report</button></nav>
+<div class="modal gate access" id="m-access" hidden>
+  <div class="dlg" role="dialog" aria-modal="true" aria-labelledby="ac-title" style="max-width:470px">
+    <div class="dh" style="gap:10px;justify-content:flex-start"><svg width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="3" width="34" height="34" rx="2" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M14.3 3v34M25.7 3v34M3 14.3h34M3 25.7h34" stroke="#9aa39e" stroke-width="1.4"/><circle cx="14.3" cy="14.3" r="3" fill="currentColor"/><circle cx="25.7" cy="14.3" r="2.4" fill="currentColor"/><circle cx="25.7" cy="25.7" r="3.8" fill="#b42318"/></svg><h2 id="ac-title">KAMI Kampfmittel Atlas · access on request</h2></div>
+    <div class="db">
+      <span class="hint" id="ac-note" style="color:var(--warn)"></span>
+      <div id="ac-form" style="display:flex;flex-direction:column;gap:8px">
+        <span class="hint">The prototype is open to professionals in Kampfmittel, archives and research. Send a short request, and you'll get a personal access link by e-mail.</span>
+        <div class="group"><label for="ac-name">Name *</label><input type="text" id="ac-name" autocomplete="name" maxlength="120"></div>
+        <div class="group"><label for="ac-mail">E-mail *</label><input type="text" id="ac-mail" autocomplete="email" maxlength="200" placeholder="name@company.de"></div>
+        <div class="group"><label for="ac-comp">Company / organisation *</label><input type="text" id="ac-comp" autocomplete="organization" maxlength="160"></div>
+        <div class="group"><label for="ac-role">Role <span class="hint">(optional)</span></label><input type="text" id="ac-role" autocomplete="organization-title" maxlength="120" placeholder="e.g. Fachplaner Kampfmittel, archivist, GIS analyst"></div>
+        <div class="group"><label for="ac-why">What would you like to use it for? <span class="hint">(optional)</span></label><textarea id="ac-why" maxlength="1000" rows="2"></textarea></div>
+        <label class="chk"><input type="checkbox" id="ac-ok">I agree that these details are stored so Sumit Rahangdale can reply and grant access.</label>
+        <span class="hint">Used only for this purpose, never shared or sold. To have your details deleted, message Sumit Rahangdale on LinkedIn.</span>
+        <span class="hint" id="ac-msg" style="color:var(--warn)"></span>
+        <div class="row" style="justify-content:flex-end"><button class="btn primary" id="ac-go">Request access</button></div>
+      </div>
+      <div id="ac-done" hidden><b>Thank you, your request has been sent.</b><span class="hint" style="display:block;margin-top:4px">You'll receive a personal access link by e-mail, usually within a few days.</span></div>
+      <span class="lbl" style="margin-top:6px">Already have a link?</span>
+      <div class="row"><input type="text" id="ac-link" placeholder="Paste your access link" style="flex:1"><button class="btn" id="ac-open">Open</button></div>
+    </div>
+    <div class="df" style="justify-content:flex-start"><button class="btn" id="ac-owner">Owner sign-in</button></div>
+  </div>
+</div>
 <div class="modal gate" id="m-gate" hidden>
   <div class="dlg" role="dialog" aria-modal="true" aria-labelledby="mg-title" style="max-width:440px">
     <div class="dh"><h2 id="mg-title">Welcome to KAMI Kampfmittel Atlas</h2></div>
@@ -1103,9 +1127,9 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
   </div>
 </div>
 <div class="modal" id="m-vis" hidden>
-  <div class="dlg" role="dialog" aria-modal="true" aria-labelledby="mv-title" style="max-width:520px">
-    <div class="dh"><h2 id="mv-title">Who used the map</h2><button class="btn x" data-close>Close</button></div>
-    <div class="db" id="m-vis-body"><span class="hint">Loading…</span></div>
+  <div class="dlg" role="dialog" aria-modal="true" aria-labelledby="mv-title" style="max-width:680px">
+    <div class="dh"><h2 id="mv-title">Access and visitors</h2><button class="btn x" data-close>Close</button></div>
+    <div class="db"><details open><summary class="lbl" style="cursor:pointer">Access requests</summary><div id="m-acc-body" style="display:flex;flex-direction:column;gap:6px"><span class="hint">Loading…</span></div></details><div id="m-vis-body"><span class="hint">Loading…</span></div></div>
   </div>
 </div>
 <div class="modal" id="m-login" hidden>
@@ -1186,7 +1210,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261217-1850"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261218-1400"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -3039,10 +3063,84 @@ function revRule(written, sourceId){
 
 /* ---------- visitor gate: name + company before use ---------- */
 const VKEY="khm-visitor";
+/* ---------- access on request (from ACCESS_FROM on) ---------- */
+const ACCESS_FROM=new Date("2026-12-24T00:00:00+01:00"), AKEY="khm-access", ACCESS_DEFAULT_UNTIL="2027-01-31";
+const accessNeeded=()=>Date.now()>=ACCESS_FROM.getTime() && KHM.configured && !KHM.isOwner;
+const fmtDay=d=>new Date(d).toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"});
+function newToken(){ const a=new Uint8Array(24); crypto.getRandomValues(a); return [...a].map(b=>"abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ23456789"[b%57]).join(""); }
+const accessLink=t=>location.origin+location.pathname+"?access="+t;
+async function accessCheck(){
+  const url=new URL(location.href), fromUrl=url.searchParams.get("access");
+  let st=null; try{ st=JSON.parse(localStorage.getItem(AKEY)||"null"); }catch{}
+  const token=fromUrl||st?.token;
+  if (fromUrl){ url.searchParams.delete("access"); history.replaceState(null,"",url.pathname+(url.search||"")+url.hash); }
+  if (!token) return {ok:false};
+  try{
+    const r=await KHM.checkAccess(token);
+    if (!r){ try{ localStorage.removeItem(AKEY); }catch{} return {ok:false, expired:!!st, until:st?.until}; }
+    const rec={token,until:r.expires_at,name:r.name,company:r.company};
+    try{ localStorage.setItem(AKEY,JSON.stringify(rec)); if(!visitorKnown()) localStorage.setItem(VKEY,JSON.stringify({name:r.name,company:r.company||"",at:new Date().toISOString()})); }catch{}
+    return {ok:true, ...rec, fresh:!!fromUrl};
+  }catch(e){ // database not reachable: trust a stored, unexpired link for now
+    if (st?.until && new Date(st.until)>new Date()) return {ok:true, ...st};
+    return {ok:false, offline:true};
+  }
+}
+function showAccessGate(info){
+  const m=$("#m-access"); m.hidden=false;
+  $("#ac-note").textContent = info?.expired ? `Your access link has ended${info.until?` (${fmtDay(info.until)})`:""}. Request a new one below.` : info?.offline ? "The access check is not reachable right now. Please try again in a few minutes, or request access below." : "";
+  setTimeout(()=>$("#ac-name").focus(),50);
+  $("#ac-owner").onclick=()=>{ m.hidden=true; openModal("#m-login"); $("#li-email").focus(); $("#m-login").querySelector("[data-close]").addEventListener("click",()=>{ if(!KHM.isOwner) m.hidden=false; },{once:true}); };
+  $("#ac-open").onclick=()=>{ const v=$("#ac-link").value.trim(); const t=(v.match(/access=([A-Za-z0-9]{24,})/)||v.match(/^([A-Za-z0-9]{24,})$/)||[])[1]; if(!t){ $("#ac-msg").textContent="That doesn't look like an access link."; return; } location.href=accessLink(t); };
+  const send=async()=>{
+    const v=id=>$(id).value.trim(), name=v("#ac-name"), email=v("#ac-mail"), company=v("#ac-comp"), role=v("#ac-role"), reason=v("#ac-why"), msg=$("#ac-msg");
+    if (name.length<2){ msg.textContent="Please enter your name."; $("#ac-name").focus(); return; }
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){ msg.textContent="Please enter a valid e-mail address, so the link can be sent to you."; $("#ac-mail").focus(); return; }
+    if (company.length<2){ msg.textContent="Please enter your company or organisation."; $("#ac-comp").focus(); return; }
+    if (!$("#ac-ok").checked){ msg.textContent="Please tick the box to agree."; return; }
+    const b=$("#ac-go"); b.disabled=true; b.textContent="Sending…"; msg.textContent="";
+    try{ await KHM.requestAccess({name,email,company,role:role||null,reason:reason||null});
+      $("#ac-form").hidden=true; $("#ac-done").hidden=false; }
+    catch(e){ msg.textContent="The request could not be sent: "+(e.message||e)+". Please try again or message Sumit Rahangdale on LinkedIn."; b.disabled=false; b.textContent="Request access"; }
+  };
+  $("#ac-go").onclick=send;
+}
+/* owner: requests and links */
+async function renderAccess(box){
+  if (!box||!KHM.isOwner) return;
+  let list=[], err=""; try{ list=await KHM.listAccess(); }catch(e){ err=e.message||String(e); }
+  const pend=list.filter(r=>r.status==="pending"), appr=list.filter(r=>r.status==="approved"), rej=list.filter(r=>r.status==="rejected");
+  const live=r=>r.expires_at&&new Date(r.expires_at)>new Date();
+  const mail=r=>`mailto:${encodeURIComponent(r.email)}?subject=${encodeURIComponent("Your access to KAMI Kampfmittel Atlas")}&body=${encodeURIComponent(`Hello ${r.name},\n\nthank you for your interest in KAMI Kampfmittel Atlas. Here is your personal access link, valid until ${fmtDay(r.expires_at)}:\n\n${accessLink(r.token)}\n\nI'd be glad to hear your feedback.\n\nBest regards,\nSumit Rahangdale`)}`;
+  const row=(r,act)=>`<div class="find acrow"><b>${esc(r.name)} · ${esc(r.company)}</b><span class="hint">${esc(r.email)}${r.role?` · ${esc(r.role)}`:""} · requested ${new Date(r.created_at).toLocaleDateString("de-DE")}</span>${r.reason?`<span>${esc(r.reason)}</span>`:""}${act}</div>`;
+  box.innerHTML=`<span class="hint">From ${fmtDay(ACCESS_FROM)}, visitors need a personal link. You see requests here and send each link yourself by e-mail.</span>
+   ${err?`<span class="hint" style="color:var(--warn)">${esc(err)}. Did you run supabase/update-5-access-on-request.sql?</span>`:""}
+   <span class="lbl">Waiting for you (${pend.length})</span>
+   ${pend.map(r=>row(r,`<div class="row" style="flex-wrap:wrap"><label class="hint">valid until <input type="date" data-until="${r.id}" value="${ACCESS_DEFAULT_UNTIL}"></label><button class="btn primary" data-ok="${r.id}">Approve</button><button class="btn" data-no="${r.id}">Decline</button></div>`)).join("")||`<span class="hint">No open requests.</span>`}
+   <span class="lbl">Approved (${appr.length})</span>
+   ${appr.map(r=>row(r,`<div class="row" style="flex-wrap:wrap"><span class="hint" style="color:${live(r)?"var(--ok)":"var(--warn)"}">${live(r)?"valid until":"ended"} ${fmtDay(r.expires_at)}</span><button class="btn" data-copy="${r.id}">Copy link</button><a class="btn" href="${mail(r)}">E-mail link</a><label class="hint">change to <input type="date" data-until="${r.id}" value="${String(r.expires_at).slice(0,10)}"></label><button class="btn" data-ext="${r.id}">Save date</button><button class="btn" data-del="${r.id}">Remove</button></div>`)).join("")||`<span class="hint">None yet.</span>`}
+   ${rej.length?`<span class="lbl">Declined (${rej.length})</span>${rej.map(r=>row(r,`<div class="row"><button class="btn" data-ok="${r.id}">Approve after all</button><button class="btn" data-del="${r.id}">Remove</button></div>`)).join("")}`:""}
+   <span class="lbl">Give someone access directly</span>
+   <div class="row" style="flex-wrap:wrap;gap:6px"><input type="text" id="acn-name" placeholder="Name *" style="flex:1;min-width:120px"><input type="text" id="acn-comp" placeholder="Company *" style="flex:1;min-width:120px"><input type="text" id="acn-mail" placeholder="E-mail *" style="flex:1;min-width:160px"><input type="date" id="acn-until" value="${ACCESS_DEFAULT_UNTIL}"><button class="btn" id="acn-go">Create link</button></div>
+   <span class="hint" id="acn-msg"></span>`;
+  const byId=new Map(list.map(r=>[r.id,r]));
+  const until=id=>{ const v=box.querySelector(`[data-until="${id}"]`)?.value||ACCESS_DEFAULT_UNTIL; return new Date(v+"T23:59:59+01:00").toISOString(); };
+  box.querySelectorAll("[data-ok]").forEach(b=>b.onclick=async()=>{ b.disabled=true; await KHM.decideAccess(b.dataset.ok,{status:"approved",token:byId.get(b.dataset.ok).token||newToken(),expires_at:until(b.dataset.ok)}); renderAccess(box); });
+  box.querySelectorAll("[data-no]").forEach(b=>b.onclick=async()=>{ b.disabled=true; await KHM.decideAccess(b.dataset.no,{status:"rejected"}); renderAccess(box); });
+  box.querySelectorAll("[data-ext]").forEach(b=>b.onclick=async()=>{ b.disabled=true; await KHM.decideAccess(b.dataset.ext,{expires_at:until(b.dataset.ext)}); renderAccess(box); });
+  box.querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>confirmDlg("Remove this entry? An approved link stops working.",async()=>{ await KHM.deleteAccess(b.dataset.del); renderAccess(box); }));
+  box.querySelectorAll("[data-copy]").forEach(b=>b.onclick=async()=>{ try{ await navigator.clipboard.writeText(accessLink(byId.get(b.dataset.copy).token)); b.textContent="Copied"; }catch{ prompt("Copy this link:",accessLink(byId.get(b.dataset.copy).token)); } });
+  $("#acn-go").onclick=async()=>{ const n=$("#acn-name").value.trim(), c=$("#acn-comp").value.trim(), e=$("#acn-mail").value.trim(), msg=$("#acn-msg");
+    if(n.length<2||c.length<2||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e)){ msg.textContent="Name, company and a valid e-mail are needed."; return; }
+    try{ await KHM.createAccess({name:n,company:c,email:e,status:"approved",token:newToken(),expires_at:new Date($("#acn-until").value+"T23:59:59+01:00").toISOString()}); renderAccess(box); }catch(err){ msg.textContent="Could not create the link: "+(err.message||err); } };
+}
+
 function visitorKnown(){ try{ return !!JSON.parse(localStorage.getItem(VKEY)||"null")?.name; }catch{ return false; } }
 async function visitorGate(){
   try{ await KHM.ready(); }catch{}
-  if (KHM.isOwner || visitorKnown() || !KHM.configured) return;
+  if (KHM.isOwner || !KHM.configured) return;
+  if (accessNeeded()){ const a=await accessCheck(); if(!a.ok){ showAccessGate(a); return; } if(a.fresh) setTimeout(()=>toast(`Welcome${a.name?", "+a.name:""}. Your access is valid until ${fmtDay(a.until)}.`,5000),600); }
+  if (visitorKnown()) return;
   const m=$("#m-gate"); m.hidden=false; setTimeout(()=>$("#g-name").focus(),50);
   $("#g-owner").onclick=()=>{ m.hidden=true; openModal("#m-login"); $("#li-email").focus(); $("#m-login").querySelector("[data-close]").addEventListener("click",()=>{ if(!KHM.isOwner) m.hidden=false; },{once:true}); };
   const go=async()=>{
@@ -3095,7 +3193,7 @@ function renderAuth(){
   $("#logout")&&($("#logout").onclick=()=>KHM.signOut());
   $("#t-rev").hidden=!KHM.isOwner;
   $("#rev-btn")&&($("#rev-btn").onclick=()=>{ if(document.body.classList.contains("reviewing")){ document.querySelector(".tabs button").click(); $("#rev-btn").textContent="Review"; return; } $("#t-rev").click(); $("#rev-btn").textContent="Close review"; if(isPhone()) mview("side"); });
-  $("#vis-btn")&&($("#vis-btn").onclick=()=>{ openModal("#m-vis"); renderVisitors($("#m-vis-body")); });
+  $("#vis-btn")&&($("#vis-btn").onclick=()=>{ openModal("#m-vis"); renderAccess($("#m-acc-body")); renderVisitors($("#m-vis-body")); });
   $("#login")&&($("#login").onclick=()=>{ openModal("#m-login"); $("#li-email").focus(); });
   const mb=$("#modebox");
   mb.innerHTML = KHM.isOwner

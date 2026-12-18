@@ -242,6 +242,13 @@
     },
     async listVisitors() { if (!state.isOwner) return []; const { data, error } = await sb.from("visitors").select("*").order("created_at", { ascending: false }).limit(1000); if (error) throw new Error(error.message); return data || []; },
     async deleteVisitor(id) { if (!state.isOwner) return; await sb.from("visitors").delete().eq("id", id); },
+    /* access on request */
+    async requestAccess(row) { if (!sb) throw new Error("not configured"); const { error } = await sb.from("access_requests").insert(row); if (error) throw error; return true; },
+    async checkAccess(token) { if (!sb) return null; const { data, error } = await sb.rpc("check_access", { p_token: token }); if (error) throw error; return (data && data[0]) || null; },
+    async listAccess() { if (!state.isOwner) return []; const { data, error } = await sb.from("access_requests").select("*").order("created_at", { ascending: false }).limit(1000); if (error) throw new Error(error.message); return data || []; },
+    async decideAccess(id, patch) { if (!state.isOwner) return; const { error } = await sb.from("access_requests").update({ ...patch, decided_at: new Date().toISOString() }).eq("id", id); if (error) throw new Error(error.message); },
+    async createAccess(row) { if (!state.isOwner) return; const { error } = await sb.from("access_requests").insert({ ...row, decided_at: new Date().toISOString() }); if (error) throw new Error(error.message); },
+    async deleteAccess(id) { if (!state.isOwner) return; await sb.from("access_requests").delete().eq("id", id); },
     isLocal: (col, id) => !state.isOwner && state.local[col] ? state.local[col].has(id) : false,
     localCount: () => COLS.reduce((n, c) => n + state.local[c].size, 0),
     ready: () => state.ready
