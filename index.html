@@ -720,6 +720,7 @@ header.top .status{margin-left:auto;font-size:12px;color:var(--muted)}
 #splash .sp-st{font-size:12px;color:#8a949e;height:16px;opacity:0;transition:opacity .3s}#splash.slow .sp-st{opacity:1}
 @keyframes sp-pop{to{opacity:1;transform:scale(1)}}@keyframes sp-fade{to{opacity:1}}@keyframes sp-run{0%{transform:translateX(-100%)}100%{transform:translateX(340%)}}
 @media (prefers-reduced-motion:reduce){#splash .sd,#splash .sp-wm,#splash .sp-sub{animation:none;opacity:1;transform:none}#splash .sp-bar i{animation:none;width:100%}}
+body.atlas #map{background:#d6e6ef}.atlas-relief{filter:grayscale(1) contrast(.85) brightness(1.08)}body.atlas .leaflet-tile-pane{}
 body:not(.owner) .ownonly{display:none!important}
 .app{flex:1;min-height:0;display:grid;grid-template-columns:var(--lw,300px) 1fr var(--rw,440px);position:relative}.split{position:absolute;top:0;bottom:0;width:10px;margin-left:-5px;cursor:col-resize;z-index:1200;touch-action:none}.split::after{content:"";position:absolute;left:4px;top:0;bottom:0;width:2px;background:transparent;transition:background .15s}.split:hover::after,.split.drag::after{background:var(--sel)}.split .grip{position:absolute;top:50%;left:1px;width:8px;height:38px;margin-top:-19px;border-radius:4px;background:var(--panel);border:1px solid var(--line);box-shadow:0 1px 3px rgba(0,0,0,.12)}.split .grip::before{content:"";position:absolute;left:2px;top:9px;bottom:9px;width:2px;border-left:1px dotted var(--muted);border-right:1px dotted var(--muted)}.split.l{left:var(--lw,300px)}.split.r{left:calc(100% - var(--rw,440px))}body.reviewing .split.l{left:var(--lwr,380px)}body.reviewing .split.r{left:calc(100% - var(--rwr,470px))}body.dragging{cursor:col-resize;user-select:none}body.dragging iframe,body.dragging #map{pointer-events:none}
 @media (max-width:1100px){.split{display:none}.app{grid-template-columns:280px 1fr;grid-template-rows:1fr auto}.report{grid-column:1 / -1;max-height:none;border-left:0;border-top:1px solid var(--line)}}
@@ -1047,6 +1048,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
           <button class="btn" data-ms="osm">OpenStreetMap</button>
           <button class="btn" data-ms="topo">Terrain</button>
           <button class="btn" data-ms="sat">Satellite</button>
+          <button class="btn" data-ms="atlas" title="Light relief with roads, railways and rivers, no boundaries">Atlas</button>
         </div>
         <div class="group" id="layers"></div>
         <span class="lbl" style="margin-top:4px">EU regions (NUTS)</span>
@@ -1210,7 +1212,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261218-1400"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261218-1430"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -1312,7 +1314,7 @@ async function mapCanvas(area){
   g.fillStyle=dark?"#8fb4c4":"#5b6672"; g.font=`${12.5*pr}px "IBM Plex Sans",Arial,sans-serif`;
   g.fillText(`Period ${S.from} – ${S.to}${S.layers.sens?" · Sensitivity: "+wTxt():""}${$("#sit-on")?.checked&&SIT.days?.[SIT.i]?" · Front line "+fmtDate(SIT.days[SIT.i].date):""}`, 16*pr, 44*pr);
   g.font=`${11*pr}px "IBM Plex Sans",Arial,sans-serif`;
-  g.fillText("KAMI Kampfmittel Atlas · Historisch-genetische Rekonstruktion · Locations approximate, not a clearance certificate · Basemap: Natural Earth, deutschlandGeoJSON"+({osm:", © OpenStreetMap contributors",topo:", © OpenTopoMap, OpenStreetMap contributors",sat:", imagery © Esri, Maxar"}[S.mapStyle]||"")+(Object.keys(NL).some(l=>S.ovl["n"+l])?", NUTS © EuroGeographics":""), 16*pr, m.height+head+20*pr);
+  g.fillText("KAMI Kampfmittel Atlas · Historisch-genetische Rekonstruktion · Locations approximate, not a clearance certificate · Basemap: Natural Earth, deutschlandGeoJSON"+({osm:", © OpenStreetMap contributors",topo:", © OpenTopoMap, OpenStreetMap contributors",sat:", imagery © Esri, Maxar",atlas:", relief © Esri"}[S.mapStyle]||"")+(Object.keys(NL).some(l=>S.ovl["n"+l])?", NUTS © EuroGeographics":""), 16*pr, m.height+head+20*pr);
   return c;
 }
 async function exportPng(area){
@@ -1377,6 +1379,15 @@ map.createPane("labels").style.zIndex=450; map.getPane("labels").style.pointerEv
 const L_ = {};
 const geo = {};
 function style(){
+  if (document.body.classList.contains("atlas")) return {
+    countries:{pane:"land",stroke:false,fillColor:"#f7f9f9",fillOpacity:1},
+    admin1:{pane:"admin",stroke:false,fill:false}, kreise:{pane:"admin",stroke:false,fill:false},
+    urban:{pane:"urban",stroke:false,fillColor:"#efc7bf",fillOpacity:.75},
+    lakes:{pane:"water",stroke:false,fillColor:"#b9d4e4",fillOpacity:1},
+    rivers:f=>({pane:"water",color:"#7fb0cf",weight:Math.max(.7,2.6-(f.properties.scalerank||6)*.25)}),
+    rail:{pane:"lines",color:"#6b747c",weight:.9,opacity:.85,dashArray:null},
+    roads:{pane:"lines",color:"#e0917c",weight:1.1,opacity:.85}
+  };
   return {
     countries:{pane:"land",color:css("--border"),weight:1,fillColor:css("--land"),fillOpacity:1},
     admin1:{pane:"admin",color:css("--border"),weight:.9,fill:true,fillOpacity:0,dashArray:"3 3"},
@@ -1400,7 +1411,7 @@ async function loadBase(){
   ["countries","urban","lakes","rivers","rail","admin1","kreise"].forEach(n=>L_[n]&&L_[n].addTo(map));
   buildLabels(); applyLayers(); buildGazetteer();
   document.querySelectorAll("[data-ms]").forEach(b=>b.onclick=()=>setMapStyle(b.dataset.ms));
-  if (isTiled()) setMapStyle(S.mapStyle);
+  if (S.mapStyle!=="schematic") setMapStyle(S.mapStyle);
   buildLayerUI();
 }
 function restyle(){ const st=style(); for (const n in L_) if (L_[n].setStyle && st[n]) L_[n].setStyle(st[n]); nutsRestyle?.(); drawSelection(); drawEvents(); }
@@ -1447,7 +1458,9 @@ const BASES={
   topo:()=>L.tileLayer("https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png",{maxZoom:17,subdomains:"abc",pane:"tiles",crossOrigin:true,attribution:'Terrain: © <a href="https://opentopomap.org" target="_blank" rel="noopener">OpenTopoMap</a> (CC-BY-SA), SRTM; '+OSM_ATTR}),
   sat:()=>L.tileLayer(ESRI+"World_Imagery/MapServer/tile/{z}/{y}/{x}",{maxZoom:19,pane:"tiles",crossOrigin:true,attribution:"Imagery © Esri, Maxar, Earthstar Geographics"})
 };
-const isTiled=()=>S.mapStyle!=="schematic";
+const isTiled=()=>S.mapStyle!=="schematic"&&S.mapStyle!=="atlas";
+const isAtlas=()=>S.mapStyle==="atlas";
+let atlasRelief=null;
 map.createPane("relief").style.zIndex=205; map.getPane("relief").style.pointerEvents="none"; map.getPane("relief").style.mixBlendMode="multiply";
 map.createPane("ovl").style.zIndex=235; map.getPane("ovl").style.pointerEvents="none";
 map.createPane("nuts").style.zIndex=255;
@@ -1493,10 +1506,15 @@ function buildLayerUI(){
 S.mapStyle = (()=>{ try{ return localStorage.getItem("khm-style")||"schematic"; }catch{ return "schematic"; } })();
 const baseTiles={};
 function setMapStyle(st){
-  if (st!=="schematic" && !BASES[st]) st="schematic";
+  if (st!=="schematic" && st!=="atlas" && !BASES[st]) st="schematic";
   S.mapStyle=st; try{ localStorage.setItem("khm-style",st); }catch{}
   document.querySelectorAll("[data-ms]").forEach(b=>b.classList.toggle("on",b.dataset.ms===st));
-  document.body.classList.toggle("osm",st!=="schematic");
+  document.body.classList.toggle("osm",isTiled());
+  const wasAtlas=document.body.classList.contains("atlas");
+  document.body.classList.toggle("atlas",st==="atlas");
+  if (st==="atlas"){ atlasRelief=atlasRelief||L.tileLayer(ESRI+"Elevation/World_Hillshade/MapServer/tile/{z}/{y}/{x}",{maxZoom:16,maxNativeZoom:15,pane:"relief",opacity:.5,crossOrigin:true,className:"atlas-relief",attribution:"Relief © Esri"}); atlasRelief.addTo(map); }
+  else if (atlasRelief) map.removeLayer(atlasRelief);
+  if (wasAtlas!==(st==="atlas")) restyle();
   for (const k in baseTiles) if (k!==st) map.removeLayer(baseTiles[k]);
   if (BASES[st]){ baseTiles[st]=baseTiles[st]||BASES[st](); baseTiles[st].addTo(map); }
   applyLayers(); buildLabels(); setMiniStyle?.();
@@ -1504,9 +1522,11 @@ function setMapStyle(st){
 function applyLayers(){
   const z = map.getZoom(), lv = S.layers, osm = isTiled();
   const tog = (n,on)=>{ if(!L_[n]) return; on ? L_[n].addTo(map) : map.removeLayer(L_[n]); };
+  const at=isAtlas();
   tog("countries",!osm);
-  tog("urban",lv.urban&&!osm); tog("rail",lv.rail&&!osm); tog("roads",lv.roads&&!osm); tog("rivers",lv.rivers&&!osm); tog("lakes",lv.rivers&&!osm);
-  tog("kreise", lv.districts && (z>=8 || (S.mode==="region" && S.level==="district")));
+  tog("urban",lv.urban&&!osm); tog("rail",(lv.rail||at)&&!osm); tog("roads",(lv.roads||at)&&!osm); tog("rivers",(lv.rivers||at)&&!osm); tog("lakes",(lv.rivers||at)&&!osm);
+  tog("admin1",!at);
+  tog("kreise", !at && lv.districts && (z>=8 || (S.mode==="region" && S.level==="district")));
 }
 
 /* ---------- selection ---------- */
