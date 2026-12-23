@@ -1,0 +1,55 @@
+{
+ "date": "1945-04-22",
+ "place": "Bad Überkingen",
+ "lat": 48.6,
+ "lon": 9.8,
+ "locPrecision": "town",
+ "missionClass": "ground",
+ "targetType": "US troops in the village",
+ "force": "US 44th Infantry Division; German group from Türkheim",
+ "summary": "German attack from Türkheim on US troops in Bad Überkingen failed; about 25 German dead.",
+ "short": "A German group attacked US troops quartered in Bad Überkingen from Türkheim. The attack failed under American fire. Twenty-five graves recall the dead. A village chronicle also reports two tanks knocked out and about 20 shells fired.",
+ "long": "The state's historical atlas names Überkingen among the places of single fights in the upper Fils valley, without giving a day [1]. A notice about a documentary film on the end of the war in the district gives the date 22 April 1945: German soldiers attacked from Türkheim and ran into the fire of alerted American troops. Twenty-five graves in the cemetery recall the dead [2]. An excerpt from the village chronicle, reproduced on a private page, adds details that no better source confirms: fighting from about 05:00 to 07:00 around Kahlenbergstraße and Gartenstraße, two American tanks knocked out, hand grenades, and about 20 shells fired by tank guns from 05:30, probably at the Bollersteige. It counts 25 German and three American dead [3]. Calibre and points of impact are not stated.",
+ "disagreements": [
+  "The film notice speaks of German soldiers from Türkheim [2], the village chronicle of Volkssturm [3]."
+ ],
+ "rating": "moderate",
+ "why": "The state atlas and a documentary by local historians support the fight; the day rests on the film notice and the village chronicle.",
+ "searched": [
+  "Geislingen Steige Kriegsende 1945 Amerikaner Einmarsch 22. April 23. April Altenstadt Panzersperre Beschuss Kuchen Gingen Süßen",
+  "Bad Überkingen 22. April 1945 Gefecht amerikanische Panzer Türkheim gefallene deutsche Soldaten 44th Infantry Division Überkingen",
+  "Gruibingen Überkingen Aufhausen Kämpfe April 1945 Amerikaner Filstal Kriegsende Wiesensteig Deggingen Gefallene"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Die militärische Besetzung von Baden-Württemberg 1945 (Günter Cordes), Historischer Atlas von Baden-Württemberg, Beiwort 7,10",
+   "publisher": "LEO-BW",
+   "origin": "Historischer Atlas von Baden-Württemberg, Cordes",
+   "supports": "fighting near Überkingen in the upper Fils valley, without a day",
+   "url": "https://www.leo-bw.de/media/kgl_atlas/current/delivered/pdf/HABW_7_10.pdf",
+   "page": "9"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Dokumentarfilm über das Kriegsende im Landkreis Göppingen",
+   "publisher": "Filstalexpress",
+   "origin": "Documentary by Stefan Lang and Gerhard Stahl (eyewitness interviews, US archive film)",
+   "supports": "date, failed German attack from Türkheim, 25 soldiers' graves",
+   "url": "https://filstalexpress.de/events/dokumentarfilm-ueber-das-kriegsende-im-landkreis-goeppingen/"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "22. April 1945 (OC163B0), excerpt from the village chronicle",
+   "publisher": "opencaching.de",
+   "origin": "Bad Überkingen village chronicle (Bächtle), printed in Geislinger Zeitung 1995",
+   "supports": "course of the fight, streets, tanks, shells, casualties",
+   "url": "https://www.opencaching.de/viewcache.php?cacheid=194144",
+   "quote": "Es dürften etwa 20 Schuß gefallen sein"
+  }
+ ],
+ "researched": "2026-12-23"
+}

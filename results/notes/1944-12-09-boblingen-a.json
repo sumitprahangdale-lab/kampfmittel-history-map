@@ -1,0 +1,72 @@
+{
+ "eventIds": [
+  "thor-1944-12-09-8423"
+ ],
+ "date": "1944-12-09",
+ "place": "Boblingen",
+ "short": "US raid of 9 December 1944 on Böblingen airfield. The Combat Chronology counts 94 B-17s, THOR 171. One group reports that its bombs fell mainly in fields between the airfield and the Sindelfingen works, with about ten hits on the landing ground.",
+ "long": "The Combat Chronology lists Böblingen airfield as one of three targets around Stuttgart that day, hit by 94 B-17s using G-H radar equipment [1]. THOR gives the same place and type of target but 171 aircraft and 309 t of high explosive, with no incendiaries [2].\n\nThe page of the 457th Bomb Group describes the result. Clouds covered about seven tenths of the sky and the aiming point was not identified. The main concentration fell in fields between the north-western edge of the airfield and the already destroyed Daimler-Benz works at Sindelfingen, with about ten scattered hits on the landing ground. Other bombs fell in open fields near the south-western end. No aircraft of the group was lost [3].\n\nFor ordnance work this means that the fields north-west and south-west of the former airfield matter as much as the airfield itself. This describes one group only; where the others bombed is not known from the opened sources. No opened source names bomb fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 171, Combat Chronology 94."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 48.6903,
+   "lon": 8.9958,
+   "precision": "site",
+   "why": "All sources name the airfield. The position printed by the airfield directory moves the point from the town to the field.",
+   "sources": [
+    1,
+    3,
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 399",
+   "page": "399",
+   "supports": "94 B-17s hit Böblingen airfield using G-H"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-09-8423",
+   "supports": "Date, Böblingen airdrome, 171 B-17s, 309 t high explosive"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Mission No. 157, 9 December 1944",
+   "publisher": "457th Bomb Group Association",
+   "origin": "457th Bomb Group records",
+   "url": "https://457thbombgroupassoc.org/?p=37277",
+   "supports": "Where the bombs of the group fell",
+   "quote": "There were about ten scattered hits on the landing ground itself."
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Böblingen airfield 1915-1945",
+   "publisher": "mil-airfields.de",
+   "origin": "mil-airfields.de",
+   "url": "https://www.mil-airfields.de/de/flugplatz-boeblingen-us-army.htm",
+   "supports": "Position of the airfield, N 48 41 25, E 008 59 45"
+  }
+ ],
+ "rating": "strong",
+ "why": "The Combat Chronology, THOR and a unit account agree on date, force and target.",
+ "searched": [
+  "Böblinger Flughafengeschichten Knoblich Luftangriffe Flugplatz Böblingen"
+ ],
+ "researched": "2026-12-23"
+}

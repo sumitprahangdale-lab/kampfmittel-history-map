@@ -1,0 +1,81 @@
+{
+ "eventIds": [
+  "thor-1944-12-16-8499",
+  "carter-1944-12-16-570-54"
+ ],
+ "date": "1944-12-16",
+ "place": "Bietigheim",
+ "short": "US raid of 16 December 1944 on the marshalling yard at Bietigheim, flown with the raid on Stuttgart in very poor weather. The Combat Chronology counts 33 B-17s, THOR 102.",
+ "long": "The Combat Chronology describes Mission 752: 236 B-17s were sent against rail targets at Stuttgart, but very poor weather made many turn back. 81 bombed the marshalling yard at Stuttgart and 33 the one at 'Bietingheim' [1]. The 1991 edition speaks of the city of Bietigheim [2]. The American Air Museum also lists marshalling yards as the target and notes many aborts because of the weather [4].\n\nTHOR calls the target unidentified and gives 102 B-17s with 255 t of high explosive and 54 t of incendiaries [3]. That is about three times the Chronology's number.\n\nThe date, the town and the force are certain. The aim was the railway yard; where the bombs fell is not known from the sources opened. A photo caption for the raid on Stuttgart the same day says cloud hid that target [5]. The local history journal that might describe the damage refused access. No opened source names bomb fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 102, Combat Chronology 33.",
+  "Target: THOR unidentified, 1991 chronology the city, expanded chronology the marshalling yard."
+ ],
+ "suggestions": [
+  {
+   "field": "targetType",
+   "to": "marshalling yard",
+   "why": "The expanded chronology and the American Air Museum name the marshalling yard; THOR leaves the target open.",
+   "sources": [
+    1,
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 410",
+   "page": "410",
+   "supports": "33 B-17s hit the marshalling yard at 'Bietingheim'"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 570",
+   "page": "570",
+   "supports": "City of Bietigheim bombed"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-16-8499",
+   "supports": "Date, Bietigheim, 102 B-17s, tonnage"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission 752",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission data",
+   "url": "https://www.americanairmuseum.com/mission/462",
+   "supports": "Marshalling yards as target, many aborts"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "B-17s over Stuttgart marshalling yards, 16 December 1944 (photo 342-FH-3A22540)",
+   "publisher": "Forces War Records",
+   "origin": "US Air Force photo captions",
+   "url": "https://uk.forceswarrecords.com/document/48692923",
+   "supports": "Cloud over the Stuttgart target on the same mission"
+  }
+ ],
+ "rating": "strong",
+ "why": "The Combat Chronology and THOR agree on date, force and town; the number of aircraft differs.",
+ "searched": [
+  "Bietigheim Luftangriff 16. Dezember 1944 B-17 Bomben Metterzimmern Bissingen Viadukt Stadtarchiv",
+  "16 December 1944 B-17 group mission Stuttgart Bietigheim 3rd Air Division results"
+ ],
+ "researched": "2026-12-23"
+}

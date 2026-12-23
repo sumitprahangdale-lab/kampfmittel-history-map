@@ -1,0 +1,62 @@
+{
+ "eventIds": [
+  "thor-1944-09-10-7280"
+ ],
+ "date": "1944-09-10",
+ "place": "Magstadt",
+ "short": "The village of Magstadt was badly hit on 10 September 1944, when US bombers attacked the Stuttgart area. A municipal text reports 51 dead, 5 missing and 129 buildings destroyed. KAMI shows the event in central Stuttgart by mistake.",
+ "long": "THOR records 36 B-17s with 105 t of high explosive on an unidentified target at Magstadt [2]. The Combat Chronology describes the mission: the engine factory at Sindelfingen, close by, was one of the main targets, and 19 aircraft of that force bombed targets of opportunity [1].\n\nA text on the website of Magstadt for its 900th anniversary describes the result. At about 11:00 high-explosive bombs hit the dense area between Weilemer, Brunnen, Trauben, Neue and Alte Stuttgarter Straße. Large fires broke out in Keplerstraße and Bachstraße, and the water supply failed. 51 people died and 5 were missing. 129 buildings were destroyed and 343 heavily damaged [3]. This passage was read through an automatic extract of a long PDF, in two separate fetches with the same result. The original wording should be checked before it is quoted.\n\nNo opened source says whether Magstadt was chosen as a target or hit by bombs meant for Sindelfingen. The KAMI point is wrong: it lies in central Stuttgart, about 16 km east of the village. No opened source names bomb fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 36, Combat Chronology 19 on all targets of opportunity of this force."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 48.7333,
+   "lon": 8.9667,
+   "precision": "town",
+   "why": "Both sources name Magstadt; the position is that of Magstadt in KAMI's own gazetteer. The present point is in central Stuttgart.",
+   "sources": [
+    2,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1556",
+   "page": "1556",
+   "supports": "Attack on Sindelfingen, 19 aircraft on targets of opportunity"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-10-7280",
+   "supports": "Date, Magstadt, 36 B-17s, 105 t high explosive"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "900 Jahre Magstadt, part 3 (PDF)",
+   "publisher": "Gemeinde Magstadt",
+   "origin": "Local history of Magstadt",
+   "url": "https://www.magstadt.de/fileadmin/Dateien/Dateien/900_Jahre/900_Jahre_Magstadt-3.pdf",
+   "supports": "Time, streets, casualties and buildings lost"
+  }
+ ],
+ "rating": "moderate",
+ "why": "THOR and the municipal text agree on date and place, but the local passage was read only through an automatic extract.",
+ "searched": [
+  "10 September 1944 B-17 group bombed Magstadt target of opportunity Sindelfingen Renningen",
+  "Magstadt 10. September 1944 Bomben Fliegerangriff Gemeinde Geschichte Tote Häuser zerstört"
+ ],
+ "researched": "2026-12-23"
+}

@@ -1,0 +1,33 @@
+{
+ "date": "1945-04-20",
+ "place": "Böblingen",
+ "lat": 48.6851,
+ "lon": 9.0095,
+ "locPrecision": "town",
+ "missionClass": "ground",
+ "targetType": "town",
+ "force": "not named (French troops entered on 22 April)",
+ "summary": "Artillery fire on Böblingen on 20 and 21 April 1945, before the town surrendered.",
+ "short": "The town chronicle records artillery fire on Böblingen on 20/21 April 1945, followed by the surrender. French and Moroccan soldiers entered on 22 April.",
+ "long": "Böblingen's town chronicle records artillery fire on 20/21 April 1945, after which the population surrendered. It says French and Moroccan soldiers freed the town on 22 April. It also mentions Allied fighter-bomber attacks from early April until 20 April, without single dates [1]. The chronicle does not name the firing unit, the streets hit, the calibre or the number of shells. The event is filed under the first of the two dates; the fire may have fallen on either day. The map position is the town centre, not a known impact area.",
+ "rating": "moderate",
+ "why": "One city source with a two-day date; no second source was found.",
+ "searched": [
+  "Sindelfingen Böblingen Luftangriff 7. Oktober 1943 Fliegerangriff Stadtarchiv Chronik Bomben 1942 1943 1944",
+  "Böblingen 7./8. Oktober 1943 Bombennacht Altstadt zerstört Tote Schloss Stadtkirche Stadtarchiv Böblingen Zeitreise",
+  "Stadtarchiv Sindelfingen \"Kriegschronik\" vor 80 Jahren Februar 1945 März 1945 Tiefflieger Bomben pdf sindelfingen.de"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Stadtchronik",
+   "publisher": "Stadt Böblingen",
+   "origin": "Böblingen town chronicle",
+   "supports": "shelling on 20/21 April, fighter-bomber attacks from early April to 20 April, entry of French troops on 22 April",
+   "url": "https://stadtgeschichte.boeblingen.de/start/stadtgeschichten/stadtchronik.html"
+  }
+ ],
+ "researched": "2026-12-23",
+ "disagreements": []
+}

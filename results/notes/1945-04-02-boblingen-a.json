@@ -1,0 +1,69 @@
+{
+ "eventIds": [
+  "thor-1945-04-02-11144",
+  "thor-1945-04-02-11145"
+ ],
+ "date": "1945-04-02",
+ "place": "Boblingen",
+ "short": "Medium bombers attacked barracks, supply and motor transport workshops at Böblingen, reported in the Allied communiqué of 3 April 1945. The THOR date of 2 April fits. The communiqué of 1 April already reports a raid on a motor transport depot there.",
+ "long": "SHAEF Communiqué 360 of 3 April 1945 reports medium bombers over barracks, supply and motor transport maintenance installations in the Stuttgart area and at Böblingen and Tübingen [1]. It does not state the day. THOR dates the Böblingen raid to 2 April [3], and the mission list of the 320th Bomb Group, a B-26 unit, has its attack on Tübingen on the same day [4]. The date is therefore well supported.\n\nTHOR gives two records: 132 t of high explosive, 40 t of incendiaries and 2 t of fragmentation bombs on motor transport, and 20 t of fragmentation bombs on the town [3]. KAMI shows the first as a harbour, which cannot be right.\n\nCommuniqué 358 of 1 April already mentions a motor transport depot at Böblingen bombed by medium and light bombers [2]. This points to an earlier raid, probably at the end of March, for which KAMI has no record. As the communiqué gives no day, it was not added as an event.\n\nThe unit, the exact barracks and the damage are not known from the opened sources. No opened source names bomb fuzes.",
+ "disagreements": [],
+ "suggestions": [
+  {
+   "field": "targetType",
+   "to": "depot",
+   "why": "The communiqué names barracks, supply and motor transport maintenance installations; 'harbour' is a misreading of motor transport.",
+   "sources": [
+    1,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "SHAEF Communiqué 360, 3 April 1945 (transcription)",
+   "publisher": "European Center of Military History",
+   "origin": "SHAEF communiqués",
+   "url": "https://eucmh.com/2022/01/12/shaef-communiques-eto-april-1945/",
+   "supports": "Medium bombers attacked installations at Böblingen and Tübingen",
+   "quote": "at Böblingen and Tübingen, southwest of Stuttgart were attacked by medium bombers"
+  },
+  {
+   "n": 2,
+   "tier": "A",
+   "title": "SHAEF Communiqué 358, 1 April 1945 (transcription)",
+   "publisher": "European Center of Military History",
+   "origin": "SHAEF communiqués",
+   "url": "https://eucmh.com/2022/01/12/shaef-communiques-eto-april-1945/",
+   "supports": "Earlier attack on a motor transport depot at Böblingen, day not stated",
+   "quote": "a motor transport depot at Boblingen, near Stuttgart"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-02-11144, thor-1945-04-02-11145",
+   "supports": "Date, B-26s, motor transport and town, tonnage"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "1945 Missions",
+   "publisher": "320th Bomb Group association",
+   "origin": "320th Bomb Group mission summaries",
+   "url": "https://320thbg.org/1945_missions.html",
+   "supports": "Attack on Tübingen on 2 April 1945 by a B-26 group"
+  }
+ ],
+ "rating": "strong",
+ "why": "The SHAEF communiqué and THOR agree on place, force and target, and a unit list supports the day.",
+ "searched": [
+  "Böblingen Panzerkaserne Luftangriff 2. April 1945 B-26 Marauder 42nd Bomb Wing",
+  "Böblingen April 1945 Luftangriff 2. April 1945 Bomben Flugplatz Kaserne"
+ ],
+ "researched": "2026-12-23"
+}

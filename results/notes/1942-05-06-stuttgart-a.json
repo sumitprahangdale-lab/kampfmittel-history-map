@@ -1,0 +1,59 @@
+{
+ "eventIds": [
+  "thor-1942-05-06-4205"
+ ],
+ "date": "1942-05-06",
+ "place": "Stuttgart",
+ "short": "Third RAF raid on Stuttgart in three nights, 6/7 May 1942. A wartime press report confirms it and lists seven bombers missing. Wikipedia says the Lauffen decoy was bombed again and Heilbronn was hit instead.",
+ "long": "THOR records 63 aircraft on the city area with 43 t of high explosive and 68 t of incendiaries [1]. The New Zealand Herald of 8 May 1942, in a report dated London, 7 May, says the industrial centre of Stuttgart and other targets in southern Germany were attacked the night before, with seven bombers missing [2]. An account of a bomber lost the night before also says that Stuttgart was attacked again on 6/7 May [3].\n\nWikipedia, going back to the campaign diary, gives 97 aircraft. It says crews bombed the decoy at Lauffen again and that the raid may have led to Heilbronn, where seven people died and more than 150 buildings were destroyed [4]. It does not list the night among the raids that hit Stuttgart.\n\nThe aim and the date are certain. Whether any bombs fell in Stuttgart is open, and the lead points to the area between Lauffen and Heilbronn, about 30 to 40 km north. THOR records the planned target and not the place of impact. No opened source names bomb fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 63, Wikipedia 97.",
+  "Place of impact: THOR Stuttgart, Wikipedia Lauffen and Heilbronn."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1942-05-06-4205",
+   "supports": "Date, city area, 63 aircraft, tonnage"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Stuttgart Again, 8 May 1942, p. 5",
+   "publisher": "New Zealand Herald (Papers Past)",
+   "origin": "Wartime press report from London",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/NZH19420508.2.72",
+   "supports": "Attack on Stuttgart on the night of 6/7 May, seven bombers missing",
+   "quote": "Seven bombers are missing."
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Wellington III X3407, 150 Squadron",
+   "publisher": "Aircrew Remembered",
+   "origin": "Bomber Command Campaign Diary",
+   "url": "https://www.aircrewremembered.com/bell-ronald.html",
+   "supports": "Stuttgart attacked again on the night of 6/7 May"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "97 aircraft, Lauffen decoy, Heilbronn hit"
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and a wartime report agree on date and target; where the bombs fell is open.",
+ "searched": [
+  "Air Ministry communique May 1942 Stuttgart Bosch works three nights raid"
+ ],
+ "researched": "2026-12-23"
+}

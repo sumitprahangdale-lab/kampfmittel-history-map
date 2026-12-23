@@ -1,0 +1,74 @@
+{
+ "date": "1945-02-02",
+ "place": "Büchenau, with Neuthard, Karlsdorf and parts of Bruchsal",
+ "lat": 49.1033,
+ "lon": 8.5292,
+ "locPrecision": "town",
+ "missionClass": "heavy",
+ "targetType": "villages (aimed at Karlsruhe)",
+ "force": "RAF Bomber Command",
+ "summary": "RAF night raid meant for Karlsruhe fell on Büchenau, Neuthard, Karlsdorf and parts of Bruchsal.",
+ "short": "In the night of 2 to 3 February 1945 an RAF raid on Karlsruhe drifted north-east. Büchenau was hit hardest. Air mines, high-explosive bombs and stick incendiaries fell from Staffort to Karlsdorf, and the Hofkirche tower in Bruchsal burned out.",
+ "long": "The RAF attacked Karlsruhe that night [1][2]. Because of a wrong forecast, wrong wind values and cloud the bombs fell between Karlsruhe and Bruchsal. Büchenau took the main weight, with 13 dead, and a stray incendiary burned out the tower of the Hofkirche in Bruchsal [3]. The municipality of Karlsdorf-Neuthard gives 23:25 to 23:45 and names Friedrichstal, Staffort, Untergrombach, parts of Bruchsal, Karlsdorf, Neuthard and Spöck. It lists air mines, high-explosive bombs and stick incendiaries, about 50 destroyed properties in Büchenau, and two Lancasters that exploded over Karlsdorf [4]. A third local study also dates the bombing of Büchenau to 2 February [5]. One RAF sheet shows the load of a single aircraft on this raid: one 4,000 lb bomb and 1,800 incendiaries of 4 lb [1]. Where that aircraft's bombs fell is not known. Total numbers for the villages are not stated.",
+ "disagreements": [
+  "Dead in Büchenau: 13 in Bläsi [3], 12 in the municipal account [4]."
+ ],
+ "rating": "moderate",
+ "why": "Local studies agree on the villages; the RAF sheet and THOR confirm only the Karlsruhe raid itself.",
+ "searched": [
+  "Bruchsal Luftangriffe Zweiter Weltkrieg Februar 1945 Jagdbomber Bahnhof Artilleriebeschuss Stadtarchiv Chronik 1940 1944",
+  "Bruchsal 30. Januar 1945 Fliegerangriff Bahnhof Tote 21. Januar 1945 Büchenau 2. Februar 1945 Bombardierung",
+  "Bruchsal 21. Januar 1945 Bombenabwurf 18 Tote Orbinstraße Moltkestraße 30. Januar 1945 Jabo Angriff Bahnhof Wartesaal 24 Tote",
+  "RAF Bomber Command campaign diary 2/3 February 1945 Karlsruhe raid 250 Lancasters 14 lost cloud complete failure Bruchsal Büchenau"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Raid Assessments, RAF Spilsby (sheet for Lancaster PD.782)",
+   "publisher": "IBCC Digital Archive",
+   "origin": "RAF Spilsby raid assessment sheets, 1945",
+   "supports": "Karlsruhe raid, bombing at 23:31 through full cloud, load of one aircraft",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/11445"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "supports": "RAF Bomber Command raid on Karlsruhe",
+   "kami": "thor-1945-02-02-9388"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Die Zerstörung Bruchsals im Zweiten Weltkrieg (Hubert Bläsi)",
+   "publisher": "Badische Landesbibliothek, RegionaliaOpen",
+   "origin": "Hubert Bläsi, local research on Bruchsal",
+   "supports": "night, target error, Hofkirche tower, Büchenau, 13 dead",
+   "url": "https://regionalia.blb-karlsruhe.de/files/21691/BLB_Blaesi_Zerstoerung_Bruchsals.pdf",
+   "page": "278-279",
+   "quote": "wegen ungenauer Wettervorhersage, falscher Windwerte und starker Bewölkung"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Die Nacht, in der die Dörfer brannten",
+   "publisher": "Hügelhelden.de / Gemeinde Karlsdorf-Neuthard",
+   "origin": "Karlsdorf local history book and local research in Neuthard",
+   "supports": "time, places hit, bomb types, damage, aircraft crash",
+   "url": "https://xn--hgelhelden-9db.de/die-nacht-in-der-die-doerfer-brannten/"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Schwierige Aspekte der Heimatgeschichte (Adam, Layer, Huber), Badische Heimat 3/2015",
+   "publisher": "Badische Landesbibliothek, RegionaliaOpen",
+   "origin": "Adam, Layer and Huber, Bruchsal local history",
+   "supports": "bombing of Büchenau on 2 February 1945",
+   "url": "https://regionalia.blb-karlsruhe.de/files/570/BLB_Adam_Layer_Huber_Heimatgeschichte.pdf"
+  }
+ ],
+ "researched": "2026-12-23"
+}

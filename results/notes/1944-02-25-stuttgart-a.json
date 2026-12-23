@@ -1,0 +1,99 @@
+{
+ "eventIds": [
+  "thor-1944-02-25-5921",
+  "carter-1944-02-25-317-02"
+ ],
+ "date": "1944-02-25",
+ "place": "Stuttgart",
+ "short": "US raid of 25 February 1944 on a ball-bearing plant at Stuttgart, on the last day of 'Big Week'. The Combat Chronology, a US Air Force photo caption and a mission database all give 50 B-17s.",
+ "long": "The target was a ball-bearing plant. A US Air Force photo caption describes the plant after an attack by 50 B-17s that dropped 108 tons from 20,800 feet [1]. That caption carries no date, but a companion picture shows the same plant 'before 25 Feb 44 attack' [2]. The Combat Chronology also counts 50 B-17s on the industrial area at Stuttgart [3], and the 1991 edition names the ball-bearing plant [4]. THOR leaves the number of aircraft open and gives 148 t of high explosive and 48 t of incendiaries [5].\n\nThe American Air Museum has 50 aircraft, 168 tons and one bomber lost, and says it is not known which groups of the 1st Bomb Division attacked [6].\n\nWikipedia puts the raid between 14:25 and 15:00, names Feuerbach and Bad Cannstatt, and counts 10 dead and 56 injured [7]. This is a lead only. No opened A, B or C source gives the address of the plant, so no better position is suggested. No opened source names bomb fuzes.",
+ "disagreements": [
+  "Tonnage: photo caption 108, American Air Museum 168, THOR 196."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 50,
+   "why": "THOR has no number; the photo caption and the Combat Chronology both give 50.",
+   "sources": [
+    1,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Stuttgart Bearing Plant after attack (photo 342-FH-3A22537)",
+   "publisher": "Fold3, from US National Archives",
+   "origin": "US Air Force photo captions",
+   "url": "https://fold3.com/document/48692856",
+   "supports": "50 B-17s, 108 tons, 20,800 feet; undated",
+   "quote": "after attack by 50 Boeing B-17s dropping 108 tons"
+  },
+  {
+   "n": 2,
+   "tier": "A",
+   "title": "Stuttgart Bearing Plant before attack (photo 342-FH-3A19397)",
+   "publisher": "Forces War Records, from US National Archives",
+   "origin": "US Air Force photo captions",
+   "url": "https://ca.forceswarrecords.com/document/39012588",
+   "supports": "Date of the attack on the bearing plant",
+   "quote": "Stuttgart Bearing Plant before 25 Feb 44 attack."
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 570",
+   "page": "570",
+   "supports": "50 B-17s hit Stuttgart"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 318",
+   "page": "318",
+   "supports": "Ball-bearing plant at Stuttgart"
+  },
+  {
+   "n": 5,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-02-25-5921",
+   "supports": "Date, assembly plant, tonnage"
+  },
+  {
+   "n": 6,
+   "tier": "C",
+   "title": "8th Air Force mission 235",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission data",
+   "url": "https://www.americanairmuseum.com/mission/795?page=4",
+   "supports": "50 aircraft, 168 tons, one lost, groups unknown"
+  },
+  {
+   "n": 7,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Times, districts, casualties"
+  }
+ ],
+ "rating": "strong",
+ "why": "Official photo captions, the Combat Chronology and THOR agree on date, force and an industrial target.",
+ "searched": [
+  "25 February 1944 B-17 group Stuttgart VKF ball bearing Bad Cannstatt mission 235"
+ ],
+ "researched": "2026-12-23"
+}

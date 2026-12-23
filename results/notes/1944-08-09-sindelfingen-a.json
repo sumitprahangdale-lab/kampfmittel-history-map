@@ -1,0 +1,80 @@
+{
+ "eventIds": [
+  "thor-1944-08-09-7021",
+  "carter-1944-08-09-462-25"
+ ],
+ "date": "1944-08-09",
+ "place": "Sindelfingen",
+ "short": "First targeted US raid on the Daimler-Benz works at Sindelfingen, 9 August 1944. Bad weather broke up the mission; the Combat Chronology counts only 25 B-24s here. Local history says most bombs fell in open fields.",
+ "long": "The Combat Chronology says cloud up to 28,000 feet forced most of the mission onto other targets. Of 247 B-24s, 147 hit Saarbrücken and only 25 the aircraft engine plant at Sindelfingen [1]. The 'more than 500' of the 1991 edition is the whole mission, not this target [2]. THOR gives 75 B-24s with 204 t of high explosive and 9 t of incendiaries [3], the American Air Museum 71 tons [4].\n\nHorst Zecha, writing for the city museum and archive project on Sindelfingen in the war, calls it the first targeted attack on the Daimler-Benz works. Poor visibility kept many bombers away, most bombs fell in open fields, the works had little damage and three workers were killed [5].\n\nFor ordnance work the open land around the works matters, but no opened source says which fields were hit. The bomb types are not named for this target either. No opened source names bomb fuzes.",
+ "disagreements": [
+  "Aircraft: Combat Chronology 25, THOR 75; the 500 of the 1991 edition covers the whole mission.",
+  "Tonnage: THOR 213 t, American Air Museum 71 tons."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 25,
+   "why": "The expanded chronology gives 25 for this target; the 500 in the KAMI record is the whole mission.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 217-218",
+   "page": "217-218",
+   "supports": "25 B-24s hit the aircraft engine plant at Sindelfingen"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 462",
+   "page": "462",
+   "supports": "Sindelfingen as main target of more than 500 bombers"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-08-09-7021",
+   "supports": "Date, 75 B-24s, tonnage"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission 533",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission data",
+   "url": "https://americanairmuseum.com/mission/240",
+   "supports": "Aircraft engine plant, 71 tons, 25 aircraft"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Bombenhagel auf Sindelfingen: Vor 80 Jahren ist das Daimlerwerk in Asche gelegt worden",
+   "publisher": "Stuttgarter Zeitung, text by Horst Zecha",
+   "origin": "Stadtarchiv Sindelfingen",
+   "url": "https://www.stuttgarter-zeitung.de/lokales/boeblingen/bombenhagel-auf-sindelfingen-vor-80-jahren-ist-das-daimlerwerk-in-asche-gelegt-worden-78951794.html",
+   "supports": "First targeted attack, bombs mostly in open fields, three dead"
+  }
+ ],
+ "rating": "strong",
+ "why": "The Combat Chronology, THOR and the local archive agree on date and target; the number of aircraft differs.",
+ "searched": [
+  "9 August 1944 B-24 group Sindelfingen Stuttgart Saarbrücken recalled weather mission",
+  "Sindelfingen im Krieg vor 80 Jahren August 1944 Luftangriff Daimler-Benz Zecha"
+ ],
+ "researched": "2026-12-23"
+}

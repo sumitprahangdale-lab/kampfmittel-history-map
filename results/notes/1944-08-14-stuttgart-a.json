@@ -1,0 +1,63 @@
+{
+ "eventIds": [
+  "thor-1944-08-14-7048"
+ ],
+ "date": "1944-08-14",
+ "place": "Stuttgart",
+ "short": "US raid of 14 August 1944 on Echterdingen airfield, south of Stuttgart. The Combat Chronology counts 72 B-17s there; THOR's 210 for a 'Stuttgart' airdrome is much higher. A mission database credits the 384th Bomb Group with satisfactory accuracy.",
+ "long": "The THOR record speaks only of an airdrome at Stuttgart [2]. The Combat Chronology names it: Stuttgart/Echterdingen, hit by 72 B-17s as one of many targets of Mission 552 [1]. The mission page of the American Air Museum lists Echterdingen Airdrome as a primary target with 182 tons, and says the 384th Bomb Group supplied all three groups of the wing, which hit their aim points with satisfactory accuracy [3].\n\nThe target was therefore the airfield at Echterdingen, not the city centre where KAMI now shows the event. The date, the force and the target agree in all three sources. The size does not: THOR has 210 aircraft, 354 t of high explosive and 174 t of incendiaries, about three times the other figures. No reason for this was found.\n\nThe type and number of bombs are not given in the pages opened. No opened source names bomb fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 210, Combat Chronology 72.",
+  "Tonnage: THOR 528 t, American Air Museum 182 tons."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 48.6833,
+   "lon": 9.1667,
+   "precision": "town",
+   "why": "Sources name Echterdingen airfield. The point is the place Echterdingen in KAMI's own gazetteer; the runway lies beside it.",
+   "sources": [
+    1,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 227",
+   "page": "227",
+   "supports": "72 B-17s hit Stuttgart/Echterdingen airfield"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-08-14-7048",
+   "supports": "Date, airdrome, B-17s, 354 t high explosive and 174 t incendiaries"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "8th Air Force mission 552",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission data",
+   "url": "https://americanairmuseum.com/mission/259",
+   "supports": "Echterdingen Airdrome, 182 tons, 384th Bomb Group"
+  }
+ ],
+ "rating": "strong",
+ "why": "The Combat Chronology and THOR agree on date, force and type of target, and the first names the airfield.",
+ "searched": [
+  "Eighth Air Force 14 August 1944 mission Stuttgart/Echterdingen airfield B-17 Sindelfingen bombed",
+  "384th Bomb Group mission 14 August 1944 Stuttgart Echterdingen airdrome bomb load"
+ ],
+ "researched": "2026-12-23"
+}
