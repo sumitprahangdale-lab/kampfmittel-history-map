@@ -77,7 +77,7 @@ var XC=(()=>{
         COLS.map(([c])=>{ const j=judge(c,r.v,ref); if(j) tally[c][j]++; const t=cellText(c,r.v,ref);
           return `<td class="xc-${j||"na"}" title="${j==="ok"?"agrees":j==="diff"?"differs from the event":"not stated"}">${j==="ok"?"✓":j==="diff"?"≠":"–"} ${esc(t)}</td>`; }).join("")}</tr>`).join("");
     const diffs=COLS.filter(([c])=>tally[c].diff).map(([c,l])=>`${l.toLowerCase()} (${tally[c].ok} agree, ${tally[c].diff} differ)`);
-    const indep=new Set([...M.map(m=>m.sourceId),...R.filter(s=>!s.kami&&s.tier!=="D").map(s=>s.origin||s.title)]).size;
+    const indep=new Set([...M.map(m=>typeof originOf==="function"?originOf(m.sourceId):m.sourceId),...R.filter(s=>!s.kami&&s.tier!=="D").map(s=>s.origin||s.title)]).size;
     return `<div class="find xc"><b>Cross-check · ${rows.length} source${rows.length>1?"s":""} <span class="hint">${indep} independent</span></b>
       <span class="hint">Compared with the event as KAMI shows it: ${esc(ref.date)} · ${esc(ref.place||"")}${ref.aircraftCount?` · ${ref.aircraftCount} aircraft`:""}${ref.tons?` · ${Math.round(ref.tons)} t`:""}. ✓ agrees, ≠ different value, – not stated.</span>
       <div class="xcwrap"><table class="xctab"><thead><tr><th>Source</th>${COLS.map(([,l])=>`<th>${l}</th>`).join("")}</tr></thead><tbody>${body}</tbody></table></div>

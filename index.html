@@ -1223,12 +1223,12 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261223-2300"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261223-2330"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js?v=20261223f"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
 <script src="vendor/leaflet-heat.js"></script>
-<script src="tlink.js?v=20261223h"></script>
+<script src="tlink.js?v=20261223i"></script>
 <script src="vendor/html-to-image.js"></script>
 <script>
 "use strict";
@@ -1769,6 +1769,9 @@ function blob(lat,lon,R,seed,aspect=1,ori=0){
     pts.push([lat+(-x*Math.sin(th)+y*Math.cos(th))/111320, lon+(x*Math.cos(th)+y*Math.sin(th))/(111320*c)]); }
   return pts;
 }
+/* copies of one record count once: the Carter & Mueller chronology is loaded in several editions */
+const ORIGINS=[[/carter|combat chronology/i,"carter-mueller"]];
+const originOf=id=>{ const s=S.sources[id]; if(!s) return id; const t=(s.title||"")+" "+(s.author||""); for(const [rx,k] of ORIGINS) if(rx.test(t)) return k; return id; };
 const tonsOf = e => e.tonsTotal ?? ((e.tonsHE||0)+(e.tonsIC||0)+(e.tonsFrag||0));
 /* ---------- one event per attack: reports of the same attack from several sources are merged ---------- */
 const PREC_RANK={verified:5,site:4,target:3.5,town:3,area:2,uncertain:1};
@@ -1897,7 +1900,7 @@ function popupHtml(list){
 }
 function classPill(e){ const c=CLASSES[e.missionClass]||CLASSES.other; return `<span class="pill" style="color:var(${c.v})">${esc((e.missionClass||"other").replace("-"," "))}</span>`; }
 function srcChip(e){
-  if (e._members && e._members.length>1) return `<span class="pill agree" title="${e._merged} reports of the same attack, merged. Location from the most precise source, details from the most detailed.">${e._merged} sources</span>`+e._members.map(m=>srcChip1(m)).join("");
+  if (e._members && e._members.length>1){ const o=new Set(e._members.map(m=>originOf(m.sourceId))).size; return `<span class="pill agree" title="${e._merged} reports of the same attack, merged. Location from the most precise source, details from the most detailed.${o<e._merged?" Some are editions of the same record and count once.":""}">${o<e._merged?`${e._merged} reports · ${o} independent`:`${e._merged} sources`}</span>`+e._members.map(m=>srcChip1(m)).join(""); }
   return srcChip1(e);
 }
 function srcChip1(e){
@@ -2637,8 +2640,9 @@ function revAnalyse(){
     if (e.lat==null) continue;
     const b=evBase(e), cands=gz.get(b)||[], same=byDate.get(e.date)||[];
     const corr=new Set(), conflicts=[];
-    for (const o of same){ if(o===e||o.sourceId===e.sourceId) continue; const d=km(e.lat,e.lon,o.lat,o.lon);
-      if (d<=15) corr.add(o.sourceId); else if (evBase(o)===b && precRank(o)>=precRank(e)) conflicts.push(o); }
+    const eo=originOf(e.sourceId);
+    for (const o of same){ if(o===e||originOf(o.sourceId)===eo) continue; const d=km(e.lat,e.lon,o.lat,o.lon);
+      if (d<=15) corr.add(originOf(o.sourceId)); else if (evBase(o)===b && precRank(o)>=precRank(e)) conflicts.push(o); }
     const issues=[];
     const reviewed=e.review && e.review.status!=="skip";
     if (!reviewed){
@@ -2655,7 +2659,7 @@ function revAnalyse(){
     let c=55; const w=[];
     if (reviewed){ c=e.review.status==="confirm"||e.review.status==="move"?97:c; w.push("checked by the map owner"); }
     else {
-      if (e.locPrecision==="site"){ c+=15; w.push("target coordinates (±1 km)"); } else if (e.locPrecision==="area"){ c-=10; w.push("approximate area only (±6 km)"); } else if (e.locPrecision==="town"){ c+=8; w.push("placed at the town"); } else if (e.locPrecision==="uncertain"){ c-=25; w.push("uncertain location"); }
+      if (e.locPrecision==="site"){ c+=15; w.push("target coordinates (±1 km)"); } else if (e.locPrecision==="area"){ c-=10; w.push("approximate area only (±6 km)"); } else if (e.locPrecision==="target"){ c+=10; w.push("placed at a named 1944 target (±2 km)"); } else if (e.locPrecision==="town"){ c+=8; w.push("placed at the town"); } else if (e.locPrecision==="uncertain"){ c-=25; w.push("uncertain location"); }
       if (corr.size){ c+=Math.min(24,corr.size*12); w.push(`confirmed by ${corr.size} other source${corr.size>1?"s":""} the same day`); }
       if (e.sourceId==="thor"){ c+=5; } if (/^contrib-/.test(e.sourceId)){ c-=15; w.push("visitor contribution"); }
       if (issues.includes("mismatch")){ c-=30; w.push("point far from the named place"); }
@@ -4161,9 +4165,9 @@ function subscribe(col, onDocs){
   claude.use("assets").then(a=>{ S.assets=a; if(!a) $("#srchint").textContent=""; });
 })();
 </script>
-<script src="targets.js?v=20261223h"></script>
-<script src="offshore.js?v=20261223h"></script>
-<script src="research.js?v=20261223h"></script>
-<script src="xcheck.js?v=20261223h"></script>
+<script src="targets.js?v=20261223i"></script>
+<script src="offshore.js?v=20261223i"></script>
+<script src="research.js?v=20261223i"></script>
+<script src="xcheck.js?v=20261223i"></script>
 </body>
 </html>
