@@ -1,0 +1,55 @@
+{
+ "name": "Maschinenfabrik Esslingen AG (ME), Werk Mettingen",
+ "what": "Engineering works that built locomotives. The 1944 guide also names boilers, pumps, compressors, tank wagons and parts for the standard war locomotive.",
+ "period": "1846 to the 1960s",
+ "today": "Factory site of Daimler (Mercedes-Benz)",
+ "short": "Locomotive and engineering works founded in 1846, on the Neckar at Mettingen since before the First World War. Daimler-Benz took over the buildings in the 1960s. No attack on the works itself was found.",
+ "long": "The Maschinenfabrik Esslingen was founded in 1846 and delivered its first locomotive in 1847 [2]. It later moved to a new works at Mettingen. A newspaper article dates this works to 1908 [2], Wikipedia to 1913 [3].\n\nThe British target guide of 1944 describes a large site between the railway line and the right bank of the Neckar, midway between Untertürkheim and Esslingen. It reports about 15 main-line locomotives a month, besides steam engines, boilers, pumps, compressors, refrigeration plant and tank wagons. It gives 3,000 workers before the war and assumes more in wartime, with new departments for parts of the standard locomotive from 1942 [1]. No other source for the war years was found.\n\nLocomotive building ended in 1966, and Daimler-Benz took over buildings and plant [2]. According to Wikipedia, the former boardrooms in Emil-Kessler-Straße stand on the Daimler factory site [3]. None of the pages read mentions air attacks on the works or forced labour, which does not prove that there were none.",
+ "attacks": [],
+ "positionNote": "The guide places the works between the railway and the right bank of the Neckar at Mettingen, and Wikipedia names Emil-Kessler-Straße. No page read gives coordinates.",
+ "disagreements": [
+  "The Mettingen works is dated 1908 by the Stuttgarter Zeitung and 1913 by Wikipedia."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 665",
+   "supports": "Location, products and workforce",
+   "page": "665"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Größter Industriebetrieb Württembergs einst in Esslingen",
+   "publisher": "Stuttgarter Zeitung",
+   "origin": "Stuttgarter Zeitung 2026",
+   "url": "https://www.stuttgarter-zeitung.de/lokales/esslingen/maschinenfabrik-esslingen-groesster-industriebetrieb-wuerttembergs-einst-in-esslingen-die-erinnerungsstuecke-78924977.html",
+   "supports": "Founded in 1846, new works at Mettingen in 1908, taken over by Daimler-Benz",
+   "claims": {
+    "place": "Esslingen-Mettingen"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Maschinenfabrik Esslingen",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Maschinenfabrik_Esslingen",
+   "supports": "Mettingen works dated 1913; boardrooms in Emil-Kessler-Straße",
+   "claims": {
+    "place": "Esslingen-Mettingen"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The 1944 guide and the local press agree on the works and its place. The war years rest on the guide alone.",
+ "searched": [
+  "Maschinenfabrik Esslingen Werk Mettingen Zweiter Weltkrieg Lokomotiven Luftangriff Standort heute Daimler"
+ ],
+ "researched": "2026-12-23"
+}

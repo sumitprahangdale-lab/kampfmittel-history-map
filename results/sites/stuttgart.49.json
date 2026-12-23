@@ -1,0 +1,41 @@
+{
+ "name": "Hahn & Tessky, Index-Werke, Esslingen",
+ "what": "Engineering firm in Esslingen, listed by name only in the 1944 guide. Its successor INDEX builds turning machines.",
+ "nameToday": "INDEX-Werke GmbH & Co. KG Hahn & Tessky",
+ "period": "from 1914",
+ "short": "Esslingen engineering firm founded in 1914 by Hermann Hahn, today the INDEX group. The British guide lists it without any description. Nothing on its war production or on attacks was found.",
+ "long": "The British target guide of 1944 lists Hahn & Tessky at Esslingen among the engineering and armament works, with no description [1]. According to the company, the firm goes back to 1914 and to its founder Hermann Hahn. It still bears the names in full as INDEX-Werke GmbH & Co. KG Hahn & Tessky, and it builds turning machines [2].\n\nThe company history as read says nothing about the years 1939 to 1945. War production, forced labour and possible bomb damage are therefore open. The present address is Plochinger Straße 92 in Esslingen [2], but the page does not say whether the factory of 1944 stood there.",
+ "attacks": [],
+ "positionNote": "Only the present address Plochinger Straße 92 was found, without coordinates and without proof that it is the wartime site.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 666",
+   "supports": "Entry in the list of works, name only",
+   "page": "666"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "100 years INDEX",
+   "publisher": "INDEX Group",
+   "origin": "INDEX company history",
+   "url": "https://www.index-group.com/en/company/about-us/100-years-index",
+   "supports": "Founded in 1914 by Hermann Hahn; present name and address",
+   "claims": {
+    "place": "Esslingen"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "The firm is certain, but nothing was found on its role in the war.",
+ "searched": [
+  "Hahn & Tessky Esslingen Index-Werke Fabrik Zweiter Weltkrieg Geschichte Drehautomaten"
+ ],
+ "researched": "2026-12-23"
+}

@@ -1,0 +1,127 @@
+{
+ "name": "Rangierbahnhof Kornwestheim",
+ "what": "Main marshalling yard for the Stuttgart area, opened in 1918. The 1944 guide gives a capacity of 4,000 wagons a day.",
+ "period": "from 1918",
+ "today": "Marshalling yard, still in use",
+ "short": "The largest marshalling yard of the Stuttgart area, at the western edge of Kornwestheim. A report for the town says that it suffered heavy damage. The heaviest raid came in the night of 28 to 29 January 1945.",
+ "long": "The state railway opened the marshalling yard on 29 July 1918 [5]. It lies at the western edge of the town [6]. The British target guide of 1944 says it could handle 4,000 wagons in 24 hours and calls it the largest yard serving Stuttgart, Ludwigsburg, Waiblingen, Böblingen and Sindelfingen [1].\n\nA historical summary written for the town says that Kornwestheim was often a target from January 1943, not least because of this yard, and that the yard and the Salamander works were heavily damaged. It names the nights of 20 to 21 February 1944, 19 to 20 October 1944 and 28 to 29 January 1945, and calls the last one the heaviest raid on the town [3]. For that January night the US database lists 86 Lancasters with 766 t of high explosive on a marshalling yard \"at Stuttgart\" [2], and Wikipedia says that 226 aircraft were sent against the Kornwestheim yards [7]. The THOR record therefore probably means Kornwestheim.\n\nOn 3 March 1945 fighter-bombers attacked the passenger station and set an ammunition train on fire [3]. About 500 forced labourers worked for the Reichsbahn in the town [4]. The yard is still in use [6].",
+ "attacks": [
+  {
+   "date": "1945-01-28",
+   "text": "Heaviest raid on Kornwestheim, in the night to 29 January. THOR lists 86 Lancasters with 766 t on a marshalling yard at Stuttgart, probably this one.",
+   "sources": [
+    2,
+    3
+   ]
+  },
+  {
+   "date": "1945-03-03",
+   "text": "Fighter-bombers attacked the nearby passenger station and set an ammunition train on fire.",
+   "sources": [
+    3
+   ]
+  }
+ ],
+ "position": {
+  "lat": 48.86222,
+  "lon": 9.17996,
+  "plusMinusM": 1500,
+  "confidence": "low",
+  "basis": "district",
+  "why": "Coordinates of the passenger station, from Wikipedia. The first yard lay beside it and was 1,700 m long, but the centre of the later yard is not given.",
+  "sources": [
+   5
+  ]
+ },
+ "disagreements": [
+  "THOR gives 86 aircraft for the attack of January 1945, Wikipedia 226."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 413",
+   "supports": "Capacity and importance of the yard",
+   "page": "413"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-28-9327",
+   "supports": "86 Lancasters, marshalling yard at Stuttgart, 766 t"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Vorerkundung auf Kampfmittelbelastung, Schulcampus Ost: historischer Kontext",
+   "publisher": "LBA Luftbildauswertung GmbH, for Stadt Kornwestheim",
+   "origin": "LBA historical summary",
+   "url": "https://www.kornwestheim.de/site/Kornwestheim_Internet/get/params_E2012234572/25369040/Anlage%209_Kampfmittel_Luftbildauswertungen.pdf",
+   "supports": "Raids on Kornwestheim; heavy damage to the yard and the Salamander works",
+   "claims": {
+    "date": "1945-01-28",
+    "place": "Kornwestheim"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Zwangsarbeiter in Kornwestheim",
+   "publisher": "Stuttgarter Zeitung",
+   "origin": "Kornwestheim forced-labour research",
+   "url": "https://www.stuttgarter-zeitung.de/lokales/ludwigsburg/zwangsarbeiter-in-kornwestheim-gedenken-an-3000-zwangsarbeiter-im-dritten-reich-auch-bei-salamander-79003009.html",
+   "supports": "Forced labour in Kornwestheim: Salamander about 2,000, Stotz 500, Reichsbahn 500",
+   "claims": {
+    "place": "Kornwestheim"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Kornwestheim station",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kornwestheim_station",
+   "supports": "Coordinates of the passenger station; yard opened on 29 July 1918",
+   "claims": {
+    "place": "Kornwestheim"
+   }
+  },
+  {
+   "n": 6,
+   "tier": "D",
+   "title": "Kornwestheim",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kornwestheim",
+   "supports": "Yard at the western edge of the town; Stotz 1898; use of the Salamander site",
+   "claims": {
+    "place": "Kornwestheim"
+   }
+  },
+  {
+   "n": 7,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Bomber Command Campaign Diary",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Lead for raids that name an industrial or railway target",
+   "claims": {
+    "place": "Stuttgart"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide, a report for the town and the raid record agree on the yard and on the raid of January 1945.",
+ "searched": [
+  "Rangierbahnhof Kornwestheim Geschichte Luftangriffe 1944 Koordinaten Zweiter Weltkrieg"
+ ],
+ "researched": "2026-12-23"
+}

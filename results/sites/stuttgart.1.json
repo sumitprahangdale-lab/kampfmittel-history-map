@@ -1,0 +1,75 @@
+{
+ "name": "Stuttgart Hauptbahnhof und Bahnknoten",
+ "what": "Terminal station and junction of the lines to Karlsruhe, Munich and Zurich, with branches to the industrial towns around Stuttgart.",
+ "nameToday": "Stuttgart Hauptbahnhof",
+ "period": "from 1922",
+ "today": "Main station, being rebuilt for Stuttgart 21",
+ "short": "The main station, designed by Paul Bonatz and Friedrich Scholer and opened in 1922, was the centre of the Stuttgart junction. Bombs damaged it several times. It is now being rebuilt for Stuttgart 21.",
+ "long": "The British target guide of 1944 calls the main station one of the largest terminal stations in Germany. It stresses the two trunk routes that met here, from North Germany to Zurich and from Munich to Karlsruhe and France, and the branches to Böblingen, Kornwestheim, Ludwigsburg and Sindelfingen [1].\n\nPaul Bonatz and Friedrich Scholer designed the building [3]. The first part opened in October 1922, and the station was finished in stages by 1928. Bombing damaged it severely several times. The original ceiling was lost, while the tower suffered little. A decoy site at Lauffen am Neckar drew off many raids from 1940 to 1942. Rebuilding took several years after the war [4]. These details come from Wikipedia, and no dated damage report for the station was found.\n\nMany raid records name a marshalling yard \"at Stuttgart\". They do not mean this passenger station. For 9 December 1944 the target was the Untertürkheim yard, according to the US Combat Chronology as quoted in the KAMI note on that raid [2].",
+ "attacks": [],
+ "position": {
+  "lat": 48.78389,
+  "lon": 9.18167,
+  "plusMinusM": 300,
+  "confidence": "medium",
+  "basis": "coordinates",
+  "why": "Structurae prints 48°47'2\" N, 9°10'54\" E and the address Arnulf-Klett-Platz 2. The plus/minus covers the length of the station.",
+  "sources": [
+   3
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 657",
+   "supports": "Importance of station and junction",
+   "page": "657"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-09-8434",
+   "supports": "B-17s on a marshalling yard at Stuttgart, 9 December 1944"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Stuttgart Central Station",
+   "publisher": "Structurae",
+   "origin": "Structurae",
+   "url": "https://structurae.net/en/structures/stuttgart-central-station",
+   "supports": "Coordinates and address of the main station",
+   "claims": {
+    "place": "Stuttgart",
+    "lat": 48.78389,
+    "lon": 9.18167
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Stuttgart Hauptbahnhof",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Stuttgart_Hauptbahnhof",
+   "supports": "Opening, war damage, decoy at Lauffen, rebuilding",
+   "claims": {
+    "place": "Stuttgart"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "Function and position are well supported. The damage rests on Wikipedia only.",
+ "searched": [
+  "Stuttgart Hauptbahnhof history World War II bombing damage 1944 station coordinates Bonatz"
+ ],
+ "researched": "2026-12-23"
+}
