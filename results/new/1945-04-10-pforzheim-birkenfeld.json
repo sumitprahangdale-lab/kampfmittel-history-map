@@ -1,0 +1,43 @@
+{
+ "date": "1945-04-10",
+ "place": "Birkenfeld",
+ "lat": 48.8667,
+ "lon": 8.6333,
+ "locPrecision": "town",
+ "missionClass": "ground",
+ "targetType": "town",
+ "force": "French 2nd Moroccan Infantry Division (2 DIM)",
+ "summary": "French troops of the 2 DIM captured Birkenfeld next to Pforzheim.",
+ "short": "The Chappuis group of the French 2 DIM captured Birkenfeld, next to Pforzheim, on 10 April 1945, while the French advance stood at the Enz in Pforzheim. Weapons and losses are not described.",
+ "long": "The study of the occupation of the northern Black Forest kept by the Calw district archive states that the Chappuis group of the French division 2 DIM captured Birkenfeld on 10 April 1945 [1]. A newspaper account also lists Birkenfeld among the places taken by the French before Pforzheim fell, but gives no day [2]. Pforzheim itself was completely occupied only on 18 April [1]. Neither source describes shelling, ammunition or losses in Birkenfeld, so nothing can be said here about possible ordnance.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Otto Großmann: Die militärische Besetzung des Nördlichen Schwarzwalds im April 1945",
+   "publisher": "Kreisarchiv Calw",
+   "origin": "Großmann, study in the Calw district archive",
+   "url": "https://digital.kreisarchiv-calw.de/download/pdf/763257.pdf",
+   "page": "12, 16",
+   "supports": "capture of Birkenfeld on 10 April, occupation of Pforzheim on 18 April",
+   "quote": "Die Gruppe Chappuis der 2. DIM eroberte am 10.4. Birkenfeld"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Vor 75 Jahren: Französische Truppen nehmen die Trümmerstadt ein",
+   "publisher": "meinenzkreis.de / Pforzheimer Zeitung",
+   "origin": "Newspaper account based on Zier's town history",
+   "url": "https://www.meinenzkreis.de/startseite_artikel,-Vor-75-Jahren-Franzoesische-Truppen-nehmen-die-Truemmerstadt-ein-_arid,1433299.html",
+   "supports": "Birkenfeld taken by the French, without a day"
+  }
+ ],
+ "rating": "moderate",
+ "why": "One study kept by a district archive gives the day; the newspaper confirms the capture without a date.",
+ "searched": [
+  "Pforzheim April 1945 Kämpfe Franzosen Enz Artillerie Brücken gesprengt",
+  "Pforzheim Luftangriffe Chronik 1944 1945 Stadtarchiv Jagdbomber"
+ ],
+ "researched": "2026-12-23"
+}
