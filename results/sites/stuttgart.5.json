@@ -1,0 +1,51 @@
+{
+ "name": "Reichsbahn-Ausbesserungswerk Cannstatt und Werkstätte Stuttgart-Nord",
+ "what": "Railway repair works. The 1944 guide says Cannstatt repaired all kinds of rolling stock, and Stuttgart-Nord goods wagons.",
+ "short": "Two railway repair shops under one entry. The larger one, at Bad Cannstatt, had about 2,000 workers according to the British guide and stayed in use after the war. No attack on either shop was found.",
+ "long": "The British target guide of 1944 puts several repair shops into one entry. Bad Cannstatt, with some 2,000 workers, repaired all kinds of rolling stock including passenger coaches. Stuttgart-Nord, with about 500, repaired goods wagons. The guide also mentions a shop with some 900 workers at Esslingen [1].\n\nThe state archive in Ludwigsburg confirms the Cannstatt works. It keeps a photograph of the works canteen from November 1941, and lists further views of the office building, the coach hall, the paint shop and the wheelset workshop [3]. It also holds machine files of the later Bundesbahn works, dated 1946 to 1979, among them papers on an axle lathe and a wheelset turntable [2]. The works therefore continued after the war.\n\nNo source was found for Stuttgart-Nord. War damage, forced labour and the present use of both places also remain open.",
+ "attacks": [],
+ "positionNote": "The entry covers two places. The archive records give only \"Bad Cannstatt\", without street or coordinates.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 658",
+   "supports": "Repair shops, their tasks and workforce",
+   "page": "658"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Maschinen (K 420 I Bü 72), Bundesbahn-Ausbesserungswerk Stuttgart-Bad Cannstatt",
+   "publisher": "Landesarchiv Baden-Württemberg, Staatsarchiv Ludwigsburg",
+   "origin": "Records of the repair works",
+   "url": "https://www.archivportal-d.de/item/CSUAQBMBLS7XZAEEPHMEVSS6IISV6AJK",
+   "supports": "Works in use after the war, with axle lathe and wheelset turntable",
+   "claims": {
+    "place": "Stuttgart-Bad Cannstatt"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "AW Bad Cannstatt Kantine (PL 734 PA 1465)",
+   "publisher": "Landesarchiv Baden-Württemberg, Staatsarchiv Ludwigsburg",
+   "origin": "Reichsbahndirektion Stuttgart photographs",
+   "url": "https://www.deutsche-digitale-bibliothek.de/item/KSWT5F56266CI4XSTAJ537GFKJINVV27",
+   "supports": "Photograph of the works canteen, November 1941; titles of other views",
+   "claims": {
+    "place": "Stuttgart-Bad Cannstatt"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "State archive records confirm the Cannstatt works and its use after the war. Stuttgart-Nord rests on the guide alone.",
+ "searched": [
+  "Ausbesserungswerk Cannstatt Geschichte Eisenbahnausbesserungswerk Bad Cannstatt Reichsbahn Zerstörung 1944 heute Standort"
+ ],
+ "researched": "2026-12-23"
+}

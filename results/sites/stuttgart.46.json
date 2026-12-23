@@ -1,0 +1,65 @@
+{
+ "name": "Mahle KG, Bad Cannstatt",
+ "what": "Piston and engine-parts firm from Bad Cannstatt. From 1940 its production was directed towards urgent needs of the war economy.",
+ "nameToday": "MAHLE GmbH",
+ "period": "from 1920",
+ "today": "Head office of MAHLE in Pragstraße",
+ "short": "The firm of the brothers Hermann and Ernst Mahle began in Bad Cannstatt in 1920. By 1944 more than 6,000 people worked for it, among them forced labourers. The head office is still in Bad Cannstatt.",
+ "long": "The British target guide of 1944 lists Mahle KG with a works at Bad Cannstatt, but gives no description [1]. The company dates its beginning to 1 December 1920, when Hermann Mahle started work in Bad Cannstatt. In 1938 the firm became the Mahle KG. The company chronicle says that from 1940 production was directed towards needs that were urgent for the war economy, and that filter production stopped in 1941. By 1944 more than 6,000 people worked for the firm, among them foreign and forced labourers. After the war it lost 60 percent of its value and at first made repair pistons, handcarts and kitchen goods [2]. These numbers are for the whole firm and not only for Cannstatt.\n\nThe chronicle does not mention air attacks, and none on this works was found elsewhere. The head office now stands in Pragstraße in Bad Cannstatt and is to be rebuilt as a campus by 2029 [3]. Whether the factory of 1944 stood on the same ground is not stated.",
+ "attacks": [],
+ "position": {
+  "lat": 48.80693,
+  "lon": 9.19879,
+  "plusMinusM": 850,
+  "confidence": "low",
+  "basis": "street",
+  "why": "The present head office is in Pragstraße, Bad Cannstatt. The point is the middle of that street in the KAMI street table (OpenStreetMap). It is not proven that the wartime works stood there.",
+  "sources": [
+   3
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 666",
+   "supports": "Entry in the list of works, name and district",
+   "page": "666"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "MAHLE chronicle",
+   "publisher": "MAHLE GmbH",
+   "origin": "MAHLE company history",
+   "url": "https://www.us.mahle.com/en/about-mahle/mahle_chronicle",
+   "supports": "Start in Bad Cannstatt, war production, workforce in 1944",
+   "claims": {
+    "place": "Stuttgart-Bad Cannstatt"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Neues Bürokonzept in Stuttgart geplant",
+   "publisher": "MAHLE GmbH",
+   "origin": "MAHLE press release 2023",
+   "url": "https://www.mahle.com/global/media/global_news/2023/02-one-mahle-campus-stuttgart/20230214_pm_one-mahle-campus-stuttgart.pdf?download",
+   "supports": "Head office in Pragstraße, Bad Cannstatt",
+   "claims": {
+    "place": "Stuttgart-Bad Cannstatt"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The company chronicle and the 1944 guide agree on the firm and the district. Attacks and exact site remain open.",
+ "searched": [
+  "Mahle KG Bad Cannstatt Werk Pragstraße Elektron Kolben Zweiter Weltkrieg Luftangriff Zerstörung",
+  "Mahle Werk Pragstraße 26-46 Stuttgart Bad Cannstatt Stammwerk Geschichte ehemaliges Werk 1 Zwangsarbeiterlager"
+ ],
+ "researched": "2026-12-23"
+}

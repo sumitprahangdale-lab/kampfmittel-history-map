@@ -1,0 +1,69 @@
+{
+ "name": "Kraftwerk Münster",
+ "what": "Coal-fired power station that supplied Stuttgart with electricity and, from 1933, the Reichsbahn with traction current.",
+ "period": "from 1908",
+ "nameToday": "Heizkraftwerk Stuttgart-Münster (EnBW)",
+ "today": "EnBW gas-fired power station and waste incineration",
+ "short": "The city power station on the Neckar at Münster, built in 1908 and 1909. It suffered damage in the air war from 1943 and was repaired afterwards. A power station and waste incinerator still stands here.",
+ "long": "The power station was built in 1908 and 1909 and grew in several steps. It had 20,000 kW at the start of the First World War and 87,400 kW in 1929. From May 1933 it also supplied traction current for the Reichsbahn [2]. The British target guide of 1944 gives the same size, 87 MW, and names the city of Stuttgart as owner. It also describes a substation next to it that fed the electric railway from Stuttgart to Munich [1].\n\nThe Stuttgart electricity supply suffered heavy damage from 1943, and the Münster power station was hit as well. The source gives no dates and no details [2]. The damage was repaired after the war, and the plant was enlarged in the 1950s. Waste incineration began in 1965, and since 2003 the site has belonged to EnBW [2]. The older coal and waste units closed in 2025, and a new gas-fired plant started in the same year [3]. Forced labour is not mentioned on the pages read.",
+ "attacks": [],
+ "position": {
+  "lat": 48.81384,
+  "lon": 9.21919,
+  "plusMinusM": 250,
+  "confidence": "medium",
+  "basis": "coordinates",
+  "why": "Global Energy Monitor prints coordinates marked as exact for the present power station. VDE gives Neckartalstraße for the same continuous site. The plus/minus is about half the assumed length of the site.",
+  "sources": [
+   2,
+   3
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 658",
+   "supports": "Owner, capacity, traction supply and substation",
+   "page": "658"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Kraftwerk Münster",
+   "publisher": "VDE Ausschuss Geschichte der Elektrotechnik",
+   "origin": "VDE",
+   "url": "https://www.vde.com/de/geschichte/karte/baden-wuerttemberg/kraftwerk-muenster",
+   "supports": "History, capacity, war damage and address",
+   "claims": {
+    "place": "Stuttgart-Münster",
+    "target": "power station"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Stuttgart-Muenster power station",
+   "publisher": "Global Energy Monitor",
+   "origin": "Global Energy Monitor",
+   "url": "https://www.gem.wiki/Stuttgart-Muenster_power_station",
+   "supports": "Coordinates of the present power station",
+   "claims": {
+    "place": "Stuttgart-Münster",
+    "lat": 48.813842,
+    "lon": 9.219193
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The technical history of the VDE and the 1944 guide agree on place, size and purpose. The attack dates are missing.",
+ "searched": [
+  "Kraftwerk Stuttgart-Münster Kraftwerk Marbach Neckar Dampfkraftwerk Geschichte Koordinaten",
+  "Stuttgart-Münster power station Marbach power station Germany coordinates latitude longitude EnBW location"
+ ],
+ "researched": "2026-12-23"
+}

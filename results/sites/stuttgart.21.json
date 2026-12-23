@@ -1,0 +1,45 @@
+{
+ "name": "Zeiss Ikon AG, Contessa-Werk Stuttgart",
+ "what": "Camera works of Zeiss Ikon in Dornhaldenstraße. The 1944 guide believed that it also made lenses and optical instruments for the war.",
+ "short": "The Stuttgart camera factory of Zeiss Ikon, known as Contessa works. The British guide gave it about 2,000 workers in 1942. Hits on the \"Zeiss works\" are recorded for July 1944.",
+ "long": "The British target guide of 1944 lists the Stuttgart branch of Zeiss Ikon of Dresden under the name Contessa works, in \"Dornhalderstr.\" It made cameras and other photographic equipment. The guide believed that lenses and optical instruments had been added during the war, and it reports some 2,000 workers in 1942 [1]. This is wartime intelligence, and no local source was found that confirms the war production.\n\nThe Canadian official history, as recorded in the KAMI note on the raid of 24 to 25 July 1944, names hits on the Bosch and Zeiss works in Stuttgart [2]. This probably means the Contessa works, since the guide names no other Zeiss factory in this entry, but the source does not say so. The extent of the damage, forced labour and the later use of the buildings were not found in two searches.",
+ "attacks": [
+  {
+   "date": "1944-07",
+   "text": "In the night of 24 to 25 July, hits on the Zeiss works in Stuttgart are recorded. The exact factory is not named.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "positionNote": "The guide gives only the street \"Dornhalderstr.\" Two searches for house number, plan or coordinates found nothing.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 662",
+   "supports": "Name, street, products, workforce",
+   "page": "662"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "The Crucible of War 1939–1945, chapter 20 (from the KAMI note)",
+   "publisher": "Canadian Department of National Defence",
+   "origin": "Canadian official history",
+   "kami": "thor-1944-07-24-6904",
+   "supports": "Hits on the Zeiss works, 24/25 July 1944"
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the 1944 guide describes the works, and one official history mentions hits without details.",
+ "searched": [
+  "Zeiss Ikon Contessa-Werk Stuttgart Dornhaldenstraße Heslach Fabrik Geschichte Zweiter Weltkrieg",
+  "Contessa-Nettel Stuttgart-Heslach Dornhaldenstraße 5 Kamerawerk Zeiss Ikon Gebäude heute"
+ ],
+ "researched": "2026-12-23"
+}

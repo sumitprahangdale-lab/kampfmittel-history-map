@@ -1,0 +1,68 @@
+{
+ "name": "Dampfkraftwerk Marbach",
+ "what": "Coal-fired power station on the Neckar for the supply of Stuttgart, started up in 1942 in the middle of the war.",
+ "period": "1938 to 1981",
+ "today": "Protected remains of the old plant; newer EnBW power units",
+ "short": "Steam power station of the Stuttgart city utilities at Marbach, built from 1938 to 1942. It ran until 1981, and surviving parts are protected as monuments. EnBW still runs newer power units at Marbach.",
+ "long": "The Stuttgart city utilities built the steam power station at Marbach from 1938 to 1942. The first boiler and turbine started in February 1942, and the third set followed in November of that year [2]. This agrees with the British target guide of 1944, which says that the plant was begun in 1938 and finished during the war. The guide gives 108 MW together with a small hydro station, and suggests that the remote place was chosen to protect it from air raids. The power went mainly to the substations at Hoheneck and Obertürkheim [1].\n\nNo air attack or war damage is mentioned on the pages read. The plant was enlarged in the 1950s and shut down in 1981. The parts that remain are protected as monuments [2]. EnBW runs newer oil and gas units at Marbach, the latest from 2024 [3]. The guide lists the plant under Stuttgart, but it stands in Marbach, about 10 miles to the north.",
+ "attacks": [],
+ "position": {
+  "lat": 48.92808,
+  "lon": 9.23109,
+  "plusMinusM": 500,
+  "confidence": "medium",
+  "basis": "coordinates",
+  "why": "Global Energy Monitor prints coordinates marked as exact for the present Marbach power station. VDE gives \"Am Alten Kraftwerk\" for the old plant. The wide plus/minus allows for the distance between old and new units.",
+  "sources": [
+   2,
+   3
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 658",
+   "supports": "Start of building, capacity and connections",
+   "page": "658"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Dampfkraftwerk Marbach",
+   "publisher": "VDE Ausschuss Geschichte der Elektrotechnik",
+   "origin": "VDE",
+   "url": "https://www.vde.com/de/geschichte/karte/baden-wuerttemberg/dampfkraftwerk-marbach",
+   "supports": "Builder, dates, address and protected remains",
+   "claims": {
+    "place": "Marbach am Neckar",
+    "target": "power station"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Marbach power station",
+   "publisher": "Global Energy Monitor",
+   "origin": "Global Energy Monitor",
+   "url": "https://www.gem.wiki/Marbach_power_station",
+   "supports": "Coordinates of the present power station",
+   "claims": {
+    "place": "Marbach am Neckar",
+    "lat": 48.92808,
+    "lon": 9.23109
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The technical history and the 1944 guide agree independently on building dates and purpose.",
+ "searched": [
+  "Kraftwerk Stuttgart-Münster Kraftwerk Marbach Neckar Dampfkraftwerk Geschichte Koordinaten",
+  "Stuttgart-Münster power station Marbach power station Germany coordinates latitude longitude EnBW location"
+ ],
+ "researched": "2026-12-23"
+}
