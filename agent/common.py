@@ -27,5 +27,14 @@ def results(sub):
         for f in sorted(os.listdir(d)):
             if f.endswith(".json"): out[f[:-5]] = json.load(open(os.path.join(d, f), encoding="utf-8"))
     return out
+def sites():
+    """All facilities of the 1944 guide: id -> dict"""
+    b = load("data", "baedeker.json"); full = load("data", "baedeker_text.json"); out = {}
+    for t in b["towns"]:
+        for s in t[9]:
+            i = f"{t[0]}.{s[0]}"; own = s[5] != "t"
+            out[i] = {"id": i, "name": s[1], "type": b["cats"][s[2]], "priority": s[3], "page": s[4], "town": t[1], "region1944": t[5],
+                "lat": s[6] if own else t[2], "lon": s[7] if own else t[3], "placed": {"d": "suburb named in the book", "o": "distance given in the book", "t": "town centre only"}[s[5]], "street": s[9], "book": full.get(i, "")}
+    return out
 def state():
     p = os.path.join(RES, "state.json"); return json.load(open(p)) if os.path.exists(p) else {"towns": {}}

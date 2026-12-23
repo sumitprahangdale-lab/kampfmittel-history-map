@@ -46,9 +46,23 @@ Suggestions are optional; possible fields are location, date, targetType, summar
 
 `results/new/<date>-<town>-<short-word>.json` for an event KAMI does not have: the same fields without eventIds and suggestions, plus `lat`, `lon`, `locPrecision` (site, town, area), `missionClass` (heavy, medium, fighter-bomber, fighter, ground, other), `targetType`, `force` and a one-line `summary`. Only `strong` or `moderate`. Exact day needed. Coordinates must belong to a place a source names.
 
+`results/sites/<id>.json` for a facility of the 1944 guide (id from `agent/next.py sites`). Answer what someone who taps the sign wants to know: what was it called, what was it, what happened to it, what is there now.
+
+    {"name":"full historical name, in German where a source gives it","nameToday":"optional","what":"one plain sentence, up to 30 words: what it was and what it made or did in the war",
+     "period":"optional, e.g. 1904 to 1944","today":"optional: what stands there now",
+     "short":"up to 60 words","long":"40 to 350 words with [1] references: history, war production, damage, after 1945. Mention forced labour if a source does.",
+     "attacks":[{"date":"1944-09-05","text":"what hit this site itself, not only the town","sources":[1]}],
+     "position":{"lat":48.7871,"lon":9.2297,"plusMinusM":150,"confidence":"medium","basis":"address","why":"which page gives the coordinates or the address, and how the plus/minus was set","sources":[2]},
+     "positionNote":"only if no position was found: what was tried",
+     "disagreements":[],"sources":[…],"rating":"moderate","why":"…","searched":["…"],"researched":"YYYY-MM-DD"}
+
+Rules for facilities: the book itself is a source (`kami`: "The Bomber's Baedeker", tier A for what the British believed in 1944, not proof of what was true). Say so when later sources correct it. Make sure the page is about this works in this town, not another plant of the same firm. 
+**Position.** Improving it is a main goal: most signs still stand at the town centre. Spend at least one search on it for every facility (German words: Werk, Standort, Lage, Straße, Gelände, Industriedenkmal, Bahnhof, plus the old street name and its present name). Coordinates must be written on, or belong to an address on, a page you opened; never estimate them from memory. `basis` and the smallest `plusMinusM` allowed: coordinates of the site 50, a map or plan 100, an exact address 100, a street without number 300, a district or a described area 1000. `plusMinusM` is the distance within which the centre of the works should lie. Large works and yards need more: use about half their length, and say so in `why`. `confidence`: `high` = two independent sources agree, one of them tier A to C; `medium` = one tier A to C source; `low` = only tier D, or doubt whether it is the same works. Check that a street was not renamed or moved. A district with 1000 m is better than the town centre, so give it if nothing closer is found.
+ If nothing is found online, write a short `weak` note from the book alone (then the book is the only source). Company histories are tier C and often leave out the war years. Several facilities of one town share sources, so open a good local source once and use it for all.
+
 ## Steps
 1. `git fetch origin && git checkout research && git pull --rebase origin research`. Then `git merge --no-edit origin/main`; if this conflicts, abort the merge and go on without it.
-2. Get the work list with `python3 agent/next.py events 12` or `python3 agent/next.py towns 2`, as your task says.
+2. Get the work list with `python3 agent/next.py events 12` or `python3 agent/next.py towns 2` or `python3 agent/next.py sites 15`, as your task says.
 3. Research one item at a time and write its file right away.
 4. `python3 agent/check.py` (after a town: `--town <id>`). Repair everything it lists. Never weaken the script.
 5. Commit and push after every 4 to 5 items: `git add results && git commit -m "Research: …" && git pull --rebase origin research && git push origin research`. If `results/index.json`, `new.json` or `state.json` conflict, take either version, finish the rebase and run `agent/check.py` again.

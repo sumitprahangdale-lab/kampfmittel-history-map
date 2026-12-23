@@ -130,3 +130,8 @@ Button **Offshore Study Desk** (top bar; on phones in the bottom bar), or open t
 - **Research agent**: rules in `agent/AGENT.md`, work list in `agent/next.py`, checks in `agent/check.py`. Two scheduled tasks in Claude run it at night in the cloud. It writes only to `results/` on the branch `research`; it has no access to the database or to `main`.
 - `research.js` shows the results to the owner (Area tab, "Research agent", and in each event). Accepted positions, published research and accepted new events are saved to the database and only then become visible to visitors. The branch itself is public because the repository is public.
 - `vercel.json` switches off previews for the branch `research`.
+
+## Update 7: what each historical target was, and how exact its position is
+
+- Every target opens with "What it was": from the 1944 guide, or from research once it exists. The agent writes `results/sites/<id>.json` (`agent/next.py sites`); published ones are stored in the collection `rules` as `poi-<id>`.
+- Every target shows a confidence level and a ± distance. Without research: suburb or stated distance = medium, ± 2 km; town centre = low, ± 3 to 16 km depending on the town. With research: `agent/check.py` enforces the smallest ± for each kind of evidence (coordinates 50 m, map or address 100 m, street 300 m, district 1000 m) and what high or medium confidence needs. All values are estimates.
