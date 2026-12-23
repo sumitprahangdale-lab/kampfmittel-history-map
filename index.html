@@ -847,7 +847,7 @@ ul.steps{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:3px;f
 .disc{font-size:11.5px;color:var(--muted);border-top:1px dashed var(--line);padding-top:8px}
 .srcitem{border:1px solid var(--line);border-radius:4px;padding:10px;display:flex;flex-direction:column;gap:6px}
 .srcitem .tt{font-weight:600}
-.srcitem,.find{overflow-wrap:anywhere}.pane .panel>.pbody>#poictl>label.chk:first-child{display:flex!important}.poi{width:24px;height:24px;display:block;filter:drop-shadow(0 1px 1.5px rgba(0,0,0,.35))}.poi.sm{width:18px;height:18px;filter:none;flex:none}.poimk{background:none;border:0}.poimk b{position:absolute;right:-5px;top:-6px;min-width:15px;height:15px;padding:0 3px;border-radius:8px;background:#fff;color:#1c2220;border:1px solid #6b747c;font:700 10px/13px var(--f-ui);text-align:center}.poimk.lo{width:18px;height:18px}.poitxt{font-size:14px;line-height:1.5;white-space:pre-wrap}.poirow{display:flex;gap:7px;align-items:center}.poirow .btn{margin-left:auto;padding:2px 9px;font-size:12px}.bksite{display:flex;flex-direction:column;gap:2px;padding:6px 0;border-top:1px solid var(--line)}#sec5 details>summary{cursor:pointer}#sec5 details[open]>summary{margin-bottom:4px}
+.srcitem,.find{overflow-wrap:anywhere}.pane .panel>.pbody>#poictl>label.chk:first-child{display:flex!important}.poi{width:22px;height:22px;display:block;filter:drop-shadow(0 1px 1px rgba(0,0,0,.22))}.poi.sm{width:18px;height:18px;filter:none;flex:none}.poi.xs{width:16px;height:16px}.poimk{background:none;border:0}.poimore summary{cursor:pointer}.poitxt{font-size:14px;line-height:1.5;white-space:pre-wrap}.poirow{display:flex;gap:7px;align-items:center}.poirow .btn{margin-left:auto;padding:2px 9px;font-size:12px}.bksite{display:flex;flex-direction:column;gap:2px;padding:6px 0;border-top:1px solid var(--line)}#sec5 details>summary{cursor:pointer}#sec5 details[open]>summary{margin-bottom:4px}
 .bar{height:6px;background:var(--bg);border-radius:3px;overflow:hidden;border:1px solid var(--line)}
 .bar > i{display:block;height:100%;background:var(--sel)}
 .ordcard{border-top:1px solid var(--line);padding:8px 0;display:flex;flex-direction:column;gap:3px;font-size:13px}
@@ -951,7 +951,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 }
 .mfab{display:none}
 </style>
-<link rel="stylesheet" href="offshore.css?v=20261223e">
+<link rel="stylesheet" href="offshore.css?v=20261223f">
 </head>
 <body>
 <div id="splash" aria-hidden="true"><div class="sp-in"><svg width="84" height="84" viewBox="0 0 40 40"><rect x="3" y="3" width="34" height="34" rx="2" fill="none" stroke="#1c2220" stroke-width="2.6"/><path d="M14.3 3v34M25.7 3v34M3 14.3h34M3 25.7h34" stroke="#9aa39e" stroke-width="1.4"/><circle class="sd d1" cx="14.3" cy="14.3" r="3" fill="#1c2220"/><circle class="sd d2" cx="25.7" cy="14.3" r="2.4" fill="#1c2220"/><circle class="sd d3" cx="25.7" cy="25.7" r="3.8" fill="#b42318"/></svg><div class="sp-wm">KAMI</div><div class="sp-sub"><b>Ka</b>mpf<b>mi</b>ttel Atlas</div><div class="sp-bar"><i></i></div><div class="sp-st" id="sp-st"></div></div></div>
@@ -1010,6 +1010,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
         <div class="row" style="justify-content:space-between"><label class="chk"><input type="checkbox" id="sit-follow" checked>Camera follows the front line</label><button class="btn" id="sit-play" title="Play through the dates">▶ Play</button></div>
         <span class="hint" id="sit-sheet"></span>
       </div>
+      <div class="group ownonly" id="rsctl" data-title="Research agent"><span class="hint">Loading…</span></div>
       <div class="group" id="poictl" data-title="Historical targets (points of interest)"><span class="hint">Loading…</span></div>
       <div class="group">
         <span class="lbl">Event types</span>
@@ -1220,9 +1221,9 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261223-1500"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261223-1700"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
-<script src="backend.js?v=20261223e"></script>
+<script src="backend.js?v=20261223f"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
 <script src="vendor/leaflet-heat.js"></script>
 <script src="vendor/html-to-image.js"></script>
@@ -2213,9 +2214,9 @@ function makePanels(pane, key){
     const t=(g.dataset.title?.replace("&amp;","&")||g.querySelector(":scope>.lbl,:scope>label,:scope>b")?.textContent||"Section").trim();
     const id=key+":"+t.toLowerCase().replace(/[^a-z0-9]+/g,"-");
     const d=document.createElement("details"); d.className="panel"; d.dataset.pid=id;
-    d.open = UIST.open?.[id] ?? (i<4||g.id==="poictl");
+    d.open = UIST.open?.[id] ?? (i<4||g.id==="poictl"||g.id==="rsctl");
     d.innerHTML=`<summary><span class="chev">▸</span><span>${esc(t.replace(/·.*$/,"").trim())}</span><span class="mv"><button type="button" data-up title="Move up">▲</button><button type="button" data-dn title="Move down">▼</button></span></summary><div class="pbody"></div>`;
-    g.replaceWith(d); d.querySelector(".pbody").appendChild(g); g.style.gap="8px";
+    if(g.classList.contains("ownonly")) d.classList.add("ownonly"); g.replaceWith(d); d.querySelector(".pbody").appendChild(g); g.style.gap="8px";
     d.addEventListener("toggle",()=>{ (UIST.open=UIST.open||{})[id]=d.open; saveUI(); });
     d.querySelector("[data-up]").onclick=ev=>{ ev.preventDefault(); ev.stopPropagation(); const p=d.previousElementSibling; if(p?.classList.contains("panel")) p.before(d); storeOrder(pane,key); };
     d.querySelector("[data-dn]").onclick=ev=>{ ev.preventDefault(); ev.stopPropagation(); const n=d.nextElementSibling; if(n?.classList.contains("panel")) n.after(d); storeOrder(pane,key); };
@@ -3220,7 +3221,7 @@ async function importBundle(file){
 /* ---------- account, visitor mode, filters UI ---------- */
 function renderAuth(){
   const box=$("#authbox");
-  document.body.classList.toggle("owner",!!KHM.isOwner); if(typeof SEA!=="undefined") SEA.auth();
+  document.body.classList.toggle("owner",!!KHM.isOwner); if(typeof SEA!=="undefined") SEA.auth(); if(typeof RSC!=="undefined") RSC.auth();
   if (!KHM.isOwner && S.layers.sens){ S.layers.sens=false; const l=document.querySelector('[data-ly="sens"]'); if(l) l.checked=false; drawSens(); }
   if (!KHM.configured) box.innerHTML=`<span class="pill" style="color:var(--warn)">Local only · set up config.js</span>`;
   else if (KHM.isOwner) box.innerHTML=`<span class="pill" style="color:var(--ok)">Owner · ${esc(KHM.email)}</span><button class="btn" id="rev-btn">Review</button><button class="btn" id="vis-btn">Visitors</button><button class="btn" id="logout">Sign out</button>`;
@@ -3578,6 +3579,7 @@ async function openSource(e, pageOverride){
       setTimeout(()=>{ $("#mn2-prev")&&($("#mn2-prev").onclick=()=>openSource(all[i-1])); $("#mn2-next")&&($("#mn2-next").onclick=()=>openSource(all[i+1]));
         document.querySelectorAll("[data-mn2]").forEach(bt=>bt.onclick=()=>{ const id=bt.dataset.mn2; if(id===e.sourceId) return; const nx=all.find(x=>x.sourceId===id&&x.date>=e.date)||all.find(x=>x.sourceId===id); openSource(nx); }); },0); } }
   { const c=confOf(e); if(c!=null) h+=`<div class="row"><span class="conf ${confCls(c)}" style="margin-left:0">Confidence ${c} / 100</span><span class="hint">${esc((REV.why.get(e._id)||[]).join(" · "))}</span></div>`; }
+  h += `<div id="rs-ev"></div>`;
   let links = "";
   const pv = src.pagesAssetId && page && canRead(src.pagesAssetId);
   if (pv){
@@ -3594,7 +3596,7 @@ async function openSource(e, pageOverride){
   if (S.canWrite) links = `<button class="btn" id="ev-edit">Edit event</button>` + links;
   body.innerHTML = h; foot.innerHTML = (links || `<span class="hint">No link stored for this source.</span>`) + (KHM.isOwner?"":`<button class="btn" id="ms-flag" style="margin-left:auto">⚑ Report a wrong location</button>`);
   $("#ms-flag")&&($("#ms-flag").onclick=()=>{ $("#m-source").hidden=true; openFlag(e); });
-  openModal("#m-source");
+  openModal("#m-source"); if(typeof RSC!=="undefined") RSC.event(e);
   if (pv){
     try{
       const pages = await loadPages(src); const txt = pages[page-1]??"(page not stored)";
@@ -4143,7 +4145,8 @@ function subscribe(col, onDocs){
   claude.use("assets").then(a=>{ S.assets=a; if(!a) $("#srchint").textContent=""; });
 })();
 </script>
-<script src="targets.js?v=20261223e"></script>
-<script src="offshore.js?v=20261223e"></script>
+<script src="targets.js?v=20261223f"></script>
+<script src="offshore.js?v=20261223f"></script>
+<script src="research.js?v=20261223f"></script>
 </body>
 </html>

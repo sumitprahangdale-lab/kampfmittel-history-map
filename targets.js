@@ -3,29 +3,21 @@
    Loaded after the main script in index.html and shares its helpers. */
 "use strict";
 var BK={t:null,refs:null,tag:"",sites:[],byId:new Map(),scan:{},failed:false}, POI=(()=>{
-  const SQ='<rect x="1.5" y="1.5" width="21" height="21" rx="4"', DI='<rect x="4" y="4" width="16" height="16" rx="2.5" transform="rotate(45 12 12)"', CI='<circle cx="12" cy="12" r="10.5"';
-  /* shape = kind of target (square: transport, diamond: energy and supply, circle: industry), colour and sign = type */
+  /* five plain groups on the map; the exact type is only named in the entry */
   const T={
-    rail: {l:"Railway yards and stations",       c:"#37474f",s:SQ,g:'<path d="M8.5 5v14M15.5 5v14M6 8h12M6 12h12M6 16h12"/>'},
-    shop: {l:"Railway repair shops",             c:"#8d6e63",s:SQ,g:'<path d="M7 17l6.2-6.2M12.2 8.2a3.4 3.4 0 0 1 4.6-2.6l-2 2 .4 1.6 1.6.4 2-2a3.4 3.4 0 0 1-4.6 4.4"/>'},
-    port: {l:"Ports, locks and bridges",         c:"#1565c0",s:SQ,g:'<path d="M12 8v10M8.5 10.5h7M6.5 13.5c.4 3 2.6 4.5 5.5 4.5s5.1-1.5 5.5-4.5"/><circle cx="12" cy="6.4" r="1.6"/>'},
-    power:{l:"Power stations and substations",   c:"#e0a100",s:DI,g:'<path d="M13 6l-4.5 7h3.2L11 18l4.8-7.2h-3.3z" fill="#fff" stroke="none"/>'},
-    gas:  {l:"Gasworks and waterworks",          c:"#00838f",s:DI,g:'<path d="M12 6.5c2.6 3.2 3.8 5 3.8 6.8a3.8 3.8 0 0 1-7.6 0c0-1.800 1.200-3.600 3.800-6.800z" fill="#fff" stroke="none"/>'},
-    oil:  {l:"Fuel plants and oil stores",       c:"#212121",s:DI,g:'<path d="M8.500 8v8c0 2.200 7 2.200 7 0V8"/><ellipse cx="12" cy="8" rx="3.500" ry="1.400"/><path d="M8.500 12c0 1.900 7 1.900 7 0"/>'},
-    coal: {l:"Coal mines and coking plants",     c:"#6d4c41",s:DI,g:'<path d="M8 16l7-7M16 16L9 9M7.800 10.200l2.400-2.400M13.800 7.800l2.400 2.400"/>'},
-    air:  {l:"Aircraft and engine factories",    c:"#5e35b1",s:CI,g:'<path d="M12 5.500c.8 0 1 .9 1 2v2.300l5 3v1.500l-5-1.500v3l1.500 1.200v1.100L12 17.500l-2.500.6V17l1.500-1.200v-3l-5 1.500v-1.500l5-3V7.500c0-1.100.2-2 1-2z" fill="#fff" stroke="none"/>'},
-    arms: {l:"Engineering and arms factories",   c:"#c62828",s:CI,g:'<path d="M6 17V9.500l4 2.500V9.500l4 2.500V7h3.500v10z" fill="#fff" stroke="none"/>'},
-    chem: {l:"Chemicals and explosives",         c:"#d81b60",s:CI,g:'<path d="M10 6h4M10.700 6v4.500L7.600 16c-.5 1 .1 1.800 1.100 1.800h6.600c1 0 1.600-.8 1.100-1.800l-3.100-5.500V6M9.200 14h5.600"/>'},
-    metal:{l:"Iron, steel and metal works",      c:"#546e7a",s:CI,g:'<path d="M6 16l1.800-5h8.400l1.800 5z M9 11l1-3h4l1 3" fill="#fff" stroke="none"/>'},
-    ship: {l:"Shipyards",                        c:"#0277bd",s:CI,g:'<path d="M5.500 13.500h13l-2 4h-9zM8.500 13V10h7v3M12 10V6.500"/>'},
-    light:{l:"Textiles, rubber, food and other", c:"#7cb342",s:CI,g:'<path d="M12 6.500l5 2.700v5.600l-5 2.700-5-2.700V9.200zM7 9.200l5 2.700 5-2.700M12 11.900v5.600"/>'}
+    rail:   {l:"Railways",              c:"#3d4f5c",g:'<path d="M9 6.5v11M15 6.5v11M7 9.5h10M7 14.5h10"/>'},
+    factory:{l:"Factories",             c:"#a8483c",g:'<path d="M6.5 17V10.5l4 2.3V10.5l4 2.3V7.5h3V17z"/>'},
+    chem:   {l:"Chemicals and explosives", c:"#8a5a94",g:'<path d="M10 7h4M10.8 7v4L7.8 16.5h8.4L13.2 11V7"/>'},
+    energy: {l:"Energy and fuel",       c:"#a97a12",g:'<path d="M13 6.5L8.8 12.8h3L11 17.5l4.2-6.3h-3z"/>'},
+    port:   {l:"Ports and shipyards",   c:"#2f6f94",g:'<path d="M12 9.5v8M9.5 11.5h5M7 13.5c.4 2.6 2.5 4 5 4s4.6-1.4 5-4"/><circle cx="12" cy="7.8" r="1.5"/>'}
   };
+  const TYPE={rail:["rail","Railway yard or station"],shop:["rail","Railway repair shop"],port:["port","Port, lock or bridge"],ship:["port","Shipyard"],power:["energy","Power station or substation"],gas:["energy","Gasworks or waterworks"],oil:["energy","Fuel plant or oil store"],coal:["energy","Coal mine or coking plant"],air:["factory","Aircraft or engine factory"],arms:["factory","Engineering or arms factory"],metal:["factory","Iron, steel or metal works"],light:["factory","Textiles, rubber, food or other"],chem:["chem","Chemicals or explosives"]};
   const K=Object.keys(T), PR={4:"1+",1:"1",2:"2",3:"3",0:"none"}, PRT={4:"Priority 1+: outstanding importance for the German war effort",1:"Priority 1: major plant in a major industry",2:"Priority 2: minor plant in a major industry, or major plant in a minor one",3:"Priority 3: relatively small importance",0:"No priority: little importance, or too little was known"};
   const rank=p=>({4:4,1:3,2:2,3:1}[p]||0);
-  const st={on:false,types:new Set(K),pr:0,near:false};
-  try{ const s=JSON.parse(localStorage.getItem("khm-poi")||"{}"); st.on=!!s.on; if(Array.isArray(s.types)) st.types=new Set(s.types.filter(k=>T[k])); st.pr=+s.pr||0; st.near=!!s.near; }catch{}
-  const save=()=>{ try{ localStorage.setItem("khm-poi",JSON.stringify({on:st.on,types:[...st.types],pr:st.pr,near:st.near})); }catch{} };
-  const icon=(k,cls="",soft=false)=>`<svg class="poi ${cls}" viewBox="0 0 24 24" aria-hidden="true">${T[k].s} fill="${T[k].c}" stroke="#fff" stroke-width="1.500"${soft?' stroke-dasharray="3 2.200"':""}/><g fill="none" stroke="#fff" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round">${T[k].g}</g></svg>`;
+  const st={on:false,types:new Set(K),pr:0,near:false}; // always off when the site opens
+  try{ const s=JSON.parse(localStorage.getItem("khm-poi")||"{}"); if(Array.isArray(s.groups)) st.types=new Set(s.groups.filter(k=>T[k])); st.pr=+s.pr||0; st.near=!!s.near; }catch{}
+  const save=()=>{ try{ localStorage.setItem("khm-poi",JSON.stringify({groups:[...st.types],pr:st.pr,near:st.near})); }catch{} };
+  const icon=(k,cls="")=>`<svg class="poi ${cls}" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#fff" stroke="${T[k].c}" stroke-width="1.3"/><g fill="none" stroke="${T[k].c}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${T[k].g}</g></svg>`;
   const scan=p=>BK.scan[p]?"https://gutenberg-capture.ub.uni-mainz.de/histbuch/content/pageview/"+BK.scan[p]:null;
 
   /* ---------- how exact a position is ---------- */
@@ -49,22 +41,21 @@ var BK={t:null,refs:null,tag:"",sites:[],byId:new Map(),scan:{},failed:false}, P
     layer.addTo(map); const z=map.getZoom(), b=map.getBounds().pad(.15), low=z<9, m=new Map();
     for (const x of BK.sites){ if(!pass(x)) continue; const la=low?x.town.lat:x.lat, lo=low?x.town.lon:x.lon; if(!b.contains([la,lo])) continue; const k=la+","+lo; (m.get(k)||m.set(k,[]).get(k)).push(x); }
     for (const [k,l] of m){ const [la,lo]=k.split(",").map(Number);
-      if (low){ const n={}; l.forEach(x=>n[x.k]=(n[x.k]||0)+.3+rank(x.p)); const top=Object.entries(n).sort((a,c)=>c[1]-a[1])[0][0]; mk(la,lo,top,l,0,1,true); continue; }
-      const by=new Map(); l.forEach(x=>(by.get(x.k)||by.set(x.k,[]).get(x.k)).push(x)); const g=[...by.entries()];
-      if (g.length>1) L.circleMarker([la,lo],{pane:"poi",radius:2.500,color:"#fff",weight:1,fillColor:"#1c2220",fillOpacity:1,interactive:false}).addTo(layer);
-      g.forEach(([t,q],i)=>mk(la,lo,t,q,i,g.length,false)); }
+      if (low){ const n={}; l.forEach(x=>n[x.k]=(n[x.k]||0)+.3+rank(x.p)); mk(la,lo,Object.entries(n).sort((a,c)=>c[1]-a[1])[0][0],l,0,1,true); continue; }
+      const g=K.map(t=>[t,l.filter(x=>x.k===t)]).filter(q=>q[1].length); g.forEach(([t,q],i)=>mk(la,lo,t,q,i,g.length,false)); }
   }
-  /* several types at one point stand in a circle around it, so that each can be tapped */
+  /* several groups at one place stand side by side */
   function mk(la,lo,k,l,i,n,low){
-    let dx=0,dy=0; if(n>1){ const R=n>8?38:n>4?29:21, a=i/n*2*Math.PI-Math.PI/2; dx=R*Math.cos(a); dy=R*Math.sin(a); }
-    const sz=low?18:24; const m=L.marker([la,lo],{pane:"poi",keyboard:true,alt:T[k].l,icon:L.divIcon({className:"poimk"+(low?" lo":""),iconSize:[sz,sz],iconAnchor:[sz/2-dx,sz/2-dy],popupAnchor:[dx,dy-10],html:icon(k,low?"sm":"",l.every(x=>x.how==="t"))+(l.length>1&&!low?`<b>${l.length}</b>`:"")})});
-    m.bindPopup(()=>pop(k,l,low),{maxWidth:320}); m.on("popupopen",e=>wire(e.popup.getElement())); m.addTo(layer);
+    const dx=(i-(n-1)/2)*24, sz=low?16:22, where=l[0].how==="d"&&!low?l[0].by:l[0].town.name;
+    const m=L.marker([la,lo],{pane:"poi",keyboard:true,alt:T[k].l,icon:L.divIcon({className:"poimk",iconSize:[sz,sz],iconAnchor:[sz/2-dx,sz/2],popupAnchor:[dx,-10],html:icon(k,low?"xs":"")})});
+    m.bindTooltip(`${esc(where)} · ${low?l.length+" targets":`${esc(T[k].l)}${l.length>1?" · "+l.length:""}`}`,{direction:"top",offset:[dx,-10]});
+    m.bindPopup(()=>pop(k,l,low),{maxWidth:300}); m.on("popupopen",e=>wire(e.popup.getElement())); m.addTo(layer);
   }
   function pop(k,l,low){
     const s=[...l].sort((a,b)=>rank(b.p)-rank(a.p)), names=[...new Set(l.map(x=>x.how==="d"?x.by:x.town.name))];
-    return `<div class="pop"><h3>${esc(names.slice(0,2).join(", "))}</h3><span class="hint">${low?`${l.length} listed target${l.length>1?"s":""}. Zoom in to see them by type.`:esc(T[k].l)}</span>${s.slice(0,40).map(row).join("")}${s.length>40?`<span class="hint">First 40 of ${s.length}.</span>`:""}</div>`;
+    return `<div class="pop"><h3>${esc(names.slice(0,2).join(", "))}</h3><span class="hint">${low?`${l.length} listed target${l.length>1?"s":""}. Zoom in to see them by group.`:esc(T[k].l)}</span>${s.slice(0,40).map(row).join("")}${s.length>40?`<span class="hint">First 40 of ${s.length}.</span>`:""}</div>`;
   }
-  const row=x=>`<div class="bksite"><span class="poirow">${icon(x.k,"sm")}<b>${esc(x.n)}</b><button class="btn" data-poi="${esc(x.id)}">Read more</button></span><span class="hint">${x.p?`Priority ${PR[x.p]} · `:""}${x.how==="t"?"position: town centre only":x.how==="d"?"placed in "+esc(x.by):"placed from the text"} · p. ${x.pg}</span></div>`;
+  const row=x=>`<div class="bksite"><span class="poirow">${icon(x.k,"sm")}<b>${esc(x.n)}</b><button class="btn" data-poi="${esc(x.id)}">Read more</button></span></div>`;
   const wire=root=>root?.querySelectorAll("[data-poi]").forEach(b=>b.onclick=()=>detail(BK.byId.get(b.dataset.poi)));
 
   /* ---------- details of one target ---------- */
@@ -75,7 +66,7 @@ var BK={t:null,refs:null,tag:"",sites:[],byId:new Map(),scan:{},failed:false}, P
     $("#ms-title").textContent=x.n;
     const raids=S.events.filter(e=>e.lat!=null&&["heavy","medium","fighter-bomber"].includes(e.missionClass)&&(km(x.lat,x.lon,e.lat,e.lon)<=3||km(x.town.lat,x.town.lon,e.lat,e.lon)<=4)).sort((a,b)=>String(a.date).localeCompare(String(b.date)));
     const rail=raids.filter(e=>/yard|rail|bridge/.test(e.targetType||"")).length;
-    $("#ms-body").innerHTML=`<div class="meta-line">${icon(x.k,"sm")}<span class="pill">${esc(T[x.k].l)}</span><span class="hint">${esc(x.town.name)}${x.town.reg?", "+esc(x.town.reg):""}</span></div>
+    $("#ms-body").innerHTML=`<div class="meta-line">${icon(x.k,"sm")}<span class="pill">${esc(TYPE[x.type][1])}</span><span class="hint">${esc(x.town.name)}${x.town.reg?", "+esc(x.town.reg):""}</span></div>
       <span class="hint">${PRT[x.p]}. The rating is from 1944 and is not a risk rating for ordnance.</span>
       <div class="find poitxt" id="poi-txt">${esc(x.t)||"The book gives no description."}</div>
       <div class="find"><b>How exact is the position?</b><span>${placedText(x)}</span><div class="row"><button class="btn" id="poi-show">Show on the map</button>${x.str?`<button class="btn" id="poi-str">Look for ${esc(x.str)} today</button>`:""}</div>${x.str?`<span class="hint" id="poi-sm">Street names have often changed since 1944, so check the result on a period map.</span>`:""}</div>
@@ -90,7 +81,7 @@ var BK={t:null,refs:null,tag:"",sites:[],byId:new Map(),scan:{},failed:false}, P
   }
   async function openDoc(x){
     const f=await loadFull(), t=f?.[x.id]||x.t;
-    openSource({_id:"poi-"+x.id,sourceId:"baedeker-1944",page:x.pg,quote:t?quote(t):x.n,date:"1944",place:x.town.name,summary:x.n+" · "+T[x.k].l,missionClass:"other",lat:null,lon:null});
+    openSource({_id:"poi-"+x.id,sourceId:"baedeker-1944",page:x.pg,quote:t?quote(t):x.n,date:"1944",place:x.town.name,summary:x.n+" · "+TYPE[x.type][1],missionClass:"other",lat:null,lon:null});
     $("#ev-edit")?.remove(); $("#ms-flag")?.remove();
     const m=$("#ms-foot"), b=document.createElement("button"); b.className="btn"; b.textContent="‹ Back to the target"; b.onclick=()=>detail(x); m.prepend(b);
   }
@@ -115,25 +106,24 @@ var BK={t:null,refs:null,tag:"",sites:[],byId:new Map(),scan:{},failed:false}, P
   /* ---------- panel in the Area tab ---------- */
   function panel(){
     const g=$("#poictl"); if(!g) return; if(BK.failed){ g.innerHTML=`<span class="hint">The targets could not be loaded. Reload the page to try again.</span>`; return; } if(!BK.t) return;
-    const n={}; let dn=0,on=0; for(const x of BK.sites){ n[x.k]=(n[x.k]||0)+1; if(x.how==="d") dn++; if(x.how==="o") on++; } const pc=v=>Math.round(100*v/BK.sites.length);
-    g.innerHTML=`<label class="chk"><input type="checkbox" id="poi-on" ${st.on?"checked":""}><b>Show targets on the map</b></label>
-      <div class="row"><button class="btn chip" id="poi-all">All types</button><button class="btn chip" id="poi-none">None</button><button class="btn chip" id="poi-rail">Railway only</button><button class="btn chip" id="poi-ind">Factories only</button></div>
-      ${K.map(k=>`<label class="chk"><input type="checkbox" data-pk="${k}" ${st.types.has(k)?"checked":""}>${icon(k,"sm")}<span>${T[k].l} <span class="mono hint">${n[k]||0}</span></span></label>`).join("")}
-      <div class="row"><label class="hint" for="poi-pr">Priority in 1944</label><select id="poi-pr" style="flex:1;min-width:120px">${[[0,"All"],[1,"1+ to 3"],[2,"1+ to 2"],[3,"1+ and 1"],[4,"1+ only"]].map(([v,t])=>`<option value="${v}" ${st.pr===v?"selected":""}>${t}</option>`).join("")}</select></div>
-      <label class="chk"><input type="checkbox" id="poi-near" ${st.near?"checked":""}>Only sites placed closer than town level</label>
-      <span class="hint">Tap a sign to read the entry. <b>Position:</b> ${pc(dn)} % stand in the suburb named in the book, ${pc(on)} % come from a distance in the text (both about ± 2 km). The other ${100-pc(dn)-pc(on)} % stand at the town centre, up to 10 km off in large cities, and have a dashed edge.</span>
-      <span class="hint">Source: <button class="src" id="poi-src">↗ The Bomber’s Baedeker, 1944</button>, digital edition IEG Mainz, CC BY-SA 4.0</span>`;
+    const n={}; let dn=0; for(const x of BK.sites){ n[x.k]=(n[x.k]||0)+1; if(x.how!=="t") dn++; } const pc=Math.round(100*dn/BK.sites.length);
+    g.innerHTML=`<label class="chk"><input type="checkbox" id="poi-on" ${st.on?"checked":""}><b>Show on the map</b></label>
+      ${K.map(k=>`<label class="chk"><input type="checkbox" data-pk="${k}" ${st.types.has(k)?"checked":""}>${icon(k,"sm")}<span>${T[k].l}</span></label>`).join("")}
+      <details class="poimore" ${st.more?"open":""}><summary class="hint">Filters and source</summary><div class="group" style="margin-top:6px">
+        <div class="row"><label class="hint" for="poi-pr">Priority in 1944</label><select id="poi-pr" style="flex:1;min-width:110px">${[[0,"All"],[1,"1+ to 3"],[2,"1+ to 2"],[3,"1+ and 1"],[4,"1+ only"]].map(([v,t])=>`<option value="${v}" ${st.pr===v?"selected":""}>${t}</option>`).join("")}</select></div>
+        <label class="chk"><input type="checkbox" id="poi-near" ${st.near?"checked":""}>Only sites placed closer than town level</label>
+        <span class="hint">${pc} % of the sites are placed to about 2 km. The others stand at the town centre.</span>
+        <button class="src" id="poi-src" style="width:max-content">↗ The Bomber’s Baedeker, 1944</button></div></details>`;
+    g.querySelector(".poimore").ontoggle=e=>{ st.more=e.target.open; };
     const ch=()=>{ save(); draw(); };
     $("#poi-on").onchange=e=>{ st.on=e.target.checked; ch(); renderSoon(); };
-    g.querySelectorAll("[data-pk]").forEach(i=>i.onchange=()=>{ i.checked?st.types.add(i.dataset.pk):st.types.delete(i.dataset.pk); if(i.checked) st.on=true; $("#poi-on").checked=st.on; ch(); });
-    const set=l=>{ st.types=new Set(l); st.on=true; ch(); panel(); };
-    $("#poi-all").onclick=()=>set(K); $("#poi-none").onclick=()=>{ st.types=new Set(); ch(); panel(); }; $("#poi-rail").onclick=()=>set(["rail","shop"]); $("#poi-ind").onclick=()=>set(["air","arms","chem","metal","ship","light"]);
+    g.querySelectorAll("[data-pk]").forEach(i=>i.onchange=()=>{ i.checked?st.types.add(i.dataset.pk):st.types.delete(i.dataset.pk); ch(); });
     $("#poi-pr").onchange=e=>{ st.pr=+e.target.value; ch(); }; $("#poi-near").onchange=e=>{ st.near=e.target.checked; ch(); };
     $("#poi-src").onclick=()=>{ openSource({_id:"poi-src",sourceId:"baedeker-1944",page:1,date:"1944",place:"The Bomber’s Baedeker",summary:"Start of the guide",missionClass:"other",lat:null,lon:null}); $("#ev-edit")?.remove(); $("#ms-flag")?.remove(); };
   }
   let dt=null; map.on("moveend",()=>{ if(st.on){ clearTimeout(dt); dt=setTimeout(draw,60); } });
   async function search(q){ const src=S.sources["baedeker-1944"]; if(!src) return []; const p=await loadPages(src).catch(()=>[]), n=norm(q), o=[]; p.forEach((t,i)=>{ if(o.length<40&&norm(t).includes(n)) o.push({source_id:"baedeker-1944",page:i+1,title:src.title,body:t}); }); return o; }
-  return {st,T,icon,rank,row,wire,draw,panel,detail,scan,save,search,err};
+  return {st,T,TYPE,icon,rank,row,wire,draw,panel,detail,scan,save,search,err};
 })();
 window.POI=POI;
 
@@ -142,7 +132,7 @@ const BK_CRED=`<span class="hint">From The Bomber’s Baedeker, 2nd edition, 194
 async function loadGuide(){
   const [b,r]=await Promise.all(["data/baedeker.json","data/land_sources.json"].map(u=>fetch(V(u)).then(x=>x.json()).catch(()=>null)));
   if (b){ BK.scan=b.scan; BK.t=b.towns.map(a=>{ const t={id:a[0],name:a[1],lat:a[2],lon:a[3],exact:a[4]==="town",reg:a[5],pop:a[6],page:a[7],txt:a[8]};
-      t.sites=a[9].map(s=>({id:t.id+"."+s[0],n:s[1],k:b.cats[s[2]],p:s[3],pg:s[4],how:s[5],lat:s[5]==="t"?t.lat:s[6],lon:s[5]==="t"?t.lon:s[7],by:s[8],str:s[9],t:s[10],town:t})).sort((x,y)=>POI.rank(y.p)-POI.rank(x.p));
+      t.sites=a[9].map(s=>({id:t.id+"."+s[0],n:s[1],type:b.cats[s[2]],k:POI.TYPE[b.cats[s[2]]][0],p:s[3],pg:s[4],how:s[5],lat:s[5]==="t"?t.lat:s[6],lon:s[5]==="t"?t.lon:s[7],by:s[8],str:s[9],t:s[10],town:t})).sort((x,y)=>POI.rank(y.p)-POI.rank(x.p));
       t.w=t.sites.reduce((s,x)=>s+POI.rank(x.p)+.2,0); return t; });
     BK.sites=BK.t.flatMap(t=>t.sites); BK.sites.forEach(x=>BK.byId.set(x.id,x)); }
   BK.refs=r||[]; BK.failed=!b; renderRefs(); POI.panel(); drawGuide(); renderSoon();
@@ -193,7 +183,7 @@ function guideSection(){
   else if (!A.length) h+=`<div class="empty">No target in this area is listed. The 1944 guide only covers towns the British saw as important for war production.</div>`;
   else {
     const n={}; A.forEach(o=>o.list.forEach(x=>n[x.k]=(n[x.k]||0)+1));
-    h+=`<span class="hint">What the British air staff listed as important in 1944. These are possible aiming points, not recorded attacks.</span><div class="meta-line">${Object.entries(n).sort((a,b)=>b[1]-a[1]).map(([k,q])=>`<span class="poirow" title="${esc(POI.T[k].l)}">${POI.icon(k,"sm")}<span class="mono">${q}</span></span>`).join("")}</div>`;
+    h+=`<span class="hint">What the British air staff listed as important in 1944. These are possible aiming points, not recorded attacks.</span><div class="meta-line">${Object.entries(n).sort((a,b)=>b[1]-a[1]).map(([k,q])=>`<span class="poirow" title="${esc(POI.T[k].l)}">${POI.icon(k,"sm")}<span class="hint">${q}</span></span>`).join("")}</div>`;
     h+=A.slice(0,lim).map(({t,d,list,part},i)=>`<details class="find" data-bk="${esc(t.id)}" ${open[t.id]??(i===0&&S.sel.type==="radius")?"open":""}><summary><b>${esc(t.name)}</b> <span class="mono hint">${list.length} target${list.length===1?"":"s"}${part?" placed in this area":d!=null?` · ${d.toFixed(1)} km`:""}</span></summary>${t.txt&&!part?`<span class="hint">${esc(t.txt)}</span>`:""}${list.slice(0,10).map(POI.row).join("")}${list.length>10?`<details><summary class="hint">${list.length-10} more</summary>${list.slice(10).map(POI.row).join("")}</details>`:""}</details>`).join("")+(A.length>lim?`<span class="hint">The ${lim} ${S.sel.type==="radius"?"nearest":"most important"} of ${A.length} towns. Choose a smaller area to see the others.</span>`:"");
     h+=`<div class="row"><button class="btn" id="bk-map">${POI.st.on?"Hide targets on the map":"Show targets on the map"}</button></div>`+BK_CRED;
   }

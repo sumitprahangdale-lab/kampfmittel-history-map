@@ -123,3 +123,10 @@ Button **Offshore Study Desk** (top bar; on phones in the bottom bar), or open t
 - **Load into KAMI**: `api/fetchdoc.js` fetches one of the PDFs listed in `api/_docs.js` for the signed-in owner and passes it to "Add documents". The database rule `is_owner` decides who may use it, as on the website, so it needs no Vercel variables. If the Supabase project changes, update the address and public key at the top of the file. Check each publisher's terms before you show a document to visitors.
 
 - **Offshore Study Desk is owner-only**: visitors do not see its buttons and cannot open it with `#offshore`. This hides the section; the files in `data/sea/` and the code are still in the repository.
+
+## Update 6: plain target signs and the research agent
+
+- Historical targets have five plain signs and are always off when the site opens.
+- **Research agent**: rules in `agent/AGENT.md`, work list in `agent/next.py`, checks in `agent/check.py`. Two scheduled tasks in Claude run it at night in the cloud. It writes only to `results/` on the branch `research`; it has no access to the database or to `main`.
+- `research.js` shows the results to the owner (Area tab, "Research agent", and in each event). Accepted positions, published research and accepted new events are saved to the database and only then become visible to visitors. The branch itself is public because the repository is public.
+- `vercel.json` switches off previews for the branch `research`.
