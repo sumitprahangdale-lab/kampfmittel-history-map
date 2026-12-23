@@ -197,6 +197,7 @@
   window.KHM = {
     configured, get isOwner() { return state.isOwner; }, get email() { return state.session?.user?.email || ""; },
     blob, blobUrl,
+    authHeaders: () => state.session?.access_token ? { authorization: "Bearer " + state.session.access_token } : {},
     async signIn(email, password) { if (!sb) throw new Error("Supabase is not configured in config.js"); const { error } = await sb.auth.signInWithPassword({ email, password }); if (error) throw error; location.reload(); },
     async signOut() { await sb?.auth.signOut(); location.reload(); },
     async clearLocal() { const db = await idb(); await new Promise(r => { const tx = db.transaction(["docs", "blobs"], "readwrite"); tx.objectStore("docs").clear(); tx.objectStore("blobs").clear(); tx.oncomplete = r; }); location.reload(); },

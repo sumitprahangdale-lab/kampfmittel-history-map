@@ -3,13 +3,14 @@
   "title": "The Bomber’s Baedeker, 2nd edition 1944 (digital edition)",
   "gives": "British guide to German towns: factories, rail yards, power stations, each with a priority. Shows what the bombers were aiming at.",
   "holder": "Leibniz-Institut für Europäische Geschichte, Mainz",
-  "access": "Free download, already on the map",
+  "access": "Free, already loaded",
   "url": "https://doi.org/10.5281/zenodo.25542120",
   "tags": "targets industry",
-  "how": "Already loaded in KAMI: see “Targets in the 1944 town guide” in the report. Each site links to the scanned page.",
+  "how": "Already in KAMI as a document and as “Historical targets” on the map.",
   "rel": "Research",
   "states": "",
-  "places": []
+  "places": [],
+  "src": "baedeker-1944"
  },
  {
   "title": "Baufachliche Richtlinien Kampfmittelräumung (BFR KMR), June 2024",
@@ -21,7 +22,10 @@
   "how": "Use Phase A and its annexes as the checklist for your report.",
   "rel": "Official",
   "states": "",
-  "places": []
+  "places": [],
+  "id": "bfr-kmr-2024",
+  "pdf": "https://www.bfr-kmr.de/dokumente/BFR_KMR_202406.pdf",
+  "kind": "reference"
  },
  {
   "title": "United States Strategic Bombing Survey, European reports",
@@ -128,16 +132,143 @@
   "places": []
  },
  {
-  "title": "RAF Air Historical Branch: studies on bombs and photographic reconnaissance",
-  "gives": "“Armament Vol. I: Bombs and Bombing Equipment” and two volumes on photographic reconnaissance.",
-  "holder": "Royal Air Force",
+  "title": "RAF Armament, Vol. I: Bombs and Bombing Equipment",
+  "gives": "British bombs and bombing equipment from development to use.",
+  "holder": "Royal Air Force, Air Historical Branch",
   "access": "Free PDF",
-  "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-thematic-studies1/",
-  "tags": "air ordnance photos",
-  "how": "Upload the armament volume as an ordnance manual to extend the British bombs in the Ordnance tab.",
+  "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-thematic-studies/armament-vol-i-bombs-and-bombing-equipment/",
+  "tags": "air ordnance",
+  "how": "Load it to extend the British bombs in the Ordnance tab.",
   "rel": "Official",
   "states": "",
-  "places": []
+  "places": [],
+  "id": "raf-armament-1",
+  "pdf": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-thematic-studies/armament-vol-i-bombs-and-bombing-equipment/",
+  "kind": "ordnance",
+  "mb": 54.5
+ },
+ {
+  "title": "RAF Armament, Vol. II: Guns, Turrets, Ammunition and Pyrotechnics",
+  "gives": "Aircraft guns and ammunition, flares and markers.",
+  "holder": "Royal Air Force, Air Historical Branch",
+  "access": "Free PDF",
+  "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-thematic-studies/armament-vol-ii-guns-gunsights-turrets-ammunition-and-pyrotechnics/",
+  "tags": "air ordnance",
+  "how": "Useful when small-calibre aircraft ammunition or target markers are expected.",
+  "rel": "Official",
+  "states": "",
+  "places": [],
+  "id": "raf-armament-2",
+  "pdf": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-thematic-studies/armament-vol-ii-guns-gunsights-turrets-ammunition-and-pyrotechnics/",
+  "kind": "ordnance",
+  "mb": 34.1
+ },
+ {
+  "title": "RAF Photographic Reconnaissance, Vol. II (May 1941 to August 1945)",
+  "gives": "How and when the Allies photographed Germany.",
+  "holder": "Royal Air Force, Air Historical Branch",
+  "access": "Free PDF",
+  "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-thematic-studies/photographic-reconnaissance-vol-ii-may-1941-august-1945/",
+  "tags": "photos air",
+  "how": "Helps to judge which photo flights to look for.",
+  "rel": "Official",
+  "states": "",
+  "places": [],
+  "id": "raf-photo-2",
+  "pdf": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-thematic-studies/photographic-reconnaissance-vol-ii-may-1941-august-1945/",
+  "kind": "reference",
+  "mb": 13
+ },
+ {
+  "title": "Operational Research in Bomber Command",
+  "gives": "Studies of how accurate and effective the raids were.",
+  "holder": "Royal Air Force, Air Historical Branch",
+  "access": "Free PDF",
+  "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-thematic-studies/operational-research-in-bomber-command/",
+  "tags": "air damage",
+  "how": "Gives a feeling for how far bombs could fall from the aiming point.",
+  "rel": "Official",
+  "states": "",
+  "places": [],
+  "id": "raf-opres-bc",
+  "pdf": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-thematic-studies/operational-research-in-bomber-command/",
+  "kind": "reference",
+  "mb": 28.7
+ },
+ {
+  "title": "RAF Bombing Offensive against Germany, Vol. II (September 1939 to May 1941)",
+  "gives": "Official narrative of the first raids.",
+  "holder": "Royal Air Force, Air Historical Branch",
+  "access": "Free PDF",
+  "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-the-bombing-offensive-against-germany-vol-ii-restricted-bombing-september-1939-may-1941/",
+  "tags": "air",
+  "how": "Load it and read it with town names as keywords.",
+  "rel": "Official",
+  "states": "",
+  "places": [],
+  "id": "raf-bombing-2",
+  "pdf": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-the-bombing-offensive-against-germany-vol-ii-restricted-bombing-september-1939-may-1941/",
+  "kind": "chronology"
+ },
+ {
+  "title": "RAF Bombing Offensive against Germany, Vol. III (June 1941 to February 1942)",
+  "gives": "Official narrative of the start of area bombing.",
+  "holder": "Royal Air Force, Air Historical Branch",
+  "access": "Free PDF",
+  "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-the-bombing-offensive-against-germany-vol-iii-area-bombing-and-the-makeshift-force-jun-1941-feb-1942/",
+  "tags": "air",
+  "how": "Load it and read it with town names as keywords.",
+  "rel": "Official",
+  "states": "",
+  "places": [],
+  "id": "raf-bombing-3",
+  "pdf": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-the-bombing-offensive-against-germany-vol-iii-area-bombing-and-the-makeshift-force-jun-1941-feb-1942/",
+  "kind": "chronology"
+ },
+ {
+  "title": "RAF Bombing Offensive against Germany, Vol. IV (March 1942 to January 1943)",
+  "gives": "Official narrative of the period of expansion.",
+  "holder": "Royal Air Force, Air Historical Branch",
+  "access": "Free PDF",
+  "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-the-bombing-offensive-against-germany-vol-iv-a-period-of-expansion-and-experiment-march-1942-january-1943/",
+  "tags": "air",
+  "how": "Load it and read it with town names as keywords.",
+  "rel": "Official",
+  "states": "",
+  "places": [],
+  "id": "raf-bombing-4",
+  "pdf": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-the-bombing-offensive-against-germany-vol-iv-a-period-of-expansion-and-experiment-march-1942-january-1943/",
+  "kind": "chronology"
+ },
+ {
+  "title": "RAF Bombing Offensive against Germany, Vol. V (February 1943 to February 1944)",
+  "gives": "Official narrative of the full offensive.",
+  "holder": "Royal Air Force, Air Historical Branch",
+  "access": "Free PDF",
+  "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-the-bombing-offensive-against-germany-vol-v-the-full-offensive-february-1943-to-february-1944/",
+  "tags": "air",
+  "how": "Load it and read it with town names as keywords.",
+  "rel": "Official",
+  "states": "",
+  "places": [],
+  "id": "raf-bombing-5",
+  "pdf": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-the-bombing-offensive-against-germany-vol-v-the-full-offensive-february-1943-to-february-1944/",
+  "kind": "chronology"
+ },
+ {
+  "title": "RAF Bombing Offensive against Germany, Vol. VI (March 1944 to May 1945)",
+  "gives": "Official narrative of the final phase, when most bombs fell.",
+  "holder": "Royal Air Force, Air Historical Branch",
+  "access": "Free PDF",
+  "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-the-bombing-offensive-against-germany-vol-vi-the-final-phase-march-1944-may-1945/",
+  "tags": "air",
+  "how": "Start with this volume for sites hit in 1944 and 1945.",
+  "rel": "Official",
+  "states": "",
+  "places": [],
+  "id": "raf-bombing-6",
+  "pdf": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-the-bombing-offensive-against-germany-vol-vi-the-final-phase-march-1944-may-1945/",
+  "kind": "chronology"
  },
  {
   "title": "Bomber Command records, series AIR 14",
@@ -185,7 +316,11 @@
   "how": "Find the division named in a ground-fighting event and see where it was on that date.",
   "rel": "Official",
   "states": "",
-  "places": []
+  "places": [],
+  "id": "us-order-of-battle",
+  "pdf": "https://archive.org/download/OrderOfBattleUsArmyEtoWw2/OrderOfBattleUsArmyEtoWw2.pdf",
+  "kind": "reference",
+  "mb": 108.6
  },
  {
   "title": "Research guide: the air war over Germany 1939–1945",
@@ -461,7 +596,10 @@
   "how": "Helpful for explaining the next steps to clients.",
   "rel": "Association",
   "states": "",
-  "places": []
+  "places": [],
+  "id": "kampfmittelfrei-bauen",
+  "pdf": "https://www.bauindustrie.de/fileadmin/bauindustrie.de/Themen/Wirtschaft_Recht/Merkblatt_KAMPFMITTELFREI_BAUEN.pdf",
+  "kind": "reference"
  },
  {
   "title": "NRW rules on ordnance inspection and clearance, 2026",
@@ -485,6 +623,9 @@
   "how": "Compare structure and wording with your own reports.",
   "rel": "Official",
   "states": "Bayern",
-  "places": []
+  "places": [],
+  "id": "regensburg-nord",
+  "pdf": "https://www.regensburg.de/fm/121/bp-291-SP_Regensburg_Nord_mit_Kabeltrasse_Ergebnisbericht.pdf",
+  "kind": "reference"
  }
 ]

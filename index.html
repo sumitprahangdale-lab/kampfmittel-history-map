@@ -847,7 +847,7 @@ ul.steps{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:3px;f
 .disc{font-size:11.5px;color:var(--muted);border-top:1px dashed var(--line);padding-top:8px}
 .srcitem{border:1px solid var(--line);border-radius:4px;padding:10px;display:flex;flex-direction:column;gap:6px}
 .srcitem .tt{font-weight:600}
-.srcitem,.find{overflow-wrap:anywhere}.bksite{display:flex;flex-direction:column;gap:2px;padding:6px 0;border-top:1px solid var(--line)}#sec5 details>summary{cursor:pointer}#sec5 details[open]>summary{margin-bottom:4px}
+.srcitem,.find{overflow-wrap:anywhere}.pane .panel>.pbody>#poictl>label.chk:first-child{display:flex!important}.poi{width:24px;height:24px;display:block;filter:drop-shadow(0 1px 1.5px rgba(0,0,0,.35))}.poi.sm{width:18px;height:18px;filter:none;flex:none}.poimk{background:none;border:0}.poimk b{position:absolute;right:-5px;top:-6px;min-width:15px;height:15px;padding:0 3px;border-radius:8px;background:#fff;color:#1c2220;border:1px solid #6b747c;font:700 10px/13px var(--f-ui);text-align:center}.poimk.lo{width:18px;height:18px}.poitxt{font-size:14px;line-height:1.5;white-space:pre-wrap}.poirow{display:flex;gap:7px;align-items:center}.poirow .btn{margin-left:auto;padding:2px 9px;font-size:12px}.bksite{display:flex;flex-direction:column;gap:2px;padding:6px 0;border-top:1px solid var(--line)}#sec5 details>summary{cursor:pointer}#sec5 details[open]>summary{margin-bottom:4px}
 .bar{height:6px;background:var(--bg);border-radius:3px;overflow:hidden;border:1px solid var(--line)}
 .bar > i{display:block;height:100%;background:var(--sel)}
 .ordcard{border-top:1px solid var(--line);padding:8px 0;display:flex;flex-direction:column;gap:3px;font-size:13px}
@@ -951,7 +951,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 }
 .mfab{display:none}
 </style>
-<link rel="stylesheet" href="offshore.css?v=20261223b">
+<link rel="stylesheet" href="offshore.css?v=20261223c">
 </head>
 <body>
 <div id="splash" aria-hidden="true"><div class="sp-in"><svg width="84" height="84" viewBox="0 0 40 40"><rect x="3" y="3" width="34" height="34" rx="2" fill="none" stroke="#1c2220" stroke-width="2.6"/><path d="M14.3 3v34M25.7 3v34M3 14.3h34M3 25.7h34" stroke="#9aa39e" stroke-width="1.4"/><circle class="sd d1" cx="14.3" cy="14.3" r="3" fill="#1c2220"/><circle class="sd d2" cx="25.7" cy="14.3" r="2.4" fill="#1c2220"/><circle class="sd d3" cx="25.7" cy="25.7" r="3.8" fill="#b42318"/></svg><div class="sp-wm">KAMI</div><div class="sp-sub"><b>Ka</b>mpf<b>mi</b>ttel Atlas</div><div class="sp-bar"><i></i></div><div class="sp-st" id="sp-st"></div></div></div>
@@ -1010,6 +1010,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
         <div class="row" style="justify-content:space-between"><label class="chk"><input type="checkbox" id="sit-follow" checked>Camera follows the front line</label><button class="btn" id="sit-play" title="Play through the dates">▶ Play</button></div>
         <span class="hint" id="sit-sheet"></span>
       </div>
+      <div class="group" id="poictl" data-title="Historical targets (points of interest)"><span class="hint">Loading…</span></div>
       <div class="group">
         <span class="lbl">Event types</span>
         <div class="group" id="classes"></div>
@@ -1219,9 +1220,9 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261223-0900"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261223-1200"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
-<script src="backend.js"></script>
+<script src="backend.js?v=20261223c"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
 <script src="vendor/leaflet-heat.js"></script>
 <script src="vendor/html-to-image.js"></script>
@@ -1731,9 +1732,9 @@ $("#from").onchange=()=>{S.from=$("#from").value||"1900-01-01"; drawEvents(); re
 $("#to").onchange=()=>{S.to=$("#to").value||"2100-01-01"; drawEvents(); render();};
 $("#classes").innerHTML = Object.entries(CLASSES).filter(([k])=>!["recon","transport"].includes(k)).map(([k,c])=>`<label class="chk"><input type="checkbox" data-cl="${k}" checked><span class="dot" style="background:var(${c.v})"></span>${esc(c.label)}</label>`).join("");
 $("#classes").querySelectorAll("input").forEach(i=>i.onchange=()=>{ i.checked?S.classes.add(i.dataset.cl):S.classes.delete(i.dataset.cl); if(i.dataset.cl==="other"){["recon","transport"].forEach(k=>i.checked?S.classes.add(k):S.classes.delete(k));} drawEvents(); render(); });
-const LAYERS={guide:"Factories and rail yards, town guide 1944",sens:"Sensitivity map (finds + war events)",finds:"Find reports – points (owner)",urban:"Built-up areas",rail:"Railways",roads:"Major roads",rivers:"Rivers and lakes",districts:"District borders (DE)"};
+const LAYERS={sens:"Sensitivity map (finds + war events)",finds:"Find reports – points (owner)",urban:"Built-up areas",rail:"Railways",roads:"Major roads",rivers:"Rivers and lakes",districts:"District borders (DE)"};
 $("#layers").innerHTML = Object.entries(LAYERS).map(([k,l])=>`<label class="chk${k==="sens"?" ownonly":""}"><input type="checkbox" data-ly="${k}" ${S.layers[k]?"checked":""}>${l}</label>`).join("");
-$("#layers").querySelectorAll("input").forEach(i=>i.onchange=()=>{S.layers[i.dataset.ly]=i.checked; if(i.dataset.ly==="guide") drawGuide(); else if(i.dataset.ly==="sens"){ drawSens(); renderSoon(); } else if(i.dataset.ly==="finds") drawFindPts(); else applyLayers();});
+$("#layers").querySelectorAll("input").forEach(i=>i.onchange=()=>{S.layers[i.dataset.ly]=i.checked; if(i.dataset.ly==="sens"){ drawSens(); renderSoon(); } else if(i.dataset.ly==="finds") drawFindPts(); else applyLayers();});
 document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{ document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-selected",x===b)); document.querySelectorAll(".pane").forEach(p=>p.hidden=p.id!==b.dataset.pane); if(b.dataset.pane==="p-rev") revOpen(); else if(document.body.classList.contains("reviewing")) revClose(); });
 function legend(){
   const armies=["US First Army","US Third Army","US Seventh Army","US Ninth Army","British Second Army","Canadian First Army","French First Army"];
@@ -2008,13 +2009,14 @@ function render(){
   }
   h += `<div class="disc">This is a desk-study aid built from the sources loaded into this map. It does not replace a historical investigation or a clearance survey by a qualified Kampfmittel specialist.</div></div>`;
   if (SENS.grid) computeSens();
-  h += guideSection() + sensSection();
+  if (window.POI) h += guideSection(); // targets.js
+  h += sensSection();
   $("#report").innerHTML = h;
   wireSrcButtons($("#report"));
   { const byId=new Map(evs.map(e=>[e._id,e]));
     $("#report").querySelectorAll(".evrow").forEach(r=>{ r.onclick=ev=>{ if(ev.target.closest("button,a,input")) return; const e=byId.get(r.id.slice(4)); if(e) highlightEvent(e,r); }; });
     if (S.hlId && byId.has(S.hlId)) document.getElementById("row-"+S.hlId)?.classList.add("hl"); }
-  wireSens(); wireGuide(); if(BK.tag==="here") renderRefs(); applySecUI();
+  wireSens(); if(window.POI){ wireGuide(); if(BK.tag==="here") renderRefs(); } applySecUI();
   { const rb=document.querySelector('[data-mv="report"]'); if(rb&&!document.body.classList.contains("offshore")) rb.innerHTML=`<b>▤</b>Report${evs.length?` (${evs.length})`:""}`; }
   $("#report").querySelectorAll("tr.main").forEach(tr=>{ const t=()=>{ const d=$(`#report tr[data-d="${tr.dataset.i}"]`); d.hidden=!d.hidden; }; tr.onclick=t; tr.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();t();}}; });
   $("#report").querySelectorAll("button.src[data-ord]").forEach(b=>b.onclick=()=>openOrdSource(S.ord.find(o=>o._id===b.dataset.ord)));
@@ -2156,67 +2158,6 @@ async function importFinds(file){
     SENS.pts=j.points; $("#fmsg").textContent=`${j.points.length.toLocaleString("de-DE")} find reports stored privately. Switch on “Find reports – points” under Map layers.`;
   }catch(e){ $("#fmsg").textContent="Could not import: "+(e.message||e.code||"error"); }
 }
-/* ---------- The Bomber's Baedeker (1944) and the list of further documents ----------
-   Data: digital edition by the Leibniz-Institut für Europäische Geschichte (IEG), CC BY-SA 4.0, see data/baedeker.json */
-const BK={t:null,cats:[],refs:null,tag:"",layer:L.layerGroup()};
-const BK_PR={4:"priority 1+",1:"priority 1",2:"priority 2",3:"priority 3"}, bkRank=p=>({4:4,1:3,2:2,3:1}[p]||0);
-const bkScan=p=>"https://gutenberg-capture.ub.uni-mainz.de/histbuch/content/pageview/"+p;
-const BK_CRED=`<span class="hint">From The Bomber’s Baedeker, 2nd edition, 1944. Digital edition: Leibniz-Institut für Europäische Geschichte (IEG), <a href="https://doi.org/10.5281/zenodo.25542120" target="_blank" rel="noopener">doi.org/10.5281/zenodo.25542120</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, shortened here.</span>`;
-async function loadGuide(){
-  const [b,r]=await Promise.all(["data/baedeker.json","data/land_sources.json"].map(u=>fetch(V(u)).then(x=>x.json()).catch(()=>null)));
-  if (b){ BK.cats=b.cats; BK.t=b.towns.map(a=>({id:a[0],name:a[1],lat:a[2],lon:a[3],exact:a[4]==="town",reg:a[5],pop:a[6],page:a[7],txt:a[8],sites:a[9].map(s=>({n:s[0],c:s[1],p:s[2],t:s[3],pg:s[4]})).sort((x,y)=>bkRank(y.p)-bkRank(x.p))})); BK.t.forEach(t=>t.w=t.sites.reduce((s,x)=>s+bkRank(x.p)+.2,0)); }
-  BK.refs=r||[]; BK.failed=!b; renderRefs(); drawGuide(); renderSoon();
-}
-setTimeout(loadGuide,1800);
-const refCard=s=>`<div class="find"><b>${esc(s.title)}</b><span>${esc(s.gives)}</span><span class="hint">${esc(s.how)}</span><span class="meta-line"><span class="pill">${esc(s.rel||"Archive")}</span><span class="hint">${esc(s.holder)} · ${esc(s.access)}</span></span><a class="src" style="width:max-content;text-decoration:none" href="${esc(s.url)}" target="_blank" rel="noopener">↗ Open</a></div>`;
-/* where the selection lies: a point (radius, map centre) or the bounds of a region */
-const selPt=()=>{ const s=S.sel; if(s.type==="radius") return {lat:s.lat,lon:s.lon}; if(s.type==="region") return {lat:(s.bbox[1]+s.bbox[3])/2,lon:(s.bbox[0]+s.bbox[2])/2}; const c=map.getCenter(); return {lat:c.lat,lon:c.lng}; };
-function refsHere(){
-  const s=S.sel, c=selPt(), big=s.type==="region"&&s.feature.properties.iso&&!s.feature.properties.type, stn=s.type==="region"&&s.feature.properties.state||findFeature("admin1",c.lat,c.lon)?.properties.name||"";
-  const near=x=>x.places.some(p=>inSel({lat:p[1],lon:p[2]})||km(c.lat,c.lon,p[1],p[2])<=(s.type==="radius"?s.r+8:8));
-  return (BK.refs||[]).map(x=>({x,k:x.places.length?(near(x)?3:0):x.states?(!big&&stn&&x.states.split(",").includes(stn)?2:0):0})).filter(o=>o.k).sort((a,b)=>b.k-a.k).map(o=>o.x);
-}
-function refsGeneral(){ return (BK.refs||[]).filter(x=>!x.places.length&&!x.states&&/photos|air|ground|maps/.test(x.tags)); }
-function guideTowns(){
-  const s=S.sel; if(!BK.t) return [];
-  return BK.t.map(t=>({t,d:s.type==="radius"?km(s.lat,s.lon,t.lat,t.lon):null})).filter(o=>o.d!=null?o.d<=s.r+(o.t.exact?3:8):inSel(o.t)).sort((a,b)=>s.type==="radius"?a.d-b.d:b.t.w-a.t.w);
-}
-const siteRow=x=>`<div class="bksite"><b>${esc(x.n)}</b> <span class="meta-line"><span class="pill" ${bkRank(x.p)>=3?'style="color:var(--crit)"':""}>${BK_PR[x.p]||"no priority given"}</span><span class="hint">${esc(BK.cats[x.c])}</span><a class="src" style="text-decoration:none" href="${bkScan(x.pg)}" target="_blank" rel="noopener">↗ scan</a></span>${x.t?`<span class="hint">${esc(x.t)}</span>`:""}</div>`;
-function guideSection(){
-  let h=`<div class="sec" id="sec5"><h3><span class="n">+</span>Targets and documents <span class="de">Kriegswichtige Betriebe, Quellen</span></h3>`;
-  if (!BK.refs) return h+`<div class="empty">Loading…</div></div>`;
-  const T=guideTowns(), open=UIST.bk||{}, lim=S.sel.type==="radius"?6:12;
-  h+=`<span class="lbl">Targets in the 1944 town guide</span>`;
-  if (BK.failed) h+=`<div class="empty">The town guide could not be loaded. Reload the page to try again.</div>`;
-  else if (!T.length) h+=`<div class="empty">No town in this area is listed. The guide only covers towns the British saw as important for war production.</div>`;
-  else {
-    h+=`<span class="hint">What the British air staff listed as worth bombing. It shows possible aiming points, not recorded attacks. Positions are the town centre, so find each works on a period map.</span>`;
-    h+=T.slice(0,lim).map(({t,d},i)=>`<details class="find" data-bk="${esc(t.id)}" ${open[t.id]??(i===0&&S.sel.type==="radius")?"open":""}><summary><b>${esc(t.name)}</b> <span class="mono hint">${t.sites.length} site${t.sites.length===1?"":"s"}${d!=null?` · ${d.toFixed(1)} km`:""}${t.exact?"":" · position ± 5 km or more"}</span></summary>${t.txt?`<span class="hint">${esc(t.txt)}</span>`:""}${t.sites.slice(0,12).map(siteRow).join("")}${t.sites.length>12?`<details><summary class="hint">${t.sites.length-12} more</summary>${t.sites.slice(12).map(siteRow).join("")}</details>`:""}<a class="src" style="width:max-content;text-decoration:none" href="${bkScan(t.page)}" target="_blank" rel="noopener">↗ Scanned entry</a></details>`).join("")+(T.length>lim?`<span class="hint">The ${lim} ${S.sel.type==="radius"?"nearest":"most important"} of ${T.length} towns. Choose a smaller area to see the others.</span>`:"");
-    h+=`<div class="row"><button class="btn" id="bk-map">${S.layers.guide?"Hide on the map":"Show on the map"}</button></div>`+BK_CRED;
-  }
-  const loc=refsHere(), gen=refsGeneral();
-  h+=`<span class="lbl">Documents for this place</span>${loc.length?loc.map(refCard).join(""):`<div class="empty">No document in the list is specific to this place.</div>`}
-    <details class="find"><summary><b>Documents to check for any site in Germany</b> <span class="mono hint">${gen.length}</span></summary><div class="group" style="margin-top:8px">${gen.map(refCard).join("")}</div></details>
-    <span class="hint">These links are not loaded as events. Download a document and add it under Sources to put its dates and places on the map.</span></div>`;
-  return h;
-}
-function wireGuide(){
-  document.querySelectorAll("#sec5 [data-bk]").forEach(d=>d.ontoggle=()=>{ (UIST.bk=UIST.bk||{})[d.dataset.bk]=d.open; });
-  const b=$("#bk-map"); if(b) b.onclick=()=>{ S.layers.guide=!S.layers.guide; const i=$('#layers [data-ly="guide"]'); if(i) i.checked=S.layers.guide; drawGuide(); b.textContent=S.layers.guide?"Hide on the map":"Show on the map"; if(S.layers.guide&&isPhone()) mview("map"); };
-}
-function drawGuide(){
-  BK.layer.clearLayers(); if(!S.layers.guide||!BK.t||document.body.classList.contains("offshore")){ map.removeLayer(BK.layer); return; }
-  BK.layer.addTo(map);
-  for (const t of BK.t) L.circleMarker([t.lat,t.lon],{radius:Math.min(13,3.5+Math.sqrt(t.w)*.9),color:"#6b4e00",weight:1.2,dashArray:t.exact?null:"2 2",fillColor:"#f6d27a",fillOpacity:.8,bubblingMouseEvents:false})
-    .bindTooltip(`${esc(t.name)} · ${t.sites.length} sites in the 1944 guide`,{direction:"top"})
-    .bindPopup(()=>`<div class="pop"><h3>${esc(t.name)}</h3><span class="hint">The Bomber’s Baedeker, 1944${t.exact?"":" · position ± 5 km or more"}</span>${t.sites.slice(0,15).map(siteRow).join("")}${t.sites.length>15?`<span class="hint">First 15 of ${t.sites.length}.</span>`:""}</div>`,{maxWidth:320}).addTo(BK.layer);
-}
-const REF_TAGS={"":"All",here:"For this area",photos:"Aerial photos",air:"Air raids",damage:"Damage",ground:"Ground fighting",industry:"Factories",maps:"Old maps",guide:"Guidelines"};
-function renderRefs(){
-  const g=$("#srcmore"); if(!g||!BK.refs) return; const l=BK.tag==="here"?refsHere():BK.refs.filter(s=>!BK.tag||s.tags.split(" ").includes(BK.tag));
-  g.innerHTML=`<span class="hint">Where to look for more documents. They are not loaded yet: download a file and add it with “Add documents”.</span><div class="row">${Object.entries(REF_TAGS).map(([k,t])=>`<button class="btn chip ${BK.tag===k?"on":""}" data-rt="${k}">${t}</button>`).join("")}</div>${l.map(refCard).join("")||`<div class="empty">No document in the list is specific to this place.</div>`}`;
-  g.querySelectorAll("[data-rt]").forEach(b=>b.onclick=()=>{ BK.tag=b.dataset.rt; renderRefs(); });
-}
 function sensSection(){
   if (!KHM.isOwner) return "";
   const G=SENS.grid;
@@ -2272,7 +2213,7 @@ function makePanels(pane, key){
     const t=(g.dataset.title?.replace("&amp;","&")||g.querySelector(":scope>.lbl,:scope>label,:scope>b")?.textContent||"Section").trim();
     const id=key+":"+t.toLowerCase().replace(/[^a-z0-9]+/g,"-");
     const d=document.createElement("details"); d.className="panel"; d.dataset.pid=id;
-    d.open = UIST.open?.[id] ?? (i<4);
+    d.open = UIST.open?.[id] ?? (i<4||g.id==="poictl");
     d.innerHTML=`<summary><span class="chev">▸</span><span>${esc(t.replace(/·.*$/,"").trim())}</span><span class="mv"><button type="button" data-up title="Move up">▲</button><button type="button" data-dn title="Move down">▼</button></span></summary><div class="pbody"></div>`;
     g.replaceWith(d); d.querySelector(".pbody").appendChild(g); g.style.gap="8px";
     d.addEventListener("toggle",()=>{ (UIST.open=UIST.open||{})[id]=d.open; saveUI(); });
@@ -2421,6 +2362,7 @@ async function searchTexts(q){
   try{
     if (KHM.isOwner) hits=(await KHM.searchTexts(q))||[];
     else for (const [id,src] of Object.entries(S.sources)){ if(!canOpen(src.pagesAssetId)) continue; const pages=await loadPages(src).catch(()=>[]); pages.forEach((t,i)=>{ if(norm(t).includes(norm(q))&&hits.length<60) hits.push({source_id:id,page:i+1,title:src.title,body:t}); }); }
+  if (window.POI) hits=[...hits,...await POI.search(q)];
   }catch(e){ box.innerHTML=`<span class="hint">Search failed: ${esc(e.message||"")}. If you are the owner, run the update-2 SQL in Supabase.</span>`; return; }
   box.innerHTML = hits.length ? `<span class="hint">${hits.length}${hits.length>=60?"+":""} pages contain “${esc(q)}”</span>`+hits.map((h,i)=>`<div class="find"><b>${esc(h.title||S.sources[h.source_id]?.title||h.source_id)} · p. ${h.page}</b><span class="hint">${snip(h.body)}</span><button class="btn" data-th="${i}" style="width:max-content">Open page</button></div>`).join("") : `<span class="hint">No page contains “${esc(q)}”.${KHM.isOwner?"":" (Visitors search only their own documents.)"}</span>`;
   box.querySelectorAll("[data-th]").forEach(b=>b.onclick=()=>{ const h=hits[+b.dataset.th]; openSource({_id:"txt",sourceId:h.source_id,page:h.page,date:"",place:h.title||"",summary:"Text archive search: "+q,quote:q,missionClass:"other",lat:null,lon:null}); });
@@ -3628,9 +3570,9 @@ async function openSource(e, pageOverride){
   const page = pageOverride || e.page;
   $("#ms-title").textContent = src.title;
   const body=$("#ms-body"), foot=$("#ms-foot");
-  let h = `<div class="meta-line">${esc(src.author||"")}</div><div class="find"><b>${esc(e.date)} · ${esc(e.place)}</b><span>${esc(e.summary)}</span>${e.placeAsWritten&&e.placeAsWritten!==e.place?`<span class="hint">Written in source as “${esc(e.placeAsWritten)}”</span>`:""}<span class="meta-line">${classPill(e)}<span class="mono">${e.lat?.toFixed(4)}, ${e.lon?.toFixed(4)} (${esc(PREC[e.locPrecision]||e.locPrecision||"")})</span></span>${(e.locNote||locNoteOf(e))?`<span class="hint">${esc(e.locNote||locNoteOf(e))}</span>`:""}</div>`;
+  let h = `<div class="meta-line">${esc(src.author||"")}</div><div class="find"><b>${esc(e.date)} · ${esc(e.place)}</b><span>${esc(e.summary)}</span>${e.placeAsWritten&&e.placeAsWritten!==e.place?`<span class="hint">Written in source as “${esc(e.placeAsWritten)}”</span>`:""}<span class="meta-line">${classPill(e)}${e.lat==null?"":`<span class="mono">${e.lat.toFixed(4)}, ${e.lon.toFixed(4)} (${esc(PREC[e.locPrecision]||e.locPrecision||"")})</span>`}</span>${(e.locNote||locNoteOf(e))?`<span class="hint">${esc(e.locNote||locNoteOf(e))}</span>`:""}</div>`;
   { const b=evBase(e), all=S.events.filter(x=>x.lat!=null&&evBase(x)===b).sort((a,c)=>String(a.date).localeCompare(String(c.date))||String(a.sourceId).localeCompare(String(c.sourceId)));
-    if (all.length>1){ const i=all.indexOf(e), bySrc={}; all.forEach(x=>bySrc[x.sourceId]=(bySrc[x.sourceId]||0)+1);
+    if (all.length>1&&all.includes(e)){ const i=all.indexOf(e), bySrc={}; all.forEach(x=>bySrc[x.sourceId]=(bySrc[x.sourceId]||0)+1);
       h+=`<div class="msnav"><div class="row" style="justify-content:space-between"><button class="btn" id="mn2-prev" ${i>0?"":"disabled"}>‹ Earlier</button><span class="hint">Mention ${i+1} of ${all.length} of “${esc(e.placeAsWritten||e.place)}” in ${Object.keys(bySrc).length} source${Object.keys(bySrc).length>1?"s":""}</span><button class="btn" id="mn2-next" ${i<all.length-1?"":"disabled"}>Later ›</button></div>
         <div class="row" style="flex-wrap:wrap;gap:4px">${Object.entries(bySrc).map(([id,n])=>`<button class="btn chip ${id===e.sourceId?"on":""}" data-mn2="${esc(id)}">${esc((S.sources[id]?.title||id).replace(/\s*[–(:].*$/,"").slice(0,26))} ${n}</button>`).join("")}</div></div>`;
       setTimeout(()=>{ $("#mn2-prev")&&($("#mn2-prev").onclick=()=>openSource(all[i-1])); $("#mn2-next")&&($("#mn2-next").onclick=()=>openSource(all[i+1]));
@@ -3639,15 +3581,16 @@ async function openSource(e, pageOverride){
   let links = "";
   const pv = src.pagesAssetId && page && canRead(src.pagesAssetId);
   if (pv){
-    h += `<div class="row"><button class="btn" id="pv-prev" ${page<=1?"disabled":""}>‹ Page ${Math.max(1,page-1)}</button><span class="lbl">PDF page ${page}</span><button class="btn" id="pv-next">Page ${page+1} ›</button></div><div class="pv-head" id="pv-head"></div><div class="pagetext" id="pv">Loading page…</div>`;
+    h += `<div class="row"><button class="btn" id="pv-prev" ${page<=1?"disabled":""}>‹ Page ${Math.max(1,page-1)}</button><span class="lbl">${e.sourceId==="baedeker-1944"?"Page":"PDF page"} ${page}</span><button class="btn" id="pv-next">Page ${page+1} ›</button></div><div class="pv-head" id="pv-head"></div><div class="pagetext" id="pv">Loading page…</div>`;
   } else if (e.quote){ h += `<div class="pagetext"><mark>${esc(e.quote)}</mark></div>`; }
-  const webUrl = e.sourceUrl || (src.baseUrl && e.sourceRef ? src.baseUrl + e.sourceRef + ".html" : null);
+  const webUrl = e.sourceId==="baedeker-1944"&&window.POI ? POI.scan(page) : e.sourceUrl || (src.baseUrl && e.sourceRef ? src.baseUrl + e.sourceRef + ".html" : null);
   if (e.sourceId==="thor"){ h += `<div class="find"><span class="mono">${e.tonsHE!=null?`HE ${e.tonsHE} t`:""}${e.tonsIC!=null?` · incendiary ${e.tonsIC} t`:""}${e.tonsFrag!=null?` · fragmentation ${e.tonsFrag} t`:""}</span><span class="hint">Grouped from ${e.nRecords} THOR mission record${e.nRecords>1?"s":""} (WWII_ID ${esc((e.records||[]).join(", "))}${e.nRecords>6?", …":""}). THOR is the US Air Force's database of digitised mission reports; coordinates are the recorded target coordinates.</span></div>`; links += `<a class="btn" href="https://data.world/datamil/world-war-ii-thor-data" target="_blank" rel="noopener">THOR dataset ↗</a>`; }
   if (e.sourceId==="usarmy-chron"){ h += `<div class="find"><span><b>Unit:</b> ${esc(e.unit||"")}</span><span><b>Army:</b> ${esc(e.army||"")}</span><span class="hint">Condensed from the entry for ${esc(e.date)} in the U.S. Army chronology. Place matched to the German place gazetteer${e.locPrecision==="uncertain"?" — the name fits several places, so check it":""}. Open the chapter and search the page (Ctrl+F) for the place name.</span></div>`; links += `<a class="btn" href="https://ibiblio.org/hyperwar/USA/USA-SS-Chronology/USA-SS-Chronology-${e.chapter||5}.html" target="_blank" rel="noopener">Open chronology ${e.date.slice(0,4)} ↗</a>`; }
   if (e.auto) h += `<span class="hint">Point placed automatically from the place name in this entry (location from ${e.method==="rule"?"the German town and village list":e.method==="contribution"?"a visitor's document":"THOR's target list"}). Check it, and correct it with “Edit event” if needed.</span>`;
-  if (src.web && webUrl) { h += `<span class="hint">${esc(src.note||"")}</span>`; links += `<a class="btn" href="${esc(webUrl)}" target="_blank" rel="noopener">Open ${esc(e.sourceRef||"page")} online ↗</a>`; }
+  if (e.sourceId==="baedeker-1944") links += webUrl ? `<a class="btn" href="${esc(webUrl)}" target="_blank" rel="noopener">Scan of page ${page} ↗</a>` : "";
+  else if (src.web && webUrl) { h += `<span class="hint">${esc(src.note||"")}</span>`; links += `<a class="btn" href="${esc(webUrl)}" target="_blank" rel="noopener">Open ${esc(e.sourceRef||"page")} online ↗</a>`; }
   if (fileUrl(src,page)) links += `<a class="btn primary" href="${esc(fileUrl(src,page))}" target="_blank" rel="noopener">Open PDF${page?" at page "+page:""} ↗</a>`;
-  else if (src.externalUrl) links += `<a class="btn" href="${esc(src.externalUrl)}${page?"#page="+page:""}" target="_blank" rel="noopener">Open original${page?" at page "+page:""} ↗</a>`;
+  else if (src.externalUrl && e.sourceId!=="baedeker-1944") links += `<a class="btn" href="${esc(src.externalUrl)}${page?"#page="+page:""}" target="_blank" rel="noopener">Open original${page?" at page "+page:""} ↗</a>`;
   if (S.canWrite) links = `<button class="btn" id="ev-edit">Edit event</button>` + links;
   body.innerHTML = h; foot.innerHTML = (links || `<span class="hint">No link stored for this source.</span>`) + (KHM.isOwner?"":`<button class="btn" id="ms-flag" style="margin-left:auto">⚑ Report a wrong location</button>`);
   $("#ms-flag")&&($("#ms-flag").onclick=()=>{ $("#m-source").hidden=true; openFlag(e); });
@@ -3873,7 +3816,7 @@ async function storeFile(file, sha, kind, attachId){
   const id=attachId || ("doc-"+sha.slice(0,12)+(S.sources["doc-"+sha.slice(0,12)]?"-"+Date.now().toString(36):""));
   const base = attachId ? S.sources[attachId] : null;
   const from=Math.max(1,+$("#u-from").value||1), to=Math.min(pages.length,+$("#u-to").value||pages.length);
-  const doc={title:base?.title||file.name.replace(/\.[^.]+$/,"").replace(/[_]+/g," "),author:base?.author||$("#u-author").value.trim(),kind,web:false,parts,pagesAssetId,pageCount:pages.length,
+  const doc={...(file._meta?{externalUrl:file._meta.url,libId:file._meta.id}:{}),title:base?.title||file._meta?.title||file.name.replace(/\.[^.]+$/,"").replace(/[_]+/g," "),author:base?.author||file._meta?.author||$("#u-author").value.trim(),kind,web:false,parts,pagesAssetId,pageCount:pages.length,
     sha256:sha,fileName:file.name,fileSize:file.size,needsOcr,scope:$("#u-scope").value.trim(),keywords:$("#u-kw").value.trim(),pageFrom:from,pageTo:to,
     progress:{next:from,lastDate:null,done:false},createdAt:new Date().toISOString()};
   await S.db.doc("sources/"+id).set(doc);
@@ -3909,7 +3852,7 @@ $("#u-go").onclick=async()=>{
       if (choice==="skip"){ q.status="skipped"; skipped++; renderQueue(); continue; }
       if (choice==="replace"){ log("  removing the stored copy…"); await deleteSource((same||named)[0]); }
       q.status="storing"; renderQueue();
-      const kind = $("#u-kind").value==="auto" ? KIND_GUESS(f.name) : $("#u-kind").value;
+      const kind = $("#u-kind").value==="auto" ? (f._meta?.kind||KIND_GUESS(f.name)) : $("#u-kind").value;
       const id = await storeFile(f, sha, choice==="attach" ? same[1].kind||kind : kind, choice==="attach" ? same[0] : null);
       q.status = id ? "stored" : "stored · needs OCR"; renderQueue(); done++;
       $("#u-bar").style.width = Math.round(100*(done+skipped)/queue.length)+"%";
@@ -4200,6 +4143,7 @@ function subscribe(col, onDocs){
   claude.use("assets").then(a=>{ S.assets=a; if(!a) $("#srchint").textContent=""; });
 })();
 </script>
-<script src="offshore.js?v=20261223b"></script>
+<script src="targets.js?v=20261223c"></script>
+<script src="offshore.js?v=20261223c"></script>
 </body>
 </html>

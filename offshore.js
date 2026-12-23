@@ -444,7 +444,7 @@ const SEA = (() => {
   const TAGS={"":"All",mines:"Mines",dump:"Dumping",grid:"Naval grid",ships:"Ships",north:"North Sea",baltic:"Baltic",wreck:"Wrecks",method:"Methods and law"};
   function srcUi(){
     const l=st.src.filter(s=>!st.srcTag||s.tags.split(" ").includes(st.srcTag));
-    return `<span class="hint">These documents are not loaded yet. Download one and add it under Sources, or enter single events with “Add a sea event”.</span><div class="row">${Object.entries(TAGS).map(([k,t])=>`<button class="btn chip ${st.srcTag===k?"on":""}" data-tag="${k}">${t}</button>`).join("")}</div>${l.map(refCard).join("")}`;
+    return `<span class="hint">${KHM.isOwner?"“Load into KAMI” fetches a document and adds it to your Sources.":"The site owner can load these documents into KAMI."} Single events can be entered with “Add a sea event”.</span><div class="row">${Object.entries(TAGS).map(([k,t])=>`<button class="btn chip ${st.srcTag===k?"on":""}" data-tag="${k}">${t}</button>`).join("")}</div>${l.map(refCard).join("")}`;
   }
   function wireSrc(){ document.querySelectorAll("#p-sea [data-tag]").forEach(b=>b.onclick=()=>{ st.srcTag=b.dataset.tag; const g=b.closest(".group"); g.innerHTML=srcUi(); wireSrc(); }); }
   function legend(){
@@ -570,7 +570,7 @@ const SEA = (() => {
   async function open(){
     if (st.on) return; if(document.body.classList.contains("reviewing")) document.querySelector(".tabs button").click();
     st.on=true; document.body.classList.add("offshore"); st.prev=S.mapStyle; mapStyle(st.style); map.closePopup(); $("#seareport").hidden=false; $("#p-sea").hidden=false;
-    st.hidden=[evLayer,selLayer].filter(l=>map.hasLayer(l)); st.hidden.forEach(l=>map.removeLayer(l)); drawEvents(); drawGuide(); syncBtns();
+    st.hidden=[evLayer,selLayer].filter(l=>map.hasLayer(l)); st.hidden.forEach(l=>map.removeLayer(l)); drawEvents(); window.POI&&drawGuide(); syncBtns();
     st.view=[map.getCenter(),map.getZoom()]; panel(); report(); setTimeout(()=>{ map.invalidateSize(); if(st.area) setArea(st.area); else map.fitBounds([[53.4,6.2],[55.2,14.2]]); },60);
     if (!st.ready){ st.ready=true;
       const [ev,src]=await Promise.all([fetch(V("data/sea/events.json")).then(r=>r.json()).catch(()=>({events:[]})),fetch(V("data/sea/sources.json")).then(r=>r.json()).catch(()=>[])]);
@@ -582,7 +582,7 @@ const SEA = (() => {
   function close(){
     if (!st.on) return; if(st.tool) stopTool(); st.pick=null; st.tok++; st.on=false; document.body.classList.remove("offshore"); shore(false); if(st.prev&&st.prev!==S.mapStyle) setMapStyle(st.prev); map.closePopup(); $("#seareport").hidden=true; $("#p-sea").hidden=true; $("#map").style.cursor="";
     Object.values(G).forEach(g=>map.removeLayer(g)); Object.values(tiles).forEach(t=>map.removeLayer(t)); legend(); bar();
-    st.hidden.forEach(l=>l.addTo(map)); drawEvents(); drawGuide(); syncBtns(); if(st.view) map.setView(...st.view,{animate:false}); render(); setTimeout(()=>map.invalidateSize(),60);
+    st.hidden.forEach(l=>l.addTo(map)); drawEvents(); window.POI&&drawGuide(); syncBtns(); if(st.view) map.setView(...st.view,{animate:false}); render(); setTimeout(()=>map.invalidateSize(),60);
   }
   function syncBtns(){ document.querySelectorAll("[data-sea]").forEach(b=>{ b.setAttribute("aria-pressed",st.on); b.classList.toggle("on",st.on); const l=b.querySelector("[data-seal]"); if(l) l.textContent=st.on?b.dataset.close:b.dataset.open; }); }
   document.querySelectorAll("[data-sea]").forEach(b=>b.onclick=()=>{ st.on?close():open(); if(isPhone()) mview("map"); });

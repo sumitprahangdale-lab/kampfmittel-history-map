@@ -21,7 +21,10 @@
   "tags": "dump mines baltic",
   "how": "The most recent official overview. Use its maps to check the dump-site circles.",
   "rel": "Official",
-  "new": true
+  "new": true,
+  "id": "helcom-2024",
+  "pdf": "https://helcom.fi/wp-content/uploads/2024/05/HELCOM-Thematic-Assessment-on-Hazardous-Submerged-Objects-in-the-Baltic-Sea.pdf",
+  "kind": "reference"
  },
  {
   "prio": 1,
@@ -80,15 +83,93 @@
  },
  {
   "prio": 2,
-  "title": "RAF in the Maritime War, official narratives",
-  "gives": "Air operations over the Atlantic and home waters, including attacks on shipping, plus a statistics volume.",
+  "title": "RAF in the Maritime War, Vol. II (September 1939 to June 1941)",
+  "gives": "Official account of air operations over the Atlantic and home waters.",
   "holder": "Royal Air Force, Air Historical Branch",
   "access": "Free PDF",
-  "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives1/",
-  "tags": "ships mines north",
-  "how": "Upload the volumes that cover your period. They are long, so filter by keywords such as “minelaying”.",
+  "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-maritime-war-vol-ii-the-atlantic-and-home-waters-the-defensive-phase-september-1939-june-1941/",
+  "tags": "ships mines north baltic",
+  "how": "Load it and read it with keywords such as minelaying, Heligoland or Baltic.",
   "rel": "Official",
-  "new": true
+  "new": true,
+  "id": "raf-maritime-2",
+  "pdf": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-maritime-war-vol-ii-the-atlantic-and-home-waters-the-defensive-phase-september-1939-june-1941/",
+  "kind": "chronology"
+ },
+ {
+  "prio": 2,
+  "title": "RAF in the Maritime War, Vol. III (July 1941 to February 1943)",
+  "gives": "Official account of air operations over the Atlantic and home waters.",
+  "holder": "Royal Air Force, Air Historical Branch",
+  "access": "Free PDF",
+  "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-maritime-war-vol-iii-the-atlantic-and-home-waters-the-preparation-phase-july-1941-february-1943/",
+  "tags": "ships mines north baltic",
+  "how": "Load it and read it with keywords such as minelaying, Heligoland or Baltic.",
+  "rel": "Official",
+  "new": true,
+  "id": "raf-maritime-3",
+  "pdf": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-maritime-war-vol-iii-the-atlantic-and-home-waters-the-preparation-phase-july-1941-february-1943/",
+  "kind": "chronology"
+ },
+ {
+  "prio": 2,
+  "title": "RAF in the Maritime War, Vol. IV (February 1943 to May 1944, narrative)",
+  "gives": "Official account of air operations over the Atlantic and home waters.",
+  "holder": "Royal Air Force, Air Historical Branch",
+  "access": "Free PDF",
+  "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-maritime-war-vol-iv-the-atlantic-and-home-waters-the-offensive-phase-feb-1943-may-1944-narrative/",
+  "tags": "ships mines north baltic",
+  "how": "Load it and read it with keywords such as minelaying, Heligoland or Baltic.",
+  "rel": "Official",
+  "new": true,
+  "id": "raf-maritime-4",
+  "pdf": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-maritime-war-vol-iv-the-atlantic-and-home-waters-the-offensive-phase-feb-1943-may-1944-narrative/",
+  "kind": "chronology"
+ },
+ {
+  "prio": 2,
+  "title": "RAF in the Maritime War, Vol. IV (February 1943 to May 1944, appendices and maps)",
+  "gives": "Official account of air operations over the Atlantic and home waters.",
+  "holder": "Royal Air Force, Air Historical Branch",
+  "access": "Free PDF",
+  "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-maritime-war-vol-iv-the-atlantic-and-home-waters-the-offensive-phase-feb-1943-may-1944-appendices-and-maps/",
+  "tags": "ships mines north baltic",
+  "how": "Load it and read it with keywords such as minelaying, Heligoland or Baltic.",
+  "rel": "Official",
+  "new": true,
+  "id": "raf-maritime-4b",
+  "pdf": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-maritime-war-vol-iv-the-atlantic-and-home-waters-the-offensive-phase-feb-1943-may-1944-appendices-and-maps/",
+  "kind": "reference"
+ },
+ {
+  "prio": 2,
+  "title": "RAF in the Maritime War, Vol. V (June 1944 to May 1945)",
+  "gives": "Official account of air operations over the Atlantic and home waters.",
+  "holder": "Royal Air Force, Air Historical Branch",
+  "access": "Free PDF",
+  "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-maritime-war-vol-v-the-atlantic-and-home-waters-the-victorious-phase-june-1944-may-1945/",
+  "tags": "ships mines north baltic",
+  "how": "Load it and read it with keywords such as minelaying, Heligoland or Baltic.",
+  "rel": "Official",
+  "new": true,
+  "id": "raf-maritime-5",
+  "pdf": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-maritime-war-vol-v-the-atlantic-and-home-waters-the-victorious-phase-june-1944-may-1945/",
+  "kind": "chronology"
+ },
+ {
+  "prio": 2,
+  "title": "RAF in the Maritime War, Vol. VIII (statistics)",
+  "gives": "Official account of air operations over the Atlantic and home waters.",
+  "holder": "Royal Air Force, Air Historical Branch",
+  "access": "Free PDF",
+  "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-maritime-war-vol-viii-statistics/",
+  "tags": "ships mines north baltic",
+  "how": "Load it and read it with keywords such as minelaying, Heligoland or Baltic.",
+  "rel": "Official",
+  "new": true,
+  "id": "raf-maritime-8",
+  "pdf": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-maritime-war-vol-viii-statistics/",
+  "kind": "reference"
  },
  {
   "prio": 2,
@@ -136,7 +217,11 @@
   "tags": "mines ordnance",
   "how": "For matching a mine name in a document to its shape and size.",
   "rel": "Official",
-  "new": true
+  "new": true,
+  "id": "us-op-898",
+  "pdf": "https://www.eugeneleeslover.com/ENGINEERING/OP898/OP-898_mine_identification.pdf",
+  "kind": "ordnance",
+  "mb": 1.7
  },
  {
   "prio": 2,
@@ -214,7 +299,10 @@
   "tags": "dump north baltic",
   "how": "Good for explaining the topic to clients.",
   "rel": "Research",
-  "new": true
+  "new": true,
+  "id": "jpi-fact-sheets",
+  "pdf": "https://www.jpi-oceans.fraunhofer.de/content/dam/ict/jpi-oceans/dokumente/Fact_sheets_Munitions_in_the_Sea_final_compilation.pdf",
+  "kind": "reference"
  },
  {
   "prio": 3,
@@ -226,7 +314,10 @@
   "tags": "method baltic",
   "how": "Check it before you recommend clearance.",
   "rel": "Official",
-  "new": true
+  "new": true,
+  "id": "uba-28-2026",
+  "pdf": "https://www.umweltbundesamt.de/system/files/medien/11850/publikationen/2026-12/28_2026_TEXTE.pdf",
+  "kind": "reference"
  },
  {
   "prio": 3,

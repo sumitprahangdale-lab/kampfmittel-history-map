@@ -108,9 +108,16 @@ Button **Offshore Study Desk** (top bar; on phones in the bottom bar), or open t
 ## Update 4: pastel sea map, 1944 town guide and document lists
 
 - **Offshore Study Desk** opens on the Atlas map with a pastel ocean. The depth colours come from EMODnet and are recoloured in the browser by an SVG filter in `offshore.js` (`RAMP` holds the six pastel colours). The land map keeps its own style.
-- **Targets in the 1944 town guide**: a new report section and map layer, "Factories and rail yards, town guide 1944". Data in `data/baedeker.json`.
+- **Targets in the 1944 town guide**: see Update 5. Data in `data/baedeker.json`.
 - **Find more documents**: `data/land_sources.json` (land, tab Sources) and `data/sea/sources.json` (offshore). Fields: `tags` for the filter, `states` or `places` when a document only fits a certain area.
 
 ### Licence of the town guide data
 
 `data/baedeker.json` is derived from *The Bomber's Baedeker*, 2nd edition (1944), digital edition by Thorsten Wübbena and Martina Gödel, version v4, Leibniz-Institut für Europäische Geschichte (IEG), https://doi.org/10.5281/zenodo.25542120, licensed **CC BY-SA 4.0**. Changes: reduced to places, sites, priorities and shortened descriptions; town centres matched to the KAMI place list. The derived file is under the same licence. Keep the credit line that the app shows. About 30 towns are left out because their position was not clear.
+
+## Update 5: historical targets and "Load into KAMI"
+
+- **Historical targets (points of interest)** in the Area tab: 3,179 sites in 13 types, each with its own sign, filters for type, 1944 priority and position quality. Code in `targets.js`, data in `data/baedeker.json` and `data/baedeker_text.json` (full entries).
+- **Position quality** (`placed`): `d` suburb named in the entry, about ± 2 km; `o` calculated from a distance and direction in the text, about ± 2 km; `t` town centre only. The error values are estimates, not measurements.
+- **The whole guide is a document in KAMI** (`data/pages/bomber-baedeker-1944.json`, page numbers as printed), so every target opens at its passage, with a link to the scanned page.
+- **Load into KAMI**: `api/fetchdoc.js` fetches one of the PDFs listed in `api/_docs.js` for the signed-in owner and passes it to "Add documents". It needs the variables `SUPABASE_URL`, `SUPABASE_ANON_KEY` and `OWNER_EMAIL`, which `api/ai.js` already uses. Check each publisher's terms before you show a document to visitors.

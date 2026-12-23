@@ -2,6 +2,9 @@
   "functions": {
     "api/ai.js": {
       "maxDuration": 60
+    },
+    "api/fetchdoc.js": {
+      "maxDuration": 60
     }
   },
   "headers": [

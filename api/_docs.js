@@ -1,0 +1,26 @@
+// The only files api/fetchdoc.js may download. Keep in step with data/land_sources.json and data/sea/sources.json.
+export const DOCS = {
+  "bfr-kmr-2024": "https://www.bfr-kmr.de/dokumente/BFR_KMR_202406.pdf",
+  "raf-armament-1": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-thematic-studies/armament-vol-i-bombs-and-bombing-equipment/",
+  "raf-armament-2": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-thematic-studies/armament-vol-ii-guns-gunsights-turrets-ammunition-and-pyrotechnics/",
+  "raf-photo-2": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-thematic-studies/photographic-reconnaissance-vol-ii-may-1941-august-1945/",
+  "raf-opres-bc": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-thematic-studies/operational-research-in-bomber-command/",
+  "raf-bombing-2": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-the-bombing-offensive-against-germany-vol-ii-restricted-bombing-september-1939-may-1941/",
+  "raf-bombing-3": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-the-bombing-offensive-against-germany-vol-iii-area-bombing-and-the-makeshift-force-jun-1941-feb-1942/",
+  "raf-bombing-4": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-the-bombing-offensive-against-germany-vol-iv-a-period-of-expansion-and-experiment-march-1942-january-1943/",
+  "raf-bombing-5": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-the-bombing-offensive-against-germany-vol-v-the-full-offensive-february-1943-to-february-1944/",
+  "raf-bombing-6": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-the-bombing-offensive-against-germany-vol-vi-the-final-phase-march-1944-may-1945/",
+  "us-order-of-battle": "https://archive.org/download/OrderOfBattleUsArmyEtoWw2/OrderOfBattleUsArmyEtoWw2.pdf",
+  "kampfmittelfrei-bauen": "https://www.bauindustrie.de/fileadmin/bauindustrie.de/Themen/Wirtschaft_Recht/Merkblatt_KAMPFMITTELFREI_BAUEN.pdf",
+  "regensburg-nord": "https://www.regensburg.de/fm/121/bp-291-SP_Regensburg_Nord_mit_Kabeltrasse_Ergebnisbericht.pdf",
+  "helcom-2024": "https://helcom.fi/wp-content/uploads/2024/05/HELCOM-Thematic-Assessment-on-Hazardous-Submerged-Objects-in-the-Baltic-Sea.pdf",
+  "raf-maritime-2": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-maritime-war-vol-ii-the-atlantic-and-home-waters-the-defensive-phase-september-1939-june-1941/",
+  "raf-maritime-3": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-maritime-war-vol-iii-the-atlantic-and-home-waters-the-preparation-phase-july-1941-february-1943/",
+  "raf-maritime-4": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-maritime-war-vol-iv-the-atlantic-and-home-waters-the-offensive-phase-feb-1943-may-1944-narrative/",
+  "raf-maritime-4b": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-maritime-war-vol-iv-the-atlantic-and-home-waters-the-offensive-phase-feb-1943-may-1944-appendices-and-maps/",
+  "raf-maritime-5": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-maritime-war-vol-v-the-atlantic-and-home-waters-the-victorious-phase-june-1944-may-1945/",
+  "raf-maritime-8": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-maritime-war-vol-viii-statistics/",
+  "us-op-898": "https://www.eugeneleeslover.com/ENGINEERING/OP898/OP-898_mine_identification.pdf",
+  "jpi-fact-sheets": "https://www.jpi-oceans.fraunhofer.de/content/dam/ict/jpi-oceans/dokumente/Fact_sheets_Munitions_in_the_Sea_final_compilation.pdf",
+  "uba-28-2026": "https://www.umweltbundesamt.de/system/files/medien/11850/publikationen/2026-12/28_2026_TEXTE.pdf"
+};
