@@ -1,0 +1,44 @@
+{
+ "date": "1945-01-21",
+ "place": "Bruchsal, Orbin-, Moltke-, Salinen- and Durlacher Straße",
+ "lat": 49.1243,
+ "lon": 8.598,
+ "locPrecision": "town",
+ "missionClass": "heavy",
+ "targetType": "town (aimed at Pforzheim)",
+ "force": "USAAF",
+ "summary": "A single heavy bomber meant for Pforzheim dropped ten high-explosive bombs and many incendiaries on Bruchsal.",
+ "short": "Around noon a single heavy bomber, which had not released its load over Pforzheim, dropped ten high-explosive bombs and many stick incendiaries on four named streets and open field in Bruchsal. Eighteen people died.",
+ "long": "Hubert Bläsi reports that a heavy bomber with the target Pforzheim did not drop its bombs there and released them over Bruchsal around noon. Ten high-explosive bombs and many stick incendiaries fell in the area of Orbinstraße, Moltkestraße, Salinenstraße and Durlacher Straße and on open field. Eighteen people died, among them three children [2]. KAMI's THOR record confirms that US heavy bombers attacked Pforzheim on that day, but it does not mention Bruchsal [1]. Bläsi does not name the nationality; USAAF is concluded from the THOR record. Bomb weights and fuzes are not stated. The map position is the town centre.",
+ "rating": "moderate",
+ "why": "Local research gives the drop in detail; the independent US record confirms only the Pforzheim raid of that day.",
+ "searched": [
+  "Bruchsal Luftangriffe Zweiter Weltkrieg Februar 1945 Jagdbomber Bahnhof Artilleriebeschuss Stadtarchiv Chronik 1940 1944",
+  "Bruchsal 30. Januar 1945 Fliegerangriff Bahnhof Tote 21. Januar 1945 Büchenau 2. Februar 1945 Bombardierung",
+  "Bruchsal 21. Januar 1945 Bombenabwurf 18 Tote Orbinstraße Moltkestraße 30. Januar 1945 Jabo Angriff Bahnhof Wartesaal 24 Tote"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "supports": "US heavy bombers attacked Pforzheim on the same day",
+   "kami": "thor-1945-01-21-9267"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Die Zerstörung Bruchsals im Zweiten Weltkrieg (Hubert Bläsi)",
+   "publisher": "Badische Landesbibliothek, RegionaliaOpen",
+   "origin": "Hubert Bläsi, local research on Bruchsal",
+   "supports": "single bomber, streets, bomb numbers, casualties",
+   "url": "https://regionalia.blb-karlsruhe.de/files/21691/BLB_Blaesi_Zerstoerung_Bruchsals.pdf",
+   "page": "278",
+   "quote": "Zehn Sprengbomben und zahlreiche Stabbrandbomben schlugen gegen Mittag in das Gebiet"
+  }
+ ],
+ "researched": "2026-12-23",
+ "disagreements": []
+}
