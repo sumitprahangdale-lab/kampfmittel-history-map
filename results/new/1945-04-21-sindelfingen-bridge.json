@@ -1,0 +1,34 @@
+{
+ "date": "1945-04-21",
+ "place": "Sindelfingen, railway bridge over Calwer Straße",
+ "lat": 48.7,
+ "lon": 9.0167,
+ "locPrecision": "town",
+ "missionClass": "ground",
+ "targetType": "railway bridge",
+ "force": "Retreating Wehrmacht; French First Army",
+ "summary": "Retreating Wehrmacht blew up the railway bridge over Calwer Straße shortly before French troops arrived.",
+ "short": "Withdrawing Wehrmacht units blew up the railway bridge over Calwer Straße shortly before French troops arrived from Maichingen. The town chronicle speaks of light fighting.",
+ "long": "Sindelfingen's city history describes the end of the war in the town. Withdrawing Wehrmacht units blew up the railway bridge over Calwer Straße shortly before the first French troops reached Sindelfingen from Maichingen on 21 April 1945. The town chronicle speaks of light fighting and of about 600 officers and men who occupied the town. A tank barrier stood in Ziegelstraße; accounts differ on whether it was removed or bypassed [1]. The hour of the demolition and the explosive used are not stated, and the source mentions no shelling of the town. The map position is the town centre, because the source gives no coordinates for the bridge.",
+ "rating": "moderate",
+ "why": "One city source based on the town chronicle and eyewitnesses; no second source was found.",
+ "searched": [
+  "Sindelfingen Böblingen Luftangriff 7. Oktober 1943 Fliegerangriff Stadtarchiv Chronik Bomben 1942 1943 1944",
+  "Böblingen 7./8. Oktober 1943 Bombennacht Altstadt zerstört Tote Schloss Stadtkirche Stadtarchiv Böblingen Zeitreise",
+  "Stadtarchiv Sindelfingen \"Kriegschronik\" vor 80 Jahren Februar 1945 März 1945 Tiefflieger Bomben pdf sindelfingen.de"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "April 1945: Am 21. April endet für Sindelfingen der Krieg (Horst Zecha)",
+   "publisher": "Stadt Sindelfingen",
+   "origin": "Sindelfingen town chronicle (Pfitzer) and eyewitness accounts",
+   "supports": "demolition of the railway bridge, light fighting, French entry",
+   "url": "https://www.sindelfingen.de/site/Sindelfingen-Internet/get/params_E942970911/23873669/April%201945.pdf",
+   "quote": "Die Einnahme und Besetzung der Stadt erfolgte ohne besondere Zwischenfälle"
+  }
+ ],
+ "researched": "2026-12-23",
+ "disagreements": []
+}

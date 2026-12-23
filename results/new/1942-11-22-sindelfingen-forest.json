@@ -1,0 +1,43 @@
+{
+ "date": "1942-11-22",
+ "place": "Sindelfingen, town forest (Kaufwald, Dreibrücklesrain, Sindelfinger Spitz, Jägerpfad, Seehau)",
+ "lat": 48.705,
+ "lon": 9.07,
+ "locPrecision": "area",
+ "missionClass": "heavy",
+ "targetType": "unintended (aimed at Stuttgart)",
+ "force": "RAF Bomber Command",
+ "summary": "High-explosive bombs and air mines meant for Stuttgart fell in the Sindelfingen town forest.",
+ "short": "During the RAF raid on Stuttgart, high-explosive bombs and air mines fell in five named districts of the town forest east of Sindelfingen. One air mine felled the oaks on about one hectare.",
+ "long": "The city's history project describes the first bombs on Sindelfingen ground. In the raid of 22 November 1942, meant for Stuttgart, high-explosive bombs and air mines fell in the town forest east of Sindelfingen, in the districts Kaufwald, Dreibrücklesrain, Sindelfinger Spitz, Jägerpfad and Seehau, towards Musberg and Oberaichen. One air mine felled all oaks on about one hectare. The town chronicle put the damage at about 3,000 Reichsmark [1]. KAMI's THOR record has an RAF raid on Stuttgart on the same date [2]. The number of bombs and their exact points of impact are not stated. The map position is only a rough centre of the forest east of the town.",
+ "rating": "moderate",
+ "why": "The city's account rests on a town chronicle and a forester's report; the second source confirms only the Stuttgart raid.",
+ "searched": [
+  "Sindelfingen Böblingen Luftangriff 7. Oktober 1943 Fliegerangriff Stadtarchiv Chronik Bomben 1942 1943 1944",
+  "Böblingen 7./8. Oktober 1943 Bombennacht Altstadt zerstört Tote Schloss Stadtkirche Stadtarchiv Böblingen Zeitreise",
+  "Stadtarchiv Sindelfingen \"Kriegschronik\" vor 80 Jahren Februar 1945 März 1945 Tiefflieger Bomben pdf sindelfingen.de"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "November 1942: Erste Bombeneinschläge – Der Krieg kommt näher (Horst Zecha)",
+   "publisher": "Stadt Sindelfingen",
+   "origin": "Sindelfingen town chronicle (Pfitzer) and forester's report (Schilling)",
+   "supports": "date, forest districts, high-explosive bombs and air mines, damage",
+   "url": "https://sindelfingen.de/site/Sindelfingen-Internet/get/params_E-594907158/23476566/November%201942.pdf",
+   "quote": "Luftangriff feindlicher Flieger am 22.November 1942"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "supports": "RAF Bomber Command raid on Stuttgart on the same date",
+   "kami": "thor-1942-11-22-4636"
+  }
+ ],
+ "researched": "2026-12-23",
+ "disagreements": []
+}

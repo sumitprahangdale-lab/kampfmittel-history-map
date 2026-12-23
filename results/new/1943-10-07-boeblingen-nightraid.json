@@ -1,0 +1,72 @@
+{
+ "date": "1943-10-07",
+ "place": "Böblingen, old town",
+ "lat": 48.6851,
+ "lon": 9.0095,
+ "locPrecision": "town",
+ "missionClass": "heavy",
+ "targetType": "town (aimed at Stuttgart)",
+ "force": "RAF Bomber Command",
+ "summary": "RAF night raid meant for Stuttgart destroyed most of Böblingen's old town.",
+ "short": "In the night of 7 to 8 October 1943 an RAF raid meant for Stuttgart fell on Böblingen and neighbouring places. The city archivist lists about 15,000 incendiary sticks, 2,200 phosphorus bombs, 300 high-explosive bombs and 30 mines.",
+ "long": "Böblingen's city archivist, using the police report, dates the bombing from 23:55 to 00:50. A marker over Böblingen was taken for the target Stuttgart. He lists about 15,000 stick incendiaries, 2,200 phosphorus bombs, 300 high-explosive bombs and 30 mines. Hit were the old town with Marktstraße, Marktplatz, castle and church, and also Teckstraße, the old cemetery at Herdweg and the area from Galgenberg to Waldburg. He also names 16 dead in Sindelfingen and 12 dead in Holzgerlingen [1]. The town chronicle counts 44 dead and 1,735 homeless in Böblingen [2]. Sindelfingen's city history confirms the date and says that Böblingen and other places of the district were hit [3]. KAMI's THOR record has the RAF attack on Stuttgart on the same date [4]. A newspaper report repeats the police figures [5]. The sources read give no fuze types.",
+ "disagreements": [
+  "Dead in Böblingen: about 60 in the archivist's article [1], 44 in the town chronicle [2].",
+  "Aircraft: 359 Lancasters in [1] and [5]; the THOR record for Stuttgart lists 14 [4]."
+ ],
+ "rating": "strong",
+ "why": "City archive based on the police report, the town chronicle and Sindelfingen's city history agree on date and place.",
+ "searched": [
+  "Sindelfingen Böblingen Luftangriff 7. Oktober 1943 Fliegerangriff Stadtarchiv Chronik Bomben 1942 1943 1944",
+  "Böblingen 7./8. Oktober 1943 Bombennacht Altstadt zerstört Tote Schloss Stadtkirche Stadtarchiv Böblingen Zeitreise",
+  "Stadtarchiv Sindelfingen \"Kriegschronik\" vor 80 Jahren Februar 1945 März 1945 Tiefflieger Bomben pdf sindelfingen.de"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Der Luftangriff auf Böblingen vom 7./8. Oktober 1943 (Christoph Florian, city archivist)",
+   "publisher": "Stadt Böblingen",
+   "origin": "Böblingen police report of 1943 and Karl Bauer's book on Böblingen in the war",
+   "supports": "times, target error, bomb types and numbers, streets, casualties in Böblingen and neighbouring places",
+   "url": "https://www.boeblingen.de/start/StadtPolitik/der+luftangriff+auf+boeblingen+vom+7_8_+oktober+1943.html"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Stadtchronik",
+   "publisher": "Stadt Böblingen",
+   "origin": "Böblingen town chronicle",
+   "supports": "44 dead and 1,735 homeless in Böblingen",
+   "url": "https://stadtgeschichte.boeblingen.de/start/stadtgeschichten/stadtchronik.html"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "November 1942: Erste Bombeneinschläge – Der Krieg kommt näher (Horst Zecha)",
+   "publisher": "Stadt Sindelfingen",
+   "origin": "Stadt Sindelfingen, history project",
+   "supports": "date; Böblingen and other places of the district hit; first civilian deaths",
+   "url": "https://sindelfingen.de/site/Sindelfingen-Internet/get/params_E-594907158/23476566/November%201942.pdf"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "supports": "RAF Bomber Command attack on Stuttgart on the same date",
+   "kami": "thor-1943-10-07-5304"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Zweiter Weltkrieg in Böblingen: Von Bomben schwer getroffen (Kathrin Haasis)",
+   "publisher": "Stuttgarter Zeitung",
+   "origin": "Böblingen police report of 1943 and Karl Bauer's book on Böblingen in the war",
+   "supports": "times, bomb numbers, 16 dead in Sindelfingen",
+   "url": "https://www.stuttgarter-zeitung.de/inhalt.zweiter-weltkrieg-in-boeblingen-von-bomben-schwer-getroffen.b8a6f303-4da7-4a17-b3dc-6963327871ef.html"
+  }
+ ],
+ "researched": "2026-12-23"
+}
