@@ -11,11 +11,31 @@ var RSC=(()=>{
   const web=u=>/^https?:\/\//i.test(u||"")?u:null;
   const get=async f=>{ const r=await fetch(BASE+f+"?t="+Math.floor(Date.now()/3e5)); if(!r.ok) throw new Error(r.status); return r.json(); };
   const key=(d,p)=>d+"|"+norm(String(p||"").replace(/\(.*?\)|\/.*|,.*/g,"")).trim();
-  function load(){ return loading||(loading=(async()=>{ try{ ix=await get("index.json"); neu=await get("new.json"); for(const [k,n] of Object.entries(ix.notes)){ n.ids.forEach(i=>byId.set(i,k)); byKey.set(key(n.date,n.place),k); } err=false; }catch{ err=true; loading=null; } panel(); })()); }
+  function load(){ return loading||(loading=(async()=>{ try{ ix=await get("index.json"); neu=await get("new.json"); for(const [k,n] of Object.entries(ix.notes)){ n.ids.forEach(i=>byId.set(i,k)); byKey.set(key(n.date,n.place),k); } err=false; if(window.POI) POI.draw(); }catch{ err=true; loading=null; } panel(); })()); }
   function auth(){ if(KHM.isOwner) load(); }
   const pill=r=>`<span class="pill" style="color:var(${RT[r]?.[1]||"--muted"})">${RT[r]?.[0]||"not rated"}</span>`;
   const noteOf=e=>byId.get(e._id)||(e._members||[]).map(m=>byId.get(m._id)).find(Boolean)||(e.missionClass!=="ground"?byKey.get(key(e.date,e.place)):null);
   const long=t=>esc(t).replace(/\[(\d+)\]/g,'<sup>[$1]</sup>').replace(/\n+/g,"<br><br>");
+
+  /* ---------- facilities (historical targets) ---------- */
+  const siteDoc=id=>{ const d=S.rules?.["poi-"+id]; return d?.kind==="poi"?d:null; };
+  const siteBrief=id=>siteDoc(id)||(KHM.isOwner&&ix?.sites?.[id])||null; // name and one sentence for the popup
+  async function site(id){ // {r: note, pub: visible to visitors, newer: a fresher note waits}
+    const d=siteDoc(id); if(!KHM.isOwner) return d?{r:d,pub:true}:null; await load(); const s=ix?.sites?.[id];
+    if (!s||(d&&d.researched>=s.on)) return d?{r:d,pub:true}:null;
+    try{ return {r:notes["s:"+id]=notes["s:"+id]||await get("sites/"+id+".json"),pub:false}; }catch{ return d?{r:d,pub:true}:null; }
+  }
+  const sitePub=(r,pos=true)=>({kind:"poi",name:r.name,nameToday:r.nameToday||"",what:r.what,period:r.period||"",today:r.today||"",attacks:r.attacks||[],position:pos&&r.position||null,positionNote:r.positionNote||"",...pub(r)});
+  async function publishSite(id,r){ await S.db.doc("rules/poi-"+id).set(sitePub(r)); }
+  async function publishAll(btn){
+    const l=Object.entries(ix.sites||{}).filter(([k,s])=>["strong","moderate"].includes(s.rating)&&!(siteDoc(k)?.researched>=s.on)); let n=0,bad=0; btn.disabled=true;
+    for (const [k] of l){ try{ const r=await get("sites/"+k+".json"); await publishSite(k,r); n++; }catch{ bad++; } btn.textContent=`${n} of ${l.length}…`; }
+    toast(`${n} facilities published.${bad?` ${bad} failed.`:""}`); panel();
+  }
+  function siteFacts(r){
+    const row=(l,t)=>t?`<span><b>${l}:</b> ${esc(t)}</span>`:"";
+    return row("Name today",r.nameToday)+row("In use",r.period)+row("Today",r.today)+((r.attacks||[]).length?`<span><b>Attacks on this site:</b></span>${r.attacks.map(a=>`<span><span class="mono hint">${esc(a.date)}</span> ${esc(a.text)} ${(a.sources||[]).map(n=>`<sup>[${+n}]</sup>`).join("")}</span>`).join("")}`:"");
+  }
 
   function body(r){
     const S=r.sources||[], g={}; S.forEach(s=>(g[s.tier]=g[s.tier]||[]).push(s));
@@ -26,7 +46,7 @@ var RSC=(()=>{
       <span class="hint">Researched by an AI agent on ${esc(r.researched)}. Check the sources before you rely on it.</span>`;
   }
   const pub=r=>({short:r.short,long:r.long,rating:r.rating,why:r.why,disagreements:r.disagreements||[],sources:r.sources,researched:r.researched});
-  async function save(e,upd){ const cur=S.events.find(x=>x._id===e._id)||e, base={...cur}; ["_id","_static","_members","_merged","_mine"].forEach(k=>delete base[k]); await S.db.doc("events/"+e._id).set({...base,...upd,editedAt:new Date().toISOString()}); }
+  async function save(e,upd){ const cur=S.events.find(x=>x._id===e._id)||e, base=TL.raw(cur); ["_id","_static","_members","_merged","_mine"].forEach(k=>delete base[k]); await S.db.doc("events/"+e._id).set({...base,...upd,editedAt:new Date().toISOString()}); }
 
   /* inside the event window */
   async function event(e){
@@ -35,6 +55,7 @@ var RSC=(()=>{
     if (!KHM.isOwner) return; await load(); const k=noteOf(e); if(!k||!box.isConnected) return;
     if (e.research&&e.research.researched>=ix.notes[k].on) return;
     let r=notes[k]; try{ r=r||(notes[k]=await get("notes/"+k+".json")); }catch{ return; } if(!box.isConnected) return;
+    if(typeof XC!=="undefined") XC.render(e,r);
     const real=(e._members||[e]).map(m=>S.events.find(x=>x._id===m._id)).filter(Boolean), sg=(r.suggestions||[]).filter((s,i)=>!hid.has(k+"#"+i));
     box.innerHTML=`<div class="find" style="border-left:3px solid var(--sel)"><b>Research <span class="hint">only you see this until you publish it</span></b>${body(r)}
       ${sg.map(s=>{ const i=r.suggestions.indexOf(s); return `<div class="find"><b>Suggested ${esc({location:"position",date:"date",targetType:"target type",summary:"summary",aircraftCount:"number of aircraft"}[s.field]||s.field)}</b><span>${s.field==="location"?`${s.lat.toFixed(4)}, ${s.lon.toFixed(4)} (${esc(s.precision)}), ${km(e.lat,e.lon,s.lat,s.lon).toFixed(1)} km from the present point`:esc(s.to)}</span><span class="hint">${esc(s.why)} ${(s.sources||[]).map(n=>`[${+n}]`).join(" ")}</span><div class="row"><button class="btn" data-rsok="${i}">Accept</button><button class="btn" data-rsno="${i}">Reject</button></div></div>`; }).join("")}
@@ -52,8 +73,11 @@ var RSC=(()=>{
     const g=$("#rsctl"); if(!g||!KHM.isOwner) return;
     if (err||!ix){ g.innerHTML=`<span class="hint">${err?"No results could be loaded yet.":"Loading…"}</span>${err?`<button class="btn" id="rs-re" style="width:max-content">Try again</button>`:""}`; if($("#rs-re")) $("#rs-re").onclick=()=>load(); return; }
     const have=new Set(S.events.map(e=>e._id)), N=Object.entries(ix.notes), open=N.filter(([k,n])=>!hid.has(k)&&!n.ids.some(i=>S.events.find(e=>e._id===i)?.research)), fresh=neu.filter(e=>!have.has(e.id)&&!hid.has(e.id));
+    const wait=Object.entries(ix.sites||{}).filter(([k,s])=>["strong","moderate"].includes(s.rating)&&!(siteDoc(k)?.researched>=s.on)).length;
     g.innerHTML=`<span class="hint">${N.length} of ${ix.groups.toLocaleString("en-GB")} attacks and actions researched. Last update ${new Date(ix.updated).toLocaleString("en-GB",{dateStyle:"medium",timeStyle:"short"})}.</span>
+      ${ix.nsites?`<span class="hint">${Object.keys(ix.sites||{}).length} of ${ix.nsites.toLocaleString("en-GB")} historical targets described. Tap a target on the map to read it.</span>${wait?`<button class="btn" id="rs-c">Publish ${wait} supported target descriptions</button>`:""}`:""}
       <button class="btn" id="rs-a">Research to check (${open.length})</button><button class="btn" id="rs-b">New events found (${fresh.length})</button>`;
+    if ($("#rs-c")) $("#rs-c").onclick=e=>confirmDlg("Publish all target descriptions rated well or partly supported? Visitors can then read them with their sources. Weak and disputed ones stay with you.",()=>publishAll(e.target));
     $("#rs-a").onclick=()=>listNotes(open); $("#rs-b").onclick=()=>listNew(fresh);
   }
   const show=(t,h,f="")=>{ $("#ms-title").textContent=t; $("#ms-body").innerHTML=h; $("#ms-foot").innerHTML=f; openModal("#m-source"); };
@@ -69,5 +93,5 @@ var RSC=(()=>{
         try{ await S.db.doc("events/"+e.id).set({date:e.date,place:e.place,lat:e.lat,lon:e.lon,locPrecision:e.locPrecision,missionClass:e.missionClass,targetType:e.targetType||"other",force:e.force||"",summary:e.summary,role:"unknown",sourceId:"research-agent",sourceUrl:web(s.url),sourceRef:s.title||"",research:pub(e)}); d.innerHTML=`<span class="hint">Added to the map.</span>`; setTimeout(panel,600); }catch{ ev.target.disabled=false; toast("Could not be saved."); } }; });
   }
   setTimeout(auth,2500);
-  return {auth,event,load,panel,_set(i,n,m){ ix=i; neu=n; Object.assign(notes,m); loading=Promise.resolve(); for(const [k,x] of Object.entries(ix.notes)){ x.ids.forEach(q=>byId.set(q,k)); byKey.set(key(x.date,x.place),k); } panel(); }};
+  return {auth,event,load,panel,site,siteBrief,siteFacts,body,publishSite,_set(i,n,m){ ix=i; neu=n; Object.assign(notes,m); loading=Promise.resolve(); for(const [k,x] of Object.entries(ix.notes)){ x.ids.forEach(q=>byId.set(q,k)); byKey.set(key(x.date,x.place),k); } panel(); }};
 })();

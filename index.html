@@ -839,6 +839,7 @@ table.ord tr.main:hover td{background:color-mix(in srgb,var(--ink) 4%,transparen
 .risk{display:flex;align-items:center;gap:10px;padding:10px;border-radius:4px;border-left:4px solid var(--muted);background:var(--bg)}
 .risk.high{border-color:var(--crit)}.risk.medium{border-color:var(--warn)}.risk.low{border-color:var(--ok)}
 .risk .lvl{font-family:var(--f-display);font-size:20px;text-transform:uppercase}
+.xcwrap{overflow-x:auto;margin:4px 0}.xctab{border-collapse:collapse;font-size:12.5px;width:100%;min-width:560px}.xctab th,.xctab td{border-top:1px solid var(--line);padding:4px 6px;text-align:left;vertical-align:top}.xctab thead th{font-weight:600;color:var(--muted);font-size:11.5px;text-transform:uppercase;letter-spacing:.03em}.xctab th[scope=row]{font-weight:600;max-width:190px}.xctab th[scope=row] .hint{display:block;font-weight:400;font-size:11px}.xctab tr.ext th[scope=row]{border-left:3px solid var(--sel)}.xc-ok{color:var(--ok)}.xc-diff{color:var(--crit);font-weight:600;background:color-mix(in srgb,var(--crit) 8%,transparent)}.xc-na{color:var(--muted)}
 .find{padding:8px 10px;border:1px solid var(--line);border-radius:4px;display:flex;flex-direction:column;gap:3px}
 .find b{font-weight:600}
 ul.steps{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:3px;font-size:13px}
@@ -951,7 +952,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 }
 .mfab{display:none}
 </style>
-<link rel="stylesheet" href="offshore.css?v=20261223f">
+<link rel="stylesheet" href="offshore.css?v=20261223h">
 </head>
 <body>
 <div id="splash" aria-hidden="true"><div class="sp-in"><svg width="84" height="84" viewBox="0 0 40 40"><rect x="3" y="3" width="34" height="34" rx="2" fill="none" stroke="#1c2220" stroke-width="2.6"/><path d="M14.3 3v34M25.7 3v34M3 14.3h34M3 25.7h34" stroke="#9aa39e" stroke-width="1.4"/><circle class="sd d1" cx="14.3" cy="14.3" r="3" fill="#1c2220"/><circle class="sd d2" cx="25.7" cy="14.3" r="2.4" fill="#1c2220"/><circle class="sd d3" cx="25.7" cy="25.7" r="3.8" fill="#b42318"/></svg><div class="sp-wm">KAMI</div><div class="sp-sub"><b>Ka</b>mpf<b>mi</b>ttel Atlas</div><div class="sp-bar"><i></i></div><div class="sp-st" id="sp-st"></div></div></div>
@@ -1026,6 +1027,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
         <label class="chk"><input type="checkbox" id="f-unc">Hide uncertain locations</label>
         <label class="chk"><input type="checkbox" id="f-mapyear" checked>Map follows the timeline year</label>
         <label class="chk" title="Reports of the same attack from different sources become one event. Its location comes from the most precise source."><input type="checkbox" id="f-merge"> Merge reports of the same attack</label>
+        <label class="chk" title="An attack whose source names a works or suburb from the 1944 target list (Bomber's Baedeker), or whose target type fits only one listed target in the town, is shown at that target instead of the town centre. Only reports placed at the town or vaguer are moved; nothing is saved."><input type="checkbox" id="f-tgt"> Place attacks at named 1944 targets</label>
         <div class="row"><button class="btn" id="f-reset">Reset filters</button><span class="hint" id="f-count"></span></div>
       </div>
       <div class="group" id="wctl" data-title="Analysis weights">
@@ -1221,11 +1223,12 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261223-1700"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261224-0300"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
-<script src="backend.js?v=20261223f"></script>
+<script src="backend.js?v=20261223h"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
 <script src="vendor/leaflet-heat.js"></script>
+<script src="tlink.js?v=20261224b"></script>
 <script src="vendor/html-to-image.js"></script>
 <script>
 "use strict";
@@ -1242,7 +1245,7 @@ const CLASSES = {
   "other":{label:"Other",v:"--c-other",bombs:0}
 };
 const locNoteOf = e => e.sourceId!=="thor" ? "" : ({uncertain:"THOR lists several targets but gives only one coordinate; the point stands for one of them at most.", area:"THOR coordinate given to 0.1° only, accurate to roughly ±6 km.", town:"THOR target coordinate at the town (0.01°, about ±1 km); intended target, not impact point.", site:"THOR coordinate for the target itself (0.01°, about ±1 km); intended target, not impact point."})[e.locPrecision]||"";
-const PREC = {site:"target coordinates, ±1 km", town:"town, ±1–3 km", area:"approximate area, ±6 km", uncertain:"uncertain", verified:"checked by the map owner"};
+const PREC = {site:"target coordinates, ±1 km", target:"at a named 1944 target", town:"town, ±1–3 km", area:"approximate area, ±6 km", uncertain:"uncertain", verified:"checked by the map owner"};
 const ASSUMED = {"heavy":12,"medium":12,"fighter-bomber":8};
 const TARGET_FINDS = {
   "marshalling yard":"Rail yards drew dense bomb patterns. Duds lie in track beds, embankments, sidings and the housing next to the yard. Expect 500 lb and 1000 lb GP bombs, some with long-delay tail fuzes.",
@@ -1766,9 +1769,12 @@ function blob(lat,lon,R,seed,aspect=1,ori=0){
     pts.push([lat+(-x*Math.sin(th)+y*Math.cos(th))/111320, lon+(x*Math.cos(th)+y*Math.sin(th))/(111320*c)]); }
   return pts;
 }
+/* copies of one record count once: the Carter & Mueller chronology is loaded in several editions */
+const ORIGINS=[[/carter|combat chronology/i,"carter-mueller"]];
+const originOf=id=>{ const s=S.sources[id]; if(!s) return id; const t=(s.title||"")+" "+(s.author||""); for(const [rx,k] of ORIGINS) if(rx.test(t)) return k; return id; };
 const tonsOf = e => e.tonsTotal ?? ((e.tonsHE||0)+(e.tonsIC||0)+(e.tonsFrag||0));
 /* ---------- one event per attack: reports of the same attack from several sources are merged ---------- */
-const PREC_RANK={verified:5,site:4,town:3,area:2,uncertain:1};
+const PREC_RANK={verified:5,site:4,target:3.5,town:3,area:2,uncertain:1};
 const precRank=e=>(e.review&&(e.review.status==="confirm"||e.review.status==="move"))?5:(PREC_RANK[e.locPrecision]||2);
 const detailScore=e=>precRank(e)*10+(tonsOf(e)>0?4:0)+(e.aircraftCount?3:0)+(e.force?1:0)+(e.mission?1:0)+(e.targetType&&e.targetType!=="other"?1:0);
 S.mergeOn=(()=>{ try{ return localStorage.getItem("khm-merge")!=="0"; }catch{ return true; } })();
@@ -1894,7 +1900,7 @@ function popupHtml(list){
 }
 function classPill(e){ const c=CLASSES[e.missionClass]||CLASSES.other; return `<span class="pill" style="color:var(${c.v})">${esc((e.missionClass||"other").replace("-"," "))}</span>`; }
 function srcChip(e){
-  if (e._members && e._members.length>1) return `<span class="pill agree" title="${e._merged} reports of the same attack, merged. Location from the most precise source, details from the most detailed.">${e._merged} sources</span>`+e._members.map(m=>srcChip1(m)).join("");
+  if (e._members && e._members.length>1){ const o=new Set(e._members.map(m=>originOf(m.sourceId))).size; return `<span class="pill agree" title="${e._merged} reports of the same attack, merged. Location from the most precise source, details from the most detailed.${o<e._merged?" Some are editions of the same record and count once.":""}">${o<e._merged?`${e._merged} reports · ${o} independent`:`${e._merged} sources`}</span>`+e._members.map(m=>srcChip1(m)).join(""); }
   return srcChip1(e);
 }
 function srcChip1(e){
@@ -1961,7 +1967,7 @@ function render(){
   let h = `<div class="head"><span class="lbl">Historisch-genetische Rekonstruktion</span><h2>${areaTxt}</h2>
     <div class="meta">${coords}${esc(S.from)} – ${esc(S.to)} · ${evs.length} recorded event${evs.length===1?"":"s"} from ${srcIds.length} source${srcIds.length===1?"":"s"}</div>
     <div class="row"><button class="btn" data-jump="sec1">Events</button><button class="btn" data-jump="sec2">Ordnance</button><button class="btn" data-jump="sec3">Finds</button><button class="btn" data-jump="sec5">Documents</button>${KHM.isOwner?`<button class="btn" data-jump="sec4">Sensitivity</button>`:""}</div>
-    <div class="row"><button class="btn" id="copyrep">Copy report</button><button class="btn" id="exp-png" title="Download the map as an image">Map PNG</button><button class="btn" id="exp-pdf" title="Map, timeline and tables as a printable report">Report PDF</button><button class="btn" id="exp-csv" title="All events of this area as a table for Excel">Table CSV</button>${S.sample?`<select id="nlang" aria-label="Language"><option value="German">Deutsch</option><option value="English">English</option></select><button class="btn primary" id="narrate">Write report text</button>`:""}</div>
+    <div class="row"><button class="btn" id="copyrep">Copy report</button><button class="btn" id="exp-png" title="Download the map as an image">Map PNG</button><button class="btn" id="exp-pdf" title="Map, timeline and tables as a printable report">Report PDF</button><button class="btn primary" id="exp-lay" title="Arrange map, legend, scale bar, table and more on a page, choose a style, export PNG or PDF">Layout…</button><button class="btn" id="exp-csv" title="All events of this area as a table for Excel">Table CSV</button>${S.sample?`<select id="nlang" aria-label="Language"><option value="German">Deutsch</option><option value="English">English</option></select><button class="btn primary" id="narrate">Write report text</button>`:""}</div>
     </div><div id="narrbox" class="narr" style="margin:12px 16px 0" ${S.narrKey===areaTxt&&S.narrHtml?"":"hidden"}>${S.narrKey===areaTxt?S.narrHtml||"":""}</div>
     ${S.sample&&evs.length?`<div class="chat"><span class="lbl">Ask about this area</span><div class="row" style="flex-wrap:wrap;gap:4px">${CHAT_PRESETS.map((q,i)=>`<button class="btn chip" data-cp="${i}">${esc(q[0])}</button>`).join("")}</div><div id="chatlog">${(S.chat[areaTxt]||[]).map(chatHtml).join("")}</div><div class="row"><input type="text" id="chatq" placeholder="e.g. Which units fought here in April 1945?" style="flex:1"><button class="btn primary" id="chatgo">Ask</button></div></div>`:!S.sample&&evs.length?`<div class="chat"><span class="hint">Report text and questions are available to the map owner. ${KHM.isOwner?"":"Sign in as owner to use them."}</span></div>`:""}`;
   // 1 sequence
@@ -2024,6 +2030,7 @@ function render(){
   $("#copyrep").onclick=()=>copyReport(evs,A,areaTxt);
   $("#exp-png").onclick=()=>exportPng(areaTxt);
   $("#exp-pdf").onclick=()=>exportPdf(evs,A,areaTxt);
+  $("#exp-lay")&&($("#exp-lay").onclick=()=>LAYOUT.open(evs,A,areaTxt));
   $("#exp-csv").onclick=()=>exportCsv(evs,areaTxt);
   $("#report").querySelectorAll("[data-jump]").forEach(b=>b.onclick=()=>{ const r=$("#report"), t=document.getElementById(b.dataset.jump); r.scrollTop = t.offsetTop - r.querySelector(".head").offsetHeight; });
   const nb=$("#narrate"); if(nb) nb.onclick=()=>narrate(evs,A,areaTxt);
@@ -2477,10 +2484,10 @@ function revPost(items,conf,why,gz){
   return out;
 }
 async function revAcceptCtx(list){
-  const at=new Date().toISOString(), strip=x=>Object.fromEntries(Object.entries(x).filter(([k])=>!k.startsWith("_"))), entries=[];
+  const at=new Date().toISOString(), strip=x=>Object.fromEntries(Object.entries(TL.raw(x)).filter(([k])=>!k.startsWith("_"))), entries=[];
   for (const p of list){ const sg=p.ctx; if(!sg?.strong||sg.here) continue;
     const note="placed by places named nearby: "+sg.places.slice(0,4).map(x=>x.name).join(", ");
-    for (const t of (p.group?p.group._members:[p.e])){ const ov={review:{status:"move",at,note,prev:{lat:t.lat,lon:t.lon,place:t.place}},lat:sg.best.lat,lon:sg.best.lon,place:sg.best.name,locPrecision:"verified"};
+    for (const t of (p.group?p.group._members:[p.e])){ const ov={review:{status:"move",at,note,prev:{lat:(t._raw||t).lat,lon:(t._raw||t).lon,place:t.place}},lat:sg.best.lat,lon:sg.best.lon,place:sg.best.name,locPrecision:"verified"};
       entries.push([t._id, t._static?ov:{...strip(t),...ov}]); } }
   await KHM.putMany("events", entries); REV.ran=false; return entries.length;
 }
@@ -2634,8 +2641,9 @@ function revAnalyse(){
     if (e.lat==null) continue;
     const b=evBase(e), cands=gz.get(b)||[], same=byDate.get(e.date)||[];
     const corr=new Set(), conflicts=[];
-    for (const o of same){ if(o===e||o.sourceId===e.sourceId) continue; const d=km(e.lat,e.lon,o.lat,o.lon);
-      if (d<=15) corr.add(o.sourceId); else if (evBase(o)===b && precRank(o)>=precRank(e)) conflicts.push(o); }
+    const eo=originOf(e.sourceId);
+    for (const o of same){ if(o===e||originOf(o.sourceId)===eo) continue; const d=km(e.lat,e.lon,o.lat,o.lon);
+      if (d<=15) corr.add(originOf(o.sourceId)); else if (evBase(o)===b && precRank(o)>=precRank(e)) conflicts.push(o); }
     const issues=[];
     const reviewed=e.review && e.review.status!=="skip";
     if (!reviewed){
@@ -2652,7 +2660,7 @@ function revAnalyse(){
     let c=55; const w=[];
     if (reviewed){ c=e.review.status==="confirm"||e.review.status==="move"?97:c; w.push("checked by the map owner"); }
     else {
-      if (e.locPrecision==="site"){ c+=15; w.push("target coordinates (±1 km)"); } else if (e.locPrecision==="area"){ c-=10; w.push("approximate area only (±6 km)"); } else if (e.locPrecision==="town"){ c+=8; w.push("placed at the town"); } else if (e.locPrecision==="uncertain"){ c-=25; w.push("uncertain location"); }
+      if (e.locPrecision==="site"){ c+=15; w.push("target coordinates (±1 km)"); } else if (e.locPrecision==="area"){ c-=10; w.push("approximate area only (±6 km)"); } else if (e.locPrecision==="target"){ c+=10; w.push("placed at a named 1944 target"); } else if (e.locPrecision==="town"){ c+=8; w.push("placed at the town"); } else if (e.locPrecision==="uncertain"){ c-=25; w.push("uncertain location"); }
       if (corr.size){ c+=Math.min(24,corr.size*12); w.push(`confirmed by ${corr.size} other source${corr.size>1?"s":""} the same day`); }
       if (e.sourceId==="thor"){ c+=5; } if (/^contrib-/.test(e.sourceId)){ c-=15; w.push("visitor contribution"); }
       if (issues.includes("mismatch")){ c-=30; w.push("point far from the named place"); }
@@ -2870,9 +2878,9 @@ async function revResolve(action){
   let targets = all ? revSiblings(e) : [e];
   if (action!=="reject" && p.group) targets=[...new Set([...targets,...p.group._members])];
   const note=$("#rv-note").value.trim().slice(0,500), at=new Date().toISOString();
-  const strip=x=>Object.fromEntries(Object.entries(x).filter(([k])=>!k.startsWith("_")));
+  const strip=x=>Object.fromEntries(Object.entries(TL.raw(x)).filter(([k])=>!k.startsWith("_")));
   const entries=targets.map(t=>{
-    const ov={review:{status:action,at,note:note||null,prev:{lat:t.lat,lon:t.lon,place:t.place}}};
+    const ov={review:{status:action,at,note:note||null,prev:{lat:(t._raw||t).lat,lon:(t._raw||t).lon,place:t.place}}};
     if (action==="move"){ ov.lat=loc.lat; ov.lon=loc.lon; if(loc.name) ov.place=loc.name; ov.locPrecision="verified"; }
     if (action==="confirm" && t.locPrecision!=="site") ov.locPrecision="verified";
     if (action==="reject") ov.deleted=true;
@@ -2982,9 +2990,9 @@ async function locSave(g){
   }catch(err){ msg.textContent="Could not save: "+(err.message||err.code||"error"); $("#lc-save").disabled=false; }
 }
 async function revApply(targets, action, loc, note, rules){
-  const at=new Date().toISOString(), strip=x=>Object.fromEntries(Object.entries(x).filter(([k])=>!k.startsWith("_")));
+  const at=new Date().toISOString(), strip=x=>Object.fromEntries(Object.entries(TL.raw(x)).filter(([k])=>!k.startsWith("_")));
   const entries=targets.map(t=>{
-    const ov={review:{status:action,at,note:note||null,prev:{lat:t.lat,lon:t.lon,place:t.place}}};
+    const ov={review:{status:action,at,note:note||null,prev:{lat:(t._raw||t).lat,lon:(t._raw||t).lon,place:t.place}}};
     if (action==="move"){ ov.lat=loc.lat; ov.lon=loc.lon; if(loc.name) ov.place=loc.name; ov.locPrecision="verified"; }
     if (action==="confirm" && t.locPrecision!=="site") ov.locPrecision="verified";
     if (action==="reject") ov.deleted=true;
@@ -3258,7 +3266,8 @@ function initFilters(){
   $("#f-mapyear").onchange=()=>{ S.mapYear=$("#f-mapyear").checked?S.tlYear:null; drawEvents(); };
   $("#f-reset").onclick=()=>{ $("#f-q").value=""; $("#f-target").value=""; $("#f-army").value=""; $("#f-tons").value=0; $("#f-unc").checked=false; S.mapYear=null; S.tlYear=null; $("#yearchips .chip").click(); upd(); };
 }
-function countF(){ const n=S.events.filter(e=>visible(e)).length, na=mergedVisible().length; const fm=$("#f-merge"); if(fm&&!fm.dataset.w){ fm.dataset.w=1; fm.checked=S.mergeOn; fm.onchange=()=>{ S.mergeOn=fm.checked; try{ localStorage.setItem("khm-merge",fm.checked?"1":"0"); }catch{} drawEvents(); render(); countF(); }; } $("#f-count").textContent=`${n.toLocaleString("en-GB")} of ${S.events.length.toLocaleString("en-GB")} reports shown`+(S.mergeOn&&na<n?` · merged into ${na.toLocaleString("en-GB")} events`:""); }
+function countF(){ const ft=$("#f-tgt"); if(ft&&!ft.dataset.w){ ft.dataset.w=1; ft.checked=TL.on; ft.onchange=()=>{ TL.setOn(ft.checked); mergeEvents(); }; }
+  const n=S.events.filter(e=>visible(e)).length, na=mergedVisible().length; const fm=$("#f-merge"); if(fm&&!fm.dataset.w){ fm.dataset.w=1; fm.checked=S.mergeOn; fm.onchange=()=>{ S.mergeOn=fm.checked; try{ localStorage.setItem("khm-merge",fm.checked?"1":"0"); }catch{} drawEvents(); render(); countF(); }; } $("#f-count").textContent=`${n.toLocaleString("en-GB")} of ${S.events.length.toLocaleString("en-GB")} reports shown`+(S.mergeOn&&na<n?` · merged into ${na.toLocaleString("en-GB")} events`:"")+(TL.on&&TL.stats.moved?` · ${TL.stats.moved.toLocaleString("en-GB")} placed at 1944 targets`:""); }
 
 /* ---------- timeline + mini map ---------- */
 const dnum = d => Date.UTC(+d.slice(0,4),+d.slice(5,7)-1,+d.slice(8,10))/864e5;
@@ -3566,6 +3575,17 @@ function highlight(text, quote){
   const a=m.index, b=a+Math.max(m[0].length, quote.length);
   return esc(text.slice(0,a))+"<mark id=\"hit\">"+esc(text.slice(a,b))+"</mark>"+esc(text.slice(b));
 }
+/* link to the 1944 target list (tlink.js) */
+function tgtBox(e){
+  const L=e._tgt; if(!L) return "";
+  if (!L.site){ const c=L.cands||[]; return c.length&&c.length<=8?`<div class="find"><b>Possible 1944 targets in ${esc(L.town.name)}</b><span class="hint">The target type fits ${c.length} listed targets, so the report is not moved. Which one was hit, the source does not say.</span>${c.map(x=>`<span class="poirow">${POI.icon(x.k,"sm")}${esc(x.n)}<button class="btn" data-tgt="${esc(x.id)}">Read more</button></span>`).join("")}</div>`:""; }
+  const x=L.site, how=L.by==="name"?`the source names “${esc(String(L.word).replace(/^./,c=>c.toUpperCase()))}”, which only this target in ${esc(L.town.name)} has`:`the target type fits only this listed target in ${esc(L.town.name)}${L.also?` (or ${L.also} more at the same spot)`:""}`;
+  const pos=e._raw?`Shown at the target, ${L.moved.toFixed(1)} km from where the source placed it (${esc(PREC[e._raw.locPrecision]||e._raw.locPrecision||"")}). Expect an error of about ${L.err} km.`
+    :L.noPos?"The book does not say where in the town it lies, so the report stays where it is."
+    :L.off!=null?`The report's own position is kept (it is as exact or better); it lies ${L.off.toFixed(1)} km from the target${L.off>3?" – check which one is right":""}.`:"";
+  return `<div class="find" style="border-left:3px solid var(--sel)"><b>1944 target: ${esc(x.n)}</b><span class="hint">Linked ${L.by==="name"?"by name":"by target type"}: ${how}. ${pos}</span><div class="row"><button class="btn" data-tgt="${esc(x.id)}">Read the 1944 entry</button></div></div>`;
+}
+document.addEventListener("click",ev=>{ const b=ev.target.closest("[data-tgt]"); if(!b||typeof BK==="undefined") return; const x=BK.byId.get(b.dataset.tgt); if(x) POI.detail(x); });
 async function openSource(e, pageOverride){
   if (!e) return; const src=S.sources[e.sourceId]||{title:e.sourceId};
   const page = pageOverride || e.page;
@@ -3579,7 +3599,7 @@ async function openSource(e, pageOverride){
       setTimeout(()=>{ $("#mn2-prev")&&($("#mn2-prev").onclick=()=>openSource(all[i-1])); $("#mn2-next")&&($("#mn2-next").onclick=()=>openSource(all[i+1]));
         document.querySelectorAll("[data-mn2]").forEach(bt=>bt.onclick=()=>{ const id=bt.dataset.mn2; if(id===e.sourceId) return; const nx=all.find(x=>x.sourceId===id&&x.date>=e.date)||all.find(x=>x.sourceId===id); openSource(nx); }); },0); } }
   { const c=confOf(e); if(c!=null) h+=`<div class="row"><span class="conf ${confCls(c)}" style="margin-left:0">Confidence ${c} / 100</span><span class="hint">${esc((REV.why.get(e._id)||[]).join(" · "))}</span></div>`; }
-  h += `<div id="rs-ev"></div>`;
+  h += tgtBox(e) + `<div id="xc-ev"></div><div id="rs-ev"></div>`;
   let links = "";
   const pv = src.pagesAssetId && page && canRead(src.pagesAssetId);
   if (pv){
@@ -3596,7 +3616,7 @@ async function openSource(e, pageOverride){
   if (S.canWrite) links = `<button class="btn" id="ev-edit">Edit event</button>` + links;
   body.innerHTML = h; foot.innerHTML = (links || `<span class="hint">No link stored for this source.</span>`) + (KHM.isOwner?"":`<button class="btn" id="ms-flag" style="margin-left:auto">⚑ Report a wrong location</button>`);
   $("#ms-flag")&&($("#ms-flag").onclick=()=>{ $("#m-source").hidden=true; openFlag(e); });
-  openModal("#m-source"); if(typeof RSC!=="undefined") RSC.event(e);
+  openModal("#m-source"); if(typeof XC!=="undefined") XC.render(e); if(typeof RSC!=="undefined") RSC.event(e);
   if (pv){
     try{
       const pages = await loadPages(src); const txt = pages[page-1]??"(page not stored)";
@@ -3631,6 +3651,7 @@ function openOrdSource(o){
   openModal("#m-source");
 }
 function editEvent(e){
+  e=TL.raw(e);
   const f=(k,l,t="text")=>`<div class="group"><label for="ed-${k}">${l}</label><input type="${t}" id="ed-${k}" value="${esc(e[k]??"")}" ${t==="number"?'step="any"':""}></div>`;
   $("#ms-body").innerHTML = `<div class="grid2">${f("date","Date (YYYY-MM-DD)")}${f("place","Place")}${f("lat","Latitude","number")}${f("lon","Longitude","number")}${f("aircraftCount","Aircraft attacking","number")}${f("targetType","Target type")}</div>${f("summary","Summary")}<span class="hint">Target types: ${TARGETS.join(", ")}.</span><span class="hint" id="ed-msg"></span>`;
   $("#ms-foot").innerHTML = `<button class="btn" id="ed-del">Delete event</button><button class="btn primary" id="ed-save">Save</button>`;
@@ -3638,7 +3659,7 @@ function editEvent(e){
     const v=k=>$("#ed-"+k).value.trim(); const n=k=>v(k)===""?null:Number(v(k));
     const upd={date:v("date"),place:v("place"),lat:n("lat"),lon:n("lon"),aircraftCount:n("aircraftCount"),targetType:v("targetType"),summary:v("summary"),editedAt:new Date().toISOString()};
     if (!/^\d{4}-\d{2}-\d{2}$/.test(upd.date)||!(Math.abs(upd.lat)<=90)||!(Math.abs(upd.lon)<=180)){ $("#ed-msg").textContent="Check the date and coordinates."; return; }
-    try{ const base={...e}; delete base._id; delete base._static; await S.db.doc("events/"+e._id).set({...base,...upd}); $("#m-source").hidden=true; }catch{ $("#ed-msg").textContent="Could not save. You may not have edit rights."; }
+    try{ const base=TL.raw(e); delete base._id; delete base._static; await S.db.doc("events/"+e._id).set({...base,...upd}); $("#m-source").hidden=true; }catch{ $("#ed-msg").textContent="Could not save. You may not have edit rights."; }
   };
   $("#ed-del").onclick=()=>confirmDlg(`Delete the event “${esc(e.date)} ${esc(e.place)}”? This cannot be undone.`, async()=>{ if(e._static) await S.db.doc("events/"+e._id).set({deleted:true,date:e.date}); else await S.db.doc("events/"+e._id).delete(); $("#m-source").hidden=true; });
 }
@@ -4108,7 +4129,7 @@ function mergeEvents(){
   for (const e of S.staticEvents){ const o=db.get(e._id); if(o){ db.delete(e._id); if(!o.deleted) out.push({...e,...o,_static:true}); } else out.push(e); }
   for (const e of db.values()) if(!e.deleted) out.push(KHM.isLocal?.("events",e._id)?{...e,_mine:true}:e);
   S.seaDb = out.filter(e=>e.sea); // events at sea belong to the Offshore Study Desk
-  S.events = out.filter(e=>!e.sea); S.evVer++; S.mineCount = S.events.filter(e=>e._mine).length;
+  S.events = TL.apply(out.filter(e=>!e.sea)); S.evVer++; S.mineCount = S.events.filter(e=>e._mine).length;
   S.loaded.events = S.loaded.db && S.loaded.static;
   typeof countF==="function" && $("#f-count") && countF();
   buildGazetteer(); drawEvents(); renderSoon(); renderSources(); renderSrcFilter(); REV.ran=false; revSoon();
@@ -4137,7 +4158,7 @@ function subscribe(col, onDocs){
   try{ const c = user ? await user.can("data.write") : null; S.canWrite = c!==false; }catch{ S.canWrite=true; }
   subscribe("events", docs=>{ S.dbEvents=docs; S.loaded.db=true; mergeEvents(); });
   subscribe("sources", docs=>{ S.sources=Object.fromEntries(docs.map(d=>[d._id,d])); renderSources(); renderSoon(); if (typeof SEA!=="undefined") SEA.refresh(); });
-  subscribe("rules", docs=>{ S.rules=Object.fromEntries(docs.map(d=>[d._id,d])); });
+  subscribe("rules", docs=>{ S.rules=Object.fromEntries(docs.map(d=>[d._id,d])); if(window.POI) POI.applyPos(); });
   subscribe("glossary", docs=>{ S.gloss=Object.fromEntries(docs.map(d=>[d._id,d])); S.glossVer=(S.glossVer||0)+1; if(REV.bot==="gloss"&&document.body.classList.contains("reviewing")){ revRenderLeft(); if(GLV.sel&&GLV.sel!=="__new") glossShow(); } });
   subscribe("ordnance", docs=>{ S.ord=docs; renderDict(); renderSources(); renderSoon(); });
   claude.use("sample").then(s=>{ S.sample=s; renderSoon(); renderSources(); renderAuth(); });
@@ -4145,8 +4166,10 @@ function subscribe(col, onDocs){
   claude.use("assets").then(a=>{ S.assets=a; if(!a) $("#srchint").textContent=""; });
 })();
 </script>
-<script src="targets.js?v=20261223f"></script>
-<script src="offshore.js?v=20261223f"></script>
-<script src="research.js?v=20261223f"></script>
+<script src="targets.js?v=20261224d"></script>
+<script src="offshore.js?v=20261224b"></script>
+<script src="research.js?v=20261224b"></script>
+<script src="xcheck.js?v=20261224b"></script>
+<script src="layout.js?v=20261224d"></script>
 </body>
 </html>
