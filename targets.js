@@ -23,15 +23,16 @@ var BK={t:null,refs:null,tag:"",sites:[],byId:new Map(),scan:{},failed:false}, P
   /* ---------- how exact a position is ---------- */
   const popN=t=>+String(t.pop||"").replace(/[^\d]/g,"")||0;
   function err(x){ // rough radius in km inside which the real site should lie
-    if (x.how==="r") return x.pm/1000;
+    if (x.how==="r"||x.how==="s") return x.pm/1000;
     if (x.how==="d"||x.how==="o") return 2;
     const n=popN(x.town), r=n>=500000?10:n>=100000?6:n>=30000?4:3; return x.town.exact?r:r+6;
   }
   const CONF={high:["High confidence","--ok"],medium:["Medium confidence","--warn"],low:["Low confidence","--crit"]};
-  const conf=x=>x.how==="r"?x.conf:x.how==="t"?"low":"medium", pmTxt=k=>k<1?`± ${Math.round(k*1000)} m`:`± ${+k.toFixed(1)} km`;
+  const conf=x=>x.how==="r"?x.conf:x.how==="s"?(x.pm<=600&&!x.gen?"medium":"low"):x.how==="t"?"low":"medium", pmTxt=k=>k<1?`± ${Math.round(k*1000)} m`:`± ${+k.toFixed(1)} km`;
   const confPill=(c,k)=>`<span class="meta-line"><span class="pill" style="color:var(${CONF[c][1]})">${CONF[c][0]}</span><b>${pmTxt(k)}</b></span>`;
   function placedText(x){
     if (x.how==="r") return `Placed from research: ${esc(x.by)}`;
+    if (x.how==="s") return `Placed on <b>${esc(x.by)}</b>, the street the 1944 entry names (“${esc(x.str)}”), as found on today's OpenStreetMap. The works should lie along this street.${x.gen?" This street name is common, so it may be a different street of the same name.":""} Check on a map of the 1930s or 1940s: streets have been renamed, extended or moved since 1944.`;
     if (x.how==="d") return `Placed at the centre of <b>${esc(x.by)}</b>, the suburb or place named in the entry. The works should be within about 2 km.`;
     if (x.how==="o") return `Calculated from the entry: “${esc(x.by)}”. Expect an error of about 2 km.`;
     return `The entry names no suburb or distance, so the sign stands at the centre of <b>${esc(x.town.name)}</b>. The real site can be anywhere in the town, up to about ${err(x)} km away.${x.town.exact?"":" The book gives this town only to the nearest few minutes of a degree."}`;
@@ -155,11 +156,14 @@ window.POI=POI;
 /* ---------- report section ---------- */
 const BK_CRED=`<span class="hint">From The Bomber’s Baedeker, 2nd edition, 1944. Digital edition: Leibniz-Institut für Europäische Geschichte (IEG), <a href="https://doi.org/10.5281/zenodo.25542120" target="_blank" rel="noopener">doi.org/10.5281/zenodo.25542120</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. Types and positions added by KAMI.</span>`;
 async function loadGuide(){
-  const [b,r]=await Promise.all(["data/baedeker.json","data/land_sources.json"].map(u=>fetch(V(u)).then(x=>x.json()).catch(()=>null)));
+  const [b,r,st]=await Promise.all(["data/baedeker.json","data/land_sources.json","data/baedeker_streets.json"].map(u=>fetch(V(u)).then(x=>x.json()).catch(()=>null)));
   if (b){ BK.scan=b.scan; BK.t=b.towns.map(a=>{ const t={id:a[0],name:a[1],lat:a[2],lon:a[3],exact:a[4]==="town",reg:a[5],pop:a[6],page:a[7],txt:a[8]};
       t.sites=a[9].map(s=>({id:t.id+"."+s[0],n:s[1],type:b.cats[s[2]],k:POI.TYPE[b.cats[s[2]]][0],p:s[3],pg:s[4],how:s[5],lat:s[5]==="t"?t.lat:s[6],lon:s[5]==="t"?t.lon:s[7],by:s[8],str:s[9],t:s[10],town:t})).sort((x,y)=>POI.rank(y.p)-POI.rank(x.p));
       t.w=t.sites.reduce((s,x)=>s+POI.rank(x.p)+.2,0); return t; });
-    BK.sites=BK.t.flatMap(t=>t.sites); BK.sites.forEach(x=>BK.byId.set(x.id,x)); POI.applyPos(); if(typeof TL!=="undefined"){ TL.init(BK.t,POI.err); mergeEvents(); } }
+    BK.sites=BK.t.flatMap(t=>t.sites); BK.sites.forEach(x=>BK.byId.set(x.id,x));
+    /* sites the book places only at the town, but with a street: placed on that street (OpenStreetMap, data/baedeker_streets.json) */
+    if (st&&st.sites) for (const [id,[la,lo,pm,nm,gen]] of Object.entries(st.sites)){ const x=BK.byId.get(id); if(x&&x.how==="t"){ x.lat=la; x.lon=lo; x.how="s"; x.pm=pm; x.by=nm; x.gen=!!gen; } }
+    POI.applyPos(); if(typeof TL!=="undefined"){ TL.init(BK.t,POI.err); mergeEvents(); } }
   BK.refs=r||[]; BK.failed=!b; renderRefs(); POI.panel(); drawGuide(); renderSoon();
 }
 setTimeout(loadGuide,1500);
