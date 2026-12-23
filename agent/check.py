@@ -5,6 +5,7 @@ from common import *
 TIER = {"A", "B", "C", "D"}; RATE = ["disputed", "weak", "moderate", "strong"]
 CLASSES = {"heavy", "medium", "fighter-bomber", "fighter", "ground", "unit-move", "other"}
 bad = []
+BASIS = {"coordinates": 50, "map": 100, "address": 100, "street": 300, "district": 1000}  # smallest plus/minus in metres that each basis allows
 def words(s): return len(str(s or "").split())
 def common_checks(k, r, dated=True):
     er = lambda m: bad.append(f"{k}: {m}")
@@ -58,6 +59,15 @@ def main():
         p = r.get("position"); ns = [s.get("n") for s in r.get("sources") or []]
         if p and not (isinstance(p.get("lat"), (int, float)) and isinstance(p.get("lon"), (int, float)) and p.get("why") and p.get("sources") and all(x in ns for x in p["sources"])): bad.append(f"sites/{k}: position needs lat, lon, why and source numbers")
         elif p and km(p["lat"], p["lon"], A[k]["lat"], A[k]["lon"]) > 25: bad.append(f"sites/{k}: position is over 25 km from the place in the book")
+        if p:
+            pm, cf, bs = p.get("plusMinusM"), p.get("confidence"), p.get("basis")
+            if bs not in BASIS: bad.append(f"sites/{k}: position basis must be one of {list(BASIS)}")
+            elif not isinstance(pm, (int, float)) or pm < BASIS[bs]: bad.append(f"sites/{k}: plusMinusM must be a number of metres, at least {BASIS[bs]} for basis {bs}")
+            if cf not in ("high", "medium", "low"): bad.append(f"sites/{k}: position confidence must be high, medium or low")
+            used = [s for s in r.get("sources") or [] if s.get("n") in (p.get("sources") or [])]; good = [s for s in used if s.get("tier") in ("A", "B", "C")]
+            if cf == "high" and not (good and len({s.get("origin") for s in used}) >= 2 and bs in ("coordinates", "address", "map")): bad.append(f"sites/{k}: high confidence needs two independent sources, one of them tier A to C, and basis coordinates, address or map")
+            if cf == "medium" and not good: bad.append(f"sites/{k}: medium confidence needs a tier A to C source")
+        elif not r.get("positionNote"): bad.append(f"sites/{k}: without a position, positionNote must say what was tried")
         for a in r.get("attacks") or []:
             if not re.fullmatch(r"19[34]\d-\d\d(-\d\d)?", str(a.get("date"))) or not a.get("text") or not a.get("sources") or any(x not in ns for x in a["sources"]): bad.append(f"sites/{k}: attack needs date, text and source numbers")
     st = state()
@@ -67,7 +77,7 @@ def main():
     os.makedirs(RES, exist_ok=True); dump = lambda n, o: json.dump(o, open(os.path.join(RES, n), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     dump("state.json", st); dump("new.json", list({**r, "id": "res-" + k} for k, r in new.items()))
     dump("index.json", {"updated": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="minutes"), "groups": len(G), "towns": len(st["towns"]), "nsites": len(A),
-        "sites": {k: {"name": r["name"], "what": r["what"], "rating": r["rating"], "nsrc": len(r["sources"]), "pos": bool(r.get("position")), "on": r["researched"]} for k, r in fac.items()},
+        "sites": {k: {"name": r["name"], "what": r["what"], "rating": r["rating"], "nsrc": len(r["sources"]), "pos": {x: r["position"][x] for x in ("lat", "lon", "plusMinusM", "confidence")} if r.get("position") else None, "on": r["researched"]} for k, r in fac.items()},
         "notes": {k: {"ids": r["eventIds"], "date": r["date"], "place": r["place"], "short": r["short"], "rating": r["rating"], "nsrc": len(r["sources"]), "sugg": len(r.get("suggestions") or []), "on": r["researched"]} for k, r in notes.items()}})
     print(f"ok: {len(notes)} notes, {len(new)} new events, {len(fac)} facilities, {len(st['towns'])} towns searched")
 main()

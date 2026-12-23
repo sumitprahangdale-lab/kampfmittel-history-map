@@ -25,7 +25,7 @@ var RSC=(()=>{
     if (!s||(d&&d.researched>=s.on)) return d?{r:d,pub:true}:null;
     try{ return {r:notes["s:"+id]=notes["s:"+id]||await get("sites/"+id+".json"),pub:false}; }catch{ return d?{r:d,pub:true}:null; }
   }
-  const sitePub=(r,pos=true)=>({kind:"poi",name:r.name,nameToday:r.nameToday||"",what:r.what,period:r.period||"",today:r.today||"",attacks:r.attacks||[],position:pos&&r.position||null,...pub(r)});
+  const sitePub=(r,pos=true)=>({kind:"poi",name:r.name,nameToday:r.nameToday||"",what:r.what,period:r.period||"",today:r.today||"",attacks:r.attacks||[],position:pos&&r.position||null,positionNote:r.positionNote||"",...pub(r)});
   async function publishSite(id,r){ await S.db.doc("rules/poi-"+id).set(sitePub(r)); }
   async function publishAll(btn){
     const l=Object.entries(ix.sites||{}).filter(([k,s])=>["strong","moderate"].includes(s.rating)&&!(siteDoc(k)?.researched>=s.on)); let n=0,bad=0; btn.disabled=true;

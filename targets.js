@@ -23,10 +23,13 @@ var BK={t:null,refs:null,tag:"",sites:[],byId:new Map(),scan:{},failed:false}, P
   /* ---------- how exact a position is ---------- */
   const popN=t=>+String(t.pop||"").replace(/[^\d]/g,"")||0;
   function err(x){ // rough radius in km inside which the real site should lie
-    if (x.how==="r") return .5;
+    if (x.how==="r") return x.pm/1000;
     if (x.how==="d"||x.how==="o") return 2;
     const n=popN(x.town), r=n>=500000?10:n>=100000?6:n>=30000?4:3; return x.town.exact?r:r+6;
   }
+  const CONF={high:["High confidence","--ok"],medium:["Medium confidence","--warn"],low:["Low confidence","--crit"]};
+  const conf=x=>x.how==="r"?x.conf:x.how==="t"?"low":"medium", pmTxt=k=>k<1?`± ${Math.round(k*1000)} m`:`± ${+k.toFixed(1)} km`;
+  const confPill=(c,k)=>`<span class="meta-line"><span class="pill" style="color:var(${CONF[c][1]})">${CONF[c][0]}</span><b>${pmTxt(k)}</b></span>`;
   function placedText(x){
     if (x.how==="r") return `Placed from research: ${esc(x.by)}`;
     if (x.how==="d") return `Placed at the centre of <b>${esc(x.by)}</b>, the suburb or place named in the entry. The works should be within about 2 km.`;
@@ -61,7 +64,7 @@ var BK={t:null,refs:null,tag:"",sites:[],byId:new Map(),scan:{},failed:false}, P
   const known=x=>typeof RSC!=="undefined"?RSC.siteBrief(x.id):null;
   const first=t=>{ const m=String(t||"").match(/^.{25,}?[a-z)\d]\.(?=\s|$)/); const s=m?m[0]:String(t||""); return s.length>130?s.slice(0,s.lastIndexOf(" ",130))+" …":s; };
   const brief=x=>known(x)?.what||(x.t?first(x.t):TYPE[x.type][1]+" in "+x.town.name+".");
-  const row=x=>`<div class="bksite"><span class="poirow">${icon(x.k,"sm")}<b>${esc(known(x)?.name||x.n)}</b><button class="btn" data-poi="${esc(x.id)}">Read more</button></span><span class="hint">${esc(brief(x))}</span></div>`;
+  const row=x=>`<div class="bksite"><span class="poirow">${icon(x.k,"sm")}<b>${esc(known(x)?.name||x.n)}</b><button class="btn" data-poi="${esc(x.id)}">Read more</button></span><span class="hint">${esc(brief(x))}</span><span class="hint">Position ${pmTxt(err(x))}, ${conf(x)} confidence</span></div>`;
   const wire=root=>root?.querySelectorAll("[data-poi]").forEach(b=>b.onclick=()=>detail(BK.byId.get(b.dataset.poi)));
 
   /* ---------- details of one target ---------- */
@@ -76,7 +79,7 @@ var BK={t:null,refs:null,tag:"",sites:[],byId:new Map(),scan:{},failed:false}, P
       <span class="hint">${PRT[x.p]}. The rating is from 1944 and is not a risk rating for ordnance.</span>
       <div class="find" id="poi-what"><b>What it was</b><span>${esc(TYPE[x.type][1])} in ${esc(x.how==="d"&&x.by!==x.town.name?x.by+", "+x.town.name:x.town.name)}. ${esc(brief(x))}</span><span class="hint" id="poi-rs">${KHM.isOwner?"Looking for research…":""}</span></div>
       <span class="lbl">What the 1944 guide says</span><div class="find poitxt" id="poi-txt" data-id="${esc(x.id)}">${esc(x.t)||"The book gives no description."}</div>
-      <div class="find"><b>How exact is the position?</b><span>${placedText(x)}</span><div class="row"><button class="btn" id="poi-show">Show on the map</button>${x.str?`<button class="btn" id="poi-str">Look for ${esc(x.str)} today</button>`:""}</div>${x.str?`<span class="hint" id="poi-sm">Street names have often changed since 1944, so check the result on a period map.</span>`:""}</div>
+      <div class="find"><b>How exact is the position?</b>${confPill(conf(x),R)}<span>${placedText(x)}</span><span class="hint">The distance is an estimate: the centre of the site should lie within this circle.</span><div class="row"><button class="btn" id="poi-show">Show on the map</button>${x.str?`<button class="btn" id="poi-str">Look for ${esc(x.str)} today</button>`:""}</div>${x.str?`<span class="hint" id="poi-sm">Street names have often changed since 1944, so check the result on a period map.</span>`:""}</div>
       <div class="find"><b>Recorded attacks on the town or within 3 km: ${raids.length}</b><span class="hint">Raids are often recorded at the town centre, so this does not prove that this site was hit.${x.k==="rail"&&rail?` ${rail} name a railway target.`:""}</span>${raids.slice(0,6).map((e,i)=>`<div class="row" style="flex-wrap:nowrap"><span class="mono hint">${esc(e.date)}</span><span style="flex:1">${esc(String(e.summary||"").slice(0,95))}</span><button class="btn" data-pr="${i}">Source</button></div>`).join("")}${raids.length>6?`<span class="hint">First 6. Select the area on the map to see all of them.</span>`:""}</div>`;
     $("#ms-foot").innerHTML=`<button class="btn primary" id="poi-doc">Open in the document, p. ${x.pg}</button>${scan(x.pg)?`<a class="btn" href="${scan(x.pg)}" target="_blank" rel="noopener">Scan of page ${x.pg} ↗</a>`:""}`;
     $("#poi-doc").onclick=()=>openDoc(x);
@@ -92,12 +95,12 @@ var BK={t:null,refs:null,tag:"",sites:[],byId:new Map(),scan:{},failed:false}, P
     if (!o){ const h=$("#poi-rs"); if(h) h.textContent=KHM.isOwner?"Not researched online yet. The agent works through the list, nearest to Stuttgart first.":""; return; }
     const r=o.r; $("#ms-title").textContent=r.name; const p=r.position, moved=x.how==="r";
     box.innerHTML=`<b>What it was${o.pub?"":` <span class="hint">only you see this until you publish it</span>`}</b><span>${esc(r.what)}</span>${r.name!==x.n?`<span class="hint">In the 1944 guide: ${esc(x.n)}</span>`:""}${RSC.siteFacts(r)}${RSC.body(r)}
-      ${p&&!moved?`<div class="find"><b>Better position found</b><span>${(+p.lat).toFixed(4)}, ${(+p.lon).toFixed(4)}, ${km(x.lat,x.lon,p.lat,p.lon).toFixed(1)} km from the present sign</span><span class="hint">${esc(p.why)} ${(p.sources||[]).map(n=>`[${+n}]`).join(" ")}</span><span class="hint">It is used on the map as soon as you publish.</span></div>`:""}
-      ${o.pub||!KHM.isOwner?"":`<div class="row"><button class="btn primary" id="poi-pub">Publish this description</button></div>`}`;
+      ${p&&!moved?`<div class="find"><b>Better position found</b>${CONF[p.confidence]?confPill(p.confidence,p.plusMinusM/1000):""}<span>${(+p.lat).toFixed(4)}, ${(+p.lon).toFixed(4)}, ${km(x.lat,x.lon,p.lat,p.lon).toFixed(1)} km from the present sign</span><span class="hint">${esc(p.why)} ${(p.sources||[]).map(n=>`[${+n}]`).join(" ")}</span><span class="hint">It is used on the map as soon as you publish.</span></div>`:""}
+      ${!p&&r.positionNote?`<span class="hint"><b>Position:</b> ${esc(r.positionNote)}</span>`:""}${o.pub||!KHM.isOwner?"":`<div class="row"><button class="btn primary" id="poi-pub">Publish this description</button></div>`}`;
     if ($("#poi-pub")) $("#poi-pub").onclick=async e=>{ e.target.disabled=true; try{ await RSC.publishSite(x.id,r); toast("Published. Visitors can read it now."); applyPos(); detail(x); }catch{ toast("Could not be saved."); e.target.disabled=false; } };
   }
   /* published research can move a sign from the town centre to the real site */
-  function applyPos(){ if(!BK.t) return; for(const [k,d] of Object.entries(S.rules||{})){ if(d.kind!=="poi"||!d.position) continue; const x=BK.byId.get(k.slice(4)); if(x){ x.lat=+d.position.lat; x.lon=+d.position.lon; x.how="r"; x.by=d.position.why||""; } } draw(); }
+  function applyPos(){ if(!BK.t) return; for(const [k,d] of Object.entries(S.rules||{})){ if(d.kind!=="poi"||!d.position) continue; const x=BK.byId.get(k.slice(4)); if(x){ x.lat=+d.position.lat; x.lon=+d.position.lon; x.how="r"; x.by=d.position.why||""; x.pm=+d.position.plusMinusM||500; x.conf=CONF[d.position.confidence]?d.position.confidence:"low"; } } draw(); }
   async function openDoc(x){
     const f=await loadFull(), t=f?.[x.id]||x.t;
     openSource({_id:"poi-"+x.id,sourceId:"baedeker-1944",page:x.pg,quote:t?quote(t):x.n,date:"1944",place:x.town.name,summary:x.n+" · "+TYPE[x.type][1],missionClass:"other",lat:null,lon:null});
@@ -108,7 +111,7 @@ var BK={t:null,refs:null,tag:"",sites:[],byId:new Map(),scan:{},failed:false}, P
     $("#m-source").hidden=true; map.closePopup(); if(isPhone()) mview("map"); st.on=true; st.types.add(x.k); save(); panel(); draw();
     ring.clearLayers().addTo(map); const la=p?p[0]:x.lat, lo=p?p[1]:x.lon, r=p?.3:err(x);
     L.circle([la,lo],{radius:r*1000,color:T[x.k].c,weight:2,dashArray:"6 5",fillOpacity:.07,interactive:false}).addTo(ring);
-    L.tooltip({permanent:true,direction:"top",offset:[0,-14]}).setLatLng([la,lo]).setContent(p?`${esc(x.str)} today, check on a period map`:`${esc(x.n)}, ± ${r} km`).addTo(ring);
+    L.tooltip({permanent:true,direction:"top",offset:[0,-14]}).setLatLng([la,lo]).setContent(p?`${esc(x.str)} today, check on a period map`:`${esc(x.n)}, ${pmTxt(r)}`).addTo(ring);
     map.fitBounds(L.latLng(la,lo).toBounds(r*2400),{maxZoom:16});
     clearTimeout(st.rt); st.rt=setTimeout(()=>ring.clearLayers(),20000);
   }
@@ -131,7 +134,7 @@ var BK={t:null,refs:null,tag:"",sites:[],byId:new Map(),scan:{},failed:false}, P
       <details class="poimore" ${st.more?"open":""}><summary class="hint">Filters and source</summary><div class="group" style="margin-top:6px">
         <div class="row"><label class="hint" for="poi-pr">Priority in 1944</label><select id="poi-pr" style="flex:1;min-width:110px">${[[0,"All"],[1,"1+ to 3"],[2,"1+ to 2"],[3,"1+ and 1"],[4,"1+ only"]].map(([v,t])=>`<option value="${v}" ${st.pr===v?"selected":""}>${t}</option>`).join("")}</select></div>
         <label class="chk"><input type="checkbox" id="poi-near" ${st.near?"checked":""}>Only sites placed closer than town level</label>
-        <span class="hint">${pc} % of the sites are placed to about 2 km. The others stand at the town centre.</span>
+        <span class="hint">${pc} % of the sites are placed to about 2 km or better. The others stand at the town centre. Every entry shows its confidence and ± distance.</span>
         <button class="src" id="poi-src" style="width:max-content">↗ The Bomber’s Baedeker, 1944</button></div></details>`;
     g.querySelector(".poimore").ontoggle=e=>{ st.more=e.target.open; };
     const ch=()=>{ save(); draw(); };
