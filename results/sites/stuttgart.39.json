@@ -1,0 +1,66 @@
+{
+ "name": "Norma Compagnie GmbH, Cannstatt",
+ "what": "Ball-bearing works in Bad Cannstatt. The 1944 guide says it specialised in small precision bearings for magnetos, aircraft controls and instruments.",
+ "short": "Ball-bearing works founded by Albert Hirth in Cannstatt and later part of the SKF group. The British thought it the largest German bearing works outside Schweinfurt. US bombers attacked a bearing plant in Stuttgart in February 1944.",
+ "long": "The engineer Albert Hirth founded the Norma company to make ball bearings in Cannstatt, and by the 1920s it had joined SKF [4]. The British target guide of 1944 names the Vereinigte Kugellagerfabriken as owner and calls it the largest German ball-bearing works outside Schweinfurt. It specialised in small bearings, above all precision bearings for the magnetos made by Bosch, and supplied bearings for aircraft controls and instruments. The guide speaks of several thousand workers in 1943 [1].\n\nThe US Combat Chronology records that on 25 February 1944 part of a large bomber force hit the ball-bearing plant at Stuttgart [3]. For 6 September 1943 it says that aircraft and bearing factories in and around Stuttgart were the aim, but bad weather spoiled the plan [2]. Neither entry names Norma. It is the only bearing works in Stuttgart that this research came across, so it is the likely target, but this is a conclusion and not a statement of the source. The street, the damage, forced labour and the present use of the site were not found.",
+ "attacks": [
+  {
+   "date": "1944-02-25",
+   "text": "US bombers attacked the ball-bearing plant at Stuttgart. The record does not name Norma.",
+   "sources": [
+    3
+   ]
+  }
+ ],
+ "positionNote": "Two searches gave only the district Bad Cannstatt, with no street, plan or coordinates.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 665",
+   "supports": "Owner, products and rank of the works",
+   "page": "665"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "carter-1943-09-06-213-00",
+   "supports": "Bearing factories in the Stuttgart area as aim, 6 September 1943"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "carter-1944-02-25-317-02",
+   "supports": "Ball-bearing plant at Stuttgart bombed, 25 February 1944"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Norma Compagnie GmbH",
+   "publisher": "Science Museum Group",
+   "origin": "Science Museum Group collection",
+   "url": "https://collection.sciencemuseumgroup.org.uk/people/cp20677",
+   "supports": "Founded by Albert Hirth to make ball bearings in Cannstatt; joined SKF by the 1920s",
+   "claims": {
+    "place": "Stuttgart-Bad Cannstatt"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "A museum record and the 1944 guide agree on firm, place and product. The attack records do not name the firm.",
+ "searched": [
+  "Norma Compagnie Cannstatt Kugellager SKF Werk Pragstraße Geschichte Luftangriff 1944",
+  "Norma Compagnie GmbH Stuttgart-Bad Cannstatt Vereinigte Kugellagerfabriken VKF Werk Cannstatt USSBS ball bearing Stuttgart bombing"
+ ],
+ "researched": "2026-12-23"
+}

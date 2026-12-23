@@ -1,0 +1,57 @@
+{
+ "name": "Robert Bosch, Stammwerk Stuttgart-Mitte",
+ "what": "City works and head office of Bosch, west of the main station. The 1944 guide ranked it second to Feuerbach.",
+ "short": "The Bosch works in the middle of Stuttgart, with the head office at Breitscheidstraße 4. The British guide gave it 10,000 workers. Photographs show Bosch buildings here destroyed by bombs in 1944.",
+ "long": "The British target guide of 1944 lists a second Bosch works in the middle of Stuttgart, west of the main railway station, at Militärstraße. It says the works had been extended several times since 1939 but was less important than Feuerbach, and it estimates 10,000 workers [1]. A newspaper article with pictures from the Stuttgart city archive places the Bosch head office at Breitscheidstraße 4 and shows Bosch buildings that air attacks destroyed in 1944 [3]. The article does not mention Militärstraße, and none of the pages read says whether the street was renamed, so the link between the two addresses is open.\n\nThe Canadian official history, as recorded in the KAMI note for the night of 24 to 25 July 1944, names hits on the Bosch works without saying which one [2]. Exact dates for the damage to the city works were not found. The same is true for forced-labour figures and for the later use of the site.",
+ "attacks": [
+  {
+   "date": "1944-07",
+   "text": "Hits on the Bosch works are recorded for the night of 24 to 25 July. The source does not say which Bosch works.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "positionNote": "Only the head-office address Breitscheidstraße 4 (1937 photograph) and the 1944 street name were found, without coordinates. Whether Militärstraße was renamed could not be shown.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 662",
+   "supports": "Second Bosch works in central Stuttgart, Militärstraße",
+   "page": "662"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "The Crucible of War 1939–1945, chapter 20 (from the KAMI note)",
+   "publisher": "Canadian Department of National Defence",
+   "origin": "Canadian official history",
+   "kami": "thor-1944-07-24-6904",
+   "supports": "Hits on the Bosch works, 24/25 July 1944"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Bosch in Stuttgart 1942: Bosch – bevor die Bomber kamen",
+   "publisher": "Stuttgarter Zeitung",
+   "origin": "Stadtarchiv Stuttgart photographs",
+   "url": "https://www.stuttgarter-zeitung.de/lokales/stuttgart/bosch-in-stuttgart-1942-bosch-bevor-die-bomber-kamen-79004917.html",
+   "supports": "Head office at Breitscheidstraße 4; Bosch buildings in Stuttgart destroyed by bombs in 1944",
+   "claims": {
+    "place": "Stuttgart",
+    "target": "Bosch works"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The 1944 guide and pictures from the city archive agree on a central Bosch works, and the pictures show its destruction.",
+ "searched": [
+  "Bosch Werk Feuerbach Zweiter Weltkrieg Luftangriffe Zerstörung Zwangsarbeiter Einspritzpumpen Geschichte Standort Feuerbach"
+ ],
+ "researched": "2026-12-23"
+}

@@ -1,0 +1,105 @@
+{
+ "name": "Robert Bosch, Werk Feuerbach",
+ "what": "Main works of the electrical firm Bosch. The 1944 guide names fuel injection pumps, magnetos, spark plugs and batteries as its key products.",
+ "period": "from 1909",
+ "today": "Bosch plant for high-pressure pumps and exhaust-treatment parts (2020)",
+ "short": "Oldest and largest Bosch plant, set up in 1909 in Feuerbach. British planners thought it vital for engine parts. US and British records name Bosch as a target from 1940 to 1944. It is still a Bosch plant.",
+ "long": "Robert Bosch set up the Feuerbach plant in 1909, and the company calls it its oldest and largest location [5]. The British target guide of 1944 describes it as the principal works of the firm, with an estimated 20,000 workers. It believed that the Stuttgart factories made more than half of the injection pumps, magnetos and spark plugs Germany needed [1]. These are wartime estimates and not confirmed figures.\n\nRAF records list small attacks on the \"Bosch Magneto Works\" in September 1940 [2] and in May 1942 [3]. A US record gives 319 t of high explosive and 63 t of incendiaries for the Bosch target on 6 September 1943 [4]. The records show what crews aimed at or reported, not where bombs fell, and they do not say whether Feuerbach or the city works was meant. A Wikipedia article based on the Bomber Command diary says that no bomb hit Bosch in May 1942, and that the works was hit in October 1944 and January 1945 [6]. That is a lead and still needs checking in the original.\n\nIn 2020 the plant covered about 109,100 m² and made high-pressure pumps and exhaust-treatment parts with about 3,000 people [5]. Damage totals and forced-labour figures for this plant were not found.",
+ "attacks": [
+  {
+   "date": "1940-09-29",
+   "text": "16 RAF Hampdens reported attacking the Bosch Magneto Works with 16 t of high explosive. The plant is not specified.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "date": "1942-05-04",
+   "text": "15 RAF aircraft are recorded against the Bosch Magneto Works with 17 t. A secondary account says the works was not hit.",
+   "sources": [
+    3,
+    6
+   ]
+  },
+  {
+   "date": "1943-09-06",
+   "text": "US B-17s are recorded against Bosch with 319 t of high explosive and 63 t of incendiaries. Weather spoiled the raid.",
+   "sources": [
+    4
+   ]
+  }
+ ],
+ "positionNote": "The company page and the newspaper article give only the district Feuerbach, without street or coordinates. The suburb position in KAMI stays.",
+ "disagreements": [
+  "THOR records tonnage on Bosch for May 1942, while Wikipedia says that no bomb hit the works."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 662",
+   "supports": "Principal Bosch works at Feuerbach, products, estimated workforce",
+   "page": "662"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-09-29-919",
+   "supports": "16 Hampdens, Bosch Magneto Works"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1942-05-04-4197",
+   "supports": "15 aircraft, Bosch Magneto Works"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1943-09-06-5228",
+   "supports": "B-17s, assembly plant and Bosch"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "The Bosch plant in Feuerbach – where tradition meets high-tech",
+   "publisher": "Robert Bosch GmbH",
+   "origin": "Bosch company history",
+   "url": "https://www.bosch-presse.de/pressportal/de/en/bosch-in-feuerbach-tradition-meets-modernity-177029.html",
+   "supports": "Plant set up in 1909; size and products in 2020",
+   "claims": {
+    "place": "Stuttgart-Feuerbach"
+   }
+  },
+  {
+   "n": 6,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Bomber Command Campaign Diary",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Lead for raids that name an industrial or railway target",
+   "claims": {
+    "place": "Stuttgart"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The works, its age and its present use are well supported. War damage rests on target records and one unverified lead.",
+ "searched": [
+  "Bosch Werk Feuerbach Zweiter Weltkrieg Luftangriffe Zerstörung Zwangsarbeiter Einspritzpumpen Geschichte Standort Feuerbach"
+ ],
+ "researched": "2026-12-23"
+}

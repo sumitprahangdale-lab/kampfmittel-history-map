@@ -1,0 +1,105 @@
+{
+ "name": "Daimler-Benz AG, Werk Untertürkheim (Fahrzeugbau)",
+ "what": "Main motor-vehicle works of Daimler-Benz. The 1944 guide believed it made mostly lorries, military cars and parts for the branch works.",
+ "period": "from 1904",
+ "today": "Mercedes-Benz works Untertürkheim",
+ "short": "The main Daimler-Benz vehicle works beside the Neckar, opened in 1904. By 1944 the British believed that lorries had largely replaced cars. It is still a Mercedes-Benz works with about 23,000 employees.",
+ "long": "The works opened in 1904 beside the Neckar, after the older works on the Seelberg in Cannstatt had burnt down in 1903 [6]. The British target guide of 1944 gives an output of 20,000 cars and 6,000 commercial vehicles for 1938 and assumes that lorries gained ground during the war. It says that parts also went to the branch works at Gaggenau and Sindelfingen, and guesses about 20,000 workers with the aero-engine sections included [1]. These are estimates of the time.\n\nThe company history agrees on the general direction. Armament work grew from 1937, and car production had almost stopped by the end of 1942. In 1944 nearly half of the 63,610 people in the whole company were civilian forced labourers, prisoners of war or concentration camp prisoners [5]. A separate figure for Untertürkheim was not found.\n\nThe attack records name the aero-engine works, which stood on the same site [2][3]. The THOR entry for 10 September 1944 [4] is contradicted by another US source. The works is still in use by Mercedes-Benz [6].",
+ "attacks": [
+  {
+   "date": "1940-08-24",
+   "text": "9 RAF Whitleys reported attacking the Daimler-Benz aero-engine works with 11 t of high explosive and 1 t of incendiaries.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "date": "1940-11-08",
+   "text": "2 RAF Whitleys reported attacking the Daimler-Benz aero-engine works with 2 t.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "date": "1944-09-10",
+   "text": "THOR names Daimler-Benz and Bosch as targets of B-17s. The Combat Chronology instead names a jet-engine plant at Zuffenhausen.",
+   "sources": [
+    4
+   ]
+  }
+ ],
+ "positionNote": "Newspaper and company pages place the works only \"beside the Neckar\" in Untertürkheim. The article of the Stadtlexikon Stuttgart opened without text. No page with coordinates or a wartime address was read.",
+ "disagreements": [
+  "For 10 September 1944 THOR names Daimler-Benz and Bosch, while the US Combat Chronology names a jet-propulsion plant at Zuffenhausen."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 661",
+   "supports": "Motor-vehicle production at Untertürkheim",
+   "page": "661"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-08-24-488",
+   "supports": "9 Whitleys, Daimler-Benz aero-engine works"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-11-08-1517",
+   "supports": "2 Whitleys, Daimler-Benz aero-engine works"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-10-7284",
+   "supports": "B-17s, Daimler-Benz and Bosch, 10 September 1944"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Daimler-Benz in der Zeit des Nationalsozialismus (1933–1945)",
+   "publisher": "Mercedes-Benz Group AG",
+   "origin": "Mercedes-Benz company history",
+   "url": "https://group.mercedes-benz.com/unternehmen/tradition/geschichte/1933-1945.html",
+   "supports": "Armament production and forced labour in the whole company",
+   "claims": {
+    "place": "Daimler-Benz AG, all works"
+   }
+  },
+  {
+   "n": 6,
+   "tier": "C",
+   "title": "120 Jahre Werk Untertürkheim",
+   "publisher": "Stuttgarter Zeitung",
+   "origin": "Stuttgarter Zeitung 2024",
+   "url": "https://www.stuttgarter-zeitung.de/wirtschaft/120-jahre-werk-untertuerkheim-historische-videos-mercedes-zeigt-seltene-bilder-aus-dem-stammwerk-78900447.html",
+   "supports": "Opened in 1904 beside the Neckar; still in use",
+   "claims": {
+    "place": "Stuttgart-Untertürkheim"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The works, the shift to armament and the present use are supported by independent origins. Local war figures are missing.",
+ "searched": [
+  "Daimler-Benz Werk Untertürkheim Luftangriff 5. September 1944 Zerstörung Flugmotoren Zwangsarbeiter Geschichte",
+  "Mercedes-Benz Werk Untertürkheim Werk Sindelfingen Geschichte Zweiter Weltkrieg Wikipedia"
+ ],
+ "researched": "2026-12-23"
+}
