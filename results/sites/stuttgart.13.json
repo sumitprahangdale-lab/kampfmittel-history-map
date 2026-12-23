@@ -1,0 +1,82 @@
+{
+ "name": "Hirth-Motoren GmbH, from the 1940s Heinkel-Hirth, Zuffenhausen",
+ "what": "Aero-engine works that developed small engines and Heinkel jet engines and produced turbo-superchargers for the BMW 801.",
+ "short": "Engine works founded by Hellmuth Hirth and later owned by Heinkel. Allied investigators found in 1945 that jet engines were developed here. US bombers aimed at the plant on 10 September 1944.",
+ "long": "Hellmuth Hirth's engine firm became Hirth Motoren GmbH in 1931, and Heinkel later took it over [4]. The British target guide of 1944 lists it as Albert Hirth AG, with Hirth Motoren on the same site. It thought of small aero-engines, crankshafts and research for Heinkel, with about 1,000 workers since 1940 [1]. It does not mention jet engines.\n\nAn Allied report of May 1945 on the \"Werk Hirth-Motoren\" at Zuffenhausen shows more. The works developed Heinkel jet engines, among them the 109-011. The only production of importance was the exhaust turbo-supercharger for the BMW 801 engine. Work had been moved out to the Kochendorf area north of Heilbronn, among other places [2]. Only the index page with an excerpt could be read, because the report itself is a scan without text.\n\nFor 10 September 1944 the US Combat Chronology, as quoted in the KAMI note on that raid, names a jet-propulsion plant at Zuffenhausen as the target of 116 B-17s. THOR has other target names for the same raid [3]. According to Wikipedia, the RAF also aimed at the Hirth works on 28 January 1945, but the bombs were scattered [5]. Damage to the works and forced labour were not found.",
+ "attacks": [
+  {
+   "date": "1944-09-10",
+   "text": "116 B-17s attacked a jet-propulsion plant at Zuffenhausen, most likely this works. The record does not name the firm.",
+   "sources": [
+    3
+   ]
+  }
+ ],
+ "positionNote": "The report of 1945 and the guide name only Zuffenhausen. Its scanned pages, which may hold a plan, could not be read as text.",
+ "disagreements": [
+  "For 10 September 1944 the Combat Chronology names Zuffenhausen, while THOR names Daimler-Benz and Bosch."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 660",
+   "supports": "British view of the works in 1944",
+   "page": "660"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "CIOS XXIII-14: Turbine Engine Activity at Ernst Heinkel AG, Werk Hirth-Motoren (index page with excerpt)",
+   "publisher": "Combined Intelligence Objectives Sub-Committee, online at cdvandt.org",
+   "origin": "CIOS report May 1945",
+   "url": "https://cdvandt.org/cios-xxiii-14.htm",
+   "supports": "Jet engine work, turbo-supercharger production and dispersal",
+   "claims": {
+    "place": "Stuttgart-Zuffenhausen"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "KAMI note on the raid of 10 September 1944 (Combat Chronology and THOR)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "thor-1944-09-10-7284",
+   "supports": "Jet-propulsion plant at Zuffenhausen as target of 116 B-17s"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Hirth",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hirth",
+   "supports": "Hirth Motoren GmbH from 1931, taken over by Heinkel",
+   "claims": {
+    "place": "Hirth Motoren GmbH"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Bomber Command Campaign Diary",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Lead for raids that name an industrial or railway target",
+   "claims": {
+    "place": "Stuttgart"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "An Allied report of 1945 and the 1944 guide confirm the works. The attack record names the type of plant and not the firm.",
+ "searched": [
+  "Hirth Motoren Zuffenhausen Heinkel-Hirth Werk Hellmuth Hirth Straße Zweiter Weltkrieg Strahltriebwerk Standort"
+ ],
+ "researched": "2026-12-23"
+}

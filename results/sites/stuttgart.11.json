@@ -1,0 +1,40 @@
+{
+ "name": "Heinrich Ritter (Aluminium Ritter), Esslingen",
+ "what": "Maker of aluminium goods. In the war it made mess kits and field flasks, and aircraft parts according to the 1944 guide.",
+ "period": "from 1911",
+ "short": "Esslingen aluminium firm founded in 1911, known for household goods. It made mess kits and field flasks for the Wehrmacht. The British guide also reports aircraft parts for Messerschmitt and Focke-Wulf.",
+ "long": "The firm began in 1911 in Bad Cannstatt as a wholesaler of household goods, and from 1912 it made aluminium goods in Esslingen. In the 1930s it specialised in galley equipment for ships, and later it added army equipment such as mess kits and field flasks. The Esslingen town museum owns a field flask that the firm made in 1943, and it explains the mark H.R.E. as Heinrich Ritter, Esslingen [2].\n\nThe British target guide of 1944 places the firm in Ulmerstraße in Esslingen. It says that it had turned from light-metal goods to aircraft parts of an unknown type, and that it was believed to supply Messerschmitt and Focke-Wulf [1]. The museum text does not mention aircraft parts, so this point rests on the guide alone.\n\nNo page read mentions the number of workers, forced labour, air attacks or what happened to the factory after the war.",
+ "attacks": [],
+ "positionNote": "Only the street name Ulmerstraße in Esslingen is known, from the guide. The museum page gives no address.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 659",
+   "supports": "Street and supposed aircraft parts",
+   "page": "659"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Feldflasche 'Kokosnuss'",
+   "publisher": "Stadtmuseum im Gelben Haus, Esslingen",
+   "origin": "Stadtmuseum Esslingen",
+   "url": "https://bawue.museum-digital.de/pdf/object/5987.pdf?lang=hu",
+   "supports": "History of the Ritter firm; field flask made in 1943",
+   "claims": {
+    "place": "Esslingen"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The town museum and the 1944 guide agree on firm, place and material. The aircraft work is not confirmed.",
+ "searched": [
+  "Heinrich Ritter Leichtmetallwerk Esslingen Ulmer Straße Aluminiumwerk Ritter Geschichte Flugzeugteile Zwangsarbeiter"
+ ],
+ "researched": "2026-12-23"
+}

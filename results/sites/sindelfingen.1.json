@@ -1,0 +1,27 @@
+{
+ "name": "Ernst Frank, Metallgießerei Sindelfingen",
+ "what": "Aluminium and brass foundry that, according to the 1944 guide, supplied parts to Bosch in Stuttgart.",
+ "short": "A light-metal and brass foundry in Sindelfingen, known only from the British target guide of 1944. It supplied Bosch. No address, attack or later history was found.",
+ "long": "The British target guide of 1944 says that the firm Ernst Frank ran an aluminium and brass foundry at Sindelfingen and supplied components to Robert Bosch in Stuttgart [1]. It gives no address and no number of workers. This shows what British planners believed in 1944 and has not been confirmed.\n\nOne search for the firm and its foundry found no other source. The town was bombed several times in 1944 because of the Daimler-Benz works, but nothing read says whether this foundry was hit. Its site, its later history and any use of forced labour remain open.",
+ "attacks": [],
+ "positionNote": "The guide gives no address, and the search for the firm found none.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 627",
+   "supports": "Firm, products and customer",
+   "page": "627"
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the 1944 guide describes this works. No second source was found.",
+ "searched": [
+  "Sindelfingen Metallgießerei Ernst Frank Leichtmetallguss Firma Geschichte Aluminiumgießerei 1940"
+ ],
+ "researched": "2026-12-23"
+}

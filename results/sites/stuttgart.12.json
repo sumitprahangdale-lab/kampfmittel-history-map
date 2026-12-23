@@ -1,0 +1,54 @@
+{
+ "name": "Gebrüder Heller, Werkzeug- und Maschinenfabrik, Nürtingen",
+ "what": "Machine-tool factory. In the war it built milling machines, cold saws and hydraulic units, also for the aircraft and engine industry.",
+ "nameToday": "Gebr. HELLER Maschinenfabrik GmbH",
+ "period": "from 1894",
+ "today": "HELLER machine-tool works in Nürtingen",
+ "short": "Machine-tool maker founded in 1894 in Nürtingen. It built a special milling machine for a Messerschmitt 109 part and, in 1942, crankshaft milling machines. The firm still exists. No attack on the works was found.",
+ "long": "Hermann Heller founded the firm in 1894, and in 1900 it was registered as Gebrüder Heller Werkzeug- und Maschinenfabrik in Nürtingen. The company history mentions a special milling machine of 1935 for a light-metal crankcase of the Messerschmitt 109, a large cold circular saw of 1938, and hydraulic controls and crankshaft milling machines in 1942 [2].\n\nThe British target guide of 1944 also names saws, milling machines and hydraulic units, and adds drills and automatic lathes for shells and aerial bombs. It believed that about 400 people worked there [1]. The lathes for ammunition are not confirmed by the company, whose text is silent on forced labour and war damage.\n\nThe guide lists the works under Stuttgart, but it is in Nürtingen, about 20 km to the south-east. The firm still produces there, and in 2024 it had more than 2,600 employees worldwide [2].",
+ "attacks": [],
+ "position": {
+  "lat": 48.61806,
+  "lon": 9.31122,
+  "plusMinusM": 1000,
+  "confidence": "low",
+  "basis": "district",
+  "why": "Coordinates in the page data of the company website, for Nürtingen. It is not clear whether they mark the factory or the town, or whether the works of 1944 stood there.",
+  "sources": [
+   2
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 659",
+   "supports": "Products and workforce",
+   "page": "659"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "HELLER history",
+   "publisher": "Gebr. HELLER Maschinenfabrik GmbH",
+   "origin": "HELLER company history",
+   "url": "https://uk.heller.biz/company/history",
+   "supports": "Founding, wartime machine types, coordinates in the page data",
+   "claims": {
+    "place": "Nürtingen",
+    "lat": 48.61806,
+    "lon": 9.31122
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The company history and the 1944 guide agree on the place and most products.",
+ "searched": [
+  "Gebrüder Heller Maschinenfabrik Nürtingen Geschichte Zweiter Weltkrieg Zwangsarbeiter Gebrüder-Heller-Straße Neuffener Straße"
+ ],
+ "researched": "2026-12-23"
+}

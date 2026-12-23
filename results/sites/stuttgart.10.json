@@ -1,0 +1,27 @@
+{
+ "name": "Leichtmetallbau GmbH, Stuttgart-Feuerbach",
+ "what": "Made fuel and oil tanks, pilot seats and other light-metal aircraft parts, according to the 1944 guide.",
+ "short": "A maker of light-metal aircraft parts in Siemensstraße, Feuerbach, known only from the British target guide of 1944. No other source, attack record or later history was found.",
+ "long": "The British target guide of 1944 lists the Leichtmetallbau GmbH in Siemensstraße in Feuerbach. It made fuel and oil containers, pilot seats and other light-metal parts and fittings for aircraft [1]. The guide gives no number of workers and no house number. This shows what British planners believed in 1944 and has not been confirmed.\n\nOne search for the firm found no other source. The industrial district of Feuerbach was hit in several raids on Stuttgart, but nothing read names this works. Damage, forced labour, the owners and the later use of the site remain open.",
+ "attacks": [],
+ "positionNote": "Only the street name Siemensstraße in Feuerbach is known, from the guide. The search found no house number, plan or coordinates.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 659",
+   "supports": "Firm, street and products",
+   "page": "659"
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the 1944 guide describes this works. No second source was found.",
+ "searched": [
+  "Leichtmetallbau GmbH Stuttgart-Feuerbach Siemensstraße Behr Flugzeug Kraftstoffbehälter 1940 Fabrik"
+ ],
+ "researched": "2026-12-23"
+}
