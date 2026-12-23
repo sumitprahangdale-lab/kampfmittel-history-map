@@ -840,8 +840,6 @@ table.ord tr.main:hover td{background:color-mix(in srgb,var(--ink) 4%,transparen
 .risk.high{border-color:var(--crit)}.risk.medium{border-color:var(--warn)}.risk.low{border-color:var(--ok)}
 .risk .lvl{font-family:var(--f-display);font-size:20px;text-transform:uppercase}
 .xcwrap{overflow-x:auto;margin:4px 0}.xctab{border-collapse:collapse;font-size:12.5px;width:100%;min-width:560px}.xctab th,.xctab td{border-top:1px solid var(--line);padding:4px 6px;text-align:left;vertical-align:top}.xctab thead th{font-weight:600;color:var(--muted);font-size:11.5px;text-transform:uppercase;letter-spacing:.03em}.xctab th[scope=row]{font-weight:600;max-width:190px}.xctab th[scope=row] .hint{display:block;font-weight:400;font-size:11px}.xctab tr.ext th[scope=row]{border-left:3px solid var(--sel)}.xc-ok{color:var(--ok)}.xc-diff{color:var(--crit);font-weight:600;background:color-mix(in srgb,var(--crit) 8%,transparent)}.xc-na{color:var(--muted)}
-.mapswitch{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}.mapswitch .btn{border:0;border-radius:0;display:inline-flex;align-items:center;gap:6px}.mapswitch .btn+.btn{border-left:1px solid var(--line)}.mapswitch .btn[aria-pressed="true"]{background:var(--ink);color:var(--panel)}
-.easymk{background:none;border:0}.easymk svg{display:block;overflow:visible;filter:drop-shadow(0 1px 1px rgba(0,0,0,.25))}.easycl{background:none;border:0}.easycl span{display:flex;align-items:center;justify-content:center;border-radius:50%;font:700 12px/1 var(--font-ui,inherit);cursor:pointer}
 .find{padding:8px 10px;border:1px solid var(--line);border-radius:4px;display:flex;flex-direction:column;gap:3px}
 .find b{font-weight:600}
 ul.steps{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:3px;font-size:13px}
@@ -964,7 +962,6 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
   <button class="btn seamode ownonly" data-sea data-open="Offshore Study Desk" data-close="Back to land map" aria-pressed="false" title="Desk study for the North Sea and Baltic"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="3" r="1.7"/><path d="M8 4.7V14M4.8 7h6.4M2.2 9.6C2.6 12.4 5 14 8 14s5.4-1.6 5.8-4.4"/></svg><span data-seal>Offshore Study Desk</span></button>
   <span class="status" id="status">Loading…</span>
   <button class="btn themebtn" id="themebtn" title="Switch design (dark / light)" aria-label="Switch design"><svg width="14" height="14" viewBox="0 0 16 16" style="display:block"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button>
-  <span class="mapswitch" role="group" aria-label="Map symbols"><button class="btn" data-mapmode="classic" aria-pressed="true" title="The map as before: footprints, army arrows and activity glow">Classic map</button><button class="btn" data-mapmode="easy" aria-pressed="false" title="Simple shapes, clear outlines and numbered clusters"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><circle cx="4.5" cy="5" r="3" fill="currentColor"/><path d="M11.5 1.8l3 5.2h-6z" fill="currentColor"/><path d="M8 9.5l3 3-3 3-3-3z" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Easy symbols</button></span>
   <span class="authbox" id="authbox"></span>
 </header>
 <div class="app"><div class="split l" title="Drag to resize · double-click to reset" aria-label="Resize the left panel" role="separator"><span class="grip"></span></div><div class="split r" title="Drag to resize · double-click to reset" aria-label="Resize the report panel" role="separator"><span class="grip"></span></div>
@@ -1226,7 +1223,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261224-0200"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261224-0300"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js?v=20261223h"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -1744,7 +1741,6 @@ $("#layers").innerHTML = Object.entries(LAYERS).map(([k,l])=>`<label class="chk$
 $("#layers").querySelectorAll("input").forEach(i=>i.onchange=()=>{S.layers[i.dataset.ly]=i.checked; if(i.dataset.ly==="sens"){ drawSens(); renderSoon(); } else if(i.dataset.ly==="finds") drawFindPts(); else applyLayers();});
 document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{ document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-selected",x===b)); document.querySelectorAll(".pane").forEach(p=>p.hidden=p.id!==b.dataset.pane); if(b.dataset.pane==="p-rev") revOpen(); else if(document.body.classList.contains("reviewing")) revClose(); });
 function legend(){
-  if (typeof EASY!=="undefined"&&EASY.on){ $("#legend").innerHTML=EASY.legend(); return; }
   const armies=["US First Army","US Third Army","US Seventh Army","US Ninth Army","British Second Army","Canadian First Army","French First Army"];
   $("#legend").innerHTML = `<details open><summary class="lbl">Legend</summary><div class="lgbody"><span class="lbl">Air attacks</span>`+["heavy","medium","fighter-bomber","fighter","unit-move"].map(k=>`<span class="row" style="gap:6px"><span class="dot" style="background:var(${CLASSES[k].v})"></span>${esc(CLASSES[k].label.split(" (")[0])}</span>`).join("")
     +`<span class="hint">Size = tonnage or aircraft. Zoom in for schematic footprints; rail targets are stretched along the line.</span>`
@@ -1837,7 +1833,6 @@ const HEAT_GRAD={0.2:"#0b3a5a",0.45:"#00b8d9",0.7:"#7cf6ff",0.85:"#ff4fd8",1:"#f
 function drawEvents(){
   evLayer.clearLayers(); if(evHeat){ map.removeLayer(evHeat); evHeat=null; } mineNote();
   if (document.body.classList.contains("offshore")) return; // the sea desk draws its own events
-  if (typeof EASY!=="undefined"&&EASY.on){ S.zl=-1; return EASY.draw(); }
   const zl=zoomLevel(); S.zl=zl; const foot = zl===2; S.footOn=foot;
   if (zl===0){ // zoomed out: a glow of activity instead of hundreds of shapes
     if (S.layers.sens) { legendNote("Zoomed out: the sensitivity gradient is shown. Zoom in to see attacks."); return; }
@@ -4171,11 +4166,10 @@ function subscribe(col, onDocs){
   claude.use("assets").then(a=>{ S.assets=a; if(!a) $("#srchint").textContent=""; });
 })();
 </script>
-<script src="targets.js?v=20261224b"></script>
+<script src="targets.js?v=20261224d"></script>
 <script src="offshore.js?v=20261224b"></script>
 <script src="research.js?v=20261224b"></script>
 <script src="xcheck.js?v=20261224b"></script>
-<script src="easy.js?v=20261224c"></script>
-<script src="layout.js?v=20261224c"></script>
+<script src="layout.js?v=20261224d"></script>
 </body>
 </html>

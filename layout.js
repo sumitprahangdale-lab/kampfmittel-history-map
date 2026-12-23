@@ -2,7 +2,7 @@
    A page (A4 or A3, landscape or portrait) with items you switch on, drag, resize and edit: map, title, legend,
    scale bar, north arrow, summary, table of events, sources, notes, disclaimer, logo. Two templates (map sheet,
    report page) and four export styles (1, 3, 5, 10 of the palette set). Exports PNG or PDF (via print).
-   Positions are kept per template in this browser. Loaded after the main script, uses snap(), saveBlob(), EASY. */
+   Positions are kept per template in this browser. Loaded after the main script, uses snap() and saveBlob(). */
 "use strict";
 var LAYOUT=(()=>{
   const STYLES={
@@ -37,14 +37,13 @@ var LAYOUT=(()=>{
 
   /* ---------- map picture, drawn in the chosen style ---------- */
   async function shoot(){
-    const s=S0(), was=EASY.on, oldPal={...EASY.pal}, el=$("#map");
-    EASY.setPal(s.pal); if(!was){ EASY.set(true); } else drawEvents();
+    const s=S0(), el=$("#map");
     el.classList.toggle("lydark",s.dark);
     await new Promise(r=>setTimeout(r,350));
     try{ const c=await snap(el,{pixelRatio:2,backgroundColor:s.dark?"#101418":"#ffffff"}); mapImg=c.toDataURL("image/jpeg",.92);
       const b=el.getBoundingClientRect(), z=map.getZoom(), lat=map.getCenter().lat; mapInfo={w:b.width,h:b.height,mpp:40075016.686*Math.cos(lat*Math.PI/180)/Math.pow(2,z+8)}; }
     catch(e){ console.warn(e); mapImg=null; }
-    el.classList.remove("lydark"); EASY.setPal(oldPal); if(!was) EASY.set(false); else drawEvents();
+    el.classList.remove("lydark");
   }
 
   /* ---------- items ---------- */
@@ -56,14 +55,12 @@ var LAYOUT=(()=>{
     return `<div style="display:flex;flex-direction:column;gap:.8mm"><div style="display:flex;width:${mm}mm;height:${h}mm;border:.3mm solid ${c}"><span style="flex:1;background:${c}"></span><span style="flex:1"></span><span style="flex:1;background:${c}"></span><span style="flex:1"></span></div><div style="display:flex;justify-content:space-between;width:${mm+4}mm;font-size:6.5pt;color:${c}"><span>0</span><span>${lab}</span></div></div>`;
   }
   function legendHtml(fs){
-    const s=S0(), p=s.pal, sh=(k,z,a)=>`<span style="display:inline-flex;width:6mm;justify-content:center">${EASY.shape(k,z,a,p[k],p.halo)}</span>`;
+    const s=S0(), dot=v=>`<span style="display:inline-block;width:3mm;height:3mm;border-radius:50%;background:${css(v)||"#888"};margin:0 1.5mm"></span>`;
     const row=(i,t)=>`<div style="display:flex;align-items:center;gap:1.6mm">${i}<span>${t}</span></div>`;
-    const poi=c=>`<svg width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="5" fill="#fff" stroke="${c}" stroke-width="2"/><path d="M7 17V11l4 2.5V11l4 2.5V7h2.5v10z" fill="none" stroke="${c}" stroke-width="1.6"/></svg>`;
     return `<div style="font-size:${fs}pt;display:flex;flex-direction:column;gap:1.2mm"><b style="font-family:${s.head};font-size:${fs+1.5}pt">Legend</b>
-      ${row(sh("heavy",11,"solid")+sh("heavy",17,"solid"),"Heavy bombers, size = tonnage")}${row(sh("medium",13,"solid"),"Medium and fighter-bombers")}${row(sh("ground",13,"solid"),"Ground fighting")}${row(sh("other",11,"solid"),"Other events")}
-      ${row(`<span style="display:inline-flex;width:6mm;justify-content:center">${poi("#a8483c")}</span>`,"1944 target (Bomber's Baedeker)")}
-      <span style="color:${s.sub};margin-top:.6mm">Outline: solid ±1–2 km · hollow town ±3 km · dashed uncertain</span>
-      <span style="color:${s.sub}">Numbers: several events close together</span></div>`;
+      ${["heavy","medium","fighter-bomber","fighter","unit-move"].map(k=>row(dot(CLASSES[k].v),esc(CLASSES[k].label.split(" (")[0]))).join("")}
+      ${row(dot("--c-ground"),"Ground fighting")}
+      <span style="color:${s.sub};margin-top:.6mm">Size = tonnage or aircraft. Locations approximate.</span></div>`;
   }
   function summaryHtml(fs){
     const A=ctx.A, s=S0(), f=n=>Math.round(n||0).toLocaleString("de-DE"), LV={high:"High indication",medium:"Medium indication",low:"Low indication",none:"No recorded events"};
