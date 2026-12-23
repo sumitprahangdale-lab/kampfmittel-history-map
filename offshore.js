@@ -387,7 +387,7 @@ const SEA = (() => {
       <label>What happened<textarea id="sf-sum" rows="3" placeholder="One sentence, with munition types and numbers if the source gives them">${val(v.summary)}</textarea></label>
       <label>Source<select id="sf-src"><option value="">Other source, write it below</option>${Object.entries(S.sources).sort((a,b)=>String(a[1].title).localeCompare(String(b[1].title))).map(([id,s])=>`<option value="${esc(id)}" ${id===v.sourceId?"selected":""}>${esc(s.title)}</option>`).join("")}</select></label>
       <div class="seagrid2"><label>Source, page or link<input type="text" id="sf-stxt" value="${val(v.sourceText)}"></label><label>Page<input type="number" id="sf-page" min="1" value="${val(v.page)}"></label></div>
-      <span class="hint" id="sf-msg" role="alert"></span></div><div class="df"><span class="hint" style="margin-right:auto">${KHM.isOwner?"Saved to your database, visible to visitors.":"Saved in this browser only."}</span><button class="btn primary" id="sf-save">Save event</button></div></div>`;
+      <span class="hint" id="sf-msg" role="alert"></span></div><div class="df"><span class="hint" style="margin-right:auto">${KHM.isOwner?"Saved to your database. The offshore desk is shown to you only.":"Saved in this browser only."}</span><button class="btn primary" id="sf-save">Save event</button></div></div>`;
     m.hidden=false; const read=()=>{ const n=id=>$(id).value.trim()===""?null:+$(id).value; return {seaType:$("#sf-type").value,date:$("#sf-date").value,place:$("#sf-place").value.trim(),lat:n("#sf-lat"),lon:n("#sf-lon"),radiusKm:n("#sf-r")??0,summary:$("#sf-sum").value.trim(),sourceId:$("#sf-src").value,sourceText:$("#sf-stxt").value.trim(),page:n("#sf-page")}; };
     $("#sf-x").onclick=()=>m.hidden=true;
     $("#sf-pick").onclick=()=>{ const cur=read(); m.hidden=true; if(isPhone()) mview("map"); $("#map").style.cursor="crosshair"; st.pick=ll=>eventForm({...cur,...(ll?{lat:ll.lat,lon:ll.lng}:{})}); bar(); };
@@ -568,7 +568,7 @@ const SEA = (() => {
 
   /* ---------- open and close ---------- */
   async function open(){
-    if (st.on) return; if(document.body.classList.contains("reviewing")) document.querySelector(".tabs button").click();
+    if (st.on||!KHM.isOwner) return; /* the offshore desk is for the owner only */ if(document.body.classList.contains("reviewing")) document.querySelector(".tabs button").click();
     st.on=true; document.body.classList.add("offshore"); st.prev=S.mapStyle; mapStyle(st.style); map.closePopup(); $("#seareport").hidden=false; $("#p-sea").hidden=false;
     st.hidden=[evLayer,selLayer].filter(l=>map.hasLayer(l)); st.hidden.forEach(l=>map.removeLayer(l)); drawEvents(); window.POI&&drawGuide(); syncBtns();
     st.view=[map.getCenter(),map.getZoom()]; panel(); report(); setTimeout(()=>{ map.invalidateSize(); if(st.area) setArea(st.area); else map.fitBounds([[53.4,6.2],[55.2,14.2]]); },60);
@@ -586,6 +586,7 @@ const SEA = (() => {
   }
   function syncBtns(){ document.querySelectorAll("[data-sea]").forEach(b=>{ b.setAttribute("aria-pressed",st.on); b.classList.toggle("on",st.on); const l=b.querySelector("[data-seal]"); if(l) l.textContent=st.on?b.dataset.close:b.dataset.open; }); }
   document.querySelectorAll("[data-sea]").forEach(b=>b.onclick=()=>{ st.on?close():open(); if(isPhone()) mview("map"); });
-  if (/[?&#]offshore\b/.test(location.search+location.hash)) setTimeout(open,300);
-  return {refresh(){ st.dbVer++; if(st.on){ drawEv(); panel(); report(); } }, open, close, get on(){ return st.on; }, _t:{st,gridCell,distArea,find,seaTypeOf,study,setArea}};
+  let link=/[?&#]offshore\b/.test(location.search+location.hash);
+  const auth=()=>{ if(KHM.isOwner&&link){ link=false; setTimeout(open,300); } }; auth();
+  return {refresh(){ st.dbVer++; if(st.on){ drawEv(); panel(); report(); } }, open, close, auth, get on(){ return st.on; }, _t:{st,gridCell,distArea,find,seaTypeOf,study,setArea}};
 })();

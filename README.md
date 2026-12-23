@@ -121,3 +121,5 @@ Button **Offshore Study Desk** (top bar; on phones in the bottom bar), or open t
 - **Position quality** (`placed`): `d` suburb named in the entry, about ± 2 km; `o` calculated from a distance and direction in the text, about ± 2 km; `t` town centre only. The error values are estimates, not measurements.
 - **The whole guide is a document in KAMI** (`data/pages/bomber-baedeker-1944.json`, page numbers as printed), so every target opens at its passage, with a link to the scanned page.
 - **Load into KAMI**: `api/fetchdoc.js` fetches one of the PDFs listed in `api/_docs.js` for the signed-in owner and passes it to "Add documents". The database rule `is_owner` decides who may use it, as on the website, so it needs no Vercel variables. If the Supabase project changes, update the address and public key at the top of the file. Check each publisher's terms before you show a document to visitors.
+
+- **Offshore Study Desk is owner-only**: visitors do not see its buttons and cannot open it with `#offshore`. This hides the section; the files in `data/sea/` and the code are still in the repository.

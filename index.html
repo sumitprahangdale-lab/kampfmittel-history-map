@@ -951,14 +951,14 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 }
 .mfab{display:none}
 </style>
-<link rel="stylesheet" href="offshore.css?v=20261223d">
+<link rel="stylesheet" href="offshore.css?v=20261223e">
 </head>
 <body>
 <div id="splash" aria-hidden="true"><div class="sp-in"><svg width="84" height="84" viewBox="0 0 40 40"><rect x="3" y="3" width="34" height="34" rx="2" fill="none" stroke="#1c2220" stroke-width="2.6"/><path d="M14.3 3v34M25.7 3v34M3 14.3h34M3 25.7h34" stroke="#9aa39e" stroke-width="1.4"/><circle class="sd d1" cx="14.3" cy="14.3" r="3" fill="#1c2220"/><circle class="sd d2" cx="25.7" cy="14.3" r="2.4" fill="#1c2220"/><circle class="sd d3" cx="25.7" cy="25.7" r="3.8" fill="#b42318"/></svg><div class="sp-wm">KAMI</div><div class="sp-sub"><b>Ka</b>mpf<b>mi</b>ttel Atlas</div><div class="sp-bar"><i></i></div><div class="sp-st" id="sp-st"></div></div></div>
 <script>try{ if(sessionStorage.getItem("khm-splash")) document.getElementById("splash").remove(); else sessionStorage.setItem("khm-splash","1"); }catch(e){}</script>
 <header class="top">
   <h1 title="KAMI Kampfmittel Atlas"><svg class="logo" width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="3" width="34" height="34" rx="2" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M14.3 3v34M25.7 3v34M3 14.3h34M3 25.7h34" stroke="#9aa39e" stroke-width="1.4"/><circle cx="14.3" cy="14.3" r="3" fill="currentColor"/><circle cx="25.7" cy="14.3" r="2.4" fill="currentColor"/><circle cx="25.7" cy="25.7" r="3.8" fill="#b42318"/></svg>KAMI <span class="h1sub"><b>Ka</b>mpf<b>mi</b>ttel</span> <span class="h1atlas">Atlas</span></h1>
-  <button class="btn seamode" data-sea data-open="Offshore Study Desk" data-close="Back to land map" aria-pressed="false" title="Desk study for the North Sea and Baltic"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="3" r="1.7"/><path d="M8 4.7V14M4.8 7h6.4M2.2 9.6C2.6 12.4 5 14 8 14s5.4-1.6 5.8-4.4"/></svg><span data-seal>Offshore Study Desk</span></button>
+  <button class="btn seamode ownonly" data-sea data-open="Offshore Study Desk" data-close="Back to land map" aria-pressed="false" title="Desk study for the North Sea and Baltic"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="3" r="1.7"/><path d="M8 4.7V14M4.8 7h6.4M2.2 9.6C2.6 12.4 5 14 8 14s5.4-1.6 5.8-4.4"/></svg><span data-seal>Offshore Study Desk</span></button>
   <span class="status" id="status">Loading…</span>
   <button class="btn themebtn" id="themebtn" title="Switch design (dark / light)" aria-label="Switch design"><svg width="14" height="14" viewBox="0 0 16 16" style="display:block"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button>
   <span class="authbox" id="authbox"></span>
@@ -1088,7 +1088,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
   <section class="report" id="seareport" aria-live="polite" hidden></section>
 </div>
 
-<nav class="mnav" id="mnav"><button data-mv="side"><b>☰</b>Controls</button><button data-mv="map" class="on"><b>◎</b>Map</button><button data-mv="report"><b>▤</b>Report</button><button data-sea data-open="Offshore" data-close="Land" aria-pressed="false"><b>⚓</b><span data-seal>Offshore</span></button></nav>
+<nav class="mnav" id="mnav"><button data-mv="side"><b>☰</b>Controls</button><button data-mv="map" class="on"><b>◎</b>Map</button><button data-mv="report"><b>▤</b>Report</button><button class="ownonly" data-sea data-open="Offshore" data-close="Land" aria-pressed="false"><b>⚓</b><span data-seal>Offshore</span></button></nav>
 <div class="modal gate access" id="m-access" hidden>
   <div class="dlg" role="dialog" aria-modal="true" aria-labelledby="ac-title" style="max-width:470px">
     <div class="dh" style="gap:10px;justify-content:flex-start"><svg width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="3" width="34" height="34" rx="2" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M14.3 3v34M25.7 3v34M3 14.3h34M3 25.7h34" stroke="#9aa39e" stroke-width="1.4"/><circle cx="14.3" cy="14.3" r="3" fill="currentColor"/><circle cx="25.7" cy="14.3" r="2.4" fill="currentColor"/><circle cx="25.7" cy="25.7" r="3.8" fill="#b42318"/></svg><h2 id="ac-title">KAMI Kampfmittel Atlas · access on request</h2></div>
@@ -1220,9 +1220,9 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261223-1300"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261223-1500"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
-<script src="backend.js?v=20261223d"></script>
+<script src="backend.js?v=20261223e"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
 <script src="vendor/leaflet-heat.js"></script>
 <script src="vendor/html-to-image.js"></script>
@@ -3220,7 +3220,7 @@ async function importBundle(file){
 /* ---------- account, visitor mode, filters UI ---------- */
 function renderAuth(){
   const box=$("#authbox");
-  document.body.classList.toggle("owner",!!KHM.isOwner);
+  document.body.classList.toggle("owner",!!KHM.isOwner); if(typeof SEA!=="undefined") SEA.auth();
   if (!KHM.isOwner && S.layers.sens){ S.layers.sens=false; const l=document.querySelector('[data-ly="sens"]'); if(l) l.checked=false; drawSens(); }
   if (!KHM.configured) box.innerHTML=`<span class="pill" style="color:var(--warn)">Local only · set up config.js</span>`;
   else if (KHM.isOwner) box.innerHTML=`<span class="pill" style="color:var(--ok)">Owner · ${esc(KHM.email)}</span><button class="btn" id="rev-btn">Review</button><button class="btn" id="vis-btn">Visitors</button><button class="btn" id="logout">Sign out</button>`;
@@ -4143,7 +4143,7 @@ function subscribe(col, onDocs){
   claude.use("assets").then(a=>{ S.assets=a; if(!a) $("#srchint").textContent=""; });
 })();
 </script>
-<script src="targets.js?v=20261223d"></script>
-<script src="offshore.js?v=20261223d"></script>
+<script src="targets.js?v=20261223e"></script>
+<script src="offshore.js?v=20261223e"></script>
 </body>
 </html>
