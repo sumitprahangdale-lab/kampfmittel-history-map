@@ -26,7 +26,7 @@ var RSC=(()=>{
       <span class="hint">Researched by an AI agent on ${esc(r.researched)}. Check the sources before you rely on it.</span>`;
   }
   const pub=r=>({short:r.short,long:r.long,rating:r.rating,why:r.why,disagreements:r.disagreements||[],sources:r.sources,researched:r.researched});
-  async function save(e,upd){ const cur=S.events.find(x=>x._id===e._id)||e, base={...cur}; ["_id","_static","_members","_merged","_mine"].forEach(k=>delete base[k]); await S.db.doc("events/"+e._id).set({...base,...upd,editedAt:new Date().toISOString()}); }
+  async function save(e,upd){ const cur=S.events.find(x=>x._id===e._id)||e, base=TL.raw(cur); ["_id","_static","_members","_merged","_mine"].forEach(k=>delete base[k]); await S.db.doc("events/"+e._id).set({...base,...upd,editedAt:new Date().toISOString()}); }
 
   /* inside the event window */
   async function event(e){

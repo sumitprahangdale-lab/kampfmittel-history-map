@@ -1027,6 +1027,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
         <label class="chk"><input type="checkbox" id="f-unc">Hide uncertain locations</label>
         <label class="chk"><input type="checkbox" id="f-mapyear" checked>Map follows the timeline year</label>
         <label class="chk" title="Reports of the same attack from different sources become one event. Its location comes from the most precise source."><input type="checkbox" id="f-merge"> Merge reports of the same attack</label>
+        <label class="chk" title="An attack whose source names a works or suburb from the 1944 target list (Bomber's Baedeker), or whose target type fits only one listed target in the town, is shown at that target instead of the town centre. Only reports placed at the town or vaguer are moved; nothing is saved."><input type="checkbox" id="f-tgt"> Place attacks at named 1944 targets</label>
         <div class="row"><button class="btn" id="f-reset">Reset filters</button><span class="hint" id="f-count"></span></div>
       </div>
       <div class="group" id="wctl" data-title="Analysis weights">
@@ -1222,11 +1223,12 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261223-2100"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261223-2300"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js?v=20261223f"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
 <script src="vendor/leaflet-heat.js"></script>
+<script src="tlink.js?v=20261223h"></script>
 <script src="vendor/html-to-image.js"></script>
 <script>
 "use strict";
@@ -1243,7 +1245,7 @@ const CLASSES = {
   "other":{label:"Other",v:"--c-other",bombs:0}
 };
 const locNoteOf = e => e.sourceId!=="thor" ? "" : ({uncertain:"THOR lists several targets but gives only one coordinate; the point stands for one of them at most.", area:"THOR coordinate given to 0.1° only, accurate to roughly ±6 km.", town:"THOR target coordinate at the town (0.01°, about ±1 km); intended target, not impact point.", site:"THOR coordinate for the target itself (0.01°, about ±1 km); intended target, not impact point."})[e.locPrecision]||"";
-const PREC = {site:"target coordinates, ±1 km", town:"town, ±1–3 km", area:"approximate area, ±6 km", uncertain:"uncertain", verified:"checked by the map owner"};
+const PREC = {site:"target coordinates, ±1 km", target:"1944 target list, ±2 km", town:"town, ±1–3 km", area:"approximate area, ±6 km", uncertain:"uncertain", verified:"checked by the map owner"};
 const ASSUMED = {"heavy":12,"medium":12,"fighter-bomber":8};
 const TARGET_FINDS = {
   "marshalling yard":"Rail yards drew dense bomb patterns. Duds lie in track beds, embankments, sidings and the housing next to the yard. Expect 500 lb and 1000 lb GP bombs, some with long-delay tail fuzes.",
@@ -1769,7 +1771,7 @@ function blob(lat,lon,R,seed,aspect=1,ori=0){
 }
 const tonsOf = e => e.tonsTotal ?? ((e.tonsHE||0)+(e.tonsIC||0)+(e.tonsFrag||0));
 /* ---------- one event per attack: reports of the same attack from several sources are merged ---------- */
-const PREC_RANK={verified:5,site:4,town:3,area:2,uncertain:1};
+const PREC_RANK={verified:5,site:4,target:3.5,town:3,area:2,uncertain:1};
 const precRank=e=>(e.review&&(e.review.status==="confirm"||e.review.status==="move"))?5:(PREC_RANK[e.locPrecision]||2);
 const detailScore=e=>precRank(e)*10+(tonsOf(e)>0?4:0)+(e.aircraftCount?3:0)+(e.force?1:0)+(e.mission?1:0)+(e.targetType&&e.targetType!=="other"?1:0);
 S.mergeOn=(()=>{ try{ return localStorage.getItem("khm-merge")!=="0"; }catch{ return true; } })();
@@ -2478,10 +2480,10 @@ function revPost(items,conf,why,gz){
   return out;
 }
 async function revAcceptCtx(list){
-  const at=new Date().toISOString(), strip=x=>Object.fromEntries(Object.entries(x).filter(([k])=>!k.startsWith("_"))), entries=[];
+  const at=new Date().toISOString(), strip=x=>Object.fromEntries(Object.entries(TL.raw(x)).filter(([k])=>!k.startsWith("_"))), entries=[];
   for (const p of list){ const sg=p.ctx; if(!sg?.strong||sg.here) continue;
     const note="placed by places named nearby: "+sg.places.slice(0,4).map(x=>x.name).join(", ");
-    for (const t of (p.group?p.group._members:[p.e])){ const ov={review:{status:"move",at,note,prev:{lat:t.lat,lon:t.lon,place:t.place}},lat:sg.best.lat,lon:sg.best.lon,place:sg.best.name,locPrecision:"verified"};
+    for (const t of (p.group?p.group._members:[p.e])){ const ov={review:{status:"move",at,note,prev:{lat:(t._raw||t).lat,lon:(t._raw||t).lon,place:t.place}},lat:sg.best.lat,lon:sg.best.lon,place:sg.best.name,locPrecision:"verified"};
       entries.push([t._id, t._static?ov:{...strip(t),...ov}]); } }
   await KHM.putMany("events", entries); REV.ran=false; return entries.length;
 }
@@ -2871,9 +2873,9 @@ async function revResolve(action){
   let targets = all ? revSiblings(e) : [e];
   if (action!=="reject" && p.group) targets=[...new Set([...targets,...p.group._members])];
   const note=$("#rv-note").value.trim().slice(0,500), at=new Date().toISOString();
-  const strip=x=>Object.fromEntries(Object.entries(x).filter(([k])=>!k.startsWith("_")));
+  const strip=x=>Object.fromEntries(Object.entries(TL.raw(x)).filter(([k])=>!k.startsWith("_")));
   const entries=targets.map(t=>{
-    const ov={review:{status:action,at,note:note||null,prev:{lat:t.lat,lon:t.lon,place:t.place}}};
+    const ov={review:{status:action,at,note:note||null,prev:{lat:(t._raw||t).lat,lon:(t._raw||t).lon,place:t.place}}};
     if (action==="move"){ ov.lat=loc.lat; ov.lon=loc.lon; if(loc.name) ov.place=loc.name; ov.locPrecision="verified"; }
     if (action==="confirm" && t.locPrecision!=="site") ov.locPrecision="verified";
     if (action==="reject") ov.deleted=true;
@@ -2983,9 +2985,9 @@ async function locSave(g){
   }catch(err){ msg.textContent="Could not save: "+(err.message||err.code||"error"); $("#lc-save").disabled=false; }
 }
 async function revApply(targets, action, loc, note, rules){
-  const at=new Date().toISOString(), strip=x=>Object.fromEntries(Object.entries(x).filter(([k])=>!k.startsWith("_")));
+  const at=new Date().toISOString(), strip=x=>Object.fromEntries(Object.entries(TL.raw(x)).filter(([k])=>!k.startsWith("_")));
   const entries=targets.map(t=>{
-    const ov={review:{status:action,at,note:note||null,prev:{lat:t.lat,lon:t.lon,place:t.place}}};
+    const ov={review:{status:action,at,note:note||null,prev:{lat:(t._raw||t).lat,lon:(t._raw||t).lon,place:t.place}}};
     if (action==="move"){ ov.lat=loc.lat; ov.lon=loc.lon; if(loc.name) ov.place=loc.name; ov.locPrecision="verified"; }
     if (action==="confirm" && t.locPrecision!=="site") ov.locPrecision="verified";
     if (action==="reject") ov.deleted=true;
@@ -3259,7 +3261,8 @@ function initFilters(){
   $("#f-mapyear").onchange=()=>{ S.mapYear=$("#f-mapyear").checked?S.tlYear:null; drawEvents(); };
   $("#f-reset").onclick=()=>{ $("#f-q").value=""; $("#f-target").value=""; $("#f-army").value=""; $("#f-tons").value=0; $("#f-unc").checked=false; S.mapYear=null; S.tlYear=null; $("#yearchips .chip").click(); upd(); };
 }
-function countF(){ const n=S.events.filter(e=>visible(e)).length, na=mergedVisible().length; const fm=$("#f-merge"); if(fm&&!fm.dataset.w){ fm.dataset.w=1; fm.checked=S.mergeOn; fm.onchange=()=>{ S.mergeOn=fm.checked; try{ localStorage.setItem("khm-merge",fm.checked?"1":"0"); }catch{} drawEvents(); render(); countF(); }; } $("#f-count").textContent=`${n.toLocaleString("en-GB")} of ${S.events.length.toLocaleString("en-GB")} reports shown`+(S.mergeOn&&na<n?` · merged into ${na.toLocaleString("en-GB")} events`:""); }
+function countF(){ const ft=$("#f-tgt"); if(ft&&!ft.dataset.w){ ft.dataset.w=1; ft.checked=TL.on; ft.onchange=()=>{ TL.setOn(ft.checked); mergeEvents(); }; }
+  const n=S.events.filter(e=>visible(e)).length, na=mergedVisible().length; const fm=$("#f-merge"); if(fm&&!fm.dataset.w){ fm.dataset.w=1; fm.checked=S.mergeOn; fm.onchange=()=>{ S.mergeOn=fm.checked; try{ localStorage.setItem("khm-merge",fm.checked?"1":"0"); }catch{} drawEvents(); render(); countF(); }; } $("#f-count").textContent=`${n.toLocaleString("en-GB")} of ${S.events.length.toLocaleString("en-GB")} reports shown`+(S.mergeOn&&na<n?` · merged into ${na.toLocaleString("en-GB")} events`:"")+(TL.on&&TL.stats.moved?` · ${TL.stats.moved.toLocaleString("en-GB")} placed at 1944 targets`:""); }
 
 /* ---------- timeline + mini map ---------- */
 const dnum = d => Date.UTC(+d.slice(0,4),+d.slice(5,7)-1,+d.slice(8,10))/864e5;
@@ -3567,6 +3570,17 @@ function highlight(text, quote){
   const a=m.index, b=a+Math.max(m[0].length, quote.length);
   return esc(text.slice(0,a))+"<mark id=\"hit\">"+esc(text.slice(a,b))+"</mark>"+esc(text.slice(b));
 }
+/* link to the 1944 target list (tlink.js) */
+function tgtBox(e){
+  const L=e._tgt; if(!L) return "";
+  if (!L.site){ const c=L.cands||[]; return c.length&&c.length<=8?`<div class="find"><b>Possible 1944 targets in ${esc(L.town.name)}</b><span class="hint">The target type fits ${c.length} listed targets, so the report is not moved. Which one was hit, the source does not say.</span>${c.map(x=>`<span class="poirow">${POI.icon(x.k,"sm")}${esc(x.n)}<button class="btn" data-tgt="${esc(x.id)}">Read more</button></span>`).join("")}</div>`:""; }
+  const x=L.site, how=L.by==="name"?`the source names “${esc(String(L.word).replace(/^./,c=>c.toUpperCase()))}”, which only this target in ${esc(L.town.name)} has`:`the target type fits only this listed target in ${esc(L.town.name)}${L.also?` (or ${L.also} more at the same spot)`:""}`;
+  const pos=e._raw?`Shown at the target, ${L.moved.toFixed(1)} km from where the source placed it (${esc(PREC[e._raw.locPrecision]||e._raw.locPrecision||"")}). Expect an error of about ${L.err} km.`
+    :L.noPos?"The book does not say where in the town it lies, so the report stays where it is."
+    :L.off!=null?`The report's own position is kept (it is as exact or better); it lies ${L.off.toFixed(1)} km from the target${L.off>3?" – check which one is right":""}.`:"";
+  return `<div class="find" style="border-left:3px solid var(--sel)"><b>1944 target: ${esc(x.n)}</b><span class="hint">Linked ${L.by==="name"?"by name":"by target type"}: ${how}. ${pos}</span><div class="row"><button class="btn" data-tgt="${esc(x.id)}">Read the 1944 entry</button></div></div>`;
+}
+document.addEventListener("click",ev=>{ const b=ev.target.closest("[data-tgt]"); if(!b||typeof BK==="undefined") return; const x=BK.byId.get(b.dataset.tgt); if(x) POI.detail(x); });
 async function openSource(e, pageOverride){
   if (!e) return; const src=S.sources[e.sourceId]||{title:e.sourceId};
   const page = pageOverride || e.page;
@@ -3580,7 +3594,7 @@ async function openSource(e, pageOverride){
       setTimeout(()=>{ $("#mn2-prev")&&($("#mn2-prev").onclick=()=>openSource(all[i-1])); $("#mn2-next")&&($("#mn2-next").onclick=()=>openSource(all[i+1]));
         document.querySelectorAll("[data-mn2]").forEach(bt=>bt.onclick=()=>{ const id=bt.dataset.mn2; if(id===e.sourceId) return; const nx=all.find(x=>x.sourceId===id&&x.date>=e.date)||all.find(x=>x.sourceId===id); openSource(nx); }); },0); } }
   { const c=confOf(e); if(c!=null) h+=`<div class="row"><span class="conf ${confCls(c)}" style="margin-left:0">Confidence ${c} / 100</span><span class="hint">${esc((REV.why.get(e._id)||[]).join(" · "))}</span></div>`; }
-  h += `<div id="xc-ev"></div><div id="rs-ev"></div>`;
+  h += tgtBox(e) + `<div id="xc-ev"></div><div id="rs-ev"></div>`;
   let links = "";
   const pv = src.pagesAssetId && page && canRead(src.pagesAssetId);
   if (pv){
@@ -3632,6 +3646,7 @@ function openOrdSource(o){
   openModal("#m-source");
 }
 function editEvent(e){
+  e=TL.raw(e);
   const f=(k,l,t="text")=>`<div class="group"><label for="ed-${k}">${l}</label><input type="${t}" id="ed-${k}" value="${esc(e[k]??"")}" ${t==="number"?'step="any"':""}></div>`;
   $("#ms-body").innerHTML = `<div class="grid2">${f("date","Date (YYYY-MM-DD)")}${f("place","Place")}${f("lat","Latitude","number")}${f("lon","Longitude","number")}${f("aircraftCount","Aircraft attacking","number")}${f("targetType","Target type")}</div>${f("summary","Summary")}<span class="hint">Target types: ${TARGETS.join(", ")}.</span><span class="hint" id="ed-msg"></span>`;
   $("#ms-foot").innerHTML = `<button class="btn" id="ed-del">Delete event</button><button class="btn primary" id="ed-save">Save</button>`;
@@ -3639,7 +3654,7 @@ function editEvent(e){
     const v=k=>$("#ed-"+k).value.trim(); const n=k=>v(k)===""?null:Number(v(k));
     const upd={date:v("date"),place:v("place"),lat:n("lat"),lon:n("lon"),aircraftCount:n("aircraftCount"),targetType:v("targetType"),summary:v("summary"),editedAt:new Date().toISOString()};
     if (!/^\d{4}-\d{2}-\d{2}$/.test(upd.date)||!(Math.abs(upd.lat)<=90)||!(Math.abs(upd.lon)<=180)){ $("#ed-msg").textContent="Check the date and coordinates."; return; }
-    try{ const base={...e}; delete base._id; delete base._static; await S.db.doc("events/"+e._id).set({...base,...upd}); $("#m-source").hidden=true; }catch{ $("#ed-msg").textContent="Could not save. You may not have edit rights."; }
+    try{ const base=TL.raw(e); delete base._id; delete base._static; await S.db.doc("events/"+e._id).set({...base,...upd}); $("#m-source").hidden=true; }catch{ $("#ed-msg").textContent="Could not save. You may not have edit rights."; }
   };
   $("#ed-del").onclick=()=>confirmDlg(`Delete the event “${esc(e.date)} ${esc(e.place)}”? This cannot be undone.`, async()=>{ if(e._static) await S.db.doc("events/"+e._id).set({deleted:true,date:e.date}); else await S.db.doc("events/"+e._id).delete(); $("#m-source").hidden=true; });
 }
@@ -4109,7 +4124,7 @@ function mergeEvents(){
   for (const e of S.staticEvents){ const o=db.get(e._id); if(o){ db.delete(e._id); if(!o.deleted) out.push({...e,...o,_static:true}); } else out.push(e); }
   for (const e of db.values()) if(!e.deleted) out.push(KHM.isLocal?.("events",e._id)?{...e,_mine:true}:e);
   S.seaDb = out.filter(e=>e.sea); // events at sea belong to the Offshore Study Desk
-  S.events = out.filter(e=>!e.sea); S.evVer++; S.mineCount = S.events.filter(e=>e._mine).length;
+  S.events = TL.apply(out.filter(e=>!e.sea)); S.evVer++; S.mineCount = S.events.filter(e=>e._mine).length;
   S.loaded.events = S.loaded.db && S.loaded.static;
   typeof countF==="function" && $("#f-count") && countF();
   buildGazetteer(); drawEvents(); renderSoon(); renderSources(); renderSrcFilter(); REV.ran=false; revSoon();
@@ -4146,9 +4161,9 @@ function subscribe(col, onDocs){
   claude.use("assets").then(a=>{ S.assets=a; if(!a) $("#srchint").textContent=""; });
 })();
 </script>
-<script src="targets.js?v=20261223g"></script>
-<script src="offshore.js?v=20261223g"></script>
-<script src="research.js?v=20261223g"></script>
-<script src="xcheck.js?v=20261223g"></script>
+<script src="targets.js?v=20261223h"></script>
+<script src="offshore.js?v=20261223h"></script>
+<script src="research.js?v=20261223h"></script>
+<script src="xcheck.js?v=20261223h"></script>
 </body>
 </html>

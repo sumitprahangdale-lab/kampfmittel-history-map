@@ -66,16 +66,19 @@ var BK={t:null,refs:null,tag:"",sites:[],byId:new Map(),scan:{},failed:false}, P
     $("#ms-title").textContent=x.n;
     const raids=S.events.filter(e=>e.lat!=null&&["heavy","medium","fighter-bomber"].includes(e.missionClass)&&(km(x.lat,x.lon,e.lat,e.lon)<=3||km(x.town.lat,x.town.lon,e.lat,e.lon)<=4)).sort((a,b)=>String(a.date).localeCompare(String(b.date)));
     const rail=raids.filter(e=>/yard|rail|bridge/.test(e.targetType||"")).length;
+    const linked=S.events.filter(e=>e._tgt&&e._tgt.site===x).sort((a,b)=>String(a.date).localeCompare(String(b.date)));
     $("#ms-body").innerHTML=`<div class="meta-line">${icon(x.k,"sm")}<span class="pill">${esc(TYPE[x.type][1])}</span><span class="hint">${esc(x.town.name)}${x.town.reg?", "+esc(x.town.reg):""}</span></div>
       <span class="hint">${PRT[x.p]}. The rating is from 1944 and is not a risk rating for ordnance.</span>
       <div class="find poitxt" id="poi-txt">${esc(x.t)||"The book gives no description."}</div>
       <div class="find"><b>How exact is the position?</b><span>${placedText(x)}</span><div class="row"><button class="btn" id="poi-show">Show on the map</button>${x.str?`<button class="btn" id="poi-str">Look for ${esc(x.str)} today</button>`:""}</div>${x.str?`<span class="hint" id="poi-sm">Street names have often changed since 1944, so check the result on a period map.</span>`:""}</div>
+      ${linked.length?`<div class="find" style="border-left:3px solid var(--sel)"><b>Attacks linked to this target: ${linked.length}</b><span class="hint">The source names this works or its suburb, or its target type fits only this listed target in the town.</span>${linked.slice(0,12).map((e,i)=>`<div class="row" style="flex-wrap:nowrap"><span class="mono hint">${esc(e.date)}</span><span style="flex:1">${esc(String(e.summary||"").slice(0,95))} <span class="hint">· ${e._tgt.by==="name"?"by name":"by type"}</span></span><button class="btn" data-pl="${i}">Source</button></div>`).join("")}${linked.length>12?`<span class="hint">and ${linked.length-12} more</span>`:""}</div>`:""}
       <div class="find"><b>Recorded attacks on the town or within 3 km: ${raids.length}</b><span class="hint">Raids are often recorded at the town centre, so this does not prove that this site was hit.${x.k==="rail"&&rail?` ${rail} name a railway target.`:""}</span>${raids.slice(0,6).map((e,i)=>`<div class="row" style="flex-wrap:nowrap"><span class="mono hint">${esc(e.date)}</span><span style="flex:1">${esc(String(e.summary||"").slice(0,95))}</span><button class="btn" data-pr="${i}">Source</button></div>`).join("")}${raids.length>6?`<span class="hint">First 6. Select the area on the map to see all of them.</span>`:""}</div>`;
     $("#ms-foot").innerHTML=`<button class="btn primary" id="poi-doc">Open in the document, p. ${x.pg}</button>${scan(x.pg)?`<a class="btn" href="${scan(x.pg)}" target="_blank" rel="noopener">Scan of page ${x.pg} ↗</a>`:""}`;
     $("#poi-doc").onclick=()=>openDoc(x);
     $("#poi-show").onclick=()=>show(x);
     if ($("#poi-str")) $("#poi-str").onclick=()=>street(x);
     $("#ms-body").querySelectorAll("[data-pr]").forEach(b=>b.onclick=()=>openSource(raids[+b.dataset.pr]));
+    $("#ms-body").querySelectorAll("[data-pl]").forEach(b=>b.onclick=()=>openSource(linked[+b.dataset.pl]));
     openModal("#m-source");
     const f=await loadFull(), el=$("#poi-txt"); if(f&&f[x.id]&&el&&$("#ms-title").textContent===x.n){ el.textContent=f[x.id]; x.full=f[x.id]; }
   }
@@ -134,7 +137,7 @@ async function loadGuide(){
   if (b){ BK.scan=b.scan; BK.t=b.towns.map(a=>{ const t={id:a[0],name:a[1],lat:a[2],lon:a[3],exact:a[4]==="town",reg:a[5],pop:a[6],page:a[7],txt:a[8]};
       t.sites=a[9].map(s=>({id:t.id+"."+s[0],n:s[1],type:b.cats[s[2]],k:POI.TYPE[b.cats[s[2]]][0],p:s[3],pg:s[4],how:s[5],lat:s[5]==="t"?t.lat:s[6],lon:s[5]==="t"?t.lon:s[7],by:s[8],str:s[9],t:s[10],town:t})).sort((x,y)=>POI.rank(y.p)-POI.rank(x.p));
       t.w=t.sites.reduce((s,x)=>s+POI.rank(x.p)+.2,0); return t; });
-    BK.sites=BK.t.flatMap(t=>t.sites); BK.sites.forEach(x=>BK.byId.set(x.id,x)); }
+    BK.sites=BK.t.flatMap(t=>t.sites); BK.sites.forEach(x=>BK.byId.set(x.id,x)); if(typeof TL!=="undefined"){ TL.init(BK.t,POI.err); mergeEvents(); } }
   BK.refs=r||[]; BK.failed=!b; renderRefs(); POI.panel(); drawGuide(); renderSoon();
 }
 setTimeout(loadGuide,1500);
