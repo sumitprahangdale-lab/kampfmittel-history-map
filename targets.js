@@ -160,7 +160,7 @@ document.addEventListener("click",async ev=>{
   const b=ev.target.closest("[data-fetchdoc]"); if(!b||b.disabled) return; const id=b.dataset.fetchdoc, d=[...(BK.refs||[]),...((typeof SEA!=="undefined"&&SEA._t.st.src)||[])].find(x=>x.id===id); if(!d) return;
   const label=b.textContent; b.disabled=true;
   try{
-    b.textContent="Connecting…"; const r=await fetch("/api/fetchdoc?id="+encodeURIComponent(id),{headers:KHM.authHeaders()});
+    b.textContent="Connecting…"; const r=await fetch("/api/fetchdoc?id="+encodeURIComponent(id),{headers:await KHM.authHeaders()});
     if (!r.ok){ const j=await r.json().catch(()=>({})); throw new Error(j.error||"The download failed ("+r.status+")."); }
     const total=+r.headers.get("x-doc-length")||0, rd=r.body.getReader(), parts=[]; let n=0;
     for(;;){ const {done,value}=await rd.read(); if(done) break; parts.push(value); n+=value.length; b.textContent=`${(n/1048576).toFixed(1)}${total?" of "+(total/1048576).toFixed(1):""} MB`; }

@@ -5,20 +5,26 @@ import { pipeline } from "node:stream/promises";
 import { DOCS } from "./_docs.js";
 const MAX = 150 * 1024 * 1024;
 
-async function isOwner(req) {
+// Same public values as in config.js. The database decides who the owner is (is_owner rule), exactly as on the website,
+// so this works on preview addresses too and needs no Vercel variables.
+const DB = "https://enwlovinynniadfxmlqo.supabase.co", KEY = "sb_publishable_Cc8OrnI53Vg1UAZqByBedQ_lCfyDm7j";
+async function owner(req) { // true, false, or null when the check itself failed
   const token = String(req.headers.authorization || "").replace(/^Bearer\s+/i, "");
-  if (!token || !process.env.SUPABASE_URL || !process.env.OWNER_EMAIL) return false;
+  if (!token) return false;
   try {
-    const r = await fetch(process.env.SUPABASE_URL + "/auth/v1/user", { headers: { Authorization: "Bearer " + token, apikey: process.env.SUPABASE_ANON_KEY } });
-    return r.ok && String((await r.json()).email || "").toLowerCase() === process.env.OWNER_EMAIL.toLowerCase();
-  } catch { return false; }
+    const r = await fetch(DB + "/rest/v1/rpc/is_owner", { method: "POST", headers: { Authorization: "Bearer " + token, apikey: KEY, "content-type": "application/json" }, body: "{}", signal: AbortSignal.timeout(10000) });
+    if (r.status === 401 || r.status === 403) return false;
+    return r.ok ? (await r.json()) === true : null;
+  } catch { return null; }
 }
 
 export default async function handler(req, res) {
   if (req.method !== "GET") return res.status(405).json({ error: "method" });
   const id = String(req.query?.id || ""), url = Object.hasOwn(DOCS, id) ? DOCS[id] : null;
   if (!url) return res.status(404).json({ error: "This document is not in the list." });
-  if (!(await isOwner(req))) return res.status(403).json({ error: "Only the owner can load documents. Sign in first." });
+  const ok = await owner(req);
+  if (ok === null) return res.status(503).json({ error: "The sign-in could not be checked right now. Try again in a moment." });
+  if (!ok) return res.status(403).json({ error: "Your sign-in was not accepted. Sign out, sign in again and retry." });
   let up;
   try { up = await fetch(url, { headers: { "user-agent": "KAMI-Atlas/1.0 (document import)", accept: "application/pdf" }, signal: AbortSignal.timeout(55000) }); }
   catch { return res.status(502).json({ error: "The publisher's server did not answer. Open the link and add the file by hand." }); }
