@@ -1,0 +1,52 @@
+{
+ "name": "A. Stotz AG, Kornwestheim",
+ "what": "Iron foundry and forge. The 1944 guide names heavy chains and conveyors as products.",
+ "period": "from 1898",
+ "short": "Foundry and engineering works of A. Stotz in Kornwestheim, with some 900 workers before the war according to the British guide. About 500 forced labourers worked here. Its exact site was not found.",
+ "long": "The British target guide of 1944 describes an iron foundry and forging shops with some 900 workers before the war, making heavy chains and conveyors [1]. Wikipedia mentions the machine factory of Albert Stotz in Kornwestheim from 1898 [3].\n\nAccording to a newspaper report on local research, the Stotz AG was one of the firms in the town that used the most forced labour, with about 500 people. In the whole town there were about 3,000 between 1940 and 1945 [2].\n\nKornwestheim was bombed several times, but no page read names hits on the Stotz works. What the works made for the war, when it closed and what stands there now also remain open.",
+ "attacks": [],
+ "positionNote": "One search for site, street and later use gave no address. The pages read name only the town.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 414",
+   "supports": "Products and workforce before the war",
+   "page": "414"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Zwangsarbeiter in Kornwestheim",
+   "publisher": "Stuttgarter Zeitung",
+   "origin": "Kornwestheim forced-labour research",
+   "url": "https://www.stuttgarter-zeitung.de/lokales/ludwigsburg/zwangsarbeiter-in-kornwestheim-gedenken-an-3000-zwangsarbeiter-im-dritten-reich-auch-bei-salamander-79003009.html",
+   "supports": "Forced labour in Kornwestheim: Salamander about 2,000, Stotz 500, Reichsbahn 500",
+   "claims": {
+    "place": "Kornwestheim"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Kornwestheim",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kornwestheim",
+   "supports": "Yard at the western edge of the town; Stotz 1898; use of the Salamander site",
+   "claims": {
+    "place": "Kornwestheim"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide and research on forced labour in the town confirm the firm independently. Site and damage are open.",
+ "searched": [
+  "A. Stotz AG Kornwestheim Eisengießerei Geschichte Stotz-Areal Stuttgarter Straße Kettenfabrik"
+ ],
+ "researched": "2026-12-23"
+}

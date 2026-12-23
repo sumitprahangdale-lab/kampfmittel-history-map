@@ -1,0 +1,115 @@
+{
+ "name": "Leichtflugzeugbau Klemm GmbH, Böblingen",
+ "what": "Light-aircraft works at Böblingen airfield. The 1944 guide names the two-seat Kl 35, other training aircraft and gliders.",
+ "period": "from 1926",
+ "today": "Flugfeld quarter Böblingen/Sindelfingen on the former airfield",
+ "short": "Aircraft works of Hanns Klemm at Böblingen airfield, there from 1926. A local newspaper dates the destruction to summer 1944. US bombers attacked the airfield on 19 July and 9 December 1944.",
+ "long": "Hanns Klemm's light-aircraft firm worked in Böblingen from 1926 and became the largest industrial employer of the town, with about 800 people in the following decade [4]. The British target guide of 1944 gives only about 500 workers before the war, and 1,200 in July 1942. It says that the works built the two-seat trainer Kl 35 and later training aircraft and gliders [1].\n\nThe first daylight attack on Böblingen came on 19 July 1944. According to a photo caption in the local press, bombs fell in the hangar area with few hits, and others fell in the lower town along Bahnhofstraße. The article is headed with the destruction of the Klemm works [5], but only its opening could be read. THOR lists 90 B-24s with 225 t of high explosive on an airdrome \"at Stuttgart\" for that day [2], which is probably Böblingen. A second large attack on the airfield followed on 9 December 1944 [3].\n\nAfter the war US forces and later the Bundeswehr used the airfield. The site has since become the Flugfeld quarter, with a hotel in the station building and a car museum in the hangars [6]. What became of the Klemm buildings was not found.",
+ "attacks": [
+  {
+   "date": "1944-07-19",
+   "text": "First daylight attack on Böblingen, on the airfield beside the works. Few hits in the hangar area.",
+   "sources": [
+    2,
+    5
+   ]
+  },
+  {
+   "date": "1944-12-09",
+   "text": "B-17s attacked Böblingen airfield. THOR gives 171 aircraft and 309 t of high explosive.",
+   "sources": [
+    3
+   ]
+  }
+ ],
+ "position": {
+  "lat": 48.69,
+  "lon": 8.99417,
+  "plusMinusM": 1000,
+  "confidence": "low",
+  "basis": "district",
+  "why": "Coordinates of the airfield from a private airfield website, which says that Klemm set up there in 1926. The place of the works on the airfield is not given.",
+  "sources": [
+   6
+  ]
+ },
+ "disagreements": [
+  "The 1944 guide gives about 500 workers before the war, the city archivist about 800 at the peak."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 84",
+   "supports": "Products and workforce",
+   "page": "84"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-07-19-6807",
+   "supports": "90 B-24s, airdrome at Stuttgart, 19 July 1944"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-09-8423",
+   "supports": "171 B-17s, airdrome at Böblingen, 9 December 1944"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Flugplatz und Luftkurort – 100 Jahre Landesflughafen Stuttgart-Böblingen",
+   "publisher": "Schwäbischer Heimatbund",
+   "origin": "Stadtarchiv Böblingen",
+   "url": "https://schwaebischer-heimatbund.de/wp-content/uploads/Beitrag-Landesflughafen-2025-3.pdf",
+   "supports": "Klemm firm in Böblingen from 1926, about 800 employees",
+   "claims": {
+    "place": "Böblingen"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Vor 80 Jahren in Böblingen: Als die Klemm-Werke zerstört wurden",
+   "publisher": "Stuttgarter Zeitung",
+   "origin": "Stuttgarter Zeitung 2024",
+   "url": "https://www.stuttgarter-zeitung.de/lokales/boeblingen/vor-80-jahren-in-boeblingen-als-die-klemm-werke-zerstoert-wurden-78998632.html",
+   "supports": "First daylight attack on Böblingen and its airfield (only heading, lead and caption readable)",
+   "claims": {
+    "date": "1944-07-19",
+    "place": "Böblingen",
+    "target": "airfield"
+   }
+  },
+  {
+   "n": 6,
+   "tier": "D",
+   "title": "Böblingen",
+   "publisher": "Forgotten Airfields",
+   "origin": "Forgotten Airfields",
+   "url": "https://www.forgottenairfields.com/airfield-beoblingen-509.html",
+   "supports": "Coordinates of the airfield, Klemm there from 1926, later use",
+   "claims": {
+    "place": "Böblingen",
+    "lat": 48.69,
+    "lon": 8.99417
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The city archivist, the local press and US records support the works and the attacks on the airfield. Damage to the works is only headlined.",
+ "searched": [
+  "Klemm Leichtflugzeugbau Böblingen Werk Flugplatz Zerstörung 1944 Flugfeld heute Geschichte Zwangsarbeiter"
+ ],
+ "researched": "2026-12-23"
+}

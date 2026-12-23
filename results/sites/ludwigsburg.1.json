@@ -1,0 +1,41 @@
+{
+ "name": "Beru-Werk Albert Ruprecht, Ludwigsburg",
+ "what": "Maker of spark plugs and ignition parts for motor vehicles, founded in 1912.",
+ "nameToday": "BorgWarner (formerly Beru)",
+ "period": "from 1912",
+ "short": "Ludwigsburg spark-plug works founded in 1912 by Julius Behr and Albert Ruprecht. It later belonged to BorgWarner, and production in the Weststadt was due to end in 2024. Nothing on the war years was found.",
+ "long": "Julius Friedrich Behr and Albert Ruprecht founded Beru in 1912. The firm made spark plugs and other vehicle parts, and in 1929 it developed the first glow plug for the cold start of diesel engines [2]. The British target guide of 1944 lists the Beru-Werk Albert Ruprecht as a maker of vehicle components, above all spark plugs and ignition units [1].\n\nNeither source describes the war production, the workforce in the war, forced labour or bomb damage. BorgWarner later took over the firm. In 2023 the production in the Weststadt of Ludwigsburg was to close at the end of 2024 [2]. Whether that happened, and whether the works of 1944 stood on the same site, is not known from the pages read.",
+ "attacks": [],
+ "positionNote": "The newspaper places the present works in the Weststadt of Ludwigsburg, without street or coordinates, and does not say that this was the site in 1944.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 450",
+   "supports": "Name and products",
+   "page": "450"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Ehemaliges Beru-Werk: Autozulieferer will Standort Ludwigsburg schließen",
+   "publisher": "Stuttgarter Zeitung",
+   "origin": "Stuttgarter Zeitung 2023",
+   "url": "https://www.stuttgarter-zeitung.de/lokales/ludwigsburg/ehemaliges-beru-werk-automobilzulieferer-will-standort-ludwigsburg-schliessen-78935385.html",
+   "supports": "Founding, products, Weststadt location, planned closure",
+   "claims": {
+    "place": "Ludwigsburg"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The local press and the 1944 guide agree on firm and products. The war years remain undocumented.",
+ "searched": [
+  "Beru Werk Albert Ruprecht Ludwigsburg Mörikestraße Zündkerzen Geschichte Zweiter Weltkrieg"
+ ],
+ "researched": "2026-12-23"
+}

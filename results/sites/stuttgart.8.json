@@ -1,0 +1,54 @@
+{
+ "name": "Umspannwerk Hoheneck (Ludwigsburg)",
+ "what": "Large substation on the 220 kV line that linked the Alpine hydro stations with the Ruhr, and an outlet for the Marbach power station.",
+ "nameToday": "Umspannanlage Hoheneck (Amprion)",
+ "period": "from the late 1920s",
+ "today": "Amprion substation, being rebuilt",
+ "short": "Substation at Ludwigsburg-Hoheneck, in use since the late 1920s and a main node of the German power grid. Amprion still runs it and is rebuilding it. No attack on it was found.",
+ "long": "The substation has existed since the end of the 1920s [2]. The 220 kV line from Hoheneck to Herbertingen was built from May 1928 to February 1930. It belonged to the RWE line of about 800 km from Brauweiler to Bürs [3].\n\nThe British target guide of 1944 calls the substation important. It lists three sections for 220, 110 and 60 kV and lines to Rheinau, Herbertingen, Ellwangen, Pforzheim, Heilbronn and Marbach. It warns that the works was being extended and that its identification was therefore uncertain [1]. The guide places it 2 miles south-west of the Marbach power station and lists it under Stuttgart, although it belongs to Ludwigsburg.\n\nNo page read mentions air attacks, war damage or forced labour. Today Amprion runs the site. The 220 kV equipment has been removed, and the 380 kV part is to be enlarged by about 2028 [2].",
+ "attacks": [],
+ "positionNote": "The operator names only the city of Ludwigsburg. The VDE address in Möglingen belongs to a crossing point of the line and not to the substation, so it was not used.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 659",
+   "supports": "Voltages, lines and importance",
+   "page": "659"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Factsheet Umspannanlage Hoheneck",
+   "publisher": "Amprion GmbH",
+   "origin": "Amprion",
+   "url": "https://amprion.net/Dokumente/Netzausbau/Projekte/UA-Hoheneck/Amprion_Factsheet_UA_Hoheneck.pdf",
+   "supports": "Substation in use since the late 1920s; rebuilding today",
+   "claims": {
+    "place": "Ludwigsburg-Hoheneck"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "RWE-»Südleitung« (220 kV)",
+   "publisher": "VDE Ausschuss Geschichte der Elektrotechnik",
+   "origin": "VDE",
+   "url": "https://www.vde.com/de/geschichte/karte/baden-wuerttemberg/rwe-suedleitung",
+   "supports": "220 kV line from Hoheneck to Herbertingen, 1928 to 1930",
+   "claims": {
+    "place": "Hoheneck"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The operator, the VDE history and the 1944 guide agree on place, age and purpose.",
+ "searched": [
+  "Umspannwerk Hoheneck Ludwigsburg Geschichte 220-kV Nord-Süd-Leitung RWE Schaltanlage 1920er Koordinaten"
+ ],
+ "researched": "2026-12-23"
+}
