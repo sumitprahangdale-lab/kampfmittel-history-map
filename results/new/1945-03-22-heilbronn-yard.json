@@ -1,0 +1,34 @@
+{
+ "date": "1945-03-22",
+ "place": "Heilbronn, marshalling yard",
+ "lat": 49.1427,
+ "lon": 9.2109,
+ "locPrecision": "site",
+ "missionClass": "fighter-bomber",
+ "targetType": "marshalling yard",
+ "force": "US 27th and 86th Fighter Groups",
+ "summary": "Two attacks by 16 P-47 on the Heilbronn marshalling yard, one with 16 high-explosive bombs.",
+ "short": "Eight P-47s of the 27th and eight of the 86th Fighter Group attacked the marshalling yard in the early and late afternoon. The second formation dropped 16 high-explosive bombs and reported several fires.",
+ "long": "At 13:50 eight P-47s of the 27th Fighter Group attacked the marshalling yard from 4,500 feet and reported very good results. At 17:25 eight P-47s of the 527th Squadron, 86th Fighter Group, dropped 16 high-explosive bombs there. They saw three large and four small fires, and debris rose to 3,500 feet [1]. The weight of the bombs is not stated, and for the first attack their number is not stated either.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Heilbronn 1944/45 (Bläsi/Schrenk), Online-Publikationen 20",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "US tactical air force operations reports, as evaluated by Bläsi and Schrenk",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/20-blaesi-1944.pdf",
+   "page": "122-123",
+   "supports": "both attacks, times, units, 16 high-explosive bombs",
+   "quote": "auf den 1000-Wagen-Rangierbahnhof"
+  }
+ ],
+ "rating": "moderate",
+ "why": "A city archive publication based on US reports; no second independent origin was found.",
+ "searched": [
+  "Heilbronn Stadtarchiv Chronik 1945 Luftangriff Jagdbomber März April 1945 Artilleriebeschuss",
+  "Heilbronn 100th Infantry Division April 1945 Neckar crossing official history"
+ ],
+ "researched": "2026-12-23"
+}

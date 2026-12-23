@@ -1,0 +1,34 @@
+{
+ "date": "1945-04-03",
+ "place": "Neckargartach, northern industrial area and town",
+ "lat": 49.1686,
+ "lon": 9.1981,
+ "locPrecision": "town",
+ "missionClass": "ground",
+ "targetType": "town",
+ "force": "US artillery and infantry; German artillery",
+ "summary": "US troops took Neckargartach; artillery fire on the northern industrial area and, from the evening, on Heilbronn.",
+ "short": "American troops occupied Neckargartach in the morning. Shelling hit the northern industrial area, both sides fired at the salt works, and from the evening American artillery fired on Heilbronn.",
+ "long": "American troops had reached and shelled Neckargartach at about 17:00 on 2 April and occupied it on the morning of 3 April. They then shelled the northern industrial area. Around the salt works both sides used artillery, and American fighter-bombers attacked as well. From the evening American artillery fired on Heilbronn itself [1]. The source gives no calibres, numbers of shells or exact streets. It says that many of the civilians killed in the fighting for the town died from shell splinters [1].",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Christhard Schrenk: Aspekte zum Kampf um Heilbronn im April 1945, in: Heilbronn 1933 ff. (Quellen und Forschungen 24)",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "Schrenk, from holdings of Stadtarchiv Heilbronn",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/QF24Heilbronn1933ff/Heilbronn_1933ff_Christhard_Schrenk_Kampf.pdf",
+   "page": "217, 222",
+   "supports": "capture of Neckargartach, shelling of the industrial area and start of fire on the town",
+   "quote": "Bereits am Abend des 3. April begann das amerikanische Artilleriefeuer"
+  }
+ ],
+ "rating": "moderate",
+ "why": "One city archive study based on its own holdings; no second source for this day was found.",
+ "searched": [
+  "Heilbronn Stadtarchiv Chronik 1945 Luftangriff Jagdbomber März April 1945 Artilleriebeschuss",
+  "Heilbronn 100th Infantry Division April 1945 Neckar crossing official history"
+ ],
+ "researched": "2026-12-23"
+}

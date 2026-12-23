@@ -1,0 +1,44 @@
+{
+ "date": "1945-03-31",
+ "place": "Heilbronn, Neckar port and its tracks",
+ "lat": 49.1403,
+ "lon": 9.22,
+ "locPrecision": "area",
+ "missionClass": "medium",
+ "targetType": "harbour",
+ "force": "US 17th Bomb Group (B-26)",
+ "summary": "18 B-26 dropped 140 bombs of 500 lb on the rail tracks, port and ships at the Neckar harbour.",
+ "short": "The first of five B-26 raids of the day hit the tracks at the Neckar port. Eighteen aircraft dropped 140 high-explosive bombs of 500 lb, and small ships were hit as well.",
+ "long": "At 11:20 eighteen B-26 Marauders of the 17th Bomb Group bombed the railway tracks at the Neckar port from about 12,300 to 12,800 feet. They dropped 140 high-explosive bombs of 500 lb in three carpets [1][2]. About 20 pieces of rolling stock were reported destroyed or damaged and small ships were hit [1]. A photograph evaluation counted 78 impacts [1]. No German defence was met [2]. The sources name the port and the tracks east of it without an exact position, so the position shown is that of the town.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Heilbronn 1944/45 (Bläsi/Schrenk), Online-Publikationen 20",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "XII TAC daily operations reports, 31 March 1945 (AFHRA B-6355)",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/20-blaesi-1944.pdf",
+   "page": "125-126",
+   "supports": "time, squadrons, 140 bombs, three carpets, 78 impacts"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Christhard Schrenk: Aspekte zum Kampf um Heilbronn im April 1945, in: Heilbronn 1933 ff. (Quellen und Forschungen 24)",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "320th and 17th Bomb Group records (US National Archives, RG 18)",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/QF24Heilbronn1933ff/Heilbronn_1933ff_Christhard_Schrenk_Kampf.pdf",
+   "page": "203",
+   "supports": "take-off, aircraft number, height, bomb load, target",
+   "quote": "140 x 500-lb-Sprengbomben auf das Ziel ab"
+  }
+ ],
+ "rating": "moderate",
+ "why": "Two city archive studies agree on date, target and bomb load, but they share an author and use closely related US records.",
+ "searched": [
+  "Heilbronn Stadtarchiv Chronik 1945 Luftangriff Jagdbomber März April 1945 Artilleriebeschuss",
+  "Heilbronn 100th Infantry Division April 1945 Neckar crossing official history"
+ ],
+ "researched": "2026-12-23"
+}

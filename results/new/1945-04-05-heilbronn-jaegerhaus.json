@@ -1,0 +1,34 @@
+{
+ "date": "1945-04-05",
+ "place": "Heilbronn, Jägerhauswald and barracks",
+ "lat": 49.1403,
+ "lon": 9.22,
+ "locPrecision": "area",
+ "missionClass": "fighter-bomber",
+ "targetType": "troops",
+ "force": "US 86th and 324th Fighter Groups",
+ "summary": "P-47 attacked armoured vehicles in the Jägerhauswald and bombed buildings south of the railway, probably a barracks.",
+ "short": "Eight P-47s hit tanks and lorries in the Jägerhauswald east of Heilbronn at 12:45. At 13:00 eight more bombed buildings marked by smoke, probably the Badenerhof barracks.",
+ "long": "At 12:45 eight P-47s of the 315th Squadron, 324th Fighter Group, attacked military vehicles in the Jägerhauswald, a wood east of Heilbronn. They claimed two tanks and six lorries destroyed. At 13:00 eight P-47s of the 526th Squadron, 86th Fighter Group, bombed buildings east of the river and south of the railway line that had been marked with smoke. The study thinks this was probably the Badenerhof barracks; at least 15 buildings were claimed destroyed [1]. Bomb types and numbers are not named. Neither target is placed exactly here.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Heilbronn 1944/45 (Bläsi/Schrenk), Online-Publikationen 20",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "US tactical air force operations reports, as evaluated by Bläsi and Schrenk",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/20-blaesi-1944.pdf",
+   "page": "127-128",
+   "supports": "both attacks, times, units and claimed results",
+   "quote": "lagen alle Bomben im Zielgebiet"
+  }
+ ],
+ "rating": "moderate",
+ "why": "A city archive publication based on US reports; no second independent origin was found.",
+ "searched": [
+  "Heilbronn Stadtarchiv Chronik 1945 Luftangriff Jagdbomber März April 1945 Artilleriebeschuss",
+  "Heilbronn 100th Infantry Division April 1945 Neckar crossing official history"
+ ],
+ "researched": "2026-12-23"
+}

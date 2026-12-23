@@ -1,0 +1,34 @@
+{
+ "date": "1945-03-24",
+ "place": "Neckargartach, barges on the Neckar",
+ "lat": 49.1686,
+ "lon": 9.1981,
+ "locPrecision": "town",
+ "missionClass": "fighter-bomber",
+ "targetType": "shipping",
+ "force": "US 27th Fighter Group",
+ "summary": "3 P-47 of the 27th Fighter Group bombed barges on the Neckar near Neckargartach.",
+ "short": "Three P-47s bombed barges on the Neckar near Neckargartach at 17:45 and reported three direct hits. The number and weight of bombs are not stated.",
+ "long": "At 17:45 three P-47s of the 27th Fighter Group bombed barges on the Neckar near Neckargartach, in the north of today's Heilbronn. They reported three direct hits [1]. The source does not give the total number of bombs, their weight or the exact mooring place. A further attack on barges at the same place followed the next morning [1].",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Heilbronn 1944/45 (Bläsi/Schrenk), Online-Publikationen 20",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "US tactical air force operations reports, as evaluated by Bläsi and Schrenk",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/20-blaesi-1944.pdf",
+   "page": "124",
+   "supports": "date, time, unit, target and place",
+   "quote": "Lastkähne auf dem Neckar bei Neckargartach"
+  }
+ ],
+ "rating": "moderate",
+ "why": "A city archive publication based on US reports; no second independent origin was found.",
+ "searched": [
+  "Heilbronn Stadtarchiv Chronik 1945 Luftangriff Jagdbomber März April 1945 Artilleriebeschuss",
+  "Heilbronn 100th Infantry Division April 1945 Neckar crossing official history"
+ ],
+ "researched": "2026-12-23"
+}

@@ -1,0 +1,34 @@
+{
+ "date": "1945-03-18",
+ "place": "Heilbronn, near Karlstor station",
+ "lat": 49.1403,
+ "lon": 9.22,
+ "locPrecision": "town",
+ "missionClass": "fighter-bomber",
+ "targetType": "railway",
+ "force": "US 86th Fighter Group",
+ "summary": "8 P-47 of the 86th Fighter Group strafed a train near Karlstor station in Heilbronn.",
+ "short": "After attacking Eppingen station, eight P-47s strafed a locomotive with two wagons near Karlstor station in Heilbronn. The source mentions gunfire only.",
+ "long": "Eight P-47s of the 527th Squadron, 86th Fighter Group, had first attacked the station at Eppingen. They then fired on a locomotive under steam with two wagons near Karlstor station in Heilbronn; engine and wagons were damaged [1]. The source describes gunfire and names no bombs for this place. The position shown is the town, because no exact position was taken from a source.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Heilbronn 1944/45 (Bläsi/Schrenk), Online-Publikationen 20",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "US tactical air force operations reports, as evaluated by Bläsi and Schrenk",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/20-blaesi-1944.pdf",
+   "page": "122",
+   "supports": "date, unit, train near Karlstor station",
+   "quote": "Der Zug wurde beschossen, Lok und Wagen wurden beschädigt"
+  }
+ ],
+ "rating": "moderate",
+ "why": "A city archive publication based on US reports; no second independent origin was found.",
+ "searched": [
+  "Heilbronn Stadtarchiv Chronik 1945 Luftangriff Jagdbomber März April 1945 Artilleriebeschuss",
+  "Heilbronn 100th Infantry Division April 1945 Neckar crossing official history"
+ ],
+ "researched": "2026-12-23"
+}

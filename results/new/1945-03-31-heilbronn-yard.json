@@ -1,0 +1,48 @@
+{
+ "date": "1945-03-31",
+ "place": "Heilbronn, marshalling yard and railway bridge",
+ "lat": 49.1427,
+ "lon": 9.2109,
+ "locPrecision": "site",
+ "missionClass": "medium",
+ "targetType": "marshalling yard",
+ "force": "US 17th and 320th Bomb Groups (B-26)",
+ "summary": "B-26 bombers dropped 96 and 204 bombs of 500 lb on the tracks west of the railway bridge and on the marshalling yard.",
+ "short": "B-26 medium bombers attacked the rail tracks west of the railway bridge with 96 and the marshalling yard with 204 high-explosive bombs of 500 lb. A further formation missed the target.",
+ "long": "In a series of five raids flown from Dijon-Longvic, B-26 Marauders attacked Heilbronn's railways [1][2]. At about 11:28 aircraft of the 17th Bomb Group dropped 96 high-explosive bombs of 500 lb on the narrow stretch of track west of the railway bridge. At 13:27 26 aircraft of the 320th Bomb Group dropped 204 bombs of 500 lb on the marshalling yard. At 13:19 nine aircraft dropped 70 bombs of 500 lb but missed; according to one account they fell in woodland about 10 miles to the south [1]. One formation turned back with its bombs. The five raids together brought about 212 tons on the town [2]. A photograph evaluation counted 123 impacts for the attack on the yard [1].",
+ "disagreements": [
+  "11:28 attack: 12 aircraft bombed according to one study, 18 according to the other.",
+  "70 bombs of 13:19: high explosive in one study, incendiaries in the other.",
+  "13:27 target: Heilbronn marshalling yard in one study, Böckingen marshalling yard in the other."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Heilbronn 1944/45 (Bläsi/Schrenk), Online-Publikationen 20",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "XII TAC daily operations reports, 31 March 1945 (AFHRA B-6355)",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/20-blaesi-1944.pdf",
+   "page": "125-127",
+   "supports": "times, units, bomb numbers and weights, impact count"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Christhard Schrenk: Aspekte zum Kampf um Heilbronn im April 1945, in: Heilbronn 1933 ff. (Quellen und Forschungen 24)",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "320th and 17th Bomb Group records (US National Archives, RG 18)",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/QF24Heilbronn1933ff/Heilbronn_1933ff_Christhard_Schrenk_Kampf.pdf",
+   "page": "203-205",
+   "supports": "the five raids with take-off times, bomb loads and total tonnage",
+   "quote": "204 x 500-lb-Sprengbomben ab"
+  }
+ ],
+ "rating": "moderate",
+ "why": "Two city archive studies agree on date, target and bomb load, but they share an author and use closely related US records.",
+ "searched": [
+  "Heilbronn Stadtarchiv Chronik 1945 Luftangriff Jagdbomber März April 1945 Artilleriebeschuss",
+  "Heilbronn 100th Infantry Division April 1945 Neckar crossing official history"
+ ],
+ "researched": "2026-12-23"
+}

@@ -1,0 +1,34 @@
+{
+ "date": "1945-04-06",
+ "place": "Neckarsulm",
+ "lat": 49.1891,
+ "lon": 9.2253,
+ "locPrecision": "town",
+ "missionClass": "ground",
+ "targetType": "troops",
+ "force": "US artillery and aircraft",
+ "summary": "Artillery and air attack on a German column three miles long moving into Neckarsulm at night.",
+ "short": "In the night of 6 April a German column three miles long was seen moving into Neckarsulm. American artillery fired on it and aircraft were used, but it reached the town.",
+ "long": "In the night of 6 April American observers saw a column of German troops about three miles long moving into Neckarsulm. Artillery fire and air attacks were laid on it, but it still entered the town. The next morning German artillery, mortar and rocket fire fell on the American bridgehead, followed by an attack [1]. The regiment's account gives no calibres, no numbers of shells and no exact stretch of road. The position shown is the town.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Regimental history of the 398th Infantry Regiment, chapter 'Bridgehead Across the Neckar'",
+   "publisher": "George C. Marshall Foundation (100th Infantry Division collection)",
+   "origin": "398th Infantry Regiment, own account",
+   "url": "https://marshallfoundation.org/100th-infantry/wp-content/uploads/sites/27/2014/06/14_Bridgehead_Across_the_Neckar.pdf",
+   "page": "97-98",
+   "supports": "the column, the artillery fire and air attack, the fire of the next morning",
+   "quote": "On the night of 6 April a three-mile-long column of enemy troops"
+  }
+ ],
+ "rating": "moderate",
+ "why": "One published regimental history of the unit that was there; no second source was found.",
+ "searched": [
+  "Heilbronn Stadtarchiv Chronik 1945 Luftangriff Jagdbomber März April 1945 Artilleriebeschuss",
+  "Heilbronn 100th Infantry Division April 1945 Neckar crossing official history"
+ ],
+ "researched": "2026-12-23"
+}

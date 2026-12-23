@@ -1,0 +1,34 @@
+{
+ "date": "1944-12-29",
+ "place": "Heilbronn, marshalling yard",
+ "lat": 49.1427,
+ "lon": 9.2109,
+ "locPrecision": "site",
+ "missionClass": "fighter-bomber",
+ "targetType": "marshalling yard",
+ "force": "US XII Tactical Air Command, 371st Fighter Group",
+ "summary": "11 P-47 dropped 22 napalm bombs of 75 gallons on the Heilbronn marshalling yard.",
+ "short": "Eleven P-47s dropped 22 napalm bombs of 75 gallons on the marshalling yard, where 150 to 200 wagons stood. Four buildings and 15 to 20 wagons were destroyed.",
+ "long": "Between 14:45 and 15:45 eleven P-47s of the 371st Fighter Group attacked the Heilbronn marshalling yard, which held 150 to 200 wagons. They dropped 22 napalm bombs of 75 gallons each. The report claimed four buildings and 15 to 20 wagons destroyed, and one locomotive and about 100 wagons damaged [1]. The claims are those of the pilots. The source names napalm fire bombs, not high explosive, for this attack.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Heilbronn 1944/45 (Bläsi/Schrenk), Online-Publikationen 20",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "XII TAC daily operations reports",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/20-blaesi-1944.pdf",
+   "page": "114",
+   "supports": "date, time, unit, bomb type and number, claimed damage",
+   "quote": "22 # 75-Gallonen-Napalm-Bomben"
+  }
+ ],
+ "rating": "moderate",
+ "why": "A city archive publication based on US reports; no second independent origin was found.",
+ "searched": [
+  "Heilbronn Stadtarchiv Chronik 1945 Luftangriff Jagdbomber März April 1945 Artilleriebeschuss",
+  "Heilbronn 100th Infantry Division April 1945 Neckar crossing official history"
+ ],
+ "researched": "2026-12-23"
+}

@@ -1,0 +1,44 @@
+{
+ "date": "1945-04-12",
+ "place": "Heilbronn",
+ "lat": 49.1403,
+ "lon": 9.22,
+ "locPrecision": "town",
+ "missionClass": "ground",
+ "targetType": "town",
+ "force": "US 100th Infantry Division; German artillery",
+ "summary": "End of the battle for Heilbronn; the last German troops left the eastern town.",
+ "short": "Early on 12 April the last German troops left the east of the town and American troops took Heilbronn. The study also shows a pontoon bridge that German artillery had destroyed.",
+ "long": "In the early morning the last German troops left the outer Bismarckstraße in the east, and American troops took the town. The day before, the Germans had given up the post office on the Allee [1]. A photograph dated 12 April shows an American pontoon bridge destroyed by German artillery; when it was hit is not clear from the caption [1]. The American regiment also states that another unit attacked Heilbronn on 12 April while its own 3rd Battalion took Neckarsulm [2]. Neither source gives ammunition types.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Christhard Schrenk: Aspekte zum Kampf um Heilbronn im April 1945, in: Heilbronn 1933 ff. (Quellen und Forschungen 24)",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "Schrenk, from holdings of Stadtarchiv Heilbronn",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/QF24Heilbronn1933ff/Heilbronn_1933ff_Christhard_Schrenk_Kampf.pdf",
+   "page": "218-219",
+   "supports": "withdrawal of the last German troops, capture, photograph of the destroyed bridge"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Regimental history of the 398th Infantry Regiment, chapter 'Bridgehead Across the Neckar'",
+   "publisher": "George C. Marshall Foundation (100th Infantry Division collection)",
+   "origin": "398th Infantry Regiment, own account",
+   "url": "https://marshallfoundation.org/100th-infantry/wp-content/uploads/sites/27/2014/06/14_Bridgehead_Across_the_Neckar.pdf",
+   "page": "98",
+   "supports": "attack on Heilbronn and capture of Neckarsulm on 12 April",
+   "quote": "On 12 April while another unit attacked Heilbronn"
+  }
+ ],
+ "rating": "strong",
+ "why": "A city archive study and the American regiment's own account agree independently on the day.",
+ "searched": [
+  "Heilbronn Stadtarchiv Chronik 1945 Luftangriff Jagdbomber März April 1945 Artilleriebeschuss",
+  "Heilbronn 100th Infantry Division April 1945 Neckar crossing official history"
+ ],
+ "researched": "2026-12-23"
+}

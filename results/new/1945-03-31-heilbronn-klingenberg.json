@@ -1,0 +1,33 @@
+{
+ "date": "1945-03-31",
+ "place": "Klingenberg, station",
+ "lat": 49.1203,
+ "lon": 9.1531,
+ "locPrecision": "town",
+ "missionClass": "fighter-bomber",
+ "targetType": "railway",
+ "force": "US 324th Fighter Group",
+ "summary": "7 P-47 of the 324th Fighter Group attacked Klingenberg station with 14 bombs.",
+ "short": "Seven P-47s attacked the station at Klingenberg with 14 bombs at 18:00. Two hit wagons directly and ten were near misses. The bomb weight is not stated.",
+ "long": "At 18:00 seven P-47s of the 314th Squadron, 324th Fighter Group, attacked the station at Klingenberg, south-west of Heilbronn, with 14 bombs. They reported two direct hits on two wagons and ten near misses [1]. The remaining two bombs are not explained in the account. The source does not give the type or weight of the bombs. The attack followed the B-26 raids on Heilbronn earlier on the same day [1].",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Heilbronn 1944/45 (Bläsi/Schrenk), Online-Publikationen 20",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "US tactical air force operations reports, as evaluated by Bläsi and Schrenk",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/20-blaesi-1944.pdf",
+   "page": "127",
+   "supports": "date, time, unit, 14 bombs, hits and near misses"
+  }
+ ],
+ "rating": "moderate",
+ "why": "A city archive publication based on US reports; no second independent origin was found.",
+ "searched": [
+  "Heilbronn Stadtarchiv Chronik 1945 Luftangriff Jagdbomber März April 1945 Artilleriebeschuss",
+  "Heilbronn 100th Infantry Division April 1945 Neckar crossing official history"
+ ],
+ "researched": "2026-12-23"
+}

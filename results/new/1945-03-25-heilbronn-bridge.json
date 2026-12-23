@@ -1,0 +1,34 @@
+{
+ "date": "1945-03-25",
+ "place": "Heilbronn, railway bridge, station and marshalling yard",
+ "lat": 49.1427,
+ "lon": 9.2109,
+ "locPrecision": "site",
+ "missionClass": "fighter-bomber",
+ "targetType": "bridge",
+ "force": "US 27th, 324th and 358th Fighter Groups",
+ "summary": "Six P-47 attacks on the railway bridge, the station and the marshalling yard on the heaviest fighter-bomber day of spring 1945.",
+ "short": "On the day with the most fighter-bomber attacks of spring 1945, six formations bombed the railway bridge, the station and the marshalling yard. Twelve bombs fell east of the bridge in the city.",
+ "long": "The city archive's study calls this the day with the most fighter-bomber attacks on Heilbronn in spring 1945. The railway bridge was attacked by 16 P-47s from 09:45, by twelve at 09:55, by 15 with 30 bombs between 12:50 and 14:00, and by eight at about 13:00. In the last of these, twelve bombs fell east of the bridge in the city. An arch and a pier were reported collapsed. At 16:00 twelve aircraft bombed the station and claimed 35 wagons destroyed, and at about 17:00 eight more dived on the marshalling yard [1]. Bomb types for these attacks are not named in the source.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Heilbronn 1944/45 (Bläsi/Schrenk), Online-Publikationen 20",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "US tactical air force operations reports, as evaluated by Bläsi and Schrenk",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/20-blaesi-1944.pdf",
+   "page": "124-125",
+   "supports": "all attacks of the day with times, units and hits",
+   "quote": "30 Bomben wurden auf die Brücke abgeworfen"
+  }
+ ],
+ "rating": "moderate",
+ "why": "A city archive publication based on US reports; no second independent origin was found.",
+ "searched": [
+  "Heilbronn Stadtarchiv Chronik 1945 Luftangriff Jagdbomber März April 1945 Artilleriebeschuss",
+  "Heilbronn 100th Infantry Division April 1945 Neckar crossing official history"
+ ],
+ "researched": "2026-12-23"
+}

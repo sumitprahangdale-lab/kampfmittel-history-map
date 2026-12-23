@@ -1,0 +1,34 @@
+{
+ "date": "1945-03-15",
+ "place": "Railway between Böckingen and Großgartach",
+ "lat": 49.1339,
+ "lon": 9.1886,
+ "locPrecision": "area",
+ "missionClass": "fighter-bomber",
+ "targetType": "railway",
+ "force": "US 324th Fighter Group",
+ "summary": "8 P-47 of the 324th Fighter Group attacked a goods train with vehicles between Böckingen and Großgartach.",
+ "short": "Eight P-47s attacked a goods train with 40 wagons carrying lorries or light tanks between Böckingen and Großgartach. Both locomotives were claimed destroyed. The exact spot is not given.",
+ "long": "Between 08:30 and 09:15 eight P-47s of the 314th Squadron, 324th Fighter Group, attacked a goods train between Böckingen and Großgartach, west of Heilbronn. It had two locomotives and 40 wagons loaded with lorries or light tanks. Both locomotives were claimed destroyed and four vehicles damaged [1]. The source does not say whether bombs were used. The position shown is Böckingen, one end of that stretch.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Heilbronn 1944/45 (Bläsi/Schrenk), Online-Publikationen 20",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "US tactical air force operations reports, as evaluated by Bläsi and Schrenk",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/20-blaesi-1944.pdf",
+   "page": "122",
+   "supports": "date, time, unit, train and stretch of line",
+   "quote": "zwei Lokomotiven und 40 Güterwagen"
+  }
+ ],
+ "rating": "moderate",
+ "why": "A city archive publication based on US reports; no second independent origin was found.",
+ "searched": [
+  "Heilbronn Stadtarchiv Chronik 1945 Luftangriff Jagdbomber März April 1945 Artilleriebeschuss",
+  "Heilbronn 100th Infantry Division April 1945 Neckar crossing official history"
+ ],
+ "researched": "2026-12-23"
+}

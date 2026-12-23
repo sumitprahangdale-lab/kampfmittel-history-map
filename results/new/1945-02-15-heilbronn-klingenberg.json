@@ -1,0 +1,34 @@
+{
+ "date": "1945-02-15",
+ "place": "Railway between Klingenberg and Böckingen",
+ "lat": 49.1339,
+ "lon": 9.1886,
+ "locPrecision": "area",
+ "missionClass": "fighter-bomber",
+ "targetType": "railway",
+ "force": "US 358th Fighter Group",
+ "summary": "P-47 of the 358th Fighter Group bombed a train between Klingenberg and Böckingen (5 bombs).",
+ "short": "Fighter-bombers of the 365th Squadron aimed five high-explosive bombs at a train between Klingenberg and Böckingen. The track was cut. The exact spot on the line is not given.",
+ "long": "Aircraft of the 365th Squadron, 358th Fighter Group, dropped five high-explosive bombs on a train between Klingenberg and Böckingen, south-west of Heilbronn. The track was interrupted, and gunfire destroyed one locomotive and four wagons [1]. The source gives neither the time nor the exact point on the line. The position shown is Böckingen, one end of that stretch. The weight of the bombs is not named.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Heilbronn 1944/45 (Bläsi/Schrenk), Online-Publikationen 20",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "US tactical air force operations reports, as evaluated by Bläsi and Schrenk",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/20-blaesi-1944.pdf",
+   "page": "118",
+   "supports": "date, unit, five bombs, stretch of line",
+   "quote": "fünf Sprengbomben auf einen Zug zwischen Klingenberg und Böckingen"
+  }
+ ],
+ "rating": "moderate",
+ "why": "A city archive publication based on US reports; no second independent origin was found.",
+ "searched": [
+  "Heilbronn Stadtarchiv Chronik 1945 Luftangriff Jagdbomber März April 1945 Artilleriebeschuss",
+  "Heilbronn 100th Infantry Division April 1945 Neckar crossing official history"
+ ],
+ "researched": "2026-12-23"
+}

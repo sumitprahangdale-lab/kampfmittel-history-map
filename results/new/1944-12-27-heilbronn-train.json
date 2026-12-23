@@ -1,0 +1,34 @@
+{
+ "date": "1944-12-27",
+ "place": "Heilbronn, station",
+ "lat": 49.1403,
+ "lon": 9.22,
+ "locPrecision": "town",
+ "missionClass": "fighter-bomber",
+ "targetType": "railway",
+ "force": "US XII Tactical Air Command, 371st Fighter Group",
+ "summary": "12 P-47 of the 371st Fighter Group strafed a train in Heilbronn station.",
+ "short": "Twelve P-47s on armed reconnaissance between Heidelberg, Karlsruhe and Heilbronn damaged a train in Heilbronn station by low-level fire. No bombs on Heilbronn are recorded for this flight.",
+ "long": "Twelve P-47 Thunderbolts of the 371st Fighter Group flew armed reconnaissance over Heidelberg, Karlsruhe and Heilbronn between 14:40 and 16:00. Among other targets they damaged a train standing in Heilbronn station [1]. The source describes gunfire only and names no bombs for Heilbronn. Which part of the station was hit is not stated.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Heilbronn 1944/45 (Bläsi/Schrenk), Online-Publikationen 20",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "XII TAC daily operations reports",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/20-blaesi-1944.pdf",
+   "page": "114",
+   "supports": "date, time, aircraft, unit and the train in the station",
+   "quote": "beschädigten in dieser Zeit u. a. einen Zug im Bahnhof Heilbronn"
+  }
+ ],
+ "rating": "moderate",
+ "why": "A city archive publication based on US reports; no second independent origin was found.",
+ "searched": [
+  "Heilbronn Stadtarchiv Chronik 1945 Luftangriff Jagdbomber März April 1945 Artilleriebeschuss",
+  "Heilbronn 100th Infantry Division April 1945 Neckar crossing official history"
+ ],
+ "researched": "2026-12-23"
+}

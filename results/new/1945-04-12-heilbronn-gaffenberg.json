@@ -1,0 +1,44 @@
+{
+ "date": "1945-04-12",
+ "place": "Heilbronn, Gaffenberg",
+ "lat": 49.1403,
+ "lon": 9.22,
+ "locPrecision": "area",
+ "missionClass": "fighter-bomber",
+ "targetType": "troops",
+ "force": "US 27th Fighter Group",
+ "summary": "4 P-47 bombed troops and a supply dump on the Gaffenberg, the last fighter-bomber attack on Heilbronn.",
+ "short": "Four P-47s bombed a troop concentration and supply dump on the Gaffenberg from 4,000 feet. The study calls it the last fighter-bomber attack on Heilbronn. Number and type of bombs are not stated.",
+ "long": "Four P-47s of the 27th Fighter Group bombed a troop concentration and a supply dump on the Gaffenberg from 4,000 feet. The city archive's study describes it as the last fighter-bomber attack on Heilbronn [1]. It does not give the results, or the number and type of bombs. On the same day the last German troops left the east of the town [2].",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Heilbronn 1944/45 (Bläsi/Schrenk), Online-Publikationen 20",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "US tactical air force operations reports, as evaluated by Bläsi and Schrenk",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/20-blaesi-1944.pdf",
+   "page": "129",
+   "supports": "date, unit, target, height, last attack",
+   "quote": "fielen aus 4000 Fuß (1200 m) auf das Zielgebiet"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Christhard Schrenk: Aspekte zum Kampf um Heilbronn im April 1945, in: Heilbronn 1933 ff. (Quellen und Forschungen 24)",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "Schrenk, from holdings of Stadtarchiv Heilbronn",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/QF24Heilbronn1933ff/Heilbronn_1933ff_Christhard_Schrenk_Kampf.pdf",
+   "page": "218",
+   "supports": "withdrawal of the last German troops on 12 April"
+  }
+ ],
+ "rating": "moderate",
+ "why": "The attack rests on one city archive publication based on US reports.",
+ "searched": [
+  "Heilbronn Stadtarchiv Chronik 1945 Luftangriff Jagdbomber März April 1945 Artilleriebeschuss",
+  "Heilbronn 100th Infantry Division April 1945 Neckar crossing official history"
+ ],
+ "researched": "2026-12-23"
+}

@@ -1,0 +1,34 @@
+{
+ "date": "1945-04-01",
+ "place": "Flein",
+ "lat": 49.1031,
+ "lon": 9.2108,
+ "locPrecision": "town",
+ "missionClass": "ground",
+ "targetType": "troops",
+ "force": "US artillery",
+ "summary": "American artillery fire on Flein, after which a German battle group withdrew.",
+ "short": "American artillery shelled Flein, south of Heilbronn, on 1 April 1945. The German battle group Gültig, which had marched there, then withdrew. Number and calibre of shells are not stated.",
+ "long": "The German battle group Gültig had marched to Flein, south of Heilbronn. After American artillery fire it withdrew by way of Löwenstein [1]. This is an early record of shelling south of the town, one day before American troops reached Neckargartach [1]. The source does not state the calibre, the number of shells or where in the village they fell, and it names no unit that fired.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Christhard Schrenk: Aspekte zum Kampf um Heilbronn im April 1945, in: Heilbronn 1933 ff. (Quellen und Forschungen 24)",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "Schrenk, from holdings of Stadtarchiv Heilbronn",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/QF24Heilbronn1933ff/Heilbronn_1933ff_Christhard_Schrenk_Kampf.pdf",
+   "page": "194, 217",
+   "supports": "artillery fire on Flein and withdrawal of the battle group",
+   "quote": "Nach einem amerikanischen Artilleriebeschuss"
+  }
+ ],
+ "rating": "moderate",
+ "why": "One city archive study based on its own holdings; no second source was found.",
+ "searched": [
+  "Heilbronn Stadtarchiv Chronik 1945 Luftangriff Jagdbomber März April 1945 Artilleriebeschuss",
+  "Heilbronn 100th Infantry Division April 1945 Neckar crossing official history"
+ ],
+ "researched": "2026-12-23"
+}

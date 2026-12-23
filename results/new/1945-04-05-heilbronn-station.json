@@ -1,0 +1,45 @@
+{
+ "date": "1945-04-05",
+ "place": "Heilbronn, station quarter and salt works",
+ "lat": 49.1403,
+ "lon": 9.22,
+ "locPrecision": "area",
+ "missionClass": "ground",
+ "targetType": "town",
+ "force": "US 100th Infantry Division; German defenders",
+ "summary": "Heavy ground fighting in the station quarter and at the salt works.",
+ "short": "American troops took the station quarter while heavy fighting went on at the salt works. It was one of the costliest days of the battle for the American infantry.",
+ "long": "American troops took the station quarter, and heavy fighting continued at the salt works [1]. The study counts eleven dead of Infantry Regiment 397 and six dead and 82 missing of Infantry Regiment 398 and calls it the costliest American day [1]. The American regiment also describes a fierce German attack on its bridgehead on 5 April [2]. Neither source gives the ammunition used on this day.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Christhard Schrenk: Aspekte zum Kampf um Heilbronn im April 1945, in: Heilbronn 1933 ff. (Quellen und Forschungen 24)",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "Schrenk, from holdings of Stadtarchiv Heilbronn",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/QF24Heilbronn1933ff/Heilbronn_1933ff_Christhard_Schrenk_Kampf.pdf",
+   "page": "218, 220",
+   "supports": "capture of the station quarter, fighting at the salt works, American losses",
+   "quote": "An diesem Tag hatte das IR 397 elf Gefallene"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Regimental history of the 398th Infantry Regiment, chapter 'Bridgehead Across the Neckar'",
+   "publisher": "George C. Marshall Foundation (100th Infantry Division collection)",
+   "origin": "398th Infantry Regiment, own account",
+   "url": "https://marshallfoundation.org/100th-infantry/wp-content/uploads/sites/27/2014/06/14_Bridgehead_Across_the_Neckar.pdf",
+   "page": "97",
+   "supports": "German attack on the bridgehead on 5 April",
+   "quote": "On 5 April the enemy attacked ferociously in force"
+  }
+ ],
+ "rating": "strong",
+ "why": "A city archive study and the American regiment's own account agree independently that there was heavy fighting on this day.",
+ "searched": [
+  "Heilbronn Stadtarchiv Chronik 1945 Luftangriff Jagdbomber März April 1945 Artilleriebeschuss",
+  "Heilbronn 100th Infantry Division April 1945 Neckar crossing official history"
+ ],
+ "researched": "2026-12-23"
+}

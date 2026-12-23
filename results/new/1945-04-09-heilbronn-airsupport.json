@@ -1,0 +1,34 @@
+{
+ "date": "1945-04-09",
+ "place": "Heilbronn, Wartberg, barracks and eastern edge",
+ "lat": 49.1403,
+ "lon": 9.22,
+ "locPrecision": "area",
+ "missionClass": "fighter-bomber",
+ "targetType": "troops",
+ "force": "US 86th and 324th Fighter Groups",
+ "summary": "Three P-47 attacks on a barracks, the Wartberg and the eastern edge with fragmentation, high-explosive and incendiary bombs and rockets.",
+ "short": "P-47s bombed a barracks at the southern edge, the 'Burg' on the Wartberg and buildings at the eastern edge. Fragmentation bombs of 260 lb, high-explosive bombs, incendiaries and rockets were used.",
+ "long": "At 15:10 eight P-47s of the 86th Fighter Group attacked barracks at the southern edge, probably the Hessenhof barracks, with eight fragmentation bombs of 260 lb and eight high-explosive bombs of 500 lb. At 17:25 eight aircraft of the 324th Fighter Group attacked the 'Burg' on the Wartberg, where artillery observers were suspected; 18 bombs and six rockets went into the woods to the south. At 19:00 eight aircraft bombed two groups of buildings at the eastern edge with eight fragmentation bombs and eight incendiary bombs of 500 lb [1]. For possible ordnance, the source names 260 lb fragmentation bombs, 500 lb high-explosive and incendiary bombs, and rockets.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Heilbronn 1944/45 (Bläsi/Schrenk), Online-Publikationen 20",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "US tactical air force operations reports, as evaluated by Bläsi and Schrenk",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/20-blaesi-1944.pdf",
+   "page": "128-129",
+   "supports": "three attacks with times, units, bomb types and numbers",
+   "quote": "8 # 260-lb-Splitterbomben und 8 # 500-lb-Sprengbomben"
+  }
+ ],
+ "rating": "moderate",
+ "why": "A city archive publication based on US reports; no second independent origin was found.",
+ "searched": [
+  "Heilbronn Stadtarchiv Chronik 1945 Luftangriff Jagdbomber März April 1945 Artilleriebeschuss",
+  "Heilbronn 100th Infantry Division April 1945 Neckar crossing official history"
+ ],
+ "researched": "2026-12-23"
+}

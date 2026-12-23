@@ -1,0 +1,34 @@
+{
+ "date": "1945-04-02",
+ "place": "Heilbronn, Neckar bridges",
+ "lat": 49.1403,
+ "lon": 9.22,
+ "locPrecision": "area",
+ "missionClass": "other",
+ "targetType": "bridge",
+ "force": "German engineers (Division z.b.V. von Claer)",
+ "summary": "German engineers blew up all Neckar bridges in Heilbronn from about 20:30 until the early morning of 3 April.",
+ "short": "As German troops withdrew to the east bank, engineers blew up all Neckar bridges from about 20:30 until early on 3 April. The study names six crossings, from Neckargartach to Sontheim.",
+ "long": "From about 20:30 on 2 April until the early morning of 3 April German engineers blew up all Neckar bridges while troops withdrew to the east bank. The study names the Neckargartach bridge, the canal port bridge, the railway bridge, the road bridge between Kaiserstraße and Bahnhofstraße, the Rosenberg bridge and the Sontheim footbridge. The town's electricity failed. The order came from an engineer unit of General von Claer's division [1]. The explosives used are not described, and the source says nothing about charges that failed. The position shown stands for the whole river stretch.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Christhard Schrenk: Aspekte zum Kampf um Heilbronn im April 1945, in: Heilbronn 1933 ff. (Quellen und Forschungen 24)",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "Schrenk, from holdings of Stadtarchiv Heilbronn",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/QF24Heilbronn1933ff/Heilbronn_1933ff_Christhard_Schrenk_Kampf.pdf",
+   "page": "202-203",
+   "supports": "time, the six crossings, the unit responsible",
+   "quote": "begann die Sprengung sämtlicher Brücken"
+  }
+ ],
+ "rating": "moderate",
+ "why": "One city archive study citing its own holdings and the town chronicle; no second source was found.",
+ "searched": [
+  "Heilbronn Stadtarchiv Chronik 1945 Luftangriff Jagdbomber März April 1945 Artilleriebeschuss",
+  "Heilbronn 100th Infantry Division April 1945 Neckar crossing official history"
+ ],
+ "researched": "2026-12-23"
+}

@@ -1,0 +1,33 @@
+{
+ "date": "1945-03-25",
+ "place": "Heilbronn, canal port and Neckar at Neckargartach",
+ "lat": 49.1686,
+ "lon": 9.1981,
+ "locPrecision": "town",
+ "missionClass": "fighter-bomber",
+ "targetType": "harbour",
+ "force": "US 27th and 50th Fighter Groups",
+ "summary": "P-47 attacked barges near Neckargartach and the canal port with bombs, 8 napalm bombs and 20 rockets.",
+ "short": "Eight P-47s bombed barges near Neckargartach in the morning. At midday sixteen more attacked targets in Heilbronn with rockets and dropped eight napalm bombs on ships and stores at the canal port.",
+ "long": "At 09:45 eight P-47s of the 27th Fighter Group bombed ten barges on the west bank of the Neckar near Neckargartach and reported four direct hits. Between 12:00 and 13:00 sixteen P-47s of the 50th Fighter Group attacked several targets in Heilbronn. They used 20 rockets and dropped eight napalm bombs on ships and stores at the canal port, where a tug and three barges were destroyed [1]. The source names rockets and napalm as the weapons. It does not say exactly where the rockets fell. The position shown is Neckargartach; the canal port is not placed exactly.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Heilbronn 1944/45 (Bläsi/Schrenk), Online-Publikationen 20",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "US tactical air force operations reports, as evaluated by Bläsi and Schrenk",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/20-blaesi-1944.pdf",
+   "page": "124-125",
+   "supports": "both attacks, units, times, napalm and rockets"
+  }
+ ],
+ "rating": "moderate",
+ "why": "A city archive publication based on US reports; no second independent origin was found.",
+ "searched": [
+  "Heilbronn Stadtarchiv Chronik 1945 Luftangriff Jagdbomber März April 1945 Artilleriebeschuss",
+  "Heilbronn 100th Infantry Division April 1945 Neckar crossing official history"
+ ],
+ "researched": "2026-12-23"
+}

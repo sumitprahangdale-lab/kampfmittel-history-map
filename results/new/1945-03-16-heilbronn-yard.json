@@ -1,0 +1,34 @@
+{
+ "date": "1945-03-16",
+ "place": "Heilbronn, marshalling yard",
+ "lat": 49.1427,
+ "lon": 9.2109,
+ "locPrecision": "site",
+ "missionClass": "fighter-bomber",
+ "targetType": "marshalling yard",
+ "force": "US 86th Fighter Group",
+ "summary": "P-47 of the 86th Fighter Group bombed the Heilbronn marshalling yard and station twice.",
+ "short": "The first attack of the 86th Fighter Group on Heilbronn: four P-47s dropped eight bombs in the marshalling yard in the morning, and more bombed trains at the station in the late afternoon.",
+ "long": "At 10:20 four P-47s of the 86th Fighter Group dropped eight bombs on two locomotives under steam in the marshalling yard. Both locomotives and about twelve wagons were claimed destroyed. At 17:30 P-47s of the same group bombed a train leaving to the south and then counted 14 hits in the station, with about 20 of 60 wagons destroyed. Visibility was poor [1]. The source does not give the weight or type of the bombs.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Heilbronn 1944/45 (Bläsi/Schrenk), Online-Publikationen 20",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "US tactical air force operations reports, as evaluated by Bläsi and Schrenk",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/20-blaesi-1944.pdf",
+   "page": "122",
+   "supports": "both attacks, times, unit, number of bombs",
+   "quote": "acht Bomben auf zwei unter Dampf stehende Lokomotiven"
+  }
+ ],
+ "rating": "moderate",
+ "why": "A city archive publication based on US reports; no second independent origin was found.",
+ "searched": [
+  "Heilbronn Stadtarchiv Chronik 1945 Luftangriff Jagdbomber März April 1945 Artilleriebeschuss",
+  "Heilbronn 100th Infantry Division April 1945 Neckar crossing official history"
+ ],
+ "researched": "2026-12-23"
+}

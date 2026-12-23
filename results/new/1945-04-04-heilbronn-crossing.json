@@ -1,0 +1,45 @@
+{
+ "date": "1945-04-04",
+ "place": "Heilbronn north, Neckar crossing at Neckargartach",
+ "lat": 49.1686,
+ "lon": 9.1981,
+ "locPrecision": "town",
+ "missionClass": "ground",
+ "targetType": "river crossing",
+ "force": "US 398th Infantry Regiment; 17th SS Panzergrenadier Division",
+ "summary": "US infantry crossed the Neckar; German artillery and mortars shelled the crossing site and counter-attacked. US tanks took Böckingen.",
+ "short": "The 398th Infantry crossed the Neckar from 03:00. German artillery and mortars then shelled the crossing site, with howitzers and assault guns at the power station. American tanks took Böckingen the same day.",
+ "long": "Company K of the 398th Infantry began to cross the Neckar at 03:00. At about 09:00 German artillery and mortars heavily shelled the crossing site, and a strong counter-attack followed [2]. The city archive's study reports field howitzers and assault guns of the 17th SS Panzergrenadier Division at the power station north of the Neckargartach bridge after the crossing [1]. On the same day about 25 American tanks took Böckingen [1]. Fire on the crossing went on for six days, according to the regiment [2]. Calibres are not stated. The regiment's text gives the day only for the start of the crossing; the later hours follow from its context.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Christhard Schrenk: Aspekte zum Kampf um Heilbronn im April 1945, in: Heilbronn 1933 ff. (Quellen und Forschungen 24)",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "Schrenk, from holdings of Stadtarchiv Heilbronn",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/QF24Heilbronn1933ff/Heilbronn_1933ff_Christhard_Schrenk_Kampf.pdf",
+   "page": "211, 217",
+   "supports": "German guns at the power station, capture of Böckingen",
+   "quote": "mit Feldhaubitzen und Sturmgeschützen ein"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Regimental history of the 398th Infantry Regiment, chapter 'Bridgehead Across the Neckar'",
+   "publisher": "George C. Marshall Foundation (100th Infantry Division collection)",
+   "origin": "398th Infantry Regiment, own account",
+   "url": "https://marshallfoundation.org/100th-infantry/wp-content/uploads/sites/27/2014/06/14_Bridgehead_Across_the_Neckar.pdf",
+   "page": "94-97",
+   "supports": "start of crossing, shelling of the site, counter-attack, six days of fire",
+   "quote": "At 0300, 4 April 1945 Company K started the crossing."
+  }
+ ],
+ "rating": "strong",
+ "why": "A city archive study and the American regiment's own account agree independently on day, place and the fighting at the crossing.",
+ "searched": [
+  "Heilbronn Stadtarchiv Chronik 1945 Luftangriff Jagdbomber März April 1945 Artilleriebeschuss",
+  "Heilbronn 100th Infantry Division April 1945 Neckar crossing official history"
+ ],
+ "researched": "2026-12-23"
+}

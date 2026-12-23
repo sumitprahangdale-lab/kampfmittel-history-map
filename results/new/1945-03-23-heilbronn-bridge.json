@@ -1,0 +1,34 @@
+{
+ "date": "1945-03-23",
+ "place": "Heilbronn, railway bridge over the Neckar",
+ "lat": 49.1427,
+ "lon": 9.2109,
+ "locPrecision": "site",
+ "missionClass": "fighter-bomber",
+ "targetType": "bridge",
+ "force": "US 27th, 86th and 358th Fighter Groups",
+ "summary": "Six fighter-bomber attacks on the Neckar railway bridge between main station and marshalling yard; some bombs did not explode.",
+ "short": "Six P-47 formations bombed the railway bridge between main station and marshalling yard. In one attack with 22 semi-armour-piercing bombs, two did not explode. One bridge arch was reported collapsed.",
+ "long": "Formations of P-47s attacked the railway bridge between the main station and the marshalling yard from 10:45 until about 18:15. At 13:04 to 14:15 eight aircraft dropped 24 bombs from only 300 to 400 feet. At 17:25 to 18:15 twelve aircraft of the 365th Squadron, 358th Fighter Group, dropped 22 semi-armour-piercing bombs: two of them did not explode, one ricocheted, and two fell unobserved. Two bombs hit another bridge to the north-east. At 17:45 bombs also cut the tracks west of the bridge, and incendiaries set wagons in the yard on fire [1]. Near misses destroyed buildings west of the bridge. For possible ordnance, the source thus records failed semi-armour-piercing bombs near the bridge. The same day a Beaufighter strafed a factory at night, and a train at Klingenberg was bombed [1].",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Heilbronn 1944/45 (Bläsi/Schrenk), Online-Publikationen 20",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "US tactical air force operations reports, as evaluated by Bläsi and Schrenk",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/20-blaesi-1944.pdf",
+   "page": "123-124",
+   "supports": "all attacks of the day, bomb types and numbers, bombs that did not explode",
+   "quote": "Sie warfen 22 halbpanzerbrechende Sprengbomben ab"
+  }
+ ],
+ "rating": "moderate",
+ "why": "A city archive publication based on US reports; no second independent origin was found.",
+ "searched": [
+  "Heilbronn Stadtarchiv Chronik 1945 Luftangriff Jagdbomber März April 1945 Artilleriebeschuss",
+  "Heilbronn 100th Infantry Division April 1945 Neckar crossing official history"
+ ],
+ "researched": "2026-12-23"
+}

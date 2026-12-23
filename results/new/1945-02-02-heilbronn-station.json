@@ -1,0 +1,34 @@
+{
+ "date": "1945-02-02",
+ "place": "Heilbronn, station",
+ "lat": 49.1403,
+ "lon": 9.22,
+ "locPrecision": "town",
+ "missionClass": "fighter-bomber",
+ "targetType": "railway",
+ "force": "US 358th Fighter Group",
+ "summary": "Two attacks by 22 P-47 of the 358th Fighter Group on Heilbronn station; three bombs did not explode.",
+ "short": "Two groups of P-47s bombed and strafed Heilbronn station in the morning and afternoon. Three bombs aimed at locomotives did not explode. Barges on the Neckar were strafed too.",
+ "long": "Between 08:15 and 09:30 twelve P-47s of the 366th Squadron, 358th Fighter Group, attacked Heilbronn station. Three high-explosive bombs aimed at three locomotives did not explode, three more fell without observed result, and three others destroyed eight wagons. Between 14:45 and 15:31 ten P-47s of the 365th Squadron dropped all their bombs on the station area, claimed six buildings and ten wagons destroyed, and strafed eight barges on the Neckar [1]. The source therefore records unexploded bombs in the station area on that day. It gives no bomb weight, and their later fate is not stated.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Heilbronn 1944/45 (Bläsi/Schrenk), Online-Publikationen 20",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "US tactical air force operations reports, as evaluated by Bläsi and Schrenk",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/20-blaesi-1944.pdf",
+   "page": "117",
+   "supports": "both attacks, units, times, the three bombs that did not explode",
+   "quote": "drei Sprengbomben auf drei Lokomotiven im Bahnhof Heilbronn"
+  }
+ ],
+ "rating": "moderate",
+ "why": "A city archive publication based on US reports; no second independent origin was found.",
+ "searched": [
+  "Heilbronn Stadtarchiv Chronik 1945 Luftangriff Jagdbomber März April 1945 Artilleriebeschuss",
+  "Heilbronn 100th Infantry Division April 1945 Neckar crossing official history"
+ ],
+ "researched": "2026-12-23"
+}
