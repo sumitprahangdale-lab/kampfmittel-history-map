@@ -21,6 +21,16 @@ def common_checks(k, r):
             if not s.get(f): er(f"source {s.get('n')}: {f} is missing")
         if s.get("tier") not in TIER: er(f"source {s.get('n')}: tier must be A, B, C or D")
         if s.get("kami") is None and not re.match(r"https?://[^\s/]+\.[^\s]+", str(s.get("url"))): er(f"source {s.get('n')}: needs the url that was opened")
+        c = s.get("claims")
+        if s.get("kami") is None and c is None and str(r.get("researched", "")) >= "2026-12-24": er(f"source {s.get('n')}: claims are missing (what this source states about date, place, force, aircraft, tons, target)")
+        if c is not None:
+            if not isinstance(c, dict) or not c: er(f"source {s.get('n')}: claims must be an object with at least one detail")
+            else:
+                for f, v in c.items():
+                    if f not in ("date", "place", "lat", "lon", "force", "aircraft", "aircraftCount", "tons", "target"): er(f"source {s.get('n')}: unknown claim {f}")
+                    elif f in ("lat", "lon", "aircraftCount", "tons") and not isinstance(v, (int, float)): er(f"source {s.get('n')}: claim {f} must be a number")
+                    elif f == "date" and not re.fullmatch(r"19[34]\d-\d\d-\d\d", str(v)): er(f"source {s.get('n')}: claim date must be YYYY-MM-DD")
+                if ("lat" in c) != ("lon" in c): er(f"source {s.get('n')}: claims need both lat and lon")
         if words(s.get("quote")) > 14: er(f"source {s.get('n')}: quote is over 14 words")
     for m in re.findall(r"\[(\d+)\]", str(r.get("long"))):
         if int(m) not in ns: er(f"[{m}] in the long summary has no source")

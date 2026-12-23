@@ -35,6 +35,7 @@ var RSC=(()=>{
     if (!KHM.isOwner) return; await load(); const k=noteOf(e); if(!k||!box.isConnected) return;
     if (e.research&&e.research.researched>=ix.notes[k].on) return;
     let r=notes[k]; try{ r=r||(notes[k]=await get("notes/"+k+".json")); }catch{ return; } if(!box.isConnected) return;
+    if(typeof XC!=="undefined") XC.render(e,r);
     const real=(e._members||[e]).map(m=>S.events.find(x=>x._id===m._id)).filter(Boolean), sg=(r.suggestions||[]).filter((s,i)=>!hid.has(k+"#"+i));
     box.innerHTML=`<div class="find" style="border-left:3px solid var(--sel)"><b>Research <span class="hint">only you see this until you publish it</span></b>${body(r)}
       ${sg.map(s=>{ const i=r.suggestions.indexOf(s); return `<div class="find"><b>Suggested ${esc({location:"position",date:"date",targetType:"target type",summary:"summary",aircraftCount:"number of aircraft"}[s.field]||s.field)}</b><span>${s.field==="location"?`${s.lat.toFixed(4)}, ${s.lon.toFixed(4)} (${esc(s.precision)}), ${km(e.lat,e.lon,s.lat,s.lon).toFixed(1)} km from the present point`:esc(s.to)}</span><span class="hint">${esc(s.why)} ${(s.sources||[]).map(n=>`[${+n}]`).join(" ")}</span><div class="row"><button class="btn" data-rsok="${i}">Accept</button><button class="btn" data-rsno="${i}">Reject</button></div></div>`; }).join("")}

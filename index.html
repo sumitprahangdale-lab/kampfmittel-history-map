@@ -839,6 +839,7 @@ table.ord tr.main:hover td{background:color-mix(in srgb,var(--ink) 4%,transparen
 .risk{display:flex;align-items:center;gap:10px;padding:10px;border-radius:4px;border-left:4px solid var(--muted);background:var(--bg)}
 .risk.high{border-color:var(--crit)}.risk.medium{border-color:var(--warn)}.risk.low{border-color:var(--ok)}
 .risk .lvl{font-family:var(--f-display);font-size:20px;text-transform:uppercase}
+.xcwrap{overflow-x:auto;margin:4px 0}.xctab{border-collapse:collapse;font-size:12.5px;width:100%;min-width:560px}.xctab th,.xctab td{border-top:1px solid var(--line);padding:4px 6px;text-align:left;vertical-align:top}.xctab thead th{font-weight:600;color:var(--muted);font-size:11.5px;text-transform:uppercase;letter-spacing:.03em}.xctab th[scope=row]{font-weight:600;max-width:190px}.xctab th[scope=row] .hint{display:block;font-weight:400;font-size:11px}.xctab tr.ext th[scope=row]{border-left:3px solid var(--sel)}.xc-ok{color:var(--ok)}.xc-diff{color:var(--crit);font-weight:600;background:color-mix(in srgb,var(--crit) 8%,transparent)}.xc-na{color:var(--muted)}
 .find{padding:8px 10px;border:1px solid var(--line);border-radius:4px;display:flex;flex-direction:column;gap:3px}
 .find b{font-weight:600}
 ul.steps{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:3px;font-size:13px}
@@ -1221,7 +1222,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261223-1700"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261223-2100"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js?v=20261223f"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -3579,7 +3580,7 @@ async function openSource(e, pageOverride){
       setTimeout(()=>{ $("#mn2-prev")&&($("#mn2-prev").onclick=()=>openSource(all[i-1])); $("#mn2-next")&&($("#mn2-next").onclick=()=>openSource(all[i+1]));
         document.querySelectorAll("[data-mn2]").forEach(bt=>bt.onclick=()=>{ const id=bt.dataset.mn2; if(id===e.sourceId) return; const nx=all.find(x=>x.sourceId===id&&x.date>=e.date)||all.find(x=>x.sourceId===id); openSource(nx); }); },0); } }
   { const c=confOf(e); if(c!=null) h+=`<div class="row"><span class="conf ${confCls(c)}" style="margin-left:0">Confidence ${c} / 100</span><span class="hint">${esc((REV.why.get(e._id)||[]).join(" · "))}</span></div>`; }
-  h += `<div id="rs-ev"></div>`;
+  h += `<div id="xc-ev"></div><div id="rs-ev"></div>`;
   let links = "";
   const pv = src.pagesAssetId && page && canRead(src.pagesAssetId);
   if (pv){
@@ -3596,7 +3597,7 @@ async function openSource(e, pageOverride){
   if (S.canWrite) links = `<button class="btn" id="ev-edit">Edit event</button>` + links;
   body.innerHTML = h; foot.innerHTML = (links || `<span class="hint">No link stored for this source.</span>`) + (KHM.isOwner?"":`<button class="btn" id="ms-flag" style="margin-left:auto">⚑ Report a wrong location</button>`);
   $("#ms-flag")&&($("#ms-flag").onclick=()=>{ $("#m-source").hidden=true; openFlag(e); });
-  openModal("#m-source"); if(typeof RSC!=="undefined") RSC.event(e);
+  openModal("#m-source"); if(typeof XC!=="undefined") XC.render(e); if(typeof RSC!=="undefined") RSC.event(e);
   if (pv){
     try{
       const pages = await loadPages(src); const txt = pages[page-1]??"(page not stored)";
@@ -4145,8 +4146,9 @@ function subscribe(col, onDocs){
   claude.use("assets").then(a=>{ S.assets=a; if(!a) $("#srchint").textContent=""; });
 })();
 </script>
-<script src="targets.js?v=20261223f"></script>
-<script src="offshore.js?v=20261223f"></script>
-<script src="research.js?v=20261223f"></script>
+<script src="targets.js?v=20261223g"></script>
+<script src="offshore.js?v=20261223g"></script>
+<script src="research.js?v=20261223g"></script>
+<script src="xcheck.js?v=20261223g"></script>
 </body>
 </html>

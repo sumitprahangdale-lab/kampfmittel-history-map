@@ -36,9 +36,11 @@ Landesarchiv Baden-Württemberg and LEO-BW, city archives and city histories, Bu
      "short":"up to 60 words","long":"40 to 350 words, with [1] references. State what is certain, what is not, and what it means for possible ordnance only if a source names bomb types or fuzes.",
      "disagreements":["…"],
      "suggestions":[{"field":"location","lat":48.79,"lon":9.23,"precision":"site","why":"…","sources":[1]},{"field":"date","to":"1944-09-05","why":"…","sources":[2]}],
-     "sources":[{"n":1,"tier":"A","title":"…","publisher":"…","origin":"…","url":"https://…","page":"12","supports":"what it confirms","quote":"optional"},
+     "sources":[{"n":1,"tier":"A","title":"…","publisher":"…","origin":"…","url":"https://…","page":"12","supports":"what it confirms","quote":"optional","claims":{"date":"1944-09-05","place":"Stuttgart","aircraftCount":36}},
                 {"n":2,"tier":"B","title":"THOR database","publisher":"US Air Force","origin":"THOR","kami":"thor-1944-…","supports":"…"}],
      "rating":"moderate","why":"one sentence","searched":["queries used"],"researched":"YYYY-MM-DD"}
+
+Cross-check: every source that is not a KAMI record gets a `claims` object with the details that this source itself states about the attack, and nothing else: `{"date":"1944-09-05","place":"Stuttgart-Untertürkheim","lat":48.78,"lon":9.25,"force":"Eighth AF","aircraft":"B-17","aircraftCount":36,"tons":110,"target":"marshalling yard"}`. Leave out every key the source does not give (lat and lon only if the source names a site you can place). Never copy a value from KAMI or another source into it. KAMI shows these side by side with its own records, so the owner can see for each detail which source agrees and which differs. Every difference also goes into `disagreements`. KAMI records cited with `kami` need no claims.
 
 Suggestions are optional; possible fields are location, date, targetType, summary, aircraftCount (others than location use `to`). KAMI records are cited with `kami` (event id, or document title and page) instead of `url`. Sources are ordered by tier, A first, and numbered in that order.
 
