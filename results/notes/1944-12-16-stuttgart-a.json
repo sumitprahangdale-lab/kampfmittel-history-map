@@ -1,0 +1,68 @@
+{
+ "eventIds": [
+  "thor-1944-12-16-8501",
+  "carter-1944-12-16-570-53"
+ ],
+ "date": "1944-12-16",
+ "place": "Stuttgart",
+ "short": "US raid of 16 December 1944 on a Stuttgart marshalling yard in very poor weather. THOR and the Combat Chronology agree almost exactly: 80 and 81 B-17s. A US Air Force photo caption claims direct hits although cloud hid the target.",
+ "long": "A caption on a US Air Force photograph, held under National Archives number 342-FH-3A22540, says B-17s of the 8th Air Force scored direct hits on Stuttgart marshalling yards on 16 December 1944. It adds that cloud hid the target when the bombs were released [1].\n\nThe Combat Chronology describes Mission 752: 236 B-17s were sent out, many turned back because of the weather, 81 hit the marshalling yard at Stuttgart and 33 the yard at 'Bietingheim' [2]. The 1991 edition agrees in short form [3]. THOR has 80 B-17s with 187 t of high explosive, 39 t of incendiaries and 6 t of fragmentation bombs [4]. The American Air Museum notes the many aborts [5].\n\nDate, force, size and type of target are certain. None of the opened sources says which of the yards in the Stuttgart area was meant, so no better position is suggested. With the target under cloud, bombs may lie well away from the railway; the claim of direct hits comes from the attacker. No opened source names bomb fuzes.",
+ "disagreements": [],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "B-17s over Stuttgart marshalling yards, 16 December 1944 (photo 342-FH-3A22540)",
+   "publisher": "Forces War Records, from US National Archives",
+   "origin": "US Air Force photo captions",
+   "url": "https://uk.forceswarrecords.com/document/48692923",
+   "supports": "Date, target, cloud over the target",
+   "quote": "score direct hits on Stuttgart marshalling yards"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 410",
+   "page": "410",
+   "supports": "81 B-17s hit the marshalling yard, many aborts"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 570",
+   "page": "570",
+   "supports": "Stuttgart marshalling yard bombed"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-16-8501",
+   "supports": "80 B-17s, marshalling yard, tonnage including 6 t fragmentation"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "8th Air Force mission 752",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission data",
+   "url": "https://www.americanairmuseum.com/mission/462",
+   "supports": "Marshalling yards, poor weather"
+  }
+ ],
+ "rating": "strong",
+ "why": "An official photo caption, the Combat Chronology and THOR agree on date, force and target.",
+ "searched": [
+  "16 December 1944 B-17 group mission Stuttgart Bietigheim 3rd Air Division results marshalling yard"
+ ],
+ "researched": "2026-12-23"
+}

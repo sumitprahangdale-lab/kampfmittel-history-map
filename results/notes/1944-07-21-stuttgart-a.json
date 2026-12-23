@@ -1,0 +1,70 @@
+{
+ "eventIds": [
+  "thor-1944-07-21-6891",
+  "carter-1944-07-21-445-22"
+ ],
+ "date": "1944-07-21",
+ "place": "Stuttgart",
+ "short": "On 21 July 1944 US bombers struck Stuttgart as an alternative target during a large mission to southern Germany. The Combat Chronology counts 40 B-17s, THOR 126 aircraft. A lead source names Zuffenhausen.",
+ "long": "The Combat Chronology says that 40 of 241 B-17s sent out in one of four forces hit Stuttgart; others of the same force hit Regensburg [1]. The 1991 edition mentions targets of opportunity in the Stuttgart area for the whole mission of 960 bombers [2]. The American Air Museum lists Stuttgart as an opportunistic target, an industrial complex, with 97 tons [4].\n\nTHOR has 126 B-17s and B-24s, 198 t of high explosive and 111 t of incendiaries on the city area [3]. This is three times the Chronology's number. THOR may include bombers from other forces that dropped on the wider area, but no opened source shows this.\n\nWikipedia gives the time as 11:04 to 11:12, the district as Zuffenhausen, 25 aircraft, 31 dead and 29 injured [5]. That is a lead without a named source. The date is certain. The exact place inside the city is not. No opened source names bomb fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 126, Combat Chronology 40, Wikipedia 25.",
+  "Tonnage: THOR 309 t, American Air Museum 97 tons."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 811",
+   "page": "811",
+   "supports": "40 B-17s hit Stuttgart"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 445",
+   "page": "445",
+   "supports": "Targets of opportunity in the Stuttgart area"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-07-21-6891",
+   "supports": "Date, city area, 126 aircraft, tonnage"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission 486",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission data",
+   "url": "https://americanairmuseum.com/mission/193",
+   "supports": "Stuttgart as opportunistic target, industrial complex, 97 tons"
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Zuffenhausen, times, casualties"
+  }
+ ],
+ "rating": "strong",
+ "why": "The Combat Chronology and THOR agree on date, force and city; number of aircraft and district stay open.",
+ "searched": [
+  "21 July 1944 bomb group diverted Regensburg bombed Stuttgart target of opportunity B-17 Zuffenhausen Luftangriff 21. Juli 1944 Stuttgart"
+ ],
+ "researched": "2026-12-23"
+}

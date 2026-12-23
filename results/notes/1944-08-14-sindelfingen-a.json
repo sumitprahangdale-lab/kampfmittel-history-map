@@ -1,0 +1,79 @@
+{
+ "eventIds": [
+  "thor-1944-08-14-7045"
+ ],
+ "date": "1944-08-14",
+ "place": "Sindelfingen",
+ "short": "US raid of 14 August 1944 on the Daimler-Benz works at Sindelfingen. Cloud stopped two of three formations; one box of twelve B-17s of the 457th Bomb Group bombed. Local history reports six dead and no decisive damage.",
+ "long": "The Combat Chronology counts 12 B-17s on Sindelfingen [1]. The 457th Bomb Group explains the number. It flew three boxes of twelve aircraft against the Daimler-Benz works. Cloud over the Stuttgart area kept the lead and high boxes from bombing, and they went on to the airfield at Haguenau. Only the low box bombed the works, from 24,200 feet [3]. THOR has 48 B-17s and 120 t of high explosive [2], four times as many aircraft.\n\nThe American Air Museum lists Sindelfingen with 30 tons, but as an airfield [4]. Horst Zecha, writing for the city museum and archive project, says the works were not decisively hit and six people died [5].\n\nDate and target are certain, and the small number of aircraft is well supported by two independent sources. Where the bombs fell if not on the works is not stated. The bomb types are not named beyond THOR's high explosive. No opened source names bomb fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 48, Combat Chronology and unit account 12.",
+  "Tonnage: THOR 120 t, American Air Museum 30 tons."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 12,
+   "why": "Two independent sources give twelve aircraft over the target.",
+   "sources": [
+    1,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 227",
+   "page": "227",
+   "supports": "12 B-17s hit Sindelfingen"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-08-14-7045",
+   "supports": "Date, Daimler-Benz works, 48 B-17s, 120 t high explosive"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Mission No. 109, 14 August 1944",
+   "publisher": "457th Bomb Group Association",
+   "origin": "457th Bomb Group records",
+   "url": "https://457thbombgroupassoc.org/mission-no-109/",
+   "supports": "Only the low box of twelve bombed the works, from 24,200 feet",
+   "quote": "The exception was the Stuttgart area"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission 552",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission data",
+   "url": "https://americanairmuseum.com/mission/259",
+   "supports": "Sindelfingen, 30 tons, listed as airfield"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Bombenhagel auf Sindelfingen: Vor 80 Jahren ist das Daimlerwerk in Asche gelegt worden",
+   "publisher": "Stuttgarter Zeitung, text by Horst Zecha",
+   "origin": "Stadtarchiv Sindelfingen",
+   "url": "https://www.stuttgarter-zeitung.de/lokales/boeblingen/bombenhagel-auf-sindelfingen-vor-80-jahren-ist-das-daimlerwerk-in-asche-gelegt-worden-78951794.html",
+   "supports": "Works not decisively hit, six dead"
+  }
+ ],
+ "rating": "strong",
+ "why": "The Combat Chronology, THOR, the unit account and local history agree on date and target.",
+ "searched": [
+  "Eighth Air Force 14 August 1944 mission Stuttgart/Echterdingen airfield B-17 Sindelfingen bombed"
+ ],
+ "researched": "2026-12-23"
+}

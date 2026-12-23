@@ -1,0 +1,79 @@
+{
+ "eventIds": [
+  "thor-1942-05-05-4200",
+  "thor-1942-05-05-4201"
+ ],
+ "date": "1942-05-05",
+ "place": "Stuttgart",
+ "short": "Second RAF raid on Stuttgart in a row, 5/6 May 1942, confirmed by the Air Ministry communiqué, which lists four bombers missing. Lead sources say most bombs fell at the Lauffen decoy and in woods west of the city.",
+ "long": "The Air Ministry communiqué, printed on 7 May 1942, says bombers attacked industrial objectives at Stuttgart and other targets in southern Germany the night before, and that four bombers were missing [2]. THOR has 58 aircraft on the city area with 45 t of high explosive and 70 t of incendiaries, and one on the Bosch magneto works with 2 t [1].\n\nAn account of a lost Wellington of 150 Squadron gives 77 aircraft, no cloud but ground haze, and most bombs at the decoy site of Lauffen [3]. A privately copied campaign diary agrees on 77 aircraft and says the nearest bombs fell in woods west of the city; it counts three Wellingtons and a Stirling lost, which matches the four of the communiqué [4]. Wikipedia names these woods as the Kräherwald and reports no casualties [5].\n\nThe raid and its date are certain. That the city was largely missed rests on lead sources and one squadron account that share an origin. If correct, the point in central Stuttgart shows only the aim. No opened source names bomb fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 59, squadron account and campaign diary copy 77.",
+  "Losses: communiqué 4, squadron account 7."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 77,
+   "why": "The squadron account gives 77 for the raid; THOR covers only part of it.",
+   "sources": [
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1942-05-05-4200, thor-1942-05-05-4201",
+   "supports": "Date, city area and Bosch works, 59 aircraft, tonnage"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Most devastating raid on Hamburg, 7 May 1942, p. 7",
+   "publisher": "Auckland Star (Papers Past)",
+   "origin": "Air Ministry communiqué",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/AS19420507.2.89",
+   "supports": "Attack on Stuttgart on the night of 5/6 May, four bombers missing",
+   "quote": "Four of our bombers are missing."
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Wellington III X3407, 150 Squadron",
+   "publisher": "Aircrew Remembered",
+   "origin": "Bomber Command Campaign Diary",
+   "url": "https://www.aircrewremembered.com/bell-ronald.html",
+   "supports": "77 aircraft, most bombs at the Lauffen decoy, haze"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bomber Command missions day by day (private copy, page shows no source)",
+   "publisher": "Private website",
+   "origin": "Bomber Command Campaign Diary",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/249651-bombercommand0749.html",
+   "supports": "77 aircraft, bombs in woods west of the city, losses"
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Kräherwald, no casualties"
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the Air Ministry communiqué agree on date and target; where the bombs fell is less certain.",
+ "searched": [
+  "4/5 May 1942 Bomber Command Stuttgart Bosch factory decoy Lauffen",
+  "Air Ministry communique May 1942 Stuttgart Bosch works three nights raid"
+ ],
+ "researched": "2026-12-23"
+}

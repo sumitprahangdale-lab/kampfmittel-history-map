@@ -1,0 +1,99 @@
+{
+ "eventIds": [
+  "thor-1944-07-19-6806"
+ ],
+ "date": "1944-07-19",
+ "place": "Sindelfingen",
+ "short": "The 'airdrome at Sindelfingen' in THOR is very probably Böblingen airfield, which lies between both towns. Press reports call 19 July 1944 the first US daytime raid on it; an aerial photo shows hits in the lower town of Böblingen.",
+ "long": "THOR records 72 B-24s with 129 t of incendiaries on an airdrome at Sindelfingen [2]. The American Air Museum has no Sindelfingen entry for this mission but lists the airfield at Böblingen as an opportunistic target with 137.4 tons, a similar amount [3]. The Combat Chronology mentions four airfields among the targets without names [1].\n\nTwo newspaper articles confirm the raid locally. One calls it the first US daytime raid on the airfield Stuttgart-Böblingen [4]. The other describes an aerial photograph taken from 5,791 metres: few hits near the hangars, but impacts in the lower town of Böblingen along Bahnhofstraße [5]. Only the opening of that article was readable.\n\nThe local press account of raids on Sindelfingen places the first targeted attack on the Daimler-Benz works on 9 August, not in July [6]. This supports the airfield as target. A second THOR record of the same day, 90 B-24s with high explosive on an airdrome at 'Stuttgart', may belong to the same raid. If so, both incendiaries and high explosive fell here. No opened source names bomb fuzes.",
+ "disagreements": [
+  "Place name: THOR Sindelfingen, all other sources Böblingen."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 48.6903,
+   "lon": 8.9958,
+   "precision": "site",
+   "why": "The airfield bombed that day was Böblingen; the airfield directory prints its position.",
+   "sources": [
+    3,
+    4,
+    7
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 807",
+   "page": "807",
+   "supports": "Mission 482 with four airfields among its targets"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-07-19-6806",
+   "supports": "Date, airdrome, 72 B-24s, 129 t incendiaries"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "8th Air Force mission 482",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission data",
+   "url": "https://americanairmuseum.com/mission/189?page=2",
+   "supports": "Böblingen airfield as opportunistic target, 137.4 tons; no Stuttgart entry"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Bombenfunde im Kreis Böblingen",
+   "publisher": "Stuttgarter Zeitung",
+   "origin": "Local airfield historian, as cited by Stuttgarter Zeitung",
+   "url": "https://www.stuttgarter-zeitung.de/lokales/boeblingen/bombenfunde-im-kreis-boeblingen-warum-unter-boeblingen-und-sindelfingen-so-viele-blindgaenger-schlummern-79005509.html",
+   "supports": "First US daytime raid on Stuttgart-Böblingen airfield on 19 July 1944"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Vor 80 Jahren in Böblingen: Als die Klemm-Werke zerstört wurden (only opening and caption readable)",
+   "publisher": "Stuttgarter Zeitung",
+   "origin": "US Army photograph, as captioned by Stuttgarter Zeitung",
+   "url": "https://www.stuttgarter-zeitung.de/lokales/boeblingen/vor-80-jahren-in-boeblingen-als-die-klemm-werke-zerstoert-wurden-78998632.html",
+   "supports": "Aerial photo of the raid of 19 July 1944, hits in the lower town along Bahnhofstraße"
+  },
+  {
+   "n": 6,
+   "tier": "C",
+   "title": "Bombenhagel auf Sindelfingen: Vor 80 Jahren ist das Daimlerwerk in Asche gelegt worden",
+   "publisher": "Stuttgarter Zeitung, text by Horst Zecha",
+   "origin": "Stadtarchiv Sindelfingen",
+   "url": "https://www.stuttgarter-zeitung.de/lokales/boeblingen/bombenhagel-auf-sindelfingen-vor-80-jahren-ist-das-daimlerwerk-in-asche-gelegt-worden-78951794.html",
+   "supports": "First targeted attack on the Daimler-Benz works was on 9 August 1944"
+  },
+  {
+   "n": 7,
+   "tier": "D",
+   "title": "Böblingen airfield 1915-1945",
+   "publisher": "mil-airfields.de",
+   "origin": "mil-airfields.de",
+   "url": "https://www.mil-airfields.de/de/flugplatz-boeblingen-us-army.htm",
+   "supports": "Position of the airfield, N 48 41 25, E 008 59 45"
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, the American Air Museum and local press agree on date and an airfield at Böblingen/Sindelfingen.",
+ "searched": [
+  "19 July 1944 Eighth Air Force mission 482 B-24 targets of opportunity airfield Sindelfingen Böblingen",
+  "19 July 1944 B-24 bomb group mission Böblingen airfield group history bombs"
+ ],
+ "researched": "2026-12-23"
+}

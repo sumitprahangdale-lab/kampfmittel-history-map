@@ -1,0 +1,59 @@
+{
+ "eventIds": [
+  "thor-1942-11-22-4636"
+ ],
+ "date": "1942-11-22",
+ "place": "Stuttgart",
+ "short": "RAF raid of 22/23 November 1942 meant for Stuttgart that fell largely on the Filder communities to the south. The city history of Sindelfingen records bombs and air mines in its forest east of the town.",
+ "long": "The date and the target city are certain. THOR records a city-area attack by 91 aircraft with 150 t of high explosive and 262 t of incendiaries [2]. A newspaper of 25 November 1942 prints the Air Ministry statement: ten bombers missing, several squadrons of Stirlings with 30 tons of incendiaries, and the Bosch and Daimler-Benz works named as targets [3].\n\nThe most useful source is local. A text of the city of Sindelfingen, based on the mayor's chronicle, a forester's report and the newspaper of the time, says the raid mainly struck the Filder communities. Bombs and air mines also fell in the Sindelfingen city forest, among other places at Kaufwald, Dreibrücklesrain, Sindelfinger Spitz, Jägerpfad and Seehau. One air mine stripped the oaks over about one hectare [1].\n\nA squadron history gives the whole force as 222 aircraft, says cloud and haze hid the city, and names Vaihingen, Rohr, Möhringen and Plieningen, with 28 dead and 71 injured [4].\n\nFor ordnance work the bombed area lies mostly south and south-west of the city, not at the centre point KAMI shows. No opened source names bomb fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 91, squadron history 222.",
+  "Deaths: 28 in the squadron history, 33 names in the newspaper of 28 November 1942 as reported by the city of Sindelfingen."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "November 1942 (Sindelfingen im Krieg)",
+   "publisher": "Stadt Sindelfingen, text by Horst Zecha",
+   "origin": "Town chronicle and forestry report, Sindelfingen",
+   "url": "https://sindelfingen.de/site/Sindelfingen-Internet/get/params_E-594907158/23476566/November%201942.pdf",
+   "supports": "Bombs and air mines in the Sindelfingen forest, main weight on the Filder communities"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1942-11-22-4636",
+   "supports": "Date, city area, 91 aircraft, tonnage"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "R.A.F. Bombs Stuttgart, 25 November 1942, p. 5",
+   "publisher": "Grey River Argus (Papers Past)",
+   "origin": "Air Ministry statement",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/GRA19421125.2.45",
+   "supports": "Night of 22/23 November, ten bombers missing, targets Bosch and Daimler-Benz",
+   "quote": "Ten British bombers are missing from the raid."
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Wellington BK206, 22/23 November 1942",
+   "publisher": "115 Squadron private history site",
+   "origin": "Bomber Command Campaign Diary",
+   "url": "https://115squadron-raf.be/crews/Wellington%20Mk%20III%20-%20BK206%20-%20KO-R.html",
+   "supports": "222 aircraft, districts, casualties, weather"
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, the city of Sindelfingen and the Air Ministry statement agree on date and target; the size of the force does not.",
+ "searched": [
+  "Luftangriff Stuttgart 22. November 1942 Vaihingen Rohr Möhringen Hauptbahnhof Tote Bomber Command 222 Flugzeuge"
+ ],
+ "researched": "2026-12-23"
+}

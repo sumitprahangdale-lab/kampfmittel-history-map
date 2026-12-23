@@ -1,0 +1,60 @@
+{
+ "eventIds": [
+  "thor-1942-05-04-4196",
+  "thor-1942-05-04-4197"
+ ],
+ "date": "1942-05-04",
+ "place": "Stuttgart",
+ "short": "First of three RAF raids on Stuttgart on successive nights, 4/5 May 1942. The Bosch works were the target but, according to a copied campaign diary, were not hit. Many bombs fell at a decoy site near Lauffen am Neckar.",
+ "long": "THOR has two records: 68 aircraft on the city area with 29 t of high explosive and 102 t of incendiaries, and 15 aircraft on the Bosch magneto works with 17 t [1]. A newspaper of 7 May 1942 reports that bombers were over Stuttgart 'for the second night in succession' on 5/6 May, which confirms a raid on 4/5 May [2].\n\nThe details come from a privately copied campaign diary and Wikipedia, which goes back to the same diary. They give 121 aircraft and full cloud cover. The Bosch works were not hit, and bombs were scattered over Stuttgart and the countryside. 13 people died, 12 of them through a single 4,000-lb bomb in Zuffenhausen. A decoy site near Lauffen, about 15 miles north, drew many bombs [3][4].\n\nThe raid itself is well supported. Where the bombs fell rests on lead sources with one origin. If they are right, the point in central Stuttgart describes the aim, not the result, and Lauffen and Zuffenhausen deserve attention. No opened source names bomb fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 83, campaign diary copy 121."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1942-05-04-4196, thor-1942-05-04-4197",
+   "supports": "Date, city area and Bosch works, 83 aircraft, tonnage"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Wide Range, 7 May 1942, p. 3",
+   "publisher": "Wairarapa Times-Age (Papers Past)",
+   "origin": "Wartime press report from London",
+   "url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/WAITA19420507.2.33",
+   "supports": "5/6 May was the second Stuttgart night in a row",
+   "quote": "over Stuttgart for the second night in succession"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bomber Command missions day by day (private copy, page shows no source)",
+   "publisher": "Private website",
+   "origin": "Bomber Command Campaign Diary",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/249651-bombercommand0749.html",
+   "supports": "121 aircraft, Bosch not hit, Lauffen decoy, casualties"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Same figures, times 00:33 to 02:43"
+  }
+ ],
+ "rating": "moderate",
+ "why": "THOR records the raid and a wartime report confirms the night indirectly; all details rest on lead sources.",
+ "searched": [
+  "4/5 May 1942 Bomber Command Stuttgart Bosch factory decoy Lauffen 121 aircraft Zuffenhausen campaign diary",
+  "Air Ministry communique May 1942 Stuttgart Bosch works three nights raid"
+ ],
+ "researched": "2026-12-23"
+}

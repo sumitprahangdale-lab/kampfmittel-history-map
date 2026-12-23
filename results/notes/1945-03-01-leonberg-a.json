@@ -1,0 +1,51 @@
+{
+ "eventIds": [
+  "thor-1945-03-01-10163"
+ ],
+ "date": "1945-03-01",
+ "place": "Leonberg",
+ "short": "About two dozen B-26 Marauders bombed Leonberg at about 15:20 on 1 March 1945 and killed 19 people. A press account lists 12 bombs with delay fuses and says about two thirds of the bombs fell in fields at the Hasenbrünnele.",
+ "long": "THOR records B-26s over a marshalling yard at Leonberg on 1 March 1945 with 174 t of high explosive [1]. A detailed newspaper account confirms the raid. Based partly on the memoirs of a local flak officer, it gives the time as about 15:20 and the force as about two dozen Marauders [2].\n\nIt counts about 70 high-explosive bombs, 20 'Flammenstrahlbomben' (a kind of fire bomb) and 12 bombs with delay fuses. One of these exploded after midnight. The crews released a few seconds early, so about two thirds of the bombs fell in fields at the Hasenbrünnele. In the town, Goethestraße, Graf-Eberhard-Straße, Eltinger Straße and Untere Marktstraße were hit, and Eltingen less severely. 20 houses were destroyed, about 300 damaged and 19 people killed [2]. A second article confirms the date and the 19 dead [3].\n\nThe use of delay fuses and the wide spread over fields matter for ordnance work. The numbers rest on one account. THOR's 174 t is far more than about a hundred bombs would weigh, so one of the two is wrong or THOR covers more than this attack. The attacking unit is not confirmed.",
+ "disagreements": [
+  "Bomb load: THOR 174 t, the local account about 100 bombs."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-01-10163",
+   "supports": "Date, Leonberg, B-26s, 174 t high explosive"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Bombardierung am 1. März 1945: Der Tod kam aus dem blauen Himmel",
+   "publisher": "Stuttgarter Zeitung",
+   "origin": "Memoirs of a local flak officer and witnesses, as cited by Stuttgarter Zeitung",
+   "url": "https://www.stuttgarter-zeitung.de/lokales/boeblingen/bombardierung-am-1-maerz-1945-der-tod-kam-aus-dem-blauen-himmel-79003675.html",
+   "supports": "Time, force, bomb numbers, delay fuses, streets hit, 19 dead",
+   "quote": "etwa zwei Dutzend zweimotorige amerikanische Marauder-Bomber"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Bombardierung von Leonberg vor 80 Jahren (only opening readable)",
+   "publisher": "Stuttgarter Zeitung",
+   "origin": "Memoirs of a local flak officer and witnesses, as cited by Stuttgarter Zeitung",
+   "url": "https://www.stuttgarter-zeitung.de/lokales/boeblingen/bombardierung-von-leonberg-vor-80-jahren-der-tod-kam-bei-schoenstem-sonnenschein-78957546.html",
+   "supports": "Date and 19 dead"
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and a detailed local account agree on date, place and aircraft type; bomb numbers rest on the local account.",
+ "searched": [
+  "Leonberg Luftangriff 1. März 1945 Bahnhof Marauder Bomben Engelbergtunnel Tote Stadtarchiv",
+  "17th Bomb Group B-26 March 1 1945 Leonberg marshalling yard",
+  "SHAEF Communiques March 1945 Leonberg rail yards medium bombers"
+ ],
+ "researched": "2026-12-23"
+}

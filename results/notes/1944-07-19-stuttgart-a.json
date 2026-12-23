@@ -1,0 +1,68 @@
+{
+ "eventIds": [
+  "thor-1944-07-19-6807"
+ ],
+ "date": "1944-07-19",
+ "place": "Stuttgart",
+ "short": "THOR records 90 B-24s bombing an airdrome at Stuttgart on 19 July 1944. Other sources name only the airfield at Böblingen, then called Stuttgart-Böblingen, for that day. This record probably means Böblingen, but no source proves it.",
+ "long": "THOR gives 90 B-24s and 225 t of high explosive on an airdrome at Stuttgart, and a second record of 72 B-24s with 129 t of incendiaries on an airdrome at Sindelfingen [2]. The Combat Chronology confirms a large mission to south-western Germany that day with four airfields among the targets, but names no place [1].\n\nThe American Air Museum lists the airfield at Böblingen as an opportunistic target with 137.4 tons and has no entry for Stuttgart [3]. A local newspaper, drawing on an airfield historian, calls 19 July 1944 the first US daytime raid on the airfield 'Stuttgart-Böblingen' [4]. A second article shows an aerial photograph of that raid with hits in the lower town of Böblingen along Bahnhofstraße [5].\n\nBoth THOR records may therefore describe one raid on Böblingen airfield, one with high explosive and one with incendiaries. This is a reading, not a proven fact: Echterdingen, the other airfield near Stuttgart, is not named by any opened source for this day. The present point in the centre of Stuttgart is not supported by any of them. No opened source names bomb fuzes.",
+ "disagreements": [
+  "Place: THOR says Stuttgart, the other sources name Böblingen airfield."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 807",
+   "page": "807",
+   "supports": "Mission 482 with four airfields among its targets"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-07-19-6807",
+   "supports": "Date, airdrome, 90 B-24s, 225 t high explosive"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "8th Air Force mission 482",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission data",
+   "url": "https://americanairmuseum.com/mission/189?page=2",
+   "supports": "Böblingen airfield as opportunistic target, 137.4 tons; no Stuttgart entry"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Bombenfunde im Kreis Böblingen",
+   "publisher": "Stuttgarter Zeitung",
+   "origin": "Local airfield historian, as cited by Stuttgarter Zeitung",
+   "url": "https://www.stuttgarter-zeitung.de/lokales/boeblingen/bombenfunde-im-kreis-boeblingen-warum-unter-boeblingen-und-sindelfingen-so-viele-blindgaenger-schlummern-79005509.html",
+   "supports": "First US daytime raid on Stuttgart-Böblingen airfield on 19 July 1944"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Vor 80 Jahren in Böblingen: Als die Klemm-Werke zerstört wurden (only opening and caption readable)",
+   "publisher": "Stuttgarter Zeitung",
+   "origin": "US Army photograph, as captioned by Stuttgarter Zeitung",
+   "url": "https://www.stuttgarter-zeitung.de/lokales/boeblingen/vor-80-jahren-in-boeblingen-als-die-klemm-werke-zerstoert-wurden-78998632.html",
+   "supports": "Aerial photo of the raid of 19 July 1944, hits in the lower town along Bahnhofstraße"
+  }
+ ],
+ "rating": "moderate",
+ "why": "The date and an airfield as target are well supported, but only THOR names Stuttgart.",
+ "searched": [
+  "19 July 1944 Eighth Air Force mission 482 B-24 targets of opportunity airfield Sindelfingen Böblingen",
+  "19 July 1944 B-24 bomb group mission Böblingen airfield group history bombs"
+ ],
+ "researched": "2026-12-23"
+}

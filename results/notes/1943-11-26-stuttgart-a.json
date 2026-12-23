@@ -1,0 +1,59 @@
+{
+ "eventIds": [
+  "thor-1943-11-26-5469"
+ ],
+ "date": "1943-11-26",
+ "place": "Stuttgart",
+ "short": "RAF raid on Stuttgart in the night of 26/27 November 1943, flown as a diversion for a raid on Berlin. The IBCC Losses Database gives 178 aircraft, against 62 in THOR, and calls the bombing very scattered with little damage.",
+ "long": "THOR records a city-area attack by 62 Lancasters with 257 t of high explosive and 231 t of incendiaries [2]. The IBCC Losses Database, in the entry for a Halifax of 76 Squadron lost that night, describes a diversionary raid by 178 aircraft alongside a raid on Berlin. Six Halifaxes were lost, and the bombing was very scattered and caused little damage [1].\n\nWikipedia splits the 178 into 157 Halifaxes and 21 Lancasters. It places the raid between 20:25 and 21:12, names Bad Cannstatt, Untertürkheim and the Daimler works as areas hit, and counts 31 dead and 156 injured [3]. These local details rest on a lead source only.\n\nThe raid and its date are certain. The THOR entry understates the force and probably names the wrong main aircraft type, because Halifaxes were lost and the lead source makes them the large majority. Because the bombing was scattered, a single point in the city centre does not describe where bombs fell. No opened source names bomb fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 62 Lancasters, IBCC 178 aircraft including Halifaxes."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 178,
+   "why": "The IBCC Losses Database gives the size of the whole raid; THOR covers only part of it.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Whittle, Horace Raymond William (loss record 230268)",
+   "publisher": "International Bomber Command Centre Losses Database",
+   "origin": "National Archives AIR 27/651, as cited by IBCC",
+   "url": "https://losses.internationalbcc.co.uk/loss/230268/",
+   "supports": "178 aircraft, diversionary raid, scattered bombing, six Halifaxes lost",
+   "quote": "very scattered and caused little damage"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1943-11-26-5469",
+   "supports": "Date, city area, 62 Lancasters, tonnage"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Aircraft types, times, districts and casualties"
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the IBCC database agree on date, force and target; district details rest on a lead source.",
+ "searched": [
+  "26/27 November 1943 Stuttgart diversion raid 157 Halifaxes 21 Lancasters",
+  "IBCC Digital Archive Stuttgart 26 November 1943 Halifax log book operations Stuttgart diversion Berlin"
+ ],
+ "researched": "2026-12-23"
+}

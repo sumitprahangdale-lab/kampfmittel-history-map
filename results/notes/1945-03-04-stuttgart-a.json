@@ -1,0 +1,70 @@
+{
+ "eventIds": [
+  "thor-1945-03-04-10300",
+  "1945-03-04-stuttgart-marshalling-yard",
+  "1945-03-04-stuttgart-city-area"
+ ],
+ "date": "1945-03-04",
+ "place": "Stuttgart",
+ "short": "US raid of 4 March 1945 on Stuttgart as an alternative target, bombing by radar. The 458th Bomb Group reports 24 B-24s on the marshalling yard with 500-lb RDX bombs and M-17 incendiaries, results not seen.",
+ "long": "The Combat Chronology says weather kept the bombers from their main targets. Eleven B-24s bombed the marshalling yard at Stuttgart and 50 the city, mostly by H2X radar [1]. The two KAMI records taken from Aircrew Remembered repeat these numbers. THOR has 38 B-24s on the marshalling yard with 68 t of high explosive and 22 t of incendiaries [2].\n\nThe history of the 458th Bomb Group adds the bomb load. Its target was the airfield at Kitzingen; 24 aircraft then dropped on the Stuttgart marshalling yard by radar with unobserved results. The load was 152 RDX bombs of 500 lb and 99 M-17 incendiaries [3]. The 392nd Bomb Group bombed Pforzheim instead, and notes that aircraft of other groups bombed Stuttgart [4].\n\nWikipedia names Bad Cannstatt and Stuttgart-West, 10:20 to 10:28, with 50 dead and 135 injured [5]. That is a lead only.\n\nBombing by radar and with unseen results means the bombs may lie away from the railway. Which yard was meant is not stated. No opened source names bomb fuzes.",
+ "disagreements": [
+  "Aircraft on the marshalling yard: Combat Chronology 11, 458th Bomb Group 24, THOR 38."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1086",
+   "page": "1086",
+   "supports": "11 B-24s on the marshalling yard and 50 on Stuttgart, mostly by radar"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-04-10300",
+   "supports": "38 B-24s, marshalling yard, 68 t high explosive and 22 t incendiaries"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "458th Bombardment Group, March 1945",
+   "publisher": "458th Bombardment Group history site",
+   "origin": "458th Bomb Group records",
+   "url": "https://458bg.com/?p=5073",
+   "supports": "24 aircraft on the marshalling yard, bomb load, method",
+   "quote": "24 A/C dropped on the M/Y by H2X methods with unobserved results."
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "392nd Bomb Group, Mission 251, 4 March 1945",
+   "publisher": "392nd Bomb Group Memorial Association",
+   "origin": "392nd Bomb Group records",
+   "url": "https://b24.net/MM030445.htm",
+   "supports": "Other groups bombed Stuttgart; the group itself bombed Pforzheim"
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Districts, times and casualties"
+  }
+ ],
+ "rating": "strong",
+ "why": "The Combat Chronology, THOR and a unit history agree on date, force and target.",
+ "searched": [
+  "4 March 1945 B-24 mission Stuttgart marshalling yard target of opportunity 2nd Air Division bomb group weather H2X"
+ ],
+ "researched": "2026-12-23"
+}

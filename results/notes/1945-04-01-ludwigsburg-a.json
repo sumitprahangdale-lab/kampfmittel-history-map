@@ -1,0 +1,59 @@
+{
+ "eventIds": [
+  "thor-1945-04-01-11140"
+ ],
+ "date": "1945-04-01",
+ "place": "Ludwigsburg",
+ "short": "Medium bombers attacked barracks and supply areas at Ludwigsburg, reported with Vaihingen an der Enz in the Allied communiqué of 2 April 1945. THOR's date of 1 April fits the mission list of a B-26 group that bombed Vaihingen that day.",
+ "long": "SHAEF Communiqué 359 of 2 April 1945 says medium bombers attacked barracks and supply areas near Stuttgart, including targets at Vaihingen an der Enz and Ludwigsburg [1]. It does not state the day. THOR has B-26s over a depot at Ludwigsburg on 1 April with 66 t of high explosive and 66 t of incendiaries [3]. The mission list of the 320th Bomb Group has an attack on barracks and a depot area at Vaihingen on 1 April [4]. Since the communiqué joins both places in one sentence, the date is well supported.\n\nThe Combat Chronology says the Ninth Air Force flew no bomber operations that day because of the weather [2]. This does not contradict the raid: the same page lists the 320th Bomb Group under a different command, the First Tactical Air Force, whose operations it does not describe.\n\nWhich group bombed Ludwigsburg and which of the town's barracks was hit are not known. The local newspaper article found on the end of the war there could not be read in full, so no better position is suggested. No opened source names bomb fuzes.",
+ "disagreements": [],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "SHAEF Communiqué 359, 2 April 1945 (transcription)",
+   "publisher": "European Center of Military History",
+   "origin": "SHAEF communiqués",
+   "url": "https://eucmh.com/2022/01/12/shaef-communiques-eto-april-1945/",
+   "supports": "Medium bombers attacked barracks and supply areas at Ludwigsburg",
+   "quote": "Barracks and supply areas near Stuttgart including targets at Vaihingen an der Enz"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 89",
+   "page": "89",
+   "supports": "No Ninth Air Force bombers that day; 320th Bomb Group under First Tactical Air Force"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-01-11140",
+   "supports": "Date, B-26s, depot, 66 t high explosive and 66 t incendiaries"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "1945 Missions",
+   "publisher": "320th Bomb Group association",
+   "origin": "320th Bomb Group mission summaries",
+   "url": "https://320thbg.org/1945_missions.html",
+   "supports": "Attack on Vaihingen barracks and depot area on 1 April 1945"
+  }
+ ],
+ "rating": "strong",
+ "why": "The SHAEF communiqué and THOR agree on place, force and target, and a unit list supports the day.",
+ "searched": [
+  "B-26 Marauder 1 April 1945 Vaihingen Ludwigsburg ordnance depot",
+  "Ludwigsburg Luftangriff 1. April 1945 Ostersonntag Bomben Kaserne Heeresdepot",
+  "Marauder groups 1 April 1945 Ludwigsburg barracks supply depot First Tactical Air Force"
+ ],
+ "researched": "2026-12-23"
+}
