@@ -17,7 +17,7 @@ var BK={t:null,refs:null,tag:"",sites:[],byId:new Map(),scan:{},failed:false}, P
   const st={on:false,types:new Set(K),pr:0,near:false}; // always off when the site opens
   try{ const s=JSON.parse(localStorage.getItem("khm-poi")||"{}"); if(Array.isArray(s.groups)) st.types=new Set(s.groups.filter(k=>T[k])); st.pr=+s.pr||0; st.near=!!s.near; }catch{}
   const save=()=>{ try{ localStorage.setItem("khm-poi",JSON.stringify({groups:[...st.types],pr:st.pr,near:st.near})); }catch{} };
-  const icon=(k,cls="")=>`<svg class="poi ${cls}" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#fff" stroke="${T[k].c}" stroke-width="1.3"/><g fill="none" stroke="${T[k].c}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${T[k].g}</g></svg>`;
+  const icon=(k,cls="")=>`<svg class="poi ${cls}" viewBox="0 0 24 24" aria-hidden="true">${document.body.classList.contains("easy")?`<rect x="1.5" y="1.5" width="21" height="21" rx="5" fill="#fff" stroke="${T[k].c}" stroke-width="1.8"/>`:`<circle cx="12" cy="12" r="11" fill="#fff" stroke="${T[k].c}" stroke-width="1.3"/>`}<g fill="none" stroke="${T[k].c}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">${T[k].g}</g></svg>`;
   const scan=p=>BK.scan[p]?"https://gutenberg-capture.ub.uni-mainz.de/histbuch/content/pageview/"+BK.scan[p]:null;
 
   /* ---------- how exact a position is ---------- */
