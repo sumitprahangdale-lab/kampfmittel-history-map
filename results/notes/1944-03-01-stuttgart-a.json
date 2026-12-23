@@ -1,0 +1,88 @@
+{
+ "eventIds": [
+  "thor-1944-03-01-5927"
+ ],
+ "date": "1944-03-01",
+ "place": "Stuttgart",
+ "short": "557 RAF aircraft were sent against Stuttgart in the night of 1/2 March 1944 and dropped more than 1,800 tons, according to a wartime summary. The squadron briefing set zero hour at 03:00, so the bombs fell on 2 March. The districts hit come from lead sources.",
+ "long": "The US War Department summary reports 557 RAF aircraft dispatched against Stuttgart in the night of 1/2 March 1944, with more than 1,800 tons of explosives and incendiaries dropped in the target area and five bombers lost [1]. The G-2 summary confirms the attack [2]. The 44 Squadron briefing set zero hour at 03:00, with combined ground and sky marking [3], which means that the bombs fell in the early hours of 2 March. THOR gives 1,144 t of high explosive and 835 t of incendiaries [4]; together this is close to the wartime figure.\n\nWhere the bombs fell is less certain. A privately copied text of the campaign diary says that thick cloud swallowed the markers and that bombs hit the central, western and northern parts of the city, with serious damage at the Bosch and Daimler-Benz works and further damage at the main railway station [5]. Wikipedia names Bad Cannstatt and the New Palace [6]. Both pages are only leads. The briefing contains a load table, but the archive has not transcribed it. No opened source names fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 102, War Department summary 557.",
+  "Losses: five in the War Department summary, four in the copied campaign diary."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 557,
+   "why": "The wartime summary states 557 RAF aircraft dispatched; THOR's 102 covers only part of the force.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "US War Department Daily Operational Summary (Mar 44)",
+   "publisher": "US War Department",
+   "origin": "US War Department operational summaries",
+   "kami": "Operational Summary Mar 44, page 320",
+   "page": "320",
+   "supports": "557 RAF aircraft dispatched against Stuttgart, more than 1,800 tons, five lost"
+  },
+  {
+   "n": 2,
+   "tier": "A",
+   "title": "G-2 Summaries Jan-Mar 44",
+   "publisher": "US War Department, G-2",
+   "origin": "US War Department G-2 summaries",
+   "kami": "G-2 Summaries Jan-Mar 44, page 102",
+   "page": "102",
+   "supports": "Strong RAF force attacked Stuttgart in the night of 1-2 March"
+  },
+  {
+   "n": 3,
+   "tier": "A",
+   "title": "Bomb aimers briefing 1 March 1944 - Stuttgart",
+   "publisher": "IBCC Digital Archive, University of Lincoln",
+   "origin": "44 Squadron operations order book",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/items/show/7868",
+   "supports": "Target, zero hour 03:00 and marking method",
+   "quote": "Main force not to attack before zero."
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-03-01-5927",
+   "supports": "Date, target and tonnage"
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Bomber Command missions day by day (private copy, page shows no date and no source)",
+   "publisher": "Private website",
+   "origin": "Bomber Command Campaign Diary",
+   "url": "https://www.backtonormandy.org/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250272-bombercommand1370.html",
+   "supports": "Areas and works hit"
+  },
+  {
+   "n": 6,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Districts and time"
+  }
+ ],
+ "rating": "strong",
+ "why": "The War Department summary, a squadron briefing and THOR agree on date, target and approximate tonnage.",
+ "searched": [
+  "Bomber Command Campaign Diary March 1944 15/16 March Stuttgart"
+ ],
+ "researched": "2026-12-23"
+}

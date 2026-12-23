@@ -1,0 +1,81 @@
+{
+ "eventIds": [
+  "thor-1944-09-10-7284",
+  "thor-1944-09-10-7285"
+ ],
+ "date": "1944-09-10",
+ "place": "Stuttgart",
+ "short": "US daylight raid of 10 September 1944 on the north of Stuttgart. The Combat Chronology names a jet-engine plant in Zuffenhausen, attacked by 116 B-17s. A navigator's diary gives twelve 500-pound GP bombs per aircraft.",
+ "long": "The Combat Chronology for Mission 619 names a jet-propulsion units plant at Zuffenhausen as the Stuttgart target of the day, attacked by 116 B-17s [1]. The website of the 398th Bomb Group gives its target as an aircraft parts plant and the Heinkel aircraft engine factory in Stuttgart [4]. A navigator's diary of the same group describes an aircraft parts plant on the north side of the city, accurate flak and a load of twelve 500-pound GP bombs [5]. Zuffenhausen lies in the industrial quarter that the wartime Bomber's Baedeker describes together with Feuerbach [3].\n\nTHOR has two records: 210 B-17s on Daimler-Benz and Bosch with 312 t of high explosive and 306 t of incendiaries, and 72 B-17s on a marshalling yard [2]. The Chronology mentions neither Daimler-Benz nor a marshalling yard in Stuttgart, only 19 aircraft of this force on targets of opportunity. The THOR target names should therefore be treated with care.\n\nWikipedia lists Zuffenhausen, Feuerbach and Stammheim, between 11:21 and 11:40, with 28 dead [6]. This fits the Chronology but is only a lead. The best supported area for this raid is Zuffenhausen in the north and not the city centre. 500-pound GP bombs are named for one group only; no opened source names fuzes.",
+ "disagreements": [
+  "Target: Daimler-Benz and Bosch plus a marshalling yard in THOR, a jet-engine plant at Zuffenhausen in the Combat Chronology.",
+  "Aircraft: THOR 210 and 72, Combat Chronology 116 on Zuffenhausen."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1556",
+   "page": "1556",
+   "supports": "116 B-17s attacked a jet-propulsion units plant at Zuffenhausen"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-10-7284, thor-1944-09-10-7285",
+   "supports": "Date and city"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "Foreign Office and Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber’s Baedeker, 2nd edition (1944), page 657",
+   "page": "657",
+   "supports": "Zuffenhausen and Feuerbach as a main industrial quarter"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "398th Combat Mission, 10 September 1944",
+   "publisher": "398th Bomb Group Memorial Association",
+   "origin": "398th Bomb Group mission list",
+   "url": "https://398th.org/Missions/Dates/1944/September/MIS_440910.html",
+   "supports": "Target: aircraft parts plant and Heinkel engine factory, Stuttgart"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Navigator's diary, No. 13, Stuttgart, September 10, 1944",
+   "publisher": "398th Bomb Group Memorial Association",
+   "origin": "398th Bomb Group diary",
+   "url": "https://398th.org/History/Diaries/Beckley/Beckley_440910.html",
+   "supports": "Target on the north side of Stuttgart, twelve 500-pound GP bombs",
+   "quote": "12, five-hundred pound GP bombs"
+  },
+  {
+   "n": 6,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Zuffenhausen, Feuerbach and Stammheim, 11:21 to 11:40"
+  }
+ ],
+ "rating": "disputed",
+ "why": "Date and city are certain, but THOR names Daimler-Benz, Bosch and a marshalling yard while the Combat Chronology and a bomb group name an engine plant in Zuffenhausen.",
+ "searched": [
+  "Eighth Air Force 10 September 1944 mission Stuttgart Zuffenhausen",
+  "Luftangriff 10. September 1944 Zuffenhausen Heinkel-Hirth Triebwerke Feuerbach Stammheim"
+ ],
+ "researched": "2026-12-23"
+}

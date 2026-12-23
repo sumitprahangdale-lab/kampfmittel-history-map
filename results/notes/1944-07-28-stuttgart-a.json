@@ -1,0 +1,98 @@
+{
+ "eventIds": [
+  "thor-1944-07-28-6925"
+ ],
+ "date": "1944-07-28",
+ "place": "Stuttgart",
+ "short": "Third heavy RAF raid on Stuttgart within five nights, 28/29 July 1944. 496 bombers took part and 39 were lost. A wartime summary gives about 1,415 tons of high explosive and 362 tons of incendiaries. Zero hour was 01:45 on 29 July.",
+ "long": "The US War Department summary records about 1,415 tons of high explosive and 362 tons of incendiaries on Stuttgart, with 39 bombers missing [1]. THOR has nearly the same load, 1,440 t and 351 t [3]. The bomb aimers' briefing of 44 Squadron for 28 July names Stuttgart, with zero hour at 01:45, an attack lasting 12 minutes and bombing from 16,000 to 18,000 feet [2]. The bombs therefore fell in the early hours of 29 July. The Canadian official history describes the third raid of the series, with 39 Lancasters lost, 7.9 per cent of the force; it says that the city centre was levelled while armament firms suffered only superficial damage [4]. The guide to the night raid reports gives 496 bombers [5].\n\nWikipedia lists Feuerbach, Botnang, Ostheim and Gablenberg for this night [7], which is a wider area than the centre and is only a lead. In the night before, 27/28 July, a small Mosquito force attacked Stuttgart and Aachen, according to another War Department summary; its bombs should not be mixed up with this raid. The briefing mentions three bomb loads, but the archive has not transcribed the table. No opened source names fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 57, guide to the night raid reports 496.",
+  "The guide to the night raid reports lists the raid under 29/30 July; the squadron briefing shows 28 July."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 496,
+   "why": "The guide to the night raid reports gives 496 bombers; 39 losses at 7.9 per cent in the official history fit this number.",
+   "sources": [
+    4,
+    5
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "US War Department Daily Operational Summary (Jul 44)",
+   "publisher": "US War Department",
+   "origin": "US War Department operational summaries",
+   "kami": "Operational Summary Jul 44, page 37",
+   "page": "37",
+   "supports": "High explosive and incendiary tonnage on Stuttgart, 39 bombers missing"
+  },
+  {
+   "n": 2,
+   "tier": "A",
+   "title": "Bomb aimers briefing 28 July 1944 - Stuttgart",
+   "publisher": "IBCC Digital Archive, University of Lincoln",
+   "origin": "44 Squadron operations order book",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/omeka/items/show/7621",
+   "supports": "Target, zero hour 01:45, bombing height"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-07-28-6925",
+   "supports": "Date, target and tonnage"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "The Crucible of War 1939-1945, chapter 20",
+   "publisher": "Government of Canada, Directorate of History and Heritage",
+   "origin": "Official History of the Royal Canadian Air Force",
+   "url": "https://www.canada.ca/content/dam/themes/defence/caf/militaryhistory/dhh/popular/crucible-war-1939-1945-20.pdf",
+   "page": "821-822",
+   "supports": "Third raid: 39 Lancasters lost, city centre levelled, armament firms barely damaged"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Raid Report General Comments (guide to the scanned Bomber Command night raid reports)",
+   "publisher": "Bomber Command Museum of Canada Archives",
+   "origin": "Bomber Command Night Raid Reports",
+   "url": "https://bombercommandmuseumarchives.ca/nightraidreports/raidreportscomments.pdf",
+   "supports": "496 bombers attacked Stuttgart for the third time in five days (listed there under 29/30 July)"
+  },
+  {
+   "n": 6,
+   "tier": "C",
+   "title": "Von Zeit zu Zeit: Luftangriffe 1944: Die schlimmste Nacht",
+   "publisher": "Stuttgarter Zeitung",
+   "origin": "Bardua, Stuttgart im Luftkrieg",
+   "url": "https://www.stuttgarter-zeitung.de/lokales/stuttgart/von-zeit-zu-zeit-luftangriffe-1944-die-schlimmste-nacht-79014613.html",
+   "supports": "884 dead in the July attacks together"
+  },
+  {
+   "n": 7,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Feuerbach, Botnang, Ostheim and Gablenberg; 496 aircraft"
+  }
+ ],
+ "rating": "strong",
+ "why": "The War Department summary and THOR agree closely on tonnage, and a squadron briefing and an official history confirm the raid.",
+ "searched": [
+  "RAF Bomber Command campaign diary Stuttgart 1944 July National Archives",
+  "Bomber Command missions day by day 28/29 July 1944 Stuttgart 494 Lancasters"
+ ],
+ "researched": "2026-12-23"
+}

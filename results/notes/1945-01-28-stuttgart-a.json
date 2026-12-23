@@ -1,0 +1,60 @@
+{
+ "eventIds": [
+  "thor-1945-01-28-9326",
+  "thor-1945-01-28-9327"
+ ],
+ "date": "1945-01-28",
+ "place": "Stuttgart",
+ "short": "Large RAF raid on the Stuttgart area in the night of 28/29 January 1945: 602 bombers and Mosquitoes, according to a wartime summary. A copied campaign diary names the Kornwestheim railway yards and Zuffenhausen as the two targets, with bombs scattered over the northern suburbs.",
+ "long": "The US War Department summary is clear: in the night of 28 January 1945, 602 heavy bombers and Mosquitoes attacked the Stuttgart area [1]. THOR splits this raid into a city-area record with 703 t and a marshalling-yard record with 766 t, all high explosive [2].\n\nA privately copied text of the campaign diary also gives 602 aircraft and explains the split. A first force of 226 was sent against the railway yards at Kornwestheim, and a second against Zuffenhausen, where the Hirth aero-engine works was believed to be the target. The area was mostly under cloud, the bombing on sky-markers was scattered, and bombs hit the northern and western suburbs including the Bosch works in Feuerbach. Many fell outside the city around a decoy fire site, about which Weilimdorf complained. It counts 14 high-explosive bombs in the industrial area and yards of Kornwestheim [3]. Wikipedia places both waves on the evening of 28 January, at 20:35 and 23:30 [4].\n\nIf this is correct, the marshalling yard in the THOR record is Kornwestheim, north of Stuttgart, and not a yard inside the city. This rests on lead sources only. The separate KAMI event of 29 January very probably belongs to the same raid. No opened source names fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 10 and 86, War Department summary 602 for the whole raid.",
+  "THOR's place for the marshalling yard is Stuttgart; the copied campaign diary names Kornwestheim."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "US War Department Daily Operational Summary (Jan 45)",
+   "publisher": "US War Department",
+   "origin": "US War Department operational summaries",
+   "kami": "Operational Summary Jan 45, page 33",
+   "page": "33",
+   "supports": "602 heavy bombers and Mosquitoes attacked the Stuttgart area in the night of 28 January"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-28-9326, thor-1945-01-28-9327",
+   "supports": "Two records: city area and marshalling yard"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bomber Command missions day by day (private copy, page shows no date and no source)",
+   "publisher": "Private website",
+   "origin": "Bomber Command Campaign Diary",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250599-bombercommand1697.html",
+   "supports": "602 aircraft in two forces, Kornwestheim and Zuffenhausen, scattered bombing"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Times of the two waves and districts"
+  }
+ ],
+ "rating": "strong",
+ "why": "The War Department summary and THOR agree on date, force and target area; the exact targets rest on lead sources.",
+ "searched": [
+  "Stuttgart 28/29 January 1945 Kornwestheim railway yards Zuffenhausen Hirth 602 aircraft"
+ ],
+ "researched": "2026-12-23"
+}

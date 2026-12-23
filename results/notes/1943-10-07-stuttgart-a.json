@@ -1,0 +1,70 @@
+{
+ "eventIds": [
+  "thor-1943-10-07-5304"
+ ],
+ "date": "1943-10-07",
+ "place": "Stuttgart",
+ "short": "RAF night raid on Stuttgart, 7/8 October 1943, confirmed by a wartime intelligence summary and THOR. Lead sources say cloud split the marking and that a second group of markers lay over Böblingen, where hundreds of houses were hit.",
+ "long": "A US War Department intelligence summary records a heavy RAF attack on Stuttgart in the night of 7/8 October 1943 [1]. THOR gives 780 t of high explosive and 619 t of incendiaries [2]. Date and target are therefore secure.\n\nThe distribution of the bombs is important but less well supported. A privately copied text of the campaign diary gives 343 Lancasters and says that the target was under cloud and the Pathfinder marking developed in two areas. Many bombs fell in various parts of Stuttgart, where 344 buildings were destroyed. Böblingen, to the south-west, appears to have lain under the second group of markers; 350 houses were hit there [3]. A history blog describes the same raid from the Böblingen side: the Schlossberg and old town burned, and the page counts 35 high-explosive and more than 400 incendiary bombs [4]. Wikipedia lists Karlshöhe and Stuttgart-Süd and places the raid shortly after midnight on 8 October [5].\n\nThese pages are only leads and no archive source for Böblingen could be opened. Still, they agree that a part of this load fell on Böblingen, which KAMI does not show under this date. This should be checked at the town archive in Böblingen. No opened source names fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 14, copied campaign diary 343.",
+  "Dead in Böblingen: 60 in the copied campaign diary, 44 in the history blog."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Sec 8 G-2 Reports Enemy Sit Op Cap July-Oct43",
+   "publisher": "US War Department, G-2",
+   "origin": "US War Department G-2 summaries",
+   "kami": "Sec 8 G-2 Reports Enemy Sit Op Cap July-Oct43, page 59",
+   "page": "59",
+   "supports": "RAF bombers heavily attacked Stuttgart in the night of 7-8 October"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1943-10-07-5304",
+   "supports": "Date, target and tonnage"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bomber Command missions day by day (private copy, page shows no date and no source)",
+   "publisher": "Private website",
+   "origin": "Bomber Command Campaign Diary",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250144-bombercommand1242.html",
+   "supports": "343 Lancasters, marking in two areas, Böblingen hit"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bomber Command Raid on a German Town - Böblingen, 7 October 1943",
+   "publisher": "Cambridge Military History (blog)",
+   "origin": "Cambridge Military History blog",
+   "url": "https://cambridgemilitaryhistory.com/tag/stuttgart/",
+   "supports": "Damage and bomb counts in Böblingen"
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Districts in Stuttgart and time"
+  }
+ ],
+ "rating": "strong",
+ "why": "The intelligence summary and THOR agree independently on date and city; everything on Böblingen rests on lead sources.",
+ "searched": [
+  "Bomber Command 7/8 October 1943 Stuttgart 343 Lancasters",
+  "Böblingen Luftangriff 7./8. Oktober 1943 Altstadt zerstört Stadtarchiv",
+  "Sindelfingen im Krieg Oktober 1943 Luftangriff Böblingen"
+ ],
+ "researched": "2026-12-23"
+}

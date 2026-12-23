@@ -1,0 +1,69 @@
+{
+ "eventIds": [
+  "thor-1944-02-20-5858"
+ ],
+ "date": "1944-02-20",
+ "place": "Stuttgart",
+ "short": "RAF night raid of 20/21 February 1944 on Stuttgart. A squadron briefing and a target photograph confirm the target. The photograph caption lists a load of one 4000 and incendiaries of 4 and 30. Bad Cannstatt and Feuerbach are named only by lead sources.",
+ "long": "The bomb aimers' briefing of 44 Squadron dated 20 February 1944 names Stuttgart as the target, with the approach by way of Reading and Beachy Head and red and green target indicators at the aiming point [1]. A target photograph of 50 Squadron from the same night carries the caption 'STUTTGART' and the load '1X4000 12X4 6X30' [2]; the caption gives no units. THOR holds the raid with 1,207 t of high explosive and 1,067 t of incendiaries [3].\n\nA privately copied text of the campaign diary gives 598 aircraft and says that the city was under cloud and the bombing became scattered. It reports considerable damage in the centre and in the suburbs of Bad Cannstatt and Feuerbach, with the Bosch works in Feuerbach heavily damaged [4]. Wikipedia names the same two suburbs and places the attack at 03:57 to 05:09 on 21 February [5]. The bombs therefore fell on 21 February local time, although THOR uses the date of the evening before. The photograph shows no ground detail, so it does not help to place the bombs. No opened source names fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 52, copied campaign diary 598.",
+  "Dead: 125 killed and 510 injured in the copied campaign diary, 160 and 977 in Wikipedia. The diary copy gives the same 125 and 510 for the raid of 1/2 March 1944, so one of its entries may be a copying error."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Bomb aimers briefing 20 February 1944 - Stuttgart",
+   "publisher": "IBCC Digital Archive, University of Lincoln",
+   "origin": "44 Squadron operations order book",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/items/show/7351",
+   "supports": "Target, route and marking for the night"
+  },
+  {
+   "n": 2,
+   "tier": "A",
+   "title": "Target photograph Stuttgart, 20/21 February 1944 (50 Squadron)",
+   "publisher": "IBCC Digital Archive, University of Lincoln",
+   "origin": "50 Squadron target photographs",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/7095",
+   "supports": "Target and load caption 1X4000 12X4 6X30",
+   "quote": "STUTTGART. X. 1X4000 12X4 6X30"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-02-20-5858",
+   "supports": "Date, target and tonnage"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bomber Command missions day by day (private copy, page shows no date and no source)",
+   "publisher": "Private website",
+   "origin": "Bomber Command Campaign Diary",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250262-bombercommand1360.html",
+   "supports": "598 aircraft, scattered bombing, Bad Cannstatt and Feuerbach, Bosch works"
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Districts and time of the raid"
+  }
+ ],
+ "rating": "strong",
+ "why": "Two original squadron records and THOR agree on date and target; the districts rest on lead sources.",
+ "searched": [
+  "Bomber Command missions day by day 20/21 February 1944 Stuttgart",
+  "Luftangriffe auf Stuttgart Chronik 53 Luftangriffe Stadtteile LEO-BW"
+ ],
+ "researched": "2026-12-23"
+}

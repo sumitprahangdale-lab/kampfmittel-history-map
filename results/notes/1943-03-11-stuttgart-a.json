@@ -1,0 +1,48 @@
+{
+ "eventIds": [
+  "thor-1943-03-11-4857"
+ ],
+ "date": "1943-03-11",
+ "place": "Stuttgart",
+ "short": "RAF night raid of 11/12 March 1943. THOR confirms date and target. Lead sources say most bombs fell in open country and that the south-western suburbs of Vaihingen and Kaltental were hit, possibly because of German dummy target markers.",
+ "long": "THOR records an RAF attack on Stuttgart on 11 March 1943 with 448 t of high explosive and 462 t of incendiaries [1]. No second archive source could be opened in this run.\n\nA privately copied text of the campaign diary gives 314 aircraft with 11 losses. The Pathfinders claimed accurate marking, but the main force arrived late and crews reported dummy target indicators, described as the first use of this German decoy method. Most of the bombs fell in open country. The south-western suburbs of Vaihingen and Kaltental were hit, 118 buildings were destroyed and 112 people killed [2]. Wikipedia repeats this and adds Stuttgart-Süd and a time of 22:46 to 23:50 [3], but it cites the same diary, so both count as one origin.\n\nFor a desk study this would mean that a large part of the load may lie outside the built-up city of 1943, on land in the south-west that may since have been built over. That is a conclusion from lead sources and should be checked with a local archive before it is used. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 79, copied campaign diary 314."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1943-03-11-4857",
+   "supports": "Date, target and tonnage"
+  },
+  {
+   "n": 2,
+   "tier": "D",
+   "title": "Bomber Command missions day by day (private copy, page shows no date and no source)",
+   "publisher": "Private website",
+   "origin": "Bomber Command Campaign Diary",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/249943-bombercommand1041.html",
+   "supports": "314 aircraft, most bombs in open country, Vaihingen and Kaltental hit"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Districts and time"
+  }
+ ],
+ "rating": "moderate",
+ "why": "THOR confirms date and target; where the bombs fell rests on one lead origin.",
+ "searched": [
+  "Bomber Command Campaign Diary March 1943 Stuttgart dummy target indicators Vaihingen Kaltental"
+ ],
+ "researched": "2026-12-23"
+}

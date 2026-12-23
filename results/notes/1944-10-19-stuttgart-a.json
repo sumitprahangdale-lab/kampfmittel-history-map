@@ -1,0 +1,60 @@
+{
+ "eventIds": [
+  "thor-1944-10-19-7826"
+ ],
+ "date": "1944-10-19",
+ "place": "Stuttgart",
+ "short": "In the night of 19/20 October 1944 RAF Bomber Command attacked Stuttgart and Nuremberg; a wartime summary counts 818 bombers and 3,857 tons for both cities together. A copied campaign diary describes two waves over Stuttgart about four and a half hours apart, with scattered bombing.",
+ "long": "The US War Department summary confirms that 818 RAF bombers dropped 3,857 tons on Stuttgart and Nuremberg in the night of 19 October 1944 [1]. It does not divide the figures between the two cities. THOR lists 1,990 t of high explosive and 742 t of incendiaries for Stuttgart alone [2], which fits within that total.\n\nMore detail comes only from lead sources. A privately copied text of the campaign diary gives 565 Lancasters and 18 Mosquitoes in two forces about four and a half hours apart. It says the bombing was not concentrated, with serious damage in the central and eastern districts and in some suburban towns, and hits on the Bosch works and the Karl-Olga hospital [3]. Wikipedia lists Bad Cannstatt, Feuerbach and Gaisburg and gives the two waves as about 20:25 to 21:10 and 00:55 to 01:38 [4]. The second wave would then fall on 20 October. For a desk study this means that this raid should not be tied to one quarter of the city. An operations order of 44 Squadron for the same night was opened as well, but its text does not name the target. No opened source names fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 70; the copied campaign diary 583. The War Department figure of 818 includes Nuremberg.",
+  "Dead: 376 in the copied campaign diary, 338 in Wikipedia."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "US War Department Daily Operational Summary (Oct 44)",
+   "publisher": "US War Department",
+   "origin": "US War Department operational summaries",
+   "kami": "Operational Summary Oct 44, page 151",
+   "page": "151",
+   "supports": "818 RAF bombers dropped 3,857 tons on Stuttgart and Nuremberg that night"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-10-19-7826",
+   "supports": "Date, target and tonnage"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bomber Command missions day by day (private copy, page shows no date and no source)",
+   "publisher": "Private website",
+   "origin": "Bomber Command Campaign Diary",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250502-bombercommand1600.html",
+   "supports": "Two forces, 583 aircraft, scattered bombing, central and eastern districts"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Times of the two waves and districts"
+  }
+ ],
+ "rating": "strong",
+ "why": "The War Department summary and THOR agree independently on date, force and target; districts come from lead sources only.",
+ "searched": [
+  "Bomber Command missions day by day 19/20 October 1944 Stuttgart 565 Lancasters",
+  "Luftangriffe auf Stuttgart Chronik 53 Luftangriffe Stadtteile LEO-BW"
+ ],
+ "researched": "2026-12-23"
+}

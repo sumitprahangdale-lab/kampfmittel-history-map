@@ -1,0 +1,116 @@
+{
+ "eventIds": [
+  "thor-1944-03-15-6031"
+ ],
+ "date": "1944-03-15",
+ "place": "Stuttgart",
+ "short": "RAF heavy bombers attacked Stuttgart through heavy overcast in the night of 15/16 March 1944. A wartime summary gives 2,955 tons of bombs. A copied campaign diary says most bombs fell in open country south-west of the city. Force figures differ: 762 or 863 aircraft.",
+ "long": "The night raid of 15/16 March 1944 on Stuttgart is well documented. The US War Department summary for that night has RAF aircraft bombing Stuttgart through a heavy overcast and dropping 2,955 tons [1]; the G-2 summary also reports a strong RAF force over the city [2]. The bomb aimers' briefing of 44 Squadron set zero hour at 23:10, with an aiming point kept marked by red target indicators [3]. Two target photographs of 78 Squadron are captioned with times of about 23:23 and 23:25 and list incendiary loads written as 5x4 and 5x30 [4][5]. THOR holds the raid with 1,373 t high explosive and 1,687 t incendiaries [6].\n\nWhere the bombs fell is less certain. A privately copied text of the campaign diary, which does not show its source, says the marking fell short in adverse winds, that some early bombs hit the centre, and that most fell in open country south-west of the city, with damage in the south-western suburbs [8]. Wikipedia's raid table lists Vaihingen and Möhringen [9]. These two pages are only leads. If they are right, the area south-west of Stuttgart matters more for this raid than the city centre where KAMI places the point. No opened source names fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 113, the War Department summary about 762 (poor scan), the guide to the night raid reports 863.",
+  "Dead: 88 in the copied campaign diary, 86 in Wikipedia."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 863,
+   "why": "The guide to the night raid reports gives 863 aircraft for Stuttgart; THOR's 113 covers only part of the force. The War Department summary reads about 762.",
+   "sources": [
+    7
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "US War Department Daily Operational Summary (Mar 44)",
+   "publisher": "US War Department",
+   "origin": "US War Department operational summaries",
+   "kami": "Operational Summary Mar 44, page 167",
+   "page": "167",
+   "supports": "RAF aircraft attacked Stuttgart through heavy overcast, 2,955 tons, 36 bombers missing"
+  },
+  {
+   "n": 2,
+   "tier": "A",
+   "title": "G-2 Summaries Jan-Mar 44",
+   "publisher": "US War Department, G-2",
+   "origin": "US War Department G-2 summaries",
+   "kami": "G-2 Summaries Jan-Mar 44, page 45",
+   "page": "45",
+   "supports": "A strong RAF heavy bomber force attacked Stuttgart in the night of 15/16 March"
+  },
+  {
+   "n": 3,
+   "tier": "A",
+   "title": "Bomb aimers briefing 15 March 1944 - Stuttgart",
+   "publisher": "IBCC Digital Archive, University of Lincoln",
+   "origin": "44 Squadron operations order book",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/7811",
+   "supports": "Target, zero hour 23:10, marking method",
+   "quote": "No incendiaries before zero hour."
+  },
+  {
+   "n": 4,
+   "tier": "A",
+   "title": "Target photograph Stuttgart, 15/16 March 1944 (78 Squadron)",
+   "publisher": "IBCC Digital Archive, University of Lincoln",
+   "origin": "78 Squadron target photographs",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/32760",
+   "supports": "Time 23:23, load caption 5x4 and 5x30"
+  },
+  {
+   "n": 5,
+   "tier": "A",
+   "title": "Target photograph Stuttgart, 15/16 March 1944 (78 Squadron, second aircraft)",
+   "publisher": "IBCC Digital Archive, University of Lincoln",
+   "origin": "78 Squadron target photographs",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/32835",
+   "supports": "Time about 23:25, incendiary load caption"
+  },
+  {
+   "n": 6,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-03-15-6031",
+   "supports": "Date, target and tonnage"
+  },
+  {
+   "n": 7,
+   "tier": "C",
+   "title": "Raid Report General Comments (guide to the scanned Bomber Command night raid reports)",
+   "publisher": "Bomber Command Museum of Canada Archives",
+   "origin": "Bomber Command Night Raid Reports",
+   "url": "https://bombercommandmuseumarchives.ca/nightraidreports/raidreportscomments.pdf",
+   "supports": "Names Stuttgart as the main target of the night, with 863 aircraft"
+  },
+  {
+   "n": 8,
+   "tier": "D",
+   "title": "Bomber Command missions day by day (private copy, page shows no date and no source)",
+   "publisher": "Private website",
+   "origin": "Bomber Command Campaign Diary",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250286-bombercommand1384.html",
+   "supports": "863 aircraft, 37 lost, most bombs in open country south-west of the city"
+  },
+  {
+   "n": 9,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Lists Vaihingen and Möhringen as districts hit"
+  }
+ ],
+ "rating": "strong",
+ "why": "Wartime summaries, squadron records and THOR agree on date and target; the place where most bombs fell rests on lead sources only.",
+ "searched": [
+  "Bomber Command Campaign Diary March 1944 15/16 March Stuttgart",
+  "Bomb aimers briefing 15 March 1944 Stuttgart"
+ ],
+ "researched": "2026-12-23"
+}

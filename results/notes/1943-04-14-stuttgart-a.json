@@ -1,0 +1,60 @@
+{
+ "eventIds": [
+  "thor-1943-04-14-4909"
+ ],
+ "date": "1943-04-14",
+ "place": "Stuttgart",
+ "short": "RAF night raid of 14/15 April 1943. Only THOR and one squadron log entry support it at archive level. Lead sources say the bombing crept back north-east over Bad Cannstatt, Münster and Mühlhausen, and that a shelter in Gaisburg was hit, killing 400 prisoners of war.",
+ "long": "THOR records an RAF attack on the city area of Stuttgart on 14 April 1943 with 397 t of high explosive and 528 t of incendiaries [2]. A crew log on the back of a 44 Squadron order sheet has the entry '14:4:43 STUTTGART', which supports the date [1].\n\nEverything about the places hit comes from lead sources. A privately copied text of the campaign diary gives 462 aircraft with 23 losses. It says that the Pathfinders claimed accurate marking of the centre, but that few bombs fell there. The main bombing grew backwards along the approach to the north-east, over the industrial area of Bad Cannstatt with its railway repair workshops and over the northern districts of Münster and Mühlhausen. It counts 393 buildings destroyed. A direct hit on an air-raid shelter in Gaisburg killed 257 French and 143 Russian prisoners of war [3]. Wikipedia lists the same districts and times the raid at 00:42 to 01:52 on 15 April [4], but it draws on the same diary, so it does not count as a second confirmation.\n\nIf the leads are right, the Neckar districts north-east of the centre matter more for this raid than KAMI's point in the city centre. This should be checked against a local archive source. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 93, copied campaign diary 462.",
+  "Losses: 23 in the copied campaign diary, 15 in Wikipedia."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Operations order 19 October 1944, with crew log on the back",
+   "publisher": "IBCC Digital Archive, University of Lincoln",
+   "origin": "44 Squadron crew log",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/omeka/collections/document/7208",
+   "supports": "Crew log entry for Stuttgart on 14 April 1943",
+   "quote": "14:4:43 STUTTGART"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1943-04-14-4909",
+   "supports": "Date, target and tonnage"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bomber Command missions day by day (private copy, page shows no date and no source)",
+   "publisher": "Private website",
+   "origin": "Bomber Command Campaign Diary",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/249974-bombercommand1072.html",
+   "supports": "462 aircraft, bombing north-east of the centre, Gaisburg shelter"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Districts and time"
+  }
+ ],
+ "rating": "moderate",
+ "why": "THOR and a brief crew log entry confirm the date and city, but the places hit rest on lead sources only.",
+ "searched": [
+  "Stuttgart 14/15 April 1943 Bomber Command day by day",
+  "Luftangriffe auf Stuttgart Chronik 53 Luftangriffe Stadtteile LEO-BW"
+ ],
+ "researched": "2026-12-23"
+}

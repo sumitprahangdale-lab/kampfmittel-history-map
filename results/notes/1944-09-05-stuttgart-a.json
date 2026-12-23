@@ -1,0 +1,89 @@
+{
+ "eventIds": [
+  "thor-1944-09-05-7240"
+ ],
+ "date": "1944-09-05",
+ "place": "Stuttgart",
+ "short": "US daylight raid of 5 September 1944. The Combat Chronology names a Stuttgart aero-engine plant as the target of 203 B-17s. THOR says airdrome and 579 aircraft. The target in THOR is contradicted, and its numbers are about three times the independent figures.",
+ "long": "The Eighth Air Force attacked Stuttgart on 5 September 1944 as part of Mission 605: 203 of 218 B-17s bombed a Stuttgart aero-engine plant and, in four cases, targets of opportunity [1]. The American Air Museum's mission page lists an aircraft factory in Stuttgart as primary target, with 464 T [4]. THOR instead names an airdrome and gives 579 B-17s with 1,065 t of high explosive and 357 t of incendiaries [2].\n\nTHOR's totals are close to three times the other figures: 1,422 t against 464 T, and 579 aircraft against roughly 200. This looks like multiple counting, but no source says so directly. None of the opened pages supports an airfield as the target of this day.\n\nWikipedia gives Untertürkheim and Wangen as the areas hit, between 11:15 and 11:54, with 37 dead [5]. The wartime Bomber's Baedeker places the main Daimler-Benz plant in Untertürkheim [3], which makes that location plausible for an aero-engine target. However, the Chronology does not name the plant, so no new position is suggested here. No opened source names bomb types or fuzes for this raid.",
+ "disagreements": [
+  "Target: airdrome in THOR, aero-engine plant in the Combat Chronology.",
+  "Aircraft: THOR 579, Combat Chronology 203.",
+  "Tonnage: THOR 1,422 t, American Air Museum 464 T."
+ ],
+ "suggestions": [
+  {
+   "field": "targetType",
+   "to": "industry",
+   "why": "The Combat Chronology names a Stuttgart aero-engine plant, the American Air Museum an aircraft factory; no opened source supports an airfield.",
+   "sources": [
+    1,
+    4
+   ]
+  },
+  {
+   "field": "aircraftCount",
+   "to": 203,
+   "why": "203 B-17s attacked, including four that bombed targets of opportunity.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1546",
+   "page": "1546",
+   "supports": "203 of 218 B-17s attacked a Stuttgart aero-engine plant and targets of opportunity"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-05-7240",
+   "supports": "Date and city"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "Foreign Office and Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber’s Baedeker, 2nd edition (1944), page 657",
+   "page": "657",
+   "supports": "Main Daimler-Benz plant lies in Untertürkheim"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Mission page, 5 September 1944",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://www.americanairmuseum.com/mission/312",
+   "supports": "Stuttgart aircraft factory as primary target, 464 T"
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Untertürkheim and Wangen, 11:15 to 11:54"
+  }
+ ],
+ "rating": "disputed",
+ "why": "THOR names an airfield, while the Combat Chronology and the American Air Museum name an aircraft engine factory; the force also differs.",
+ "searched": [
+  "5 September 1944 Stuttgart Daimler-Benz Untertürkheim aero engine plant B-17",
+  "Luftangriff 5. September 1944 Stuttgart Untertürkheim Daimler-Benz Wangen"
+ ],
+ "researched": "2026-12-23"
+}

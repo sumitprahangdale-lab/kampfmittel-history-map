@@ -1,0 +1,81 @@
+{
+ "eventIds": [
+  "thor-1944-12-09-8433",
+  "thor-1944-12-09-8434",
+  "carter-1944-12-09-565-50"
+ ],
+ "date": "1944-12-09",
+ "place": "Stuttgart",
+ "short": "US raid of 9 December 1944 on three targets around Stuttgart: the Untertürkheim marshalling yard and the airfields at Böblingen and Echterdingen. One group reports its bombs fell mainly in fields between Böblingen airfield and the Sindelfingen works.",
+ "long": "The Combat Chronology resolves the general place 'Stuttgart' into three targets: 262 B-17s for the Untertürkheim marshalling yard, 94 for Böblingen airfield and 25 for Echterdingen airfield, bombing with G-H radar equipment [2]. The US War Department summary confirms about 400 escorted bombers over railway yards, airfields and towns in the Stuttgart area [1]. THOR's two records fit this: 257 aircraft on a marshalling yard and 186 on an airdrome [3]. The airdrome number is higher than the 119 of the Chronology. The Bomber's Baedeker of 1944 confirms marshalling yards at Untertürkheim [4].\n\nThe account of the 457th Bomb Group is the most useful for ordnance work. Its main concentration fell in fields between the north-western edge of Böblingen airfield and the already destroyed Daimler-Benz works at Sindelfingen, with about ten scattered hits on the landing ground [5]. A diary of the 398th Bomb Group, whose target was the marshalling yard, lists five '500 G. P.' and four '500 I. P.' bombs [6].\n\nAll three KAMI records share one point in central Stuttgart. The airfield record belongs to Böblingen and Echterdingen, the railway record to Untertürkheim. No position is suggested, because one position cannot serve all three records. No opened source names fuzes.",
+ "disagreements": [
+  "Airfield attack: THOR 186 aircraft, Combat Chronology 119 (94 Böblingen, 25 Echterdingen)."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "US War Department Daily Operational Summary (Dec 44)",
+   "publisher": "US War Department",
+   "origin": "US War Department operational summaries",
+   "kami": "Operational Summary Dec 44, page 280",
+   "page": "280",
+   "supports": "About 400 escorted bombers attacked railway yards, airfields and towns in the Stuttgart area"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 399",
+   "page": "399",
+   "supports": "262 B-17s Untertürkheim yard, 94 Böblingen, 25 Echterdingen"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-09-8433, thor-1944-12-09-8434",
+   "supports": "Date, airdrome and marshalling yard"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "Foreign Office and Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber’s Baedeker, 2nd edition (1944), page 657",
+   "page": "657",
+   "supports": "Marshalling yards at Untertürkheim"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Mission No. 157, 9 December 1944",
+   "publisher": "457th Bomb Group Association",
+   "origin": "457th Bomb Group records",
+   "url": "https://457thbombgroupassoc.org/?p=37277",
+   "supports": "Target Böblingen airfield; main bomb concentration in fields between airfield and Sindelfingen works"
+  },
+  {
+   "n": 6,
+   "tier": "C",
+   "title": "Diary of a 398th Bomb Group crew member, 9 December 1944",
+   "publisher": "398th Bomb Group Memorial Association",
+   "origin": "398th Bomb Group diary",
+   "url": "https://m.398th.org/History/Diaries/Forsyth/Forsyth_441209.html",
+   "supports": "Target marshalling yards, bomb load of 500 G.P. and 500 I.P.",
+   "quote": "The flak was moderate but accurate."
+  }
+ ],
+ "rating": "strong",
+ "why": "The War Department summary, the Combat Chronology, THOR and unit accounts agree on date, force and targets.",
+ "searched": [
+  "9 December 1944 mission Stuttgart Untertürkheim marshalling yard B-17 Echterdingen airfield"
+ ],
+ "researched": "2026-12-23"
+}

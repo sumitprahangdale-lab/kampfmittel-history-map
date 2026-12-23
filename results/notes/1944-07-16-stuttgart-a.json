@@ -1,0 +1,78 @@
+{
+ "eventIds": [
+  "thor-1944-07-16-6753"
+ ],
+ "date": "1944-07-16",
+ "place": "Stuttgart",
+ "short": "Daylight raid by the US Eighth Air Force on Stuttgart, 16 July 1944. The Combat Chronology counts 258 B-17s over the city in two forces. THOR's 783 aircraft and 1,851 tons are about three times the independent figures and may be counted more than once.",
+ "long": "The attack is certain: the USAAF Combat Chronology for Mission 476 has 52 B-17s of one force and 206 of another hitting Stuttgart, 258 in all [2]. The US War Department summary confirms Stuttgart among the target areas of 984 escorted heavy bombers, which dropped roughly 2,500 tons across Munich, Saarbrücken and Stuttgart [1]. A second summary calls the Stuttgart targets alternates to the main targets [1].\n\nTHOR's figures do not fit. It gives 783 B-17s and 1,851 t for Stuttgart [3], which would be nearly three quarters of the tonnage of the whole day. The American Air Museum's mission page lists 119.8 T on a primary and 495.2 T on a secondary target in Stuttgart, about 615 T together [4]. THOR's tonnage is almost exactly three times that, and its aircraft number about three times 258. This points to multiple counting in the THOR record, but no source says so directly.\n\nThe museum page names an aircraft factory and an industrial complex as targets, and reports complete cloud cover near Stuttgart [4]. Wikipedia lists Bad Cannstatt and Winterhalde as the areas hit, between 10:09 and 10:25 [5]; this is only a lead. No opened source names bomb types or fuzes for Stuttgart.",
+ "disagreements": [
+  "Aircraft: THOR 783, Combat Chronology 258.",
+  "Tonnage: THOR 1,851 t, American Air Museum about 615 T."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 258,
+   "why": "The Combat Chronology counts 52 and 206 B-17s over Stuttgart; THOR's 783 is about three times as many.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "US War Department Daily Operational Summary (Jul 44)",
+   "publisher": "US War Department",
+   "origin": "US War Department operational summaries",
+   "kami": "Operational Summary Jul 44, page 202 and 215",
+   "page": "202 and 215",
+   "supports": "984 heavy bombers attacked targets in the Munich, Saarbrücken and Stuttgart areas on 16 July"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 802",
+   "page": "802",
+   "supports": "52 and 206 B-17s hit Stuttgart in Mission 476"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-07-16-6753",
+   "supports": "Date and target"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Mission page, 16 July 1944",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://americanairmuseum.com/mission/183",
+   "supports": "Stuttgart targets, 119.8 T and 495.2 T, full cloud cover"
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Bad Cannstatt and Winterhalde, 10:09 to 10:25"
+  }
+ ],
+ "rating": "strong",
+ "why": "The War Department summary, the Combat Chronology and THOR agree on date and target, but THOR's numbers look about three times too high.",
+ "searched": [
+  "Stuttgart 16 July 1944 bomb group mission B-17 3rd Bomb Division"
+ ],
+ "researched": "2026-12-23"
+}

@@ -1,0 +1,98 @@
+{
+ "eventIds": [
+  "thor-1944-07-25-6912"
+ ],
+ "date": "1944-07-25",
+ "place": "Stuttgart",
+ "short": "Second and most destructive of three RAF raids on Stuttgart in July 1944, night of 25/26 July. 550 bombers attacked the centre with about 1,560 tons. The town hall burned out. Zero hour was 01:55 on 26 July.",
+ "long": "Several independent sources describe this raid. The bomb aimers' briefing of 44 Squadron for 25 July set zero hour at 01:55 [2]. The city of Stuttgart records that the town hall was largely destroyed that night and that its tower clock stopped at 1:50 [6]. The Canadian official history says that 85 per cent of the crews bombed within three miles of the aiming point and calls the damage very heavy [4]. THOR lists 1,186 t of high explosive and 413 t of incendiaries [3]; the US War Department summary gives a figure of about 1,560 tons, although the scan is hard to read [1].\n\nThe guide to the night raid reports counts 550 attacking bombers [5]. The Stuttgarter Zeitung has the same number and describes a firestorm around the market square and hits on the women's clinic in Bismarckstrasse. It mentions new high-explosive bombs and 27,000 incendiaries that it calls J-Bomben [7]. That is the only bomb type named in the opened sources. The War Department page puts Stuttgart under the same night as raids on St-Cyr and an oil plant near Bochum. For ordnance work, the city centre is the best supported area for this night. No opened source names fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 78, guide to the night raid reports and Stuttgarter Zeitung 550."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 550,
+   "why": "Two sources with different origins give 550 bombers; THOR's 78 covers only part of the force.",
+   "sources": [
+    5,
+    7
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "US War Department Daily Operational Summary (Jul 44)",
+   "publisher": "US War Department",
+   "origin": "US War Department operational summaries",
+   "kami": "Operational Summary Jul 44, page 66",
+   "page": "66",
+   "supports": "Stuttgart attacked in the night of 25 July; tonnage hard to read in the scan"
+  },
+  {
+   "n": 2,
+   "tier": "A",
+   "title": "Bomb aimers briefing 25 July 1944 - Stuttgart",
+   "publisher": "IBCC Digital Archive, University of Lincoln",
+   "origin": "44 Squadron operations order book",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/7625",
+   "supports": "Target, zero hour 01:55"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-07-25-6912",
+   "supports": "Date, target and tonnage"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "The Crucible of War 1939-1945, chapter 20",
+   "publisher": "Government of Canada, Directorate of History and Heritage",
+   "origin": "Official History of the Royal Canadian Air Force",
+   "url": "https://www.canada.ca/content/dam/themes/defence/caf/militaryhistory/dhh/popular/crucible-war-1939-1945-20.pdf",
+   "page": "821-822",
+   "supports": "85 per cent of crews within three miles, very heavy damage",
+   "quote": "85 per cent of crews bombing within three miles"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Raid Report General Comments (guide to the scanned Bomber Command night raid reports)",
+   "publisher": "Bomber Command Museum of Canada Archives",
+   "origin": "Bomber Command Night Raid Reports",
+   "url": "https://bombercommandmuseumarchives.ca/nightraidreports/raidreportscomments.pdf",
+   "supports": "550 bombers attacked Stuttgart on 25/26 July"
+  },
+  {
+   "n": 6,
+   "tier": "C",
+   "title": "80 Jahre Kriegsende: Eine Zeitreise in Vergangenheit und Gegenwart",
+   "publisher": "Landeshauptstadt Stuttgart",
+   "origin": "City of Stuttgart",
+   "url": "https://www.stuttgart.de/service/aktuelle-meldungen/2025/mai/80-jahre-kriegsende-eine-zeitreise-in-vergangenheit-und-gegenwart",
+   "supports": "Town hall largely destroyed in the night of 25/26 July 1944"
+  },
+  {
+   "n": 7,
+   "tier": "C",
+   "title": "Von Zeit zu Zeit: Luftangriffe 1944: Die schlimmste Nacht",
+   "publisher": "Stuttgarter Zeitung",
+   "origin": "Bardua, Stuttgart im Luftkrieg",
+   "url": "https://www.stuttgarter-zeitung.de/lokales/stuttgart/von-zeit-zu-zeit-luftangriffe-1944-die-schlimmste-nacht-79014613.html",
+   "supports": "550 aircraft, firestorm near the market square, incendiaries"
+  }
+ ],
+ "rating": "strong",
+ "why": "A squadron briefing, an official history, THOR and the city itself agree on date, target and damage to the centre.",
+ "searched": [
+  "RAF Bomber Command campaign diary Stuttgart 1944 July National Archives",
+  "Luftangriffe auf Stuttgart Chronik 53 Luftangriffe Stadtteile LEO-BW"
+ ],
+ "researched": "2026-12-23"
+}

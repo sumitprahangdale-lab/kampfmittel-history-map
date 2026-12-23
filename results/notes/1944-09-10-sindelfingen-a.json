@@ -1,0 +1,87 @@
+{
+ "eventIds": [
+  "thor-1944-09-10-7283"
+ ],
+ "date": "1944-09-10",
+ "place": "Sindelfingen",
+ "short": "US raid on the Daimler-Benz works in Sindelfingen, Sunday 10 September 1944. The Combat Chronology counts 73 B-17s, exactly a quarter of THOR's 292. Many bombs fell in the town: 22 dead and 120 houses destroyed.",
+ "long": "The Combat Chronology for Mission 619 has 73 B-17s attacking an engine factory at Sindelfingen [1]. THOR names the Daimler-Benz works [2]. An article based on the city's local history project describes what happened on the ground in the late morning: 22 people killed, 120 houses destroyed and 760 damaged, with the worst damage in the Untere Vorstadt, at the market square and in Ziegelstrasse. A camp for western labourers at the Riedmühle and a covered trench in the Planie were also hit [4]. Much of this raid therefore struck the town. The same article says that only the raid of 13 September really hit the plant. An older study from the city archive describes both raids together as causing major damage in town and works [5]. A reconnaissance photograph of 19 September shows the result of both [3].\n\nTHOR's numbers are too high by the same pattern as three days later: 292 aircraft is exactly four times 73, and 840 t is about four times the 211.3 T that the American Air Museum lists for Sindelfingen [6].\n\nKAMI places the event at the works. For this raid the town centre should be considered as well. No position is suggested, because the works were the target and the article gives no coordinates. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 292, Combat Chronology 73.",
+  "Tonnage: THOR 840 t, American Air Museum 211.3 T."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 73,
+   "why": "The Combat Chronology counts 73 B-17s; THOR's 292 is exactly four times that.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1556",
+   "page": "1556",
+   "supports": "73 B-17s attacked an engine factory at Sindelfingen"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-10-7283",
+   "supports": "Date and target: Daimler-Benz works"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Reconnaissance photograph of the Sindelfingen plant, 19 September 1944 (UPL 17266)",
+   "publisher": "American Air Museum in Britain",
+   "origin": "USAAF photo reconnaissance",
+   "url": "https://americanairmuseum.com/media/18850",
+   "supports": "Photograph shows the plant largely destroyed after the raids of 10 and 13 September"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Bombenhagel auf Sindelfingen",
+   "publisher": "Stuttgarter Zeitung",
+   "origin": "Sindelfingen municipal archive and museum",
+   "url": "https://www.stuttgarter-zeitung.de/lokales/boeblingen/bombenhagel-auf-sindelfingen-vor-80-jahren-ist-das-daimlerwerk-in-asche-gelegt-worden-78951794.html",
+   "supports": "Course and damage of the raids of 10 and 13 September 1944"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Aus der Geschichte des Daimler-Werkes Sindelfingen",
+   "publisher": "zeitreise-bb.de, first printed by Stadtarchiv Sindelfingen 1991",
+   "origin": "Sindelfingen municipal archive and museum",
+   "url": "https://old.zeitreise-bb.de/pdf/daimler.pdf",
+   "page": "5",
+   "supports": "Two heavy raids within three days in September 1944; 85 per cent of the buildings destroyed at the end of the war"
+  },
+  {
+   "n": 6,
+   "tier": "C",
+   "title": "Mission page, 10 September 1944",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://americanairmuseum.com/mission/326",
+   "supports": "Sindelfingen engine factory, 211.3 T"
+  }
+ ],
+ "rating": "strong",
+ "why": "The Combat Chronology, THOR and local archive work agree on date, place and target.",
+ "searched": [
+  "Sindelfingen Luftangriff 10. September 1944 13. September 1944 Daimler-Benz Werk Stadtarchiv"
+ ],
+ "researched": "2026-12-23"
+}

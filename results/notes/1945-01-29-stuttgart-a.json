@@ -1,0 +1,67 @@
+{
+ "eventIds": [
+  "thor-1945-01-29-9358"
+ ],
+ "date": "1945-01-29",
+ "place": "Stuttgart",
+ "short": "This record very probably belongs to the raid of the night before. Wartime summaries show 602 RAF aircraft over the Stuttgart area in the night of 28 January 1945, but only a Mosquito raid on Berlin in the night of 29 January.",
+ "long": "THOR lists 53 Lancasters over the city area of Stuttgart on 29 January 1945 with 320 t of high explosive and 436 t of incendiaries [2]. The US War Department summaries do not support a raid in that night. For 28 January they report 602 heavy bombers and Mosquitoes over the Stuttgart area during the night [1]. For 29 January they list a daylight attack on railway yards at Krefeld and, during the night, only 59 Mosquitoes sent to Berlin [1].\n\nA privately copied text of the campaign diary describes the attack of 602 aircraft as two separate forces and calls it the last large RAF raid on Stuttgart [3]. Wikipedia places both waves on the evening of 28 January [4]. With two forces, a record dated to the following day is easy to explain, because the operation ran as the night of 28/29 January.\n\nThe three THOR records of 28 and 29 January together make about 2,200 t, which is a plausible load for 602 aircraft. They should be read as one raid. For the places hit, see the KAMI note on 28 January 1945: lead sources name Kornwestheim, Zuffenhausen, Feuerbach and Weilimdorf. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "Date: 29 January in THOR, night of 28 January in the War Department summary."
+ ],
+ "suggestions": [
+  {
+   "field": "date",
+   "to": "1945-01-28",
+   "why": "The War Department summaries report the RAF raid on Stuttgart for the night of 28 January and none for the night of 29 January; the event is part of the raid already listed under 28 January.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "US War Department Daily Operational Summary (Jan 45)",
+   "publisher": "US War Department",
+   "origin": "US War Department operational summaries",
+   "kami": "Operational Summary Jan 45, page 33 and 18",
+   "page": "33 and 18",
+   "supports": "602 aircraft over the Stuttgart area in the night of 28 January; only Mosquitoes to Berlin in the night of 29 January"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-29-9358",
+   "supports": "The record itself"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bomber Command missions day by day (private copy, page shows no date and no source)",
+   "publisher": "Private website",
+   "origin": "Bomber Command Campaign Diary",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250599-bombercommand1697.html",
+   "supports": "602 aircraft in two forces, last large RAF raid on Stuttgart"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Both waves on the evening of 28 January 1945"
+  }
+ ],
+ "rating": "disputed",
+ "why": "THOR dates the attack to 29 January, but the War Department summaries show it in the night of 28 January and nothing on Stuttgart in the next night.",
+ "searched": [
+  "Stuttgart 28/29 January 1945 Kornwestheim railway yards Zuffenhausen Hirth 602 aircraft"
+ ],
+ "researched": "2026-12-23"
+}

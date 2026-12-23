@@ -1,0 +1,80 @@
+{
+ "eventIds": [
+  "thor-1943-09-06-5227",
+  "thor-1943-09-06-5228",
+  "thor-1943-09-06-5229",
+  "carter-1943-09-06-213-00"
+ ],
+ "date": "1943-09-06",
+ "place": "Stuttgart",
+ "short": "First US daylight raid on Stuttgart, 6 September 1943. Clouds broke up the formations: only part of the force bombed the city, and the rest hit targets of opportunity over a wide area. 45 B-17s were lost. 107 people died in Stuttgart.",
+ "long": "A US intelligence summary confirms the attack of 6 September 1943 on electrical and aircraft factories in Stuttgart [1]. The Combat Chronology for Mission 91 explains why the results were poor: clouds kept all but a few B-17s from the primary targets. Of the 1st Bombardment Division, 151 aircraft bombed various targets of opportunity between 09:51 and 10:17. Of the 3rd, 111 bombed Stuttgart and other targets between 09:40 and 12:29. In all, 45 B-17s were lost [2]. The figure of 262 aircraft in KAMI is therefore the whole force and not the number over Stuttgart.\n\nTHOR has three records for the city, among them 319 t of high explosive and 63 t of incendiaries on the Bosch works [3]. Its total of about 800 t is slightly more than the 740 T that the American Air Museum lists for the entire mission [4]. THOR has probably assigned all bombs of the day to Stuttgart.\n\nThe Stuttgarter Zeitung calls it the raid that wrecked the west of the city, with 107 dead and more than 250 buildings destroyed [5]. Wikipedia names Stuttgart-West and Stuttgart-Süd and says that two groups dropped their bombs in the Black Forest [6]. A share of the bombs therefore lies far outside the city. No opened source gives the bomb types carried to Stuttgart, or fuzes.",
+ "disagreements": [
+  "Tonnage: THOR's 802 t for Stuttgart exceeds the 740 T listed for the whole mission."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Sec 8 G-2 Reports Enemy Sit Op Cap July-Oct43",
+   "publisher": "US War Department, G-2",
+   "origin": "US War Department G-2 summaries",
+   "kami": "Sec 8 G-2 Reports Enemy Sit Op Cap July-Oct43, page 145",
+   "page": "145",
+   "supports": "US bombers attacked electrical and aircraft factories at Stuttgart; bombs also on targets of opportunity"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1514",
+   "page": "1514",
+   "supports": "Mission 91: clouds, formations broken up, 151 and 111 B-17s bombing, 45 lost"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1943-09-06-5227, thor-1943-09-06-5228, thor-1943-09-06-5229",
+   "supports": "Date, city and the Bosch works as a target"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "VIII Bomber Command Mission 91, 6 September 1943",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://americanairmuseum.com/mission/1712?page=1",
+   "supports": "348.90 T and 391.50 T for the two parts of the force"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Luftangriff am 6. September 1943",
+   "publisher": "Stuttgarter Zeitung",
+   "origin": "Stuttgarter Zeitung",
+   "url": "https://www.stuttgarter-zeitung.de/lokales/stuttgart/luftangriff-am-6-september-1943-der-tag-an-dem-der-stuttgarter-westen-kaputt-gebombt-wurde-78986443.html",
+   "supports": "107 dead and more than 250 buildings destroyed, west of the city hit (visible part of the article)"
+  },
+  {
+   "n": 6,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Stuttgart-West and Stuttgart-Süd; two groups bombed in the Black Forest"
+  }
+ ],
+ "rating": "strong",
+ "why": "The intelligence summary, the Combat Chronology and THOR agree on date and target; how much fell on the city is unclear.",
+ "searched": [
+  "6 September 1943 Stuttgart mission 91 VIII Bomber Command Bosch bomb group mission report"
+ ],
+ "researched": "2026-12-23"
+}

@@ -1,0 +1,86 @@
+{
+ "eventIds": [
+  "thor-1944-09-12-7364"
+ ],
+ "date": "1944-09-12",
+ "place": "Stuttgart",
+ "short": "RAF night raid of 12/13 September 1944, the deadliest on Stuttgart, with a firestorm in the west of the city. The 5 Group newsletter says later bombs spread east and north, with new damage in Bad Cannstatt and Feuerbach.",
+ "long": "The 5 Group newsletter for September 1944 describes the attack from the bombers' side: 195 Lancasters, marking on the big railway yards, a fair concentration of incendiaries in the planned sectors, and then a drift to the east and north. Reconnaissance showed new damage around the aiming point, in Bad Cannstatt and in Feuerbach [1]. The 44 Squadron briefing set zero hour at 23:10 [2]. Two target photographs, timed 23:13 and 23:16, have captions with loads of '1X4000' and '17X4.C.' in one case and 14 clusters in the other [3][4]. The captions give no units. THOR has 362 t of high explosive and 618 t of incendiaries [5], so it was mainly a fire raid.\n\nThe Stuttgarter Zeitung, following the local historian Bardua, gives a start shortly before 23:00, a length of 31 minutes, 957 dead and a firestorm that was strongest in the west around Hegelstrasse and Hölderlinstrasse [6]. A privately copied campaign diary counts 204 Lancasters and 13 Mosquitoes and says that the northern and western parts of the centre were wiped out [7].\n\nFor a desk study, two areas matter: the burned western centre, and the spread towards Bad Cannstatt and Feuerbach that the original newsletter reports. No opened source names fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 111, 5 Group newsletter 195, copied campaign diary 217.",
+  "Dead: 957 after Bardua, 1,171 in the copied campaign diary. The same diary copy gives 1,171 for the July series as well, so its number may be a copying error."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "V Group News, September 1944",
+   "publisher": "IBCC Digital Archive, University of Lincoln",
+   "origin": "5 Group RAF newsletter",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/18282",
+   "supports": "195 Lancasters; marking, spread of bombing, new damage in Bad Cannstatt and Feuerbach"
+  },
+  {
+   "n": 2,
+   "tier": "A",
+   "title": "Bomb aimers briefing 12 September 1944 - Stuttgart",
+   "publisher": "IBCC Digital Archive, University of Lincoln",
+   "origin": "44 Squadron operations order book",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/omeka/collections/document/7541",
+   "supports": "Target and zero hour 23:10"
+  },
+  {
+   "n": 3,
+   "tier": "A",
+   "title": "Target photograph Stuttgart, 12/13 September 1944",
+   "publisher": "IBCC Digital Archive, University of Lincoln",
+   "origin": "RAF Skellingthorpe target photographs",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/6926",
+   "supports": "Time 23:16 and load caption"
+  },
+  {
+   "n": 4,
+   "tier": "A",
+   "title": "Target photograph Stuttgart, 12/13 September 1944 (second aircraft)",
+   "publisher": "IBCC Digital Archive, University of Lincoln",
+   "origin": "RAF Skellingthorpe target photographs",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/56774",
+   "supports": "Time 23:13 and load caption with 14 clusters"
+  },
+  {
+   "n": 5,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-12-7364",
+   "supports": "Date, target and tonnage"
+  },
+  {
+   "n": 6,
+   "tier": "C",
+   "title": "Von Zeit zu Zeit: Luftangriffe 1944: Die schlimmste Nacht",
+   "publisher": "Stuttgarter Zeitung",
+   "origin": "Bardua, Stuttgart im Luftkrieg",
+   "url": "https://www.stuttgarter-zeitung.de/lokales/stuttgart/von-zeit-zu-zeit-luftangriffe-1944-die-schlimmste-nacht-79014613.html",
+   "supports": "957 dead, 31 minutes, firestorm in the west"
+  },
+  {
+   "n": 7,
+   "tier": "D",
+   "title": "Bomber Command missions day by day (private copy, page shows no date and no source)",
+   "publisher": "Private website",
+   "origin": "Bomber Command Campaign Diary",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250464-bombercommand1562.html",
+   "supports": "204 Lancasters and 13 Mosquitoes, northern and western centre destroyed"
+  }
+ ],
+ "rating": "strong",
+ "why": "Original RAF documents, THOR and local history agree on date, target and character of the raid.",
+ "searched": [
+  "Bomber Command missions day by day 12/13 September 1944 Stuttgart",
+  "Stadtlexikon Stuttgart Luftangriffe Bardua Angriff 12. September 1944 Feuersturm"
+ ],
+ "researched": "2026-12-23"
+}

@@ -1,0 +1,106 @@
+{
+ "eventIds": [
+  "thor-1944-07-24-6904"
+ ],
+ "date": "1944-07-24",
+ "place": "Stuttgart",
+ "short": "First of three heavy RAF raids on Stuttgart within five nights, 24/25 July 1944. 614 crews were sent; a wartime summary counts 576 bombers attacking with 1,920 tons. Zero hour was 01:45, so the bombs fell on 25 July.",
+ "long": "The Canadian official history states that 614 crews were sent to Stuttgart in the night of 24/25 July 1944 and names hits on the Bosch and Zeiss works [5]. The US War Department summary gives 576 bombers attacking with 1,920 tons [1], which matches THOR's 1,461 t of high explosive and 488 t of incendiaries [4]. The bomb aimers' briefing of 44 Squadron set zero hour at 01:45 and describes a Master Bomber directing the attack [2]. The bombs therefore fell in the early hours of 25 July. A crew member's file with a target map and press cuttings confirms the operation [3].\n\nThe three raids are often described together. The Stuttgarter Zeitung, relying on the local air war historian Bardua, counts 884 dead for the July attacks as a group [7]. A privately copied campaign diary says that the central districts took the most serious damage of the war in this series [8]. The opened sources do not separate the damage of this night from the two that followed. The briefing gives a total bomb weight but the archive text does not list bomb types. No opened source names fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 76; 576 attacking in the War Department summary; 614 sent in the official history.",
+  "Dead in the July series: 884 in the Stuttgarter Zeitung, 1,171 in the copied campaign diary."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 614,
+   "why": "The official history gives 614 crews sent and the guide to the night raid reports agrees; THOR's 76 covers only part of the force.",
+   "sources": [
+    5,
+    6
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "US War Department Daily Operational Summary (Jul 44)",
+   "publisher": "US War Department",
+   "origin": "US War Department operational summaries",
+   "kami": "Operational Summary Jul 44, page 82",
+   "page": "82",
+   "supports": "576 bombers attacked Stuttgart with 1,920 tons in the night of 24/25 July"
+  },
+  {
+   "n": 2,
+   "tier": "A",
+   "title": "Bomb aimers briefing 24 July 1944 - Stuttgart",
+   "publisher": "IBCC Digital Archive, University of Lincoln",
+   "origin": "44 Squadron operations order book",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/7626",
+   "supports": "Target, zero hour 01:45, Master Bomber"
+  },
+  {
+   "n": 3,
+   "tier": "A",
+   "title": "Stuttgart, 29th operation of a bomber crew member's tour",
+   "publisher": "IBCC Digital Archive, University of Lincoln",
+   "origin": "Personal papers in the IBCC Digital Archive",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/34202",
+   "supports": "Personal record, target map and press cuttings for 24/25 July 1944"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-07-24-6904",
+   "supports": "Date, target and tonnage"
+  },
+  {
+   "n": 5,
+   "tier": "B",
+   "title": "The Crucible of War 1939-1945, chapter 20",
+   "publisher": "Government of Canada, Directorate of History and Heritage",
+   "origin": "Official History of the Royal Canadian Air Force",
+   "url": "https://www.canada.ca/content/dam/themes/defence/caf/militaryhistory/dhh/popular/crucible-war-1939-1945-20.pdf",
+   "page": "821-822",
+   "supports": "614 crews sent; Bosch and Zeiss works hit"
+  },
+  {
+   "n": 6,
+   "tier": "C",
+   "title": "Raid Report General Comments (guide to the scanned Bomber Command night raid reports)",
+   "publisher": "Bomber Command Museum of Canada Archives",
+   "origin": "Bomber Command Night Raid Reports",
+   "url": "https://bombercommandmuseumarchives.ca/nightraidreports/raidreportscomments.pdf",
+   "supports": "614 bombers attacked Stuttgart on 24/25 July 1944"
+  },
+  {
+   "n": 7,
+   "tier": "C",
+   "title": "Von Zeit zu Zeit: Luftangriffe 1944: Die schlimmste Nacht",
+   "publisher": "Stuttgarter Zeitung",
+   "origin": "Bardua, Stuttgart im Luftkrieg",
+   "url": "https://www.stuttgarter-zeitung.de/lokales/stuttgart/von-zeit-zu-zeit-luftangriffe-1944-die-schlimmste-nacht-79014613.html",
+   "supports": "884 dead in the July attacks together"
+  },
+  {
+   "n": 8,
+   "tier": "D",
+   "title": "Bomber Command missions day by day (private copy, page shows no date and no source)",
+   "publisher": "Private website",
+   "origin": "Bomber Command Campaign Diary",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250416-bombercommand1514.html",
+   "supports": "614 aircraft, 21 lost; central districts devastated by the series"
+  }
+ ],
+ "rating": "strong",
+ "why": "Wartime records, an official history and THOR agree on date, force and target.",
+ "searched": [
+  "RAF Bomber Command campaign diary Stuttgart 1944 July National Archives"
+ ],
+ "researched": "2026-12-23"
+}
