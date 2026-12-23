@@ -1,0 +1,490 @@
+[
+ {
+  "title": "The Bomber’s Baedeker, 2nd edition 1944 (digital edition)",
+  "gives": "British guide to German towns: factories, rail yards, power stations, each with a priority. Shows what the bombers were aiming at.",
+  "holder": "Leibniz-Institut für Europäische Geschichte, Mainz",
+  "access": "Free download, already on the map",
+  "url": "https://doi.org/10.5281/zenodo.25542120",
+  "tags": "targets industry",
+  "how": "Already loaded in KAMI: see “Targets in the 1944 town guide” in the report. Each site links to the scanned page.",
+  "rel": "Research",
+  "states": "",
+  "places": []
+ },
+ {
+  "title": "Baufachliche Richtlinien Kampfmittelräumung (BFR KMR), June 2024",
+  "gives": "The federal guideline for historical investigation, area categories and report contents.",
+  "holder": "Bund (BMVg, BImA)",
+  "access": "Free PDF",
+  "url": "https://www.bfr-kmr.de/",
+  "tags": "guide",
+  "how": "Use Phase A and its annexes as the checklist for your report.",
+  "rel": "Official",
+  "states": "",
+  "places": []
+ },
+ {
+  "title": "United States Strategic Bombing Survey, European reports",
+  "gives": "City, plant and rail studies with bomb types, tonnage and damage maps. City reports include Hamburg, Darmstadt, Düsseldorf, Cologne, Hanover and others.",
+  "holder": "US War Department, via HyperWar",
+  "access": "Free online",
+  "url": "https://ibiblio.org/hyperwar/AAF/USSBS/index.html",
+  "tags": "air damage industry",
+  "how": "Look for the city or the factory name. Upload the matching report under Sources so its dates and places are mapped.",
+  "rel": "Official",
+  "states": "",
+  "places": [
+   [
+    "Hamburg",
+    53.55,
+    10.0
+   ],
+   [
+    "Wuppertal",
+    51.26,
+    7.17
+   ],
+   [
+    "Düsseldorf",
+    51.23,
+    6.78
+   ],
+   [
+    "Solingen",
+    51.17,
+    7.08
+   ],
+   [
+    "Remscheid",
+    51.18,
+    7.19
+   ],
+   [
+    "Darmstadt",
+    49.87,
+    8.65
+   ],
+   [
+    "Köln",
+    50.94,
+    6.96
+   ],
+   [
+    "Bonn",
+    50.73,
+    7.1
+   ],
+   [
+    "Hannover",
+    52.37,
+    9.73
+   ],
+   [
+    "Krefeld",
+    51.33,
+    6.57
+   ],
+   [
+    "Pirmasens",
+    49.2,
+    7.6
+   ]
+  ]
+ },
+ {
+  "title": "Allied reconnaissance photographs of the US National Archives, scanned by NCAP",
+  "gives": "Wartime aerial photographs of Germany, some searchable and viewable online.",
+  "holder": "National Collection of Aerial Photography, Edinburgh",
+  "access": "Search free, high resolution for a fee",
+  "url": "https://www.ncap.org/image-collection/nara",
+  "tags": "photos",
+  "how": "Search by place and compare the sortie dates with the attack dates in the report. You need one photo soon after each attack.",
+  "rel": "Archive",
+  "states": "",
+  "places": []
+ },
+ {
+  "title": "Finding aerial photographs in Record Group 373",
+  "gives": "Step-by-step guide to the index overlays, filed by degree square, for example 48N009E.",
+  "holder": "US National Archives (NARA)",
+  "access": "Indexes free online",
+  "url": "https://www.archives.gov/research/cartographic/aerial-photography/rg-373-dia-foreign-aerial-photography",
+  "tags": "photos",
+  "how": "Search the catalogue for your degree square to see which flights cover the site.",
+  "rel": "Archive",
+  "states": "",
+  "places": []
+ },
+ {
+  "title": "Captured German aerial photographs (GX)",
+  "gives": "Luftwaffe photographs, compiled 1939 to 1945.",
+  "holder": "National Collection of Aerial Photography, Edinburgh",
+  "access": "A small part is online",
+  "url": "https://ncap.org/image-collection/gx",
+  "tags": "photos",
+  "how": "Useful as the “before” image when you compare craters.",
+  "rel": "Archive",
+  "states": "",
+  "places": []
+ },
+ {
+  "title": "RAF Air Historical Branch: studies on bombs and photographic reconnaissance",
+  "gives": "“Armament Vol. I: Bombs and Bombing Equipment” and two volumes on photographic reconnaissance.",
+  "holder": "Royal Air Force",
+  "access": "Free PDF",
+  "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-thematic-studies1/",
+  "tags": "air ordnance photos",
+  "how": "Upload the armament volume as an ordnance manual to extend the British bombs in the Ordnance tab.",
+  "rel": "Official",
+  "states": "",
+  "places": []
+ },
+ {
+  "title": "Bomber Command records, series AIR 14",
+  "gives": "Raid reports, bombs dropped by target, and photo albums of German cities before and after raids.",
+  "holder": "The National Archives, Kew",
+  "access": "Order copies; catalogue back from 29 December 2026",
+  "url": "https://discovery.nationalarchives.gov.uk/details/r/C2069",
+  "tags": "air damage",
+  "how": "Search the series for the town name. The best check for RAF night raids.",
+  "rel": "Archive",
+  "states": "",
+  "places": []
+ },
+ {
+  "title": "IBCC Digital Archive, search by day",
+  "gives": "Log books, target maps, target photographs and bomb loads, searchable by date.",
+  "holder": "International Bomber Command Centre, Lincoln",
+  "access": "Free online",
+  "url": "https://ibccdigitalarchive.lincoln.ac.uk/exploretimelines",
+  "tags": "air photos",
+  "how": "Take an RAF raid date from the report and open that day.",
+  "rel": "Archive",
+  "states": "",
+  "places": []
+ },
+ {
+  "title": "US Army after-action reports, Combined Arms Research Library",
+  "gives": "Operations orders, after-action and intelligence reports of the units that fought in Germany.",
+  "holder": "US Army Command and General Staff College",
+  "access": "Free online",
+  "url": "https://cgsc.contentdm.oclc.org/digital/",
+  "tags": "ground",
+  "how": "Take the unit names from the ground-fighting events and search for the division and month.",
+  "rel": "Official",
+  "states": "",
+  "places": []
+ },
+ {
+  "title": "Order of Battle of the US Army, European Theater: Divisions",
+  "gives": "Command posts and dates of each US division, month by month.",
+  "holder": "US Army, via Internet Archive",
+  "access": "Free online",
+  "url": "https://archive.org/details/OrderOfBattleUsArmyEtoWw2",
+  "tags": "ground",
+  "how": "Find the division named in a ground-fighting event and see where it was on that date.",
+  "rel": "Official",
+  "states": "",
+  "places": []
+ },
+ {
+  "title": "Research guide: the air war over Germany 1939–1945",
+  "gives": "Which files on air defence, flak and air raids survive, and how to find them.",
+  "holder": "Bundesarchiv",
+  "access": "Guide free online",
+  "url": "https://www.bundesarchiv.de/im-archiv-recherchieren/archivgut-recherchieren/nach-themen/der-luftkrieg-ueber-deutschland-1939-1945/",
+  "tags": "air ground",
+  "how": "Flak positions matter: unfired shells and stores often stayed on site.",
+  "rel": "Official",
+  "states": "",
+  "places": []
+ },
+ {
+  "title": "Research guide: bunkers and fortifications",
+  "gives": "Files on the Westwall, the Air Defence Zone West and the Neckar-Enz line.",
+  "holder": "Bundesarchiv",
+  "access": "Guide free online",
+  "url": "https://www.bundesarchiv.de/im-archiv-recherchieren/archivgut-recherchieren/nach-themen/bunker-und-befestigungen/",
+  "tags": "ground",
+  "how": "Check it if the site lies near one of these lines.",
+  "rel": "Official",
+  "states": "Nordrhein-Westfalen,Rheinland-Pfalz,Baden-Württemberg,Saarland",
+  "places": []
+ },
+ {
+  "title": "Town plans of Germany, GSGS 4480 (1943–1945)",
+  "gives": "British wartime city plans at about 1:5,000 to 1:25,000. The list names the sheet and year for each city.",
+  "holder": "University at Buffalo Libraries",
+  "access": "List online, small scans on request",
+  "url": "https://research.lib.buffalo.edu/ww2maps/gsgs",
+  "tags": "maps",
+  "how": "Georeference a plan to place the street and factory names from the documents.",
+  "rel": "Library",
+  "states": "",
+  "places": [
+   [
+    "Augsburg",
+    48.37,
+    10.9
+   ],
+   [
+    "Bamberg",
+    49.89,
+    10.89
+   ],
+   [
+    "Berlin",
+    52.52,
+    13.4
+   ],
+   [
+    "Bonn",
+    50.73,
+    7.1
+   ],
+   [
+    "Bremerhaven",
+    53.55,
+    8.58
+   ],
+   [
+    "Chemnitz",
+    50.83,
+    12.92
+   ],
+   [
+    "Cuxhaven",
+    53.86,
+    8.69
+   ],
+   [
+    "Darmstadt",
+    49.87,
+    8.65
+   ],
+   [
+    "Dortmund",
+    51.51,
+    7.47
+   ],
+   [
+    "Dresden",
+    51.05,
+    13.74
+   ],
+   [
+    "Duisburg",
+    51.43,
+    6.76
+   ],
+   [
+    "Düren",
+    50.8,
+    6.48
+   ],
+   [
+    "Düsseldorf",
+    51.23,
+    6.78
+   ],
+   [
+    "Essen",
+    51.46,
+    7.01
+   ],
+   [
+    "Frankfurt am Main",
+    50.11,
+    8.68
+   ],
+   [
+    "Hamburg",
+    53.55,
+    10.0
+   ],
+   [
+    "Hannover",
+    52.37,
+    9.73
+   ],
+   [
+    "Heidelberg",
+    49.41,
+    8.69
+   ],
+   [
+    "Hildesheim",
+    52.15,
+    9.95
+   ],
+   [
+    "Kaiserslautern",
+    49.44,
+    7.77
+   ],
+   [
+    "Karlsruhe",
+    49.01,
+    8.4
+   ],
+   [
+    "Kassel",
+    51.32,
+    9.5
+   ],
+   [
+    "Kiel",
+    54.32,
+    10.13
+   ],
+   [
+    "Koblenz",
+    50.36,
+    7.59
+   ],
+   [
+    "Köln",
+    50.94,
+    6.96
+   ],
+   [
+    "Leipzig",
+    51.34,
+    12.37
+   ],
+   [
+    "Lübeck",
+    53.87,
+    10.69
+   ],
+   [
+    "Mannheim",
+    49.49,
+    8.47
+   ],
+   [
+    "München",
+    48.14,
+    11.58
+   ],
+   [
+    "Münster",
+    51.96,
+    7.63
+   ],
+   [
+    "Neumünster",
+    54.07,
+    9.98
+   ]
+  ]
+ },
+ {
+  "title": "Germany 1:25,000, about 3,200 sheets",
+  "gives": "Large-scale maps of pre-war Germany, mostly from the 1930s and 1940s.",
+  "holder": "Brigham Young University",
+  "access": "Free online, with download",
+  "url": "https://lib.byu.edu/collections/german-maps/about/",
+  "tags": "maps",
+  "how": "Shows roads, tracks, pits and buildings of the time. Old pits were often used to dump ammunition.",
+  "rel": "Library",
+  "states": "",
+  "places": []
+ },
+ {
+  "title": "Germany 1:100,000 and Central Europe war maps",
+  "gives": "British and American wartime map series, clickable index.",
+  "holder": "McMaster University Library",
+  "access": "Free scans",
+  "url": "https://library.mcmaster.ca/wwii-topographic-map-series-germany",
+  "tags": "maps",
+  "how": "Good base map for following unit movements.",
+  "rel": "Library",
+  "states": "",
+  "places": []
+ },
+ {
+  "title": "Community reports on the end of the war 1945 and war damage (J 170)",
+  "gives": "Reports by towns and villages on fighting, air raids and destruction, arranged by district.",
+  "holder": "Landesarchiv Baden-Württemberg, Hauptstaatsarchiv Stuttgart",
+  "access": "Catalogue online, files on site in Stuttgart",
+  "url": "https://www.archivportal-d.de/item/QTTMRHGZSFGKIPXADGRB7ZZPYRCE3S4L",
+  "tags": "ground damage local",
+  "how": "Search the holding for the village name. Often the only local source on artillery fire and blown bridges.",
+  "rel": "Archive",
+  "states": "Baden-Württemberg",
+  "places": []
+ },
+ {
+  "title": "Allied aerial photographs 1940–1945, Kurt Maier papers (Q 2/36)",
+  "gives": "Allied aerial photographs with place and date, for example the airfield at Ulm on 8 April 1945 at about 1:10,000.",
+  "holder": "Landesarchiv Baden-Württemberg, Hauptstaatsarchiv Stuttgart",
+  "access": "Catalogue online, files on site in Stuttgart",
+  "url": "https://www.deutsche-digitale-bibliothek.de/item/5W5CDE2DZWZPFVSDW7FGCNABFXXAAZI7",
+  "tags": "photos local",
+  "how": "Search “Q 2/36” and the place name.",
+  "rel": "Archive",
+  "states": "Baden-Württemberg",
+  "places": []
+ },
+ {
+  "title": "War damage in Baden and Württemberg (photo albums, 1945)",
+  "gives": "Before and after photographs of damaged buildings.",
+  "holder": "National Gallery of Art, Washington",
+  "access": "Free online",
+  "url": "https://www.nga.gov/research/library/imagecollections/features/monuments-men-albums.html",
+  "tags": "damage photos local",
+  "how": "Use for damage in old town centres.",
+  "rel": "Library",
+  "states": "Baden-Württemberg",
+  "places": []
+ },
+ {
+  "title": "Dossier: end of the war in Baden-Württemberg",
+  "gives": "Overview of the American and French advance in spring 1945.",
+  "holder": "Landeszentrale für politische Bildung",
+  "access": "Free online",
+  "url": "https://www.lpb-bw.de/kriegsende-baden-wuerttemberg",
+  "tags": "ground local",
+  "how": "A quick frame for dates and directions of advance.",
+  "rel": "Official",
+  "states": "Baden-Württemberg",
+  "places": []
+ },
+ {
+  "title": "Kampfmittelfrei bauen (leaflet)",
+  "gives": "Duties of clients, planners and contractors, and the phases A to C.",
+  "holder": "Bauindustrie and partners",
+  "access": "Free PDF",
+  "url": "https://www.bauindustrie.de/fileadmin/bauindustrie.de/Themen/Wirtschaft_Recht/Merkblatt_KAMPFMITTELFREI_BAUEN.pdf",
+  "tags": "guide",
+  "how": "Helpful for explaining the next steps to clients.",
+  "rel": "Association",
+  "states": "",
+  "places": []
+ },
+ {
+  "title": "NRW rules on ordnance inspection and clearance, 2026",
+  "gives": "Current state rules on inspection, clearance and disposal.",
+  "holder": "Land Nordrhein-Westfalen",
+  "access": "Free online",
+  "url": "https://recht.nrw.de/mbnrw/2026-390",
+  "tags": "guide",
+  "how": "Check it before you recommend measures for a site in NRW.",
+  "rel": "Official",
+  "states": "Nordrhein-Westfalen",
+  "places": []
+ },
+ {
+  "title": "Published example: ordnance pre-investigation, Regensburg Nord",
+  "gives": "A complete commercial report from aerial photographs and files, made public by the city.",
+  "holder": "City of Regensburg",
+  "access": "Free PDF",
+  "url": "https://www.regensburg.de/fm/121/bp-291-SP_Regensburg_Nord_mit_Kabeltrasse_Ergebnisbericht.pdf",
+  "tags": "guide local",
+  "how": "Compare structure and wording with your own reports.",
+  "rel": "Official",
+  "states": "Bayern",
+  "places": []
+ }
+]

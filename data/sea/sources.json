@@ -1,13 +1,38 @@
 [
  {
   "prio": 1,
+  "title": "Chronik des Seekrieges 1939–1945 (Rohwer, Hümmelchen)",
+  "gives": "The war at sea day by day, with its own index of minefields, operations and ship names.",
+  "holder": "Bibliothek für Zeitgeschichte, Württembergische Landesbibliothek Stuttgart",
+  "access": "Free online, month by month",
+  "url": "https://wwwstatic.wlb-stuttgart.de/seekrieg/chronik.htm",
+  "tags": "mines ships baltic north",
+  "how": "Start here. Open the index “Minensperren”, note the dates for your sea area, then go to the war diaries for those days.",
+  "rel": "Library",
+  "new": true
+ },
+ {
+  "prio": 1,
+  "title": "Hazardous Submerged Objects in the Baltic Sea: Warfare Materials (2024)",
+  "gives": "Current state of knowledge on dumping areas, minefields and munition types in the Baltic, with maps.",
+  "holder": "HELCOM",
+  "access": "Free PDF",
+  "url": "https://helcom.fi/wp-content/uploads/2024/05/HELCOM-Thematic-Assessment-on-Hazardous-Submerged-Objects-in-the-Baltic-Sea.pdf",
+  "tags": "dump mines baltic",
+  "how": "The most recent official overview. Use its maps to check the dump-site circles.",
+  "rel": "Official",
+  "new": true
+ },
+ {
+  "prio": 1,
   "title": "War Diary of the German Naval Staff (KTB Seekriegsleitung), Part A, English translation",
   "gives": "Day-by-day German record of minefields, mine sweeping, ship losses and grid squares.",
   "holder": "US Naval War College, via Internet Archive",
   "access": "Free download, one PDF per month",
   "url": "https://archive.org/details/wardiarygermann501943germ",
   "tags": "mines ships grid baltic north",
-  "how": "Start with the volumes for the months of your study area. Upload the PDF under Sources, then paste passages with grid codes into the naval grid tool."
+  "how": "Start with the volumes for the months of your study area. Upload the PDF under Sources, then paste passages with grid codes into the naval grid tool.",
+  "rel": "Official"
  },
  {
   "prio": 1,
@@ -17,7 +42,8 @@
   "access": "Free online",
   "url": "https://www.schleswig-holstein.de/uxo/DE/Kurzfassung",
   "tags": "dump baltic north",
-  "how": "The annexes hold the area descriptions. Use them to replace the approximate dump-site circles with documented limits."
+  "how": "The annexes hold the area descriptions. Use them to replace the approximate dump-site circles with documented limits.",
+  "rel": "Official"
  },
  {
   "prio": 1,
@@ -27,7 +53,8 @@
   "access": "On site, or order a copy",
   "url": "https://discovery.nationalarchives.gov.uk/details/r/C2096468",
   "tags": "mines baltic north",
-  "how": "Ask for the appendices with minefield and air-laid mining areas first. Volume 2: record C2096469."
+  "how": "Ask for the appendices with minefield and air-laid mining areas first. Volume 2: record C2096469.",
+  "rel": "Archive"
  },
  {
   "prio": 1,
@@ -37,7 +64,8 @@
   "access": "On site, or order a copy",
   "url": "https://beta.nationalarchives.gov.uk/catalogue/id/C589170",
   "tags": "mines baltic north",
-  "how": "These can name the garden areas and mine numbers that the daily summaries leave out."
+  "how": "These can name the garden areas and mine numbers that the daily summaries leave out.",
+  "rel": "Archive"
  },
  {
   "prio": 1,
@@ -47,7 +75,68 @@
   "access": "Visit in Stuttgart",
   "url": "https://www.wlb-stuttgart.de/fileadmin/user_upload/sammlungen/BfZ/Pdf-Dateien/Marine-Hydrografische_Dokumente.pdf",
   "tags": "grid charts baltic north",
-  "how": "In your city. Read the corner coordinates of the North Sea and Baltic squares there and enter them once in the naval grid tool."
+  "how": "In your city. Read the corner coordinates of the North Sea and Baltic squares there and enter them once in the naval grid tool.",
+  "rel": "Library"
+ },
+ {
+  "prio": 2,
+  "title": "RAF in the Maritime War, official narratives",
+  "gives": "Air operations over the Atlantic and home waters, including attacks on shipping, plus a statistics volume.",
+  "holder": "Royal Air Force, Air Historical Branch",
+  "access": "Free PDF",
+  "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives1/",
+  "tags": "ships mines north",
+  "how": "Upload the volumes that cover your period. They are long, so filter by keywords such as “minelaying”.",
+  "rel": "Official",
+  "new": true
+ },
+ {
+  "prio": 2,
+  "title": "Risk assessment of war wrecks in the German Bight (2024)",
+  "gives": "How historical documents, sonar and samples were combined for wrecks with ammunition on board.",
+  "holder": "Alfred-Wegener-Institut and partners",
+  "access": "Free PDF",
+  "url": "https://epic.awi.de/id/eprint/58874/",
+  "tags": "wreck north ships",
+  "how": "A good model for a wreck chapter in an offshore report.",
+  "rel": "Research",
+  "new": true
+ },
+ {
+  "prio": 2,
+  "title": "Offshore UXO detection and data quality control: a guideline (2022)",
+  "gives": "Thresholds for magnetometer, sonar and sub-bottom data.",
+  "holder": "GEOMAR",
+  "access": "Free PDF",
+  "url": "https://oceanrep.geomar.de/id/eprint/56911",
+  "tags": "method",
+  "how": "Use it to describe the survey that should follow the desk study.",
+  "rel": "Research",
+  "new": true
+ },
+ {
+  "prio": 2,
+  "title": "Dumped munitions dataset",
+  "gives": "The points and areas shown on this map, with yearly updates.",
+  "holder": "EMODnet Human Activities",
+  "access": "Free download",
+  "url": "https://emodnet.ec.europa.eu/geonetwork/srv/api/records/661aa259-8ea9-49ae-a39d-49685057b013",
+  "tags": "dump north baltic",
+  "how": "Cite this record when you use the find layer in a report.",
+  "rel": "Official",
+  "new": true
+ },
+ {
+  "prio": 2,
+  "title": "Mine Identification Manual, OP 898 (1943)",
+  "gives": "Drawings and features for telling naval mines apart.",
+  "holder": "US Navy, via eugeneleeslover.com",
+  "access": "Free PDF",
+  "url": "https://www.eugeneleeslover.com/ENGINEERING/OP-898_Mine_Identification.php",
+  "tags": "mines ordnance",
+  "how": "For matching a mine name in a document to its shape and size.",
+  "rel": "Official",
+  "new": true
  },
  {
   "prio": 2,
@@ -57,7 +146,8 @@
   "access": "Free online",
   "url": "https://www.navalgrid.com/",
   "tags": "grid",
-  "how": "Look up the corners of a large square here and check them against an original chart. Ask the author before using his data in a product."
+  "how": "Look up the corners of a large square here and check them against an original chart. Ask the author before using his data in a product.",
+  "rel": "Private"
  },
  {
   "prio": 2,
@@ -67,7 +157,8 @@
   "access": "Free online; positions withheld",
   "url": "https://essd.copernicus.org/articles/18/5563/2026/",
   "tags": "dump baltic",
-  "how": "The best model for the “archive says / survey found” comparison. Exact positions are not published for security reasons."
+  "how": "The best model for the “archive says / survey found” comparison. Exact positions are not published for security reasons.",
+  "rel": "Research"
  },
  {
   "prio": 2,
@@ -77,7 +168,8 @@
   "access": "Free download",
   "url": "https://oceanrep.geomar.de/60576/1/DOI_10.23784_HN128-05.pdf",
   "tags": "dump baltic",
-  "how": "Use it for the pilot area."
+  "how": "Use it for the pilot area.",
+  "rel": "Research"
  },
  {
   "prio": 2,
@@ -87,7 +179,8 @@
   "access": "Free download",
   "url": "https://www.oekologie.uni-rostock.de/storages/uni-rostock/Alle_MNF/Bio_Oekologie/RMB/RMB_14/RMB-14-Nehring-109-123.pdf",
   "tags": "dump baltic north",
-  "how": "Good short source for named dump areas and quantities."
+  "how": "Good short source for named dump areas and quantities.",
+  "rel": "Research"
  },
  {
   "prio": 2,
@@ -97,7 +190,8 @@
   "access": "Free map data",
   "url": "https://metadata.helcom.fi/geonetwork/srv/api/records/b55b508d-3c40-484c-8c7f-38869a8df368",
   "tags": "dump chemical baltic",
-  "how": "Already visible through the EMODnet layer. Read the report for the shipping instructions."
+  "how": "Already visible through the EMODnet layer. Read the report for the shipping instructions.",
+  "rel": "Official"
  },
  {
   "prio": 2,
@@ -107,7 +201,32 @@
   "access": "Free online",
   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/7374",
   "tags": "mines jettison north",
-  "how": "Search the archive for “gardening” and “mine laying”. Navigation logs can give positions."
+  "how": "Search the archive for “gardening” and “mine laying”. Navigation logs can give positions.",
+  "rel": "Archive"
+ },
+ {
+  "prio": 3,
+  "title": "Munitions in the sea: fact sheets",
+  "gives": "Short overview with a European map of dumping grounds and finds.",
+  "holder": "JPI Oceans",
+  "access": "Free PDF",
+  "url": "https://www.jpi-oceans.fraunhofer.de/content/dam/ict/jpi-oceans/dokumente/Fact_sheets_Munitions_in_the_Sea_final_compilation.pdf",
+  "tags": "dump north baltic",
+  "how": "Good for explaining the topic to clients.",
+  "rel": "Research",
+  "new": true
+ },
+ {
+  "prio": 3,
+  "title": "Legal aspects of marine munitions management in the Baltic Sea region (2026)",
+  "gives": "National and international law on munitions at sea.",
+  "holder": "Umweltbundesamt",
+  "access": "Free PDF",
+  "url": "https://www.umweltbundesamt.de/system/files/medien/11850/publikationen/2026-12/28_2026_TEXTE.pdf",
+  "tags": "method baltic",
+  "how": "Check it before you recommend clearance.",
+  "rel": "Official",
+  "new": true
  },
  {
   "prio": 3,
@@ -117,7 +236,8 @@
   "access": "Search online, read on site or order scans",
   "url": "https://invenio.bundesarchiv.de/",
   "tags": "mines ships charts baltic north",
-  "how": "Search for “Minensperren”, “Sperrkarte”, “Minensuchflottille” and “Sicherungsdivision” together with your sea area."
+  "how": "Search for “Minensperren”, “Sperrkarte”, “Minensuchflottille” and “Sicherungsdivision” together with your sea area.",
+  "rel": "Archive"
  },
  {
   "prio": 3,
@@ -127,7 +247,8 @@
   "access": "On site or order",
   "url": "https://catalog.archives.gov/",
   "tags": "mines ships charts",
-  "how": "Ask your NARA contact for the finding aids to the captured German Navy records microfilm."
+  "how": "Ask your NARA contact for the finding aids to the captured German Navy records microfilm.",
+  "rel": "Archive"
  },
  {
   "prio": 3,
@@ -137,7 +258,8 @@
   "access": "Partly online, partly on request",
   "url": "https://www.bsh.de/",
   "tags": "wreck charts dump",
-  "how": "Compare old and new chart editions: dump areas were often charted soon after the war."
+  "how": "Compare old and new chart editions: dump areas were often charted soon after the war.",
+  "rel": "Official"
  },
  {
   "prio": 3,
@@ -147,6 +269,7 @@
   "access": "Free download",
   "url": "https://oceanrep.geomar.de/51692/1/Frey_QualityGuidelineforOffshoreEOD.pdf",
   "tags": "method",
-  "how": "Use Phase I as the checklist for this section."
+  "how": "Use Phase I as the checklist for this section.",
+  "rel": "Research"
  }
 ]

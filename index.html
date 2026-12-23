@@ -847,7 +847,7 @@ ul.steps{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:3px;f
 .disc{font-size:11.5px;color:var(--muted);border-top:1px dashed var(--line);padding-top:8px}
 .srcitem{border:1px solid var(--line);border-radius:4px;padding:10px;display:flex;flex-direction:column;gap:6px}
 .srcitem .tt{font-weight:600}
-.srcitem,.find{overflow-wrap:anywhere}
+.srcitem,.find{overflow-wrap:anywhere}.bksite{display:flex;flex-direction:column;gap:2px;padding:6px 0;border-top:1px solid var(--line)}#sec5 details>summary{cursor:pointer}#sec5 details[open]>summary{margin-bottom:4px}
 .bar{height:6px;background:var(--bg);border-radius:3px;overflow:hidden;border:1px solid var(--line)}
 .bar > i{display:block;height:100%;background:var(--sel)}
 .ordcard{border-top:1px solid var(--line);padding:8px 0;display:flex;flex-direction:column;gap:3px;font-size:13px}
@@ -951,7 +951,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 }
 .mfab{display:none}
 </style>
-<link rel="stylesheet" href="offshore.css?v=20261223">
+<link rel="stylesheet" href="offshore.css?v=20261223b">
 </head>
 <body>
 <div id="splash" aria-hidden="true"><div class="sp-in"><svg width="84" height="84" viewBox="0 0 40 40"><rect x="3" y="3" width="34" height="34" rx="2" fill="none" stroke="#1c2220" stroke-width="2.6"/><path d="M14.3 3v34M25.7 3v34M3 14.3h34M3 25.7h34" stroke="#9aa39e" stroke-width="1.4"/><circle class="sd d1" cx="14.3" cy="14.3" r="3" fill="#1c2220"/><circle class="sd d2" cx="25.7" cy="14.3" r="2.4" fill="#1c2220"/><circle class="sd d3" cx="25.7" cy="25.7" r="3.8" fill="#b42318"/></svg><div class="sp-wm">KAMI</div><div class="sp-sub"><b>Ka</b>mpf<b>mi</b>ttel Atlas</div><div class="sp-bar"><i></i></div><div class="sp-st" id="sp-st"></div></div></div>
@@ -1066,6 +1066,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
       <div class="group"><label for="txtq">Search the text of all documents</label><input type="text" id="txtq" placeholder="e.g. Blindgänger, Heilbronn, 4th Armd, Flak"><div id="txtres" class="group"></div></div>
       <div class="group" id="contribs" data-title="Visitor contributions"></div>
       <div class="group" id="srclist" data-title="Documents"></div>
+      <div class="group" id="srcmore" data-title="Find more documents"></div>
     </div>
     <div class="pane" id="p-sea" hidden></div>
     <div class="pane" id="p-rev" hidden></div>
@@ -1218,7 +1219,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261223-0230"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261223-0900"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -1513,7 +1514,7 @@ S.mapStyle = (()=>{ try{ return localStorage.getItem("khm-style")||"schematic"; 
 const baseTiles={};
 function setMapStyle(st){
   if (st!=="schematic" && st!=="atlas" && !BASES[st]) st="schematic";
-  S.mapStyle=st; try{ localStorage.setItem("khm-style",st); }catch{}
+  S.mapStyle=st; if(!document.body.classList.contains("offshore")) try{ localStorage.setItem("khm-style",st); }catch{} // the offshore desk switches the style only while it is open
   document.querySelectorAll("[data-ms]").forEach(b=>b.classList.toggle("on",b.dataset.ms===st));
   document.body.classList.toggle("osm",isTiled());
   const wasAtlas=document.body.classList.contains("atlas");
@@ -1730,9 +1731,9 @@ $("#from").onchange=()=>{S.from=$("#from").value||"1900-01-01"; drawEvents(); re
 $("#to").onchange=()=>{S.to=$("#to").value||"2100-01-01"; drawEvents(); render();};
 $("#classes").innerHTML = Object.entries(CLASSES).filter(([k])=>!["recon","transport"].includes(k)).map(([k,c])=>`<label class="chk"><input type="checkbox" data-cl="${k}" checked><span class="dot" style="background:var(${c.v})"></span>${esc(c.label)}</label>`).join("");
 $("#classes").querySelectorAll("input").forEach(i=>i.onchange=()=>{ i.checked?S.classes.add(i.dataset.cl):S.classes.delete(i.dataset.cl); if(i.dataset.cl==="other"){["recon","transport"].forEach(k=>i.checked?S.classes.add(k):S.classes.delete(k));} drawEvents(); render(); });
-const LAYERS={sens:"Sensitivity map (finds + war events)",finds:"Find reports – points (owner)",urban:"Built-up areas",rail:"Railways",roads:"Major roads",rivers:"Rivers and lakes",districts:"District borders (DE)"};
+const LAYERS={guide:"Factories and rail yards, town guide 1944",sens:"Sensitivity map (finds + war events)",finds:"Find reports – points (owner)",urban:"Built-up areas",rail:"Railways",roads:"Major roads",rivers:"Rivers and lakes",districts:"District borders (DE)"};
 $("#layers").innerHTML = Object.entries(LAYERS).map(([k,l])=>`<label class="chk${k==="sens"?" ownonly":""}"><input type="checkbox" data-ly="${k}" ${S.layers[k]?"checked":""}>${l}</label>`).join("");
-$("#layers").querySelectorAll("input").forEach(i=>i.onchange=()=>{S.layers[i.dataset.ly]=i.checked; if(i.dataset.ly==="sens"){ drawSens(); renderSoon(); } else if(i.dataset.ly==="finds") drawFindPts(); else applyLayers();});
+$("#layers").querySelectorAll("input").forEach(i=>i.onchange=()=>{S.layers[i.dataset.ly]=i.checked; if(i.dataset.ly==="guide") drawGuide(); else if(i.dataset.ly==="sens"){ drawSens(); renderSoon(); } else if(i.dataset.ly==="finds") drawFindPts(); else applyLayers();});
 document.querySelectorAll(".tabs button").forEach(b=>b.onclick=()=>{ document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-selected",x===b)); document.querySelectorAll(".pane").forEach(p=>p.hidden=p.id!==b.dataset.pane); if(b.dataset.pane==="p-rev") revOpen(); else if(document.body.classList.contains("reviewing")) revClose(); });
 function legend(){
   const armies=["US First Army","US Third Army","US Seventh Army","US Ninth Army","British Second Army","Canadian First Army","French First Army"];
@@ -1957,7 +1958,7 @@ function render(){
   const srcIds=[...new Set(evs.map(e=>e.sourceId))];
   let h = `<div class="head"><span class="lbl">Historisch-genetische Rekonstruktion</span><h2>${areaTxt}</h2>
     <div class="meta">${coords}${esc(S.from)} – ${esc(S.to)} · ${evs.length} recorded event${evs.length===1?"":"s"} from ${srcIds.length} source${srcIds.length===1?"":"s"}</div>
-    <div class="row"><button class="btn" data-jump="sec1">Events</button><button class="btn" data-jump="sec2">Ordnance</button><button class="btn" data-jump="sec3">Finds</button>${KHM.isOwner?`<button class="btn" data-jump="sec4">Sensitivity</button>`:""}</div>
+    <div class="row"><button class="btn" data-jump="sec1">Events</button><button class="btn" data-jump="sec2">Ordnance</button><button class="btn" data-jump="sec3">Finds</button><button class="btn" data-jump="sec5">Documents</button>${KHM.isOwner?`<button class="btn" data-jump="sec4">Sensitivity</button>`:""}</div>
     <div class="row"><button class="btn" id="copyrep">Copy report</button><button class="btn" id="exp-png" title="Download the map as an image">Map PNG</button><button class="btn" id="exp-pdf" title="Map, timeline and tables as a printable report">Report PDF</button><button class="btn" id="exp-csv" title="All events of this area as a table for Excel">Table CSV</button>${S.sample?`<select id="nlang" aria-label="Language"><option value="German">Deutsch</option><option value="English">English</option></select><button class="btn primary" id="narrate">Write report text</button>`:""}</div>
     </div><div id="narrbox" class="narr" style="margin:12px 16px 0" ${S.narrKey===areaTxt&&S.narrHtml?"":"hidden"}>${S.narrKey===areaTxt?S.narrHtml||"":""}</div>
     ${S.sample&&evs.length?`<div class="chat"><span class="lbl">Ask about this area</span><div class="row" style="flex-wrap:wrap;gap:4px">${CHAT_PRESETS.map((q,i)=>`<button class="btn chip" data-cp="${i}">${esc(q[0])}</button>`).join("")}</div><div id="chatlog">${(S.chat[areaTxt]||[]).map(chatHtml).join("")}</div><div class="row"><input type="text" id="chatq" placeholder="e.g. Which units fought here in April 1945?" style="flex:1"><button class="btn primary" id="chatgo">Ask</button></div></div>`:!S.sample&&evs.length?`<div class="chat"><span class="hint">Report text and questions are available to the map owner. ${KHM.isOwner?"":"Sign in as owner to use them."}</span></div>`:""}`;
@@ -2007,13 +2008,13 @@ function render(){
   }
   h += `<div class="disc">This is a desk-study aid built from the sources loaded into this map. It does not replace a historical investigation or a clearance survey by a qualified Kampfmittel specialist.</div></div>`;
   if (SENS.grid) computeSens();
-  h += sensSection();
+  h += guideSection() + sensSection();
   $("#report").innerHTML = h;
   wireSrcButtons($("#report"));
   { const byId=new Map(evs.map(e=>[e._id,e]));
     $("#report").querySelectorAll(".evrow").forEach(r=>{ r.onclick=ev=>{ if(ev.target.closest("button,a,input")) return; const e=byId.get(r.id.slice(4)); if(e) highlightEvent(e,r); }; });
     if (S.hlId && byId.has(S.hlId)) document.getElementById("row-"+S.hlId)?.classList.add("hl"); }
-  wireSens(); applySecUI();
+  wireSens(); wireGuide(); if(BK.tag==="here") renderRefs(); applySecUI();
   { const rb=document.querySelector('[data-mv="report"]'); if(rb&&!document.body.classList.contains("offshore")) rb.innerHTML=`<b>▤</b>Report${evs.length?` (${evs.length})`:""}`; }
   $("#report").querySelectorAll("tr.main").forEach(tr=>{ const t=()=>{ const d=$(`#report tr[data-d="${tr.dataset.i}"]`); d.hidden=!d.hidden; }; tr.onclick=t; tr.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();t();}}; });
   $("#report").querySelectorAll("button.src[data-ord]").forEach(b=>b.onclick=()=>openOrdSource(S.ord.find(o=>o._id===b.dataset.ord)));
@@ -2155,6 +2156,67 @@ async function importFinds(file){
     SENS.pts=j.points; $("#fmsg").textContent=`${j.points.length.toLocaleString("de-DE")} find reports stored privately. Switch on “Find reports – points” under Map layers.`;
   }catch(e){ $("#fmsg").textContent="Could not import: "+(e.message||e.code||"error"); }
 }
+/* ---------- The Bomber's Baedeker (1944) and the list of further documents ----------
+   Data: digital edition by the Leibniz-Institut für Europäische Geschichte (IEG), CC BY-SA 4.0, see data/baedeker.json */
+const BK={t:null,cats:[],refs:null,tag:"",layer:L.layerGroup()};
+const BK_PR={4:"priority 1+",1:"priority 1",2:"priority 2",3:"priority 3"}, bkRank=p=>({4:4,1:3,2:2,3:1}[p]||0);
+const bkScan=p=>"https://gutenberg-capture.ub.uni-mainz.de/histbuch/content/pageview/"+p;
+const BK_CRED=`<span class="hint">From The Bomber’s Baedeker, 2nd edition, 1944. Digital edition: Leibniz-Institut für Europäische Geschichte (IEG), <a href="https://doi.org/10.5281/zenodo.25542120" target="_blank" rel="noopener">doi.org/10.5281/zenodo.25542120</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, shortened here.</span>`;
+async function loadGuide(){
+  const [b,r]=await Promise.all(["data/baedeker.json","data/land_sources.json"].map(u=>fetch(V(u)).then(x=>x.json()).catch(()=>null)));
+  if (b){ BK.cats=b.cats; BK.t=b.towns.map(a=>({id:a[0],name:a[1],lat:a[2],lon:a[3],exact:a[4]==="town",reg:a[5],pop:a[6],page:a[7],txt:a[8],sites:a[9].map(s=>({n:s[0],c:s[1],p:s[2],t:s[3],pg:s[4]})).sort((x,y)=>bkRank(y.p)-bkRank(x.p))})); BK.t.forEach(t=>t.w=t.sites.reduce((s,x)=>s+bkRank(x.p)+.2,0)); }
+  BK.refs=r||[]; BK.failed=!b; renderRefs(); drawGuide(); renderSoon();
+}
+setTimeout(loadGuide,1800);
+const refCard=s=>`<div class="find"><b>${esc(s.title)}</b><span>${esc(s.gives)}</span><span class="hint">${esc(s.how)}</span><span class="meta-line"><span class="pill">${esc(s.rel||"Archive")}</span><span class="hint">${esc(s.holder)} · ${esc(s.access)}</span></span><a class="src" style="width:max-content;text-decoration:none" href="${esc(s.url)}" target="_blank" rel="noopener">↗ Open</a></div>`;
+/* where the selection lies: a point (radius, map centre) or the bounds of a region */
+const selPt=()=>{ const s=S.sel; if(s.type==="radius") return {lat:s.lat,lon:s.lon}; if(s.type==="region") return {lat:(s.bbox[1]+s.bbox[3])/2,lon:(s.bbox[0]+s.bbox[2])/2}; const c=map.getCenter(); return {lat:c.lat,lon:c.lng}; };
+function refsHere(){
+  const s=S.sel, c=selPt(), big=s.type==="region"&&s.feature.properties.iso&&!s.feature.properties.type, stn=s.type==="region"&&s.feature.properties.state||findFeature("admin1",c.lat,c.lon)?.properties.name||"";
+  const near=x=>x.places.some(p=>inSel({lat:p[1],lon:p[2]})||km(c.lat,c.lon,p[1],p[2])<=(s.type==="radius"?s.r+8:8));
+  return (BK.refs||[]).map(x=>({x,k:x.places.length?(near(x)?3:0):x.states?(!big&&stn&&x.states.split(",").includes(stn)?2:0):0})).filter(o=>o.k).sort((a,b)=>b.k-a.k).map(o=>o.x);
+}
+function refsGeneral(){ return (BK.refs||[]).filter(x=>!x.places.length&&!x.states&&/photos|air|ground|maps/.test(x.tags)); }
+function guideTowns(){
+  const s=S.sel; if(!BK.t) return [];
+  return BK.t.map(t=>({t,d:s.type==="radius"?km(s.lat,s.lon,t.lat,t.lon):null})).filter(o=>o.d!=null?o.d<=s.r+(o.t.exact?3:8):inSel(o.t)).sort((a,b)=>s.type==="radius"?a.d-b.d:b.t.w-a.t.w);
+}
+const siteRow=x=>`<div class="bksite"><b>${esc(x.n)}</b> <span class="meta-line"><span class="pill" ${bkRank(x.p)>=3?'style="color:var(--crit)"':""}>${BK_PR[x.p]||"no priority given"}</span><span class="hint">${esc(BK.cats[x.c])}</span><a class="src" style="text-decoration:none" href="${bkScan(x.pg)}" target="_blank" rel="noopener">↗ scan</a></span>${x.t?`<span class="hint">${esc(x.t)}</span>`:""}</div>`;
+function guideSection(){
+  let h=`<div class="sec" id="sec5"><h3><span class="n">+</span>Targets and documents <span class="de">Kriegswichtige Betriebe, Quellen</span></h3>`;
+  if (!BK.refs) return h+`<div class="empty">Loading…</div></div>`;
+  const T=guideTowns(), open=UIST.bk||{}, lim=S.sel.type==="radius"?6:12;
+  h+=`<span class="lbl">Targets in the 1944 town guide</span>`;
+  if (BK.failed) h+=`<div class="empty">The town guide could not be loaded. Reload the page to try again.</div>`;
+  else if (!T.length) h+=`<div class="empty">No town in this area is listed. The guide only covers towns the British saw as important for war production.</div>`;
+  else {
+    h+=`<span class="hint">What the British air staff listed as worth bombing. It shows possible aiming points, not recorded attacks. Positions are the town centre, so find each works on a period map.</span>`;
+    h+=T.slice(0,lim).map(({t,d},i)=>`<details class="find" data-bk="${esc(t.id)}" ${open[t.id]??(i===0&&S.sel.type==="radius")?"open":""}><summary><b>${esc(t.name)}</b> <span class="mono hint">${t.sites.length} site${t.sites.length===1?"":"s"}${d!=null?` · ${d.toFixed(1)} km`:""}${t.exact?"":" · position ± 5 km or more"}</span></summary>${t.txt?`<span class="hint">${esc(t.txt)}</span>`:""}${t.sites.slice(0,12).map(siteRow).join("")}${t.sites.length>12?`<details><summary class="hint">${t.sites.length-12} more</summary>${t.sites.slice(12).map(siteRow).join("")}</details>`:""}<a class="src" style="width:max-content;text-decoration:none" href="${bkScan(t.page)}" target="_blank" rel="noopener">↗ Scanned entry</a></details>`).join("")+(T.length>lim?`<span class="hint">The ${lim} ${S.sel.type==="radius"?"nearest":"most important"} of ${T.length} towns. Choose a smaller area to see the others.</span>`:"");
+    h+=`<div class="row"><button class="btn" id="bk-map">${S.layers.guide?"Hide on the map":"Show on the map"}</button></div>`+BK_CRED;
+  }
+  const loc=refsHere(), gen=refsGeneral();
+  h+=`<span class="lbl">Documents for this place</span>${loc.length?loc.map(refCard).join(""):`<div class="empty">No document in the list is specific to this place.</div>`}
+    <details class="find"><summary><b>Documents to check for any site in Germany</b> <span class="mono hint">${gen.length}</span></summary><div class="group" style="margin-top:8px">${gen.map(refCard).join("")}</div></details>
+    <span class="hint">These links are not loaded as events. Download a document and add it under Sources to put its dates and places on the map.</span></div>`;
+  return h;
+}
+function wireGuide(){
+  document.querySelectorAll("#sec5 [data-bk]").forEach(d=>d.ontoggle=()=>{ (UIST.bk=UIST.bk||{})[d.dataset.bk]=d.open; });
+  const b=$("#bk-map"); if(b) b.onclick=()=>{ S.layers.guide=!S.layers.guide; const i=$('#layers [data-ly="guide"]'); if(i) i.checked=S.layers.guide; drawGuide(); b.textContent=S.layers.guide?"Hide on the map":"Show on the map"; if(S.layers.guide&&isPhone()) mview("map"); };
+}
+function drawGuide(){
+  BK.layer.clearLayers(); if(!S.layers.guide||!BK.t||document.body.classList.contains("offshore")){ map.removeLayer(BK.layer); return; }
+  BK.layer.addTo(map);
+  for (const t of BK.t) L.circleMarker([t.lat,t.lon],{radius:Math.min(13,3.5+Math.sqrt(t.w)*.9),color:"#6b4e00",weight:1.2,dashArray:t.exact?null:"2 2",fillColor:"#f6d27a",fillOpacity:.8,bubblingMouseEvents:false})
+    .bindTooltip(`${esc(t.name)} · ${t.sites.length} sites in the 1944 guide`,{direction:"top"})
+    .bindPopup(()=>`<div class="pop"><h3>${esc(t.name)}</h3><span class="hint">The Bomber’s Baedeker, 1944${t.exact?"":" · position ± 5 km or more"}</span>${t.sites.slice(0,15).map(siteRow).join("")}${t.sites.length>15?`<span class="hint">First 15 of ${t.sites.length}.</span>`:""}</div>`,{maxWidth:320}).addTo(BK.layer);
+}
+const REF_TAGS={"":"All",here:"For this area",photos:"Aerial photos",air:"Air raids",damage:"Damage",ground:"Ground fighting",industry:"Factories",maps:"Old maps",guide:"Guidelines"};
+function renderRefs(){
+  const g=$("#srcmore"); if(!g||!BK.refs) return; const l=BK.tag==="here"?refsHere():BK.refs.filter(s=>!BK.tag||s.tags.split(" ").includes(BK.tag));
+  g.innerHTML=`<span class="hint">Where to look for more documents. They are not loaded yet: download a file and add it with “Add documents”.</span><div class="row">${Object.entries(REF_TAGS).map(([k,t])=>`<button class="btn chip ${BK.tag===k?"on":""}" data-rt="${k}">${t}</button>`).join("")}</div>${l.map(refCard).join("")||`<div class="empty">No document in the list is specific to this place.</div>`}`;
+  g.querySelectorAll("[data-rt]").forEach(b=>b.onclick=()=>{ BK.tag=b.dataset.rt; renderRefs(); });
+}
 function sensSection(){
   if (!KHM.isOwner) return "";
   const G=SENS.grid;
@@ -2223,7 +2285,7 @@ function makePanels(pane, key){
 }
 function storeOrder(pane,key){ (UIST.order=UIST.order||{})[key]=[...pane.querySelectorAll(":scope>.panel")].map(d=>d.dataset.pid); saveUI(); }
 function applySecUI(){
-  const rep=$("#report"), order=UIST.secOrder||["sec1","sec2","sec3","sec4"];
+  const rep=$("#report"), order=[...(UIST.secOrder||[])]; ["sec1","sec2","sec3","sec5","sec4"].forEach(k=>{ if(!order.includes(k)) order.push(k); });
   const secs=[...rep.querySelectorAll(":scope>.sec")];
   order.forEach(id=>{ const el=secs.find(x=>x.id===id); if(el) rep.appendChild(el); });
   rep.querySelectorAll(":scope>.sec").forEach(sec=>{
@@ -4138,6 +4200,6 @@ function subscribe(col, onDocs){
   claude.use("assets").then(a=>{ S.assets=a; if(!a) $("#srchint").textContent=""; });
 })();
 </script>
-<script src="offshore.js?v=20261223"></script>
+<script src="offshore.js?v=20261223b"></script>
 </body>
 </html>

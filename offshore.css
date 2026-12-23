@@ -5,7 +5,14 @@ body.offshore #report,body.offshore #revpanel,body.offshore .side>.tabs,body.off
 body:not(.offshore) #p-sea,body:not(.offshore) #seareport,#seabar[hidden],#sealegend[hidden]{display:none!important}
 #p-sea{gap:8px}
 #p-sea .pbody{padding:4px 10px 12px}
-#map .leaflet-seaBathy-pane{filter:hue-rotate(195deg) saturate(.75)}
+#map .leaflet-seaBathy-pane img.leaflet-tile{filter:url(#sea-pastel);width:257px!important;height:257px!important;mix-blend-mode:normal!important}
+body.offshore.atlas #map .leaflet-lines-pane{opacity:.38}
+#map .leaflet-seaCont-pane img.leaflet-tile{filter:brightness(0) invert(1)}
+body.offshore #map{transition:background-color .35s}
+body.offshore.atlas #map{background:#d3e6f2}
+body.offshore.seashore:not(.osm) #map{background:var(--land)}
+body.offshore.atlas.seashore #map{background:#f7f9f9}
+body.offshore.atlas .atlas-relief{opacity:.38!important}
 #seabar{position:absolute;left:50%;top:10px;transform:translateX(-50%);z-index:900;display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:center;background:var(--panel);border:1px solid var(--sel);border-radius:8px;padding:6px 8px 6px 12px;box-shadow:0 4px 16px rgba(0,0,0,.18);font-size:13px;width:max-content;max-width:calc(100% - 20px)}
 .seabtns{display:grid;grid-template-columns:1fr 1fr;gap:6px}
 .seabtns .btn{white-space:normal;text-align:center;display:flex;align-items:center;justify-content:center;line-height:1.2}
@@ -15,8 +22,8 @@ body:not(.offshore) #p-sea,body:not(.offshore) #seareport,#seabar[hidden],#seale
 .seaform textarea,#sg-txt{resize:vertical}
 .seasub>summary{cursor:pointer;font-size:13px;color:var(--sel);padding:4px 0}
 .seasub>.group{padding:6px 0}
-.seadash{display:inline-block;width:16px;height:0;border-top:2px dashed #7b3fa0}
-.seadepth{display:block;height:9px;border-radius:4px;background:linear-gradient(90deg,#2fb3d6,#3d86d8,#5a5fd0)}
+.seadash{display:inline-block;width:16px;height:0;border-top:2px dashed #6a4a9c}
+.seadepth{display:block;height:9px;border-radius:4px;background:linear-gradient(90deg,#fdf1e4,#e2f3ec,#cbe8f0,#b9d8f2,#bac8f0,#c6b9ea);border:1px solid rgba(80,100,140,.18)}
 .seaprof{width:100%;height:auto;display:block}.seaprof text{font-size:10px;fill:var(--muted)}
 .seacmp td{font-size:12.5px;vertical-align:top}
 #seareport .evrow .btn{padding:1px 8px;font-size:11.5px}
@@ -35,3 +42,21 @@ body:not(.offshore) #p-sea,body:not(.offshore) #seareport,#seabar[hidden],#seale
 :root[data-theme="hud"] .seamode.on svg{color:#001018}
 #p-sea>.panel>.pbody>.group>label.chk:first-child{display:flex}
 :root[data-theme="hud"] .btn.seamode.on{background:#00e5ff;color:#001018}
+
+/* pastel look, light theme only */
+.seaticks{position:relative;display:block;height:14px;font-size:11px;color:var(--muted)}.seaticks span{position:absolute;white-space:nowrap}.seaticks span:nth-child(3){transform:translateX(-50%)}.seaticks span:nth-child(4){transform:translateX(-35%)}
+body.offshore #p-sea .dot,body.offshore #sealegend .dot{box-shadow:0 0 0 1.4px currentColor;margin:0 1px}
+:root:not([data-theme="hud"]):not([data-theme="auto"]) body.offshore{--bg:#eef3fb;--panel:#fcfdff;--ink:#28304a;--muted:#5d6783;--line:#dde4f1;--sel:#3b5f9a;--accent:#a83f2a}
+:root:not([data-theme="hud"]):not([data-theme="auto"]) .seamode.on{background:linear-gradient(100deg,#d6efe9,#cfe2f6,#ddd3f3);color:#2c4470;border-color:#b9cbe8}
+:root:not([data-theme="hud"]):not([data-theme="auto"]) #seareport .head{background:linear-gradient(115deg,#e4f5ef,#dcebfa 55%,#e9e1f7)}
+:root:not([data-theme="hud"]):not([data-theme="auto"]) #p-sea>.panel{border-color:#dde4f1;border-radius:12px;overflow:hidden;background:#fcfdff}
+:root:not([data-theme="hud"]):not([data-theme="auto"]) #p-sea>.panel>summary{background:linear-gradient(100deg,#e6f5f0,#e3edfa 60%,#ece5f8)}
+:root:not([data-theme="hud"]):not([data-theme="auto"]) #seareport .tile{background:#f0f5fc;border-color:#dde4f1}
+:root:not([data-theme="hud"]):not([data-theme="auto"]) body.offshore .btn.chip.on,:root:not([data-theme="hud"]):not([data-theme="auto"]) body.offshore #p-sea .btn.on{background:#d5e4f7;border-color:#a9c9f0;color:#2c4470}
+:root:not([data-theme="hud"]):not([data-theme="auto"]) #seareport .risk.high{background:#fde9e3;border-color:#f4b6a8}
+:root:not([data-theme="hud"]):not([data-theme="auto"]) #seareport .risk.medium{background:#fdf1df;border-color:#f7cf9d}
+:root:not([data-theme="hud"]):not([data-theme="auto"]) #seareport .risk.low{background:#e6f5ec;border-color:#bcd9a8}
+#p-sea .btn,#seareport .btn{border-radius:9px}#p-sea .btn.chip{border-radius:14px}
+#p-sea .find,#seareport .find,#seareport .tile,#seareport .risk{border-radius:10px}
+#sealegend,#seabar{border-radius:12px}
+:root[data-theme="hud"] #seareport .pill,:root[data-theme="hud"] body.offshore .pop .pill{filter:brightness(1.9)}

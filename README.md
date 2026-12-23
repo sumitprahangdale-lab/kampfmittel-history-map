@@ -104,3 +104,13 @@ Button **Offshore Study Desk** (top bar; on phones in the bottom bar), or open t
 - Visitors see recorded finds grouped into cells of about 2 km and get no coordinates in the exports. Only the owner sees exact positions. (The EMODnet data itself is public.)
 - Naval grid: large squares are entered by hand from a chart and stored in the browser. No third-party grid data is included.
 - Sources: EMODnet Human Activities, Bathymetry and Geology; UK Hydrographic Office (wrecks). Check their terms before commercial use.
+
+## Update 4: pastel sea map, 1944 town guide and document lists
+
+- **Offshore Study Desk** opens on the Atlas map with a pastel ocean. The depth colours come from EMODnet and are recoloured in the browser by an SVG filter in `offshore.js` (`RAMP` holds the six pastel colours). The land map keeps its own style.
+- **Targets in the 1944 town guide**: a new report section and map layer, "Factories and rail yards, town guide 1944". Data in `data/baedeker.json`.
+- **Find more documents**: `data/land_sources.json` (land, tab Sources) and `data/sea/sources.json` (offshore). Fields: `tags` for the filter, `states` or `places` when a document only fits a certain area.
+
+### Licence of the town guide data
+
+`data/baedeker.json` is derived from *The Bomber's Baedeker*, 2nd edition (1944), digital edition by Thorsten Wübbena and Martina Gödel, version v4, Leibniz-Institut für Europäische Geschichte (IEG), https://doi.org/10.5281/zenodo.25542120, licensed **CC BY-SA 4.0**. Changes: reduced to places, sites, priorities and shortened descriptions; town centres matched to the KAMI place list. The derived file is under the same licence. Keep the credit line that the app shows. About 30 towns are left out because their position was not clear.
