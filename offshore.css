@@ -1,0 +1,37 @@
+/* Offshore Study Desk */
+.seamode{display:inline-flex;align-items:center;gap:6px;border-color:var(--sel);color:var(--sel);font-weight:600}
+.seamode.on{background:var(--sel);color:var(--panel)}
+body.offshore #report,body.offshore #revpanel,body.offshore .side>.tabs,body.offshore .side>.pane:not(#p-sea),body.offshore #legend,body.offshore #senslegend,body.offshore .mapmode,body.offshore .lgnote,body.offshore .minebox{display:none!important}
+body:not(.offshore) #p-sea,body:not(.offshore) #seareport,#seabar[hidden],#sealegend[hidden]{display:none!important}
+#p-sea{gap:8px}
+#p-sea .pbody{padding:4px 10px 12px}
+#map .leaflet-seaBathy-pane{filter:hue-rotate(195deg) saturate(.75)}
+#seabar{position:absolute;left:50%;top:10px;transform:translateX(-50%);z-index:900;display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:center;background:var(--panel);border:1px solid var(--sel);border-radius:8px;padding:6px 8px 6px 12px;box-shadow:0 4px 16px rgba(0,0,0,.18);font-size:13px;width:max-content;max-width:calc(100% - 20px)}
+.seabtns{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.seabtns .btn{white-space:normal;text-align:center;display:flex;align-items:center;justify-content:center;line-height:1.2}
+.seagrid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.seagrid2 label,.seaform>label{display:flex;flex-direction:column;gap:3px;font-size:12px;color:var(--muted)}
+.seagrid2 input,.seaform input,.seaform select,.seaform textarea,#sg-txt{width:100%;font:inherit;font-size:14px;min-width:0;padding:6px 8px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink)}
+.seaform textarea,#sg-txt{resize:vertical}
+.seasub>summary{cursor:pointer;font-size:13px;color:var(--sel);padding:4px 0}
+.seasub>.group{padding:6px 0}
+.seadash{display:inline-block;width:16px;height:0;border-top:2px dashed #7b3fa0}
+.seadepth{display:block;height:9px;border-radius:4px;background:linear-gradient(90deg,#2fb3d6,#3d86d8,#5a5fd0)}
+.seaprof{width:100%;height:auto;display:block}.seaprof text{font-size:10px;fill:var(--muted)}
+.seacmp td{font-size:12.5px;vertical-align:top}
+#seareport .evrow .btn{padding:1px 8px;font-size:11.5px}
+#p-sea a.src,#seareport a.src{text-decoration:none}
+#p-sea .find a,#sea-grid a{color:var(--sel)}
+.mnav [data-sea]{color:var(--sel)}
+@media (max-width:760px){
+  .seamode{display:none}
+  body.offshore.m-report #seareport{display:block!important}
+  #sealegend{max-width:62%;max-height:45%;overflow:auto}
+  .seagrid2 input,.seaform input,.seaform select,.seaform textarea,#sg-txt{font-size:16px}
+  #p-sea .chk{min-height:32px}
+}
+
+:root[data-theme="hud"] .seamode.on{color:#001018}
+:root[data-theme="hud"] .seamode.on svg{color:#001018}
+#p-sea>.panel>.pbody>.group>label.chk:first-child{display:flex}
+:root[data-theme="hud"] .btn.seamode.on{background:#00e5ff;color:#001018}

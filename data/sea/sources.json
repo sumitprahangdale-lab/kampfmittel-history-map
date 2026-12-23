@@ -1,0 +1,152 @@
+[
+ {
+  "prio": 1,
+  "title": "War Diary of the German Naval Staff (KTB Seekriegsleitung), Part A, English translation",
+  "gives": "Day-by-day German record of minefields, mine sweeping, ship losses and grid squares.",
+  "holder": "US Naval War College, via Internet Archive",
+  "access": "Free download, one PDF per month",
+  "url": "https://archive.org/details/wardiarygermann501943germ",
+  "tags": "mines ships grid baltic north",
+  "how": "Start with the volumes for the months of your study area. Upload the PDF under Sources, then paste passages with grid codes into the naval grid tool."
+ },
+ {
+  "prio": 1,
+  "title": "Munitionsbelastung der deutschen Meeresgewässer (BLANO report 2011, with annexes and yearly updates)",
+  "gives": "The basic German inventory of dump sites and contaminated areas: 71 areas, up to 1.6 million t of conventional munitions.",
+  "holder": "Expert group Munition im Meer (federal and coastal states)",
+  "access": "Free online",
+  "url": "https://www.schleswig-holstein.de/uxo/DE/Kurzfassung",
+  "tags": "dump baltic north",
+  "how": "The annexes hold the area descriptions. Use them to replace the approximate dump-site circles with documented limits."
+ },
+ {
+  "prio": 1,
+  "title": "British Mining Operations 1939–1945, Vol. 1 and 2 (ADM 234/560 and ADM 234/561)",
+  "gives": "Official Admiralty history of British minelaying, by ships and aircraft.",
+  "holder": "The National Archives, Kew",
+  "access": "On site, or order a copy",
+  "url": "https://discovery.nationalarchives.gov.uk/details/r/C2096468",
+  "tags": "mines baltic north",
+  "how": "Ask for the appendices with minefield and air-laid mining areas first. Volume 2: record C2096469."
+ },
+ {
+  "prio": 1,
+  "title": "Operation “Gardening” files (AIR 14/2064 and AIR 14/2065)",
+  "gives": "Bomber Command files on air minelaying, March 1940 to January 1944.",
+  "holder": "The National Archives, Kew",
+  "access": "On site, or order a copy",
+  "url": "https://beta.nationalarchives.gov.uk/catalogue/id/C589170",
+  "tags": "mines baltic north",
+  "how": "These can name the garden areas and mine numbers that the daily summaries leave out."
+ },
+ {
+  "prio": 1,
+  "title": "Marinequadratkarten and instructions for their use (R. Reche, 1974)",
+  "gives": "Original naval grid charts and a guide to reading them.",
+  "holder": "Bibliothek für Zeitgeschichte, Württembergische Landesbibliothek Stuttgart",
+  "access": "Visit in Stuttgart",
+  "url": "https://www.wlb-stuttgart.de/fileadmin/user_upload/sammlungen/BfZ/Pdf-Dateien/Marine-Hydrografische_Dokumente.pdf",
+  "tags": "grid charts baltic north",
+  "how": "In your city. Read the corner coordinates of the North Sea and Baltic squares there and enter them once in the naval grid tool."
+ },
+ {
+  "prio": 2,
+  "title": "navalgrid.com (Jan Kockrow)",
+  "gives": "Converts naval grid codes to coordinates for the whole world.",
+  "holder": "Private research project",
+  "access": "Free online",
+  "url": "https://www.navalgrid.com/",
+  "tags": "grid",
+  "how": "Look up the corners of a large square here and check them against an original chart. Ask the author before using his data in a product."
+ },
+ {
+  "prio": 2,
+  "title": "Munition piles in the German Baltic Sea (Frey et al., 2026) and dataset",
+  "gives": "484 known and suspected munition piles in Lübeck Bay and Kolberger Heide, and how archive records compare with survey results.",
+  "holder": "GEOMAR / PANGAEA",
+  "access": "Free online; positions withheld",
+  "url": "https://essd.copernicus.org/articles/18/5563/2026/",
+  "tags": "dump baltic",
+  "how": "The best model for the “archive says / survey found” comparison. Exact positions are not published for security reasons."
+ },
+ {
+  "prio": 2,
+  "title": "Munition in Lübeck Bay: Haffkrug and Pelzerhaken (Hydrographische Nachrichten 128)",
+  "gives": "Sonar and photo mapping of two dump sites.",
+  "holder": "GEOMAR",
+  "access": "Free download",
+  "url": "https://oceanrep.geomar.de/60576/1/DOI_10.23784_HN128-05.pdf",
+  "tags": "dump baltic",
+  "how": "Use it for the pilot area."
+ },
+ {
+  "prio": 2,
+  "title": "Rüstungsaltlasten in der deutschen Nord- und Ostsee (Nehring)",
+  "gives": "Overview of dumping after both world wars, with maps of contaminated areas.",
+  "holder": "University of Rostock",
+  "access": "Free download",
+  "url": "https://www.oekologie.uni-rostock.de/storages/uni-rostock/Alle_MNF/Bio_Oekologie/RMB/RMB_14/RMB-14-Nehring-109-123.pdf",
+  "tags": "dump baltic north",
+  "how": "Good short source for named dump areas and quantities."
+ },
+ {
+  "prio": 2,
+  "title": "Chemical weapons dump sites in the Baltic Sea",
+  "gives": "Designated chemical dumping areas and en-route dumping.",
+  "holder": "HELCOM",
+  "access": "Free map data",
+  "url": "https://metadata.helcom.fi/geonetwork/srv/api/records/b55b508d-3c40-484c-8c7f-38869a8df368",
+  "tags": "dump chemical baltic",
+  "how": "Already visible through the EMODnet layer. Read the report for the shipping instructions."
+ },
+ {
+  "prio": 2,
+  "title": "Bomb aimers briefing, mining Heligoland Bight, 23 November 1944, and other gardening papers",
+  "gives": "Squadron papers with mine loads, jettison instructions and target areas.",
+  "holder": "IBCC Digital Archive, Lincoln",
+  "access": "Free online",
+  "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/7374",
+  "tags": "mines jettison north",
+  "how": "Search the archive for “gardening” and “mine laying”. Navigation logs can give positions."
+ },
+ {
+  "prio": 3,
+  "title": "Kriegsmarine records: war diaries of minesweeping flotillas, coastal commands and barrage units (series RM)",
+  "gives": "German minefield charts and sweeping records, the closest thing to exact positions.",
+  "holder": "Bundesarchiv, Abteilung Militärarchiv, Freiburg",
+  "access": "Search online, read on site or order scans",
+  "url": "https://invenio.bundesarchiv.de/",
+  "tags": "mines ships charts baltic north",
+  "how": "Search for “Minensperren”, “Sperrkarte”, “Minensuchflottille” and “Sicherungsdivision” together with your sea area."
+ },
+ {
+  "prio": 3,
+  "title": "Captured German naval records on microfilm",
+  "gives": "Copies of Kriegsmarine war diaries and operational files.",
+  "holder": "US National Archives (NARA)",
+  "access": "On site or order",
+  "url": "https://catalog.archives.gov/",
+  "tags": "mines ships charts",
+  "how": "Ask your NARA contact for the finding aids to the captured German Navy records microfilm."
+ },
+ {
+  "prio": 3,
+  "title": "Wreck and obstruction data, nautical charts",
+  "gives": "Positions of wrecks and charted “unrein (Munition)” areas.",
+  "holder": "Bundesamt für Seeschifffahrt und Hydrographie (BSH)",
+  "access": "Partly online, partly on request",
+  "url": "https://www.bsh.de/",
+  "tags": "wreck charts dump",
+  "how": "Compare old and new chart editions: dump areas were often charted soon after the war."
+ },
+ {
+  "prio": 3,
+  "title": "Quality Guideline for Offshore Explosive Ordnance Disposal (Frey, 2020)",
+  "gives": "What a desk study must contain, and quality criteria for each phase.",
+  "holder": "Leipzig University / DIN",
+  "access": "Free download",
+  "url": "https://oceanrep.geomar.de/51692/1/Frey_QualityGuidelineforOffshoreEOD.pdf",
+  "tags": "method",
+  "how": "Use Phase I as the checklist for this section."
+ }
+]

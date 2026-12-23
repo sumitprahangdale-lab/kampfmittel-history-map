@@ -951,12 +951,14 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 }
 .mfab{display:none}
 </style>
+<link rel="stylesheet" href="offshore.css?v=20261223">
 </head>
 <body>
 <div id="splash" aria-hidden="true"><div class="sp-in"><svg width="84" height="84" viewBox="0 0 40 40"><rect x="3" y="3" width="34" height="34" rx="2" fill="none" stroke="#1c2220" stroke-width="2.6"/><path d="M14.3 3v34M25.7 3v34M3 14.3h34M3 25.7h34" stroke="#9aa39e" stroke-width="1.4"/><circle class="sd d1" cx="14.3" cy="14.3" r="3" fill="#1c2220"/><circle class="sd d2" cx="25.7" cy="14.3" r="2.4" fill="#1c2220"/><circle class="sd d3" cx="25.7" cy="25.7" r="3.8" fill="#b42318"/></svg><div class="sp-wm">KAMI</div><div class="sp-sub"><b>Ka</b>mpf<b>mi</b>ttel Atlas</div><div class="sp-bar"><i></i></div><div class="sp-st" id="sp-st"></div></div></div>
 <script>try{ if(sessionStorage.getItem("khm-splash")) document.getElementById("splash").remove(); else sessionStorage.setItem("khm-splash","1"); }catch(e){}</script>
 <header class="top">
   <h1 title="KAMI Kampfmittel Atlas"><svg class="logo" width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="3" width="34" height="34" rx="2" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M14.3 3v34M25.7 3v34M3 14.3h34M3 25.7h34" stroke="#9aa39e" stroke-width="1.4"/><circle cx="14.3" cy="14.3" r="3" fill="currentColor"/><circle cx="25.7" cy="14.3" r="2.4" fill="currentColor"/><circle cx="25.7" cy="25.7" r="3.8" fill="#b42318"/></svg>KAMI <span class="h1sub"><b>Ka</b>mpf<b>mi</b>ttel</span> <span class="h1atlas">Atlas</span></h1>
+  <button class="btn seamode" data-sea data-open="Offshore Study Desk" data-close="Back to land map" aria-pressed="false" title="Desk study for the North Sea and Baltic"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="3" r="1.7"/><path d="M8 4.7V14M4.8 7h6.4M2.2 9.6C2.6 12.4 5 14 8 14s5.4-1.6 5.8-4.4"/></svg><span data-seal>Offshore Study Desk</span></button>
   <span class="status" id="status">Loading…</span>
   <button class="btn themebtn" id="themebtn" title="Switch design (dark / light)" aria-label="Switch design"><svg width="14" height="14" viewBox="0 0 16 16" style="display:block"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.5a6.5 6.5 0 0 1 0 13z" fill="currentColor"/></svg></button>
   <span class="authbox" id="authbox"></span>
@@ -1065,6 +1067,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
       <div class="group" id="contribs" data-title="Visitor contributions"></div>
       <div class="group" id="srclist" data-title="Documents"></div>
     </div>
+    <div class="pane" id="p-sea" hidden></div>
     <div class="pane" id="p-rev" hidden></div>
     <div class="pane" id="p-dict" hidden>
       <span class="hint">Every bomb, fuze or round the report can match. Entries come from the ordnance sources you add; each lists which aircraft classes carried it and which target types it was used on.</span>
@@ -1080,9 +1083,10 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
   </main>
   <section class="report" id="report" aria-live="polite"></section>
   <section class="report revpanel" id="revpanel" hidden></section>
+  <section class="report" id="seareport" aria-live="polite" hidden></section>
 </div>
 
-<nav class="mnav" id="mnav"><button data-mv="side"><b>☰</b>Controls</button><button data-mv="map" class="on"><b>◎</b>Map</button><button data-mv="report"><b>▤</b>Report</button></nav>
+<nav class="mnav" id="mnav"><button data-mv="side"><b>☰</b>Controls</button><button data-mv="map" class="on"><b>◎</b>Map</button><button data-mv="report"><b>▤</b>Report</button><button data-sea data-open="Offshore" data-close="Land" aria-pressed="false"><b>⚓</b><span data-seal>Offshore</span></button></nav>
 <div class="modal gate access" id="m-access" hidden>
   <div class="dlg" role="dialog" aria-modal="true" aria-labelledby="ac-title" style="max-width:470px">
     <div class="dh" style="gap:10px;justify-content:flex-start"><svg width="30" height="30" viewBox="0 0 40 40" aria-hidden="true"><rect x="3" y="3" width="34" height="34" rx="2" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M14.3 3v34M25.7 3v34M3 14.3h34M3 25.7h34" stroke="#9aa39e" stroke-width="1.4"/><circle cx="14.3" cy="14.3" r="3" fill="currentColor"/><circle cx="25.7" cy="14.3" r="2.4" fill="currentColor"/><circle cx="25.7" cy="25.7" r="3.8" fill="#b42318"/></svg><h2 id="ac-title">KAMI Kampfmittel Atlas · access on request</h2></div>
@@ -1214,7 +1218,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261218-1420"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261223-0230"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -1555,7 +1559,7 @@ function setMode(m){
 }
 map.on("click",e=>{
   if (REV.pick){ (REV.pickFn||revSetLoc)({lat:e.latlng.lat,lon:e.latlng.lng,name:REV.pickFn?null:nearestName(e.latlng.lat,e.latlng.lng)}); return; }
-  if (document.body.classList.contains("reviewing")) return;
+  if (document.body.classList.contains("reviewing")||document.body.classList.contains("offshore")) return;
   if (S.mode==="region"){ const n={country:"countries",state:"admin1",district:"kreise"}[S.level]; const f=findFeature(n,e.latlng.lat,e.latlng.lng); if(f) selectRegion(f,n); return; }
   if (S.mode!=="radius") return;
   S.sel = {type:"radius", lat:e.latlng.lat, lon:e.latlng.lng, r:+$("#rad").value, label:nearestName(e.latlng.lat,e.latlng.lng)};
@@ -1819,6 +1823,7 @@ const zoomLevel = () => map.getZoom()<8 ? 0 : map.getZoom()<FOOT_ZOOM ? 1 : 2;
 const HEAT_GRAD={0.2:"#0b3a5a",0.45:"#00b8d9",0.7:"#7cf6ff",0.85:"#ff4fd8",1:"#ffffff"};
 function drawEvents(){
   evLayer.clearLayers(); if(evHeat){ map.removeLayer(evHeat); evHeat=null; } mineNote();
+  if (document.body.classList.contains("offshore")) return; // the sea desk draws its own events
   const zl=zoomLevel(); S.zl=zl; const foot = zl===2; S.footOn=foot;
   if (zl===0){ // zoomed out: a glow of activity instead of hundreds of shapes
     if (S.layers.sens) { legendNote("Zoomed out: the sensitivity gradient is shown. Zoom in to see attacks."); return; }
@@ -2009,7 +2014,7 @@ function render(){
     $("#report").querySelectorAll(".evrow").forEach(r=>{ r.onclick=ev=>{ if(ev.target.closest("button,a,input")) return; const e=byId.get(r.id.slice(4)); if(e) highlightEvent(e,r); }; });
     if (S.hlId && byId.has(S.hlId)) document.getElementById("row-"+S.hlId)?.classList.add("hl"); }
   wireSens(); applySecUI();
-  { const rb=document.querySelector('[data-mv="report"]'); if(rb) rb.innerHTML=`<b>▤</b>Report${evs.length?` (${evs.length})`:""}`; }
+  { const rb=document.querySelector('[data-mv="report"]'); if(rb&&!document.body.classList.contains("offshore")) rb.innerHTML=`<b>▤</b>Report${evs.length?` (${evs.length})`:""}`; }
   $("#report").querySelectorAll("tr.main").forEach(tr=>{ const t=()=>{ const d=$(`#report tr[data-d="${tr.dataset.i}"]`); d.hidden=!d.hidden; }; tr.onclick=t; tr.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();t();}}; });
   $("#report").querySelectorAll("button.src[data-ord]").forEach(b=>b.onclick=()=>openOrdSource(S.ord.find(o=>o._id===b.dataset.ord)));
   $("#copyrep").onclick=()=>copyReport(evs,A,areaTxt);
@@ -3895,6 +3900,7 @@ The last date heading seen before these pages: ${lastDate||"unknown"}.
 Scope: only events located in ${src.scope||"any country"}; skip everything else.
 Extract every event that happened at a named place: bombing attacks (primary, secondary, targets of opportunity), fighter-bomber attacks, strafing, sweeps over a named area, air combat near a place, ground fighting (attacks, captures, river crossings, counterattacks, shelling, house-to-house fighting), unit moves to airfields or towns, depot explosions; in diaries and local reports also air-raid alarms with bombs falling, artillery fire, blown bridges, ammunition dumps, abandoned weapons and reported duds (Blindgänger). For ground fighting add "unit" (e.g. "10th Armd Div", "1st Bn 26th Inf") and "army" (one of "US First Army","US Third Army","US Seventh Army","US Ninth Army","British Second Army","Canadian First Army","French First Army", or "" if unknown). One object per place per event:
 {"date": "YYYY-MM-DD" (from the date headings), "place": modern standard name, "placeAsWritten": spelling in the source, "country": ISO-2, "region": state or province, "lat": number, "lon": number (best estimate for the specific target, e.g. the marshalling yard or airfield, else the town centre), "locPrecision": "site"|"town"|"area"|"uncertain", "force": e.g. "Eighth AF", "mission": e.g. "Mission 801" or "", "aircraft": e.g. "B-17", "aircraftCount": number attacking this target if stated else null, "dispatched": number dispatched if stated else null, "missionClass": one of heavy|medium|fighter-bomber|fighter|recon|transport|unit-move|ground|other, "targetType": one of ${TARGETS.map(t=>'"'+t+'"').join(", ")} (towns hit as targets of opportunity = "city area"), "role": "primary"|"secondary"|"opportunity"|"unknown", "summary": one factual English sentence, "quote": verbatim words from the page supporting it, max 30 words, "page": the PAGE number of the quote}.
+For events at sea (minelaying, ships attacked or sunk, bombs jettisoned at sea, munitions dumped at sea) also add: "seaType": one of mine|ship|jett|dump, "radiusKm": how uncertain the position is in km (large if only a sea area is named), "mines": number of mines laid if stated else null, "gridRef": the German naval grid code if given (e.g. "AN 9513") else "". Do not add seaType to events on land or in harbours.
 Reply with only JSON: {"events":[...], "lastDate": "YYYY-MM-DD" (the last date heading in these pages, or the one given above)}.
 
 ${text}`;
@@ -3935,7 +3941,7 @@ async function runExtraction(id){
         for (const [k,e] of (r.events||[]).entries()){
           if (!e || !/^\d{4}-\d{2}-\d{2}$/.test(e.date||"") || !okNum(e.lat,90) || !okNum(e.lon,180)) continue;
           const pg = Number.isInteger(e.page)?e.page:c.pages[0];
-          await S.db.doc(`events/${id}-p${pg}-${String(k).padStart(3,"0")}-${c.pages[0]}`).set({date:e.date,place:String(e.place||e.placeAsWritten||"?"),placeAsWritten:String(e.placeAsWritten||""),lat:e.lat,lon:e.lon,locPrecision:String(e.locPrecision||"town"),country:String(e.country||""),region:String(e.region||""),force:String(e.force||""),mission:String(e.mission||""),aircraft:String(e.aircraft||""),aircraftCount:okNum(e.aircraftCount,1e4)?e.aircraftCount:null,dispatched:okNum(e.dispatched,1e4)?e.dispatched:null,missionClass:CLASSES[e.missionClass]?e.missionClass:"other",targetType:e.missionClass==="ground"?"ground combat":TARGETS.includes(e.targetType)?e.targetType:"other",unit:String(e.unit||"").slice(0,120),army:String(e.army||"").slice(0,60),role:String(e.role||"unknown"),summary:String(e.summary||"").slice(0,500),quote:e.quote?String(e.quote).slice(0,400):null,page:pg,sourceId:id,createdBy:"extraction"});
+          await S.db.doc(`events/${id}-p${pg}-${String(k).padStart(3,"0")}-${c.pages[0]}`).set({...(["mine","ship","jett","dump"].includes(e.seaType)?{sea:true,seaType:e.seaType,radiusKm:okNum(e.radiusKm,1000)?Math.min(200,Math.max(0,e.radiusKm)):25,mines:okNum(e.mines,1e6)?e.mines:null,gridRef:String(e.gridRef||"").slice(0,12)}:{}),date:e.date,place:String(e.place||e.placeAsWritten||"?"),placeAsWritten:String(e.placeAsWritten||""),lat:e.lat,lon:e.lon,locPrecision:String(e.locPrecision||"town"),country:String(e.country||""),region:String(e.region||""),force:String(e.force||""),mission:String(e.mission||""),aircraft:String(e.aircraft||""),aircraftCount:okNum(e.aircraftCount,1e4)?e.aircraftCount:null,dispatched:okNum(e.dispatched,1e4)?e.dispatched:null,missionClass:CLASSES[e.missionClass]?e.missionClass:"other",targetType:e.missionClass==="ground"?"ground combat":TARGETS.includes(e.targetType)?e.targetType:"other",unit:String(e.unit||"").slice(0,120),army:String(e.army||"").slice(0,60),role:String(e.role||"unknown"),summary:String(e.summary||"").slice(0,500),quote:e.quote?String(e.quote).slice(0,400):null,page:pg,sourceId:id,createdBy:"extraction"});
           n++;
         }
         p.lastDate = lastDateIn(c.pages.map(q=>pages[q-1]).join("\n"), /^\d{4}-\d{2}-\d{2}$/.test(r.lastDate||"")?r.lastDate:p.lastDate);
@@ -4094,10 +4100,12 @@ function mergeEvents(){
   const out = [];
   for (const e of S.staticEvents){ const o=db.get(e._id); if(o){ db.delete(e._id); if(!o.deleted) out.push({...e,...o,_static:true}); } else out.push(e); }
   for (const e of db.values()) if(!e.deleted) out.push(KHM.isLocal?.("events",e._id)?{...e,_mine:true}:e);
-  S.events = out; S.evVer++; S.mineCount = out.filter(e=>e._mine).length;
+  S.seaDb = out.filter(e=>e.sea); // events at sea belong to the Offshore Study Desk
+  S.events = out.filter(e=>!e.sea); S.evVer++; S.mineCount = S.events.filter(e=>e._mine).length;
   S.loaded.events = S.loaded.db && S.loaded.static;
   typeof countF==="function" && $("#f-count") && countF();
   buildGazetteer(); drawEvents(); renderSoon(); renderSources(); renderSrcFilter(); REV.ran=false; revSoon();
+  if (typeof SEA!=="undefined") SEA.refresh();
 }
 function renderSrcFilter(){
   const counts={}; for (const e of S.events) counts[e.sourceId]=(counts[e.sourceId]||0)+1;
@@ -4121,7 +4129,7 @@ function subscribe(col, onDocs){
   const user = await claude.use("user");
   try{ const c = user ? await user.can("data.write") : null; S.canWrite = c!==false; }catch{ S.canWrite=true; }
   subscribe("events", docs=>{ S.dbEvents=docs; S.loaded.db=true; mergeEvents(); });
-  subscribe("sources", docs=>{ S.sources=Object.fromEntries(docs.map(d=>[d._id,d])); renderSources(); renderSoon(); });
+  subscribe("sources", docs=>{ S.sources=Object.fromEntries(docs.map(d=>[d._id,d])); renderSources(); renderSoon(); if (typeof SEA!=="undefined") SEA.refresh(); });
   subscribe("rules", docs=>{ S.rules=Object.fromEntries(docs.map(d=>[d._id,d])); });
   subscribe("glossary", docs=>{ S.gloss=Object.fromEntries(docs.map(d=>[d._id,d])); S.glossVer=(S.glossVer||0)+1; if(REV.bot==="gloss"&&document.body.classList.contains("reviewing")){ revRenderLeft(); if(GLV.sel&&GLV.sel!=="__new") glossShow(); } });
   subscribe("ordnance", docs=>{ S.ord=docs; renderDict(); renderSources(); renderSoon(); });
@@ -4130,5 +4138,6 @@ function subscribe(col, onDocs){
   claude.use("assets").then(a=>{ S.assets=a; if(!a) $("#srchint").textContent=""; });
 })();
 </script>
+<script src="offshore.js?v=20261223"></script>
 </body>
 </html>

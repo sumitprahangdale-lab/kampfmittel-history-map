@@ -95,3 +95,12 @@ Run `supabase/update-2-texts-and-contributions.sql` once in the Supabase SQL Edi
 - **Text archive:** every document you upload (and the page-text bundle) is also saved page by page in the table `texts`. Search it under Sources → "Search the text of all documents". Only you can read it.
 - **Automatic reading:** on upload, dates, places, aircraft and counts (e.g. "120 B-17s"), air forces, units ("100th Inf Div"), armies and skirmishes are picked out of every line; with your API key Claude reads the document instead.
 - **Visitor contributions:** if a visitor agrees when uploading, the findings (date, place, force, unit, short quote — never the file) are sent to the table `contributions`. Visitors can only add; only you can read them. Under Sources → "Visitor contributions" you choose **Add to my map** or **Discard**.
+
+## Update 3: Offshore Study Desk
+Button **Offshore Study Desk** (top bar; on phones in the bottom bar), or open the site with `#offshore`. No database change is needed.
+
+- `offshore.js`, `offshore.css`: the section itself. `data/sea/events.json`: sea events with source page. `data/sea/sources.json`: list of documents to look for.
+- `api/sea.js`: passes a few fixed public EMODnet requests through (finds, dump sites, military areas, wind farms, wrecks, depth profile, sediment). No key needed.
+- Visitors see recorded finds grouped into cells of about 2 km and get no coordinates in the exports. Only the owner sees exact positions. (The EMODnet data itself is public.)
+- Naval grid: large squares are entered by hand from a chart and stored in the browser. No third-party grid data is included.
+- Sources: EMODnet Human Activities, Bathymetry and Geology; UK Hydrographic Office (wrecks). Check their terms before commercial use.
