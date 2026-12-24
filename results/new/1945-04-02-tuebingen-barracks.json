@@ -1,0 +1,61 @@
+{
+ "date": "1945-04-02",
+ "place": "Tübingen, barracks",
+ "lat": 48.5227,
+ "lon": 9.0522,
+ "locPrecision": "town",
+ "missionClass": "medium",
+ "targetType": "barracks and supply area",
+ "force": "USAAF, 320th Bombardment Group",
+ "aircraft": "B-26",
+ "aircraftCount": 45,
+ "summary": "B-26s of the 320th Bombardment Group flew two missions against the barracks and supply area in Tübingen.",
+ "short": "The 320th Bombardment Group lists two B-26 missions on 2 April 1945 against the barracks and supply area in Tübingen, with 27 and 18 aircraft. KAMI's air records have no attack on Tübingen for this day.",
+ "long": "The mission list of the 320th Bombardment Group has two entries for 2 April 1945, both against the barracks and supply area in Tübingen: one with 27 aircraft and one with 18, each with strike photographs [1]. The group flew the B-26. The local wiki TÜpedia, which uses the same unit records, speaks of incendiary bombs on a supply area and of considerable destruction [2]. The list gives no bomb load and no results; these are in scanned mission summaries that could not be opened in this run. It does not say which barracks were hit. The map position is therefore the town centre and not the target.",
+ "disagreements": [
+  "Aircraft: 27 and 18 in the unit's list [1], 27 for both missions together in [2].",
+  "Mission numbers: 531 and 532 in the list, 543 and 544 in the names of the linked files [1]."
+ ],
+ "rating": "moderate",
+ "why": "One list built from the unit's own mission summaries; the second source goes back to the same records.",
+ "searched": [
+  "Tübingen Kriegsende 19. April 1945 Brücken Sprengung Eisenbahnbrücke Lustnau Tiefflieger Bombenangriff Güterbahnhof 17. April Tote",
+  "320th Bombardment Group B-26 mission April 2 1945 Tübingen barracks supply area Boblingen"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "B-26 320th Bomb Group 1945 Missions",
+   "publisher": "320th B.G. Reunion Association",
+   "origin": "mission summaries of the 320th Bombardment Group",
+   "supports": "two missions to the barracks and supply area in Tübingen, with aircraft numbers",
+   "url": "https://320thbg.org/1945_missions.html",
+   "claims": {
+    "date": "1945-04-02",
+    "place": "Tübingen",
+    "force": "320th Bombardment Group",
+    "aircraft": "B-26",
+    "aircraftCount": 45,
+    "target": "barracks and supply area"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "D",
+   "title": "1945",
+   "publisher": "TÜpedia",
+   "origin": "mission summaries of the 320th Bombardment Group",
+   "supports": "the same two missions, with considerable destruction; follows the unit's records",
+   "url": "https://www.tuepedia.de/wiki/1945",
+   "claims": {
+    "date": "1945-04-02",
+    "place": "Tübingen",
+    "force": "320th Bombardment Group",
+    "aircraftCount": 27,
+    "target": "barracks and a supply area"
+   }
+  }
+ ],
+ "researched": "2026-12-24"
+}

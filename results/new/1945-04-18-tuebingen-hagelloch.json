@@ -1,0 +1,37 @@
+{
+ "date": "1945-04-18",
+ "place": "Hagelloch, forester's house",
+ "lat": 48.5333,
+ "lon": 9.0167,
+ "locPrecision": "area",
+ "missionClass": "ground",
+ "targetType": "village",
+ "force": "not named in the source",
+ "summary": "Artillery hit the forester's house in Hagelloch on 18 or 19 April 1945.",
+ "short": "War damage files of the county record a direct artillery hit on the forester's house in Hagelloch, dated 18/19 April 1945, just before or during the French entry into Tübingen.",
+ "long": "The war damage files in the Tübingen county archive list a direct artillery hit on the forester's house (Försterhaus) in Hagelloch, dated 18/19 April 1945 [1]. The event is filed under the first of the two dates; the shell may have struck on either day. The files name neither the unit that fired nor the calibre or number of shells. The same page warns that the transcription is uncorrected and that not all damage was recorded. The map position is the village area, because the source gives no address for the house.",
+ "rating": "moderate",
+ "why": "County archive file with a two-day date and a named building; no second source was found.",
+ "searched": [
+  "Tübingen Luftangriff 1944 1945 Bomben Uhlandhaus Weststadt Chronik Stadtarchiv Kriegsende",
+  "Tübingen Kriegsende 19. April 1945 Brücken Sprengung Eisenbahnbrücke Lustnau Tiefflieger Bombenangriff Güterbahnhof 17. April Tote"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Kriegsschäden 1939 bis 1945 in Gemeinden des Landkreises Tübingen",
+   "publisher": "tuenews / Kreisarchiv Tübingen (compiled by Wolfgang Sannwald)",
+   "origin": "war damage files, Kreisarchiv Tübingen Acc 1993-01",
+   "supports": "direct artillery hit on the forester's house in Hagelloch on 18/19 April 1945",
+   "url": "https://tuenews.de/kriegsschaeden-nach-gemeinden-im-landkreis-tuebingen/",
+   "claims": {
+    "date": "1945-04-18",
+    "place": "Hagelloch, forester's house",
+    "target": "forester's house"
+   }
+  }
+ ],
+ "disagreements": [],
+ "researched": "2026-12-24"
+}

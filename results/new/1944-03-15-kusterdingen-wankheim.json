@@ -1,0 +1,44 @@
+{
+ "date": "1944-03-15",
+ "place": "Kusterdingen and Wankheim",
+ "lat": 48.5229,
+ "lon": 9.1198,
+ "locPrecision": "area",
+ "missionClass": "other",
+ "targetType": "villages",
+ "force": "not named in the source",
+ "summary": "Bombs fell on Kusterdingen and near Wankheim in the night of 15 to 16 March 1944.",
+ "short": "War damage files of the county record a bombing in Kusterdingen, a high-explosive bomb in the field area Gewand Tal at Wankheim, and damage in Wankheim's Obere Gasse, all dated 15 or 15/16 March 1944.",
+ "long": "The war damage files in the Tübingen county archive, transcribed by the county archivist, contain three entries for this night: a bombing in Gartenstraße in Kusterdingen, a high-explosive bomb in the field area Gewand Tal at Wankheim, and damage in Obere Gasse in Wankheim [1]. KAMI's THOR record has an RAF aircraft over Reutlingen on the same date [2]. The files name no force, no bomb size and no number of bombs. The page warns that the transcription is uncorrected and that not all damage was recorded. The map position is Kusterdingen; Wankheim lies about three kilometres to the south-west.",
+ "rating": "moderate",
+ "why": "County archive files with exact dates and named places; no second source for the villages was found.",
+ "searched": [
+  "Tübingen Luftangriff 1944 1945 Bomben Uhlandhaus Weststadt Chronik Stadtarchiv Kriegsende"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Kriegsschäden 1939 bis 1945 in Gemeinden des Landkreises Tübingen",
+   "publisher": "tuenews / Kreisarchiv Tübingen (compiled by Wolfgang Sannwald)",
+   "origin": "war damage files, Kreisarchiv Tübingen Acc 1993-01",
+   "supports": "dated damage entries for Kusterdingen (Gartenstraße) and Wankheim (Gewand Tal, Obere Gasse)",
+   "url": "https://tuenews.de/kriegsschaeden-nach-gemeinden-im-landkreis-tuebingen/",
+   "claims": {
+    "date": "1944-03-15",
+    "place": "Kusterdingen and Wankheim"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "supports": "an RAF attack on nearby Reutlingen on the same date",
+   "kami": "thor-1944-03-15-6030"
+  }
+ ],
+ "disagreements": [],
+ "researched": "2026-12-24"
+}
