@@ -1,0 +1,55 @@
+{
+ "date": "1944-12-16",
+ "place": "Kornwestheim, marshalling yard",
+ "lat": 48.8616,
+ "lon": 9.1857,
+ "locPrecision": "town",
+ "missionClass": "heavy",
+ "targetType": "marshalling yard",
+ "force": "USAAF, Eighth Air Force",
+ "aircraft": "B-17",
+ "aircraftCount": 81,
+ "summary": "81 B-17s attacked the station and freight yard of Kornwestheim, next to the Salamander and Kreidler works.",
+ "short": "On 16 December 1944, 81 B-17s of the Eighth Air Force bombed the railway yard at Kornwestheim in very bad weather. Thirty civilians died and the freight yard was out of use for six days.",
+ "long": "A local research society, using mission reports of the 3rd Bomb Division and a strike photograph, describes the attack: the station and freight yard, the Salamander shoe factory beside them and the Kreidler works between the tracks were the targets. 81 B-17s dropped 225 tonnes. Thirty civilians died in Kornwestheim, prisoners in a railway wagon were also killed, and the freight yard was out of use for six days. Some of these bombers hit Ludwigsburg, others Bietigheim, Großingersheim and Höpfigheim [2]. KAMI's THOR record has 80 B-17s against a marshalling yard under the name Stuttgart on this day, with high-explosive, incendiary and fragmentation bombs [1]. The close numbers suggest that this is the same attack, so the two should not be counted twice. The map position is the town centre, not the yard.",
+ "disagreements": [
+  "Place: THOR places the marshalling yard in Stuttgart [1], the society in Kornwestheim [2].",
+  "Aircraft and bombs: 80 aircraft and about 232 t in THOR [1], 81 aircraft and 225 t in [2]."
+ ],
+ "rating": "moderate",
+ "why": "A local research society using mission reports; THOR has a nearly identical attack but names Stuttgart.",
+ "searched": [
+  "Ludwigsburg Luftangriffe Zweiter Weltkrieg Bomben Eglosheim Kornwestheim Pflugfelden Stadtarchiv Datum 1943 1944 1945",
+  "Kornwestheim Zweiter Weltkrieg schwerster Luftangriff 28. Januar 1945 Tote zerstörte Häuser Stadtarchiv Kornwestheim"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "supports": "80 B-17 on a marshalling yard recorded under Stuttgart, with bomb tonnage",
+   "kami": "thor-1944-12-16-8501"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftangriff auf Kornwestheim, 16.12.1944",
+   "publisher": "Forschungsgruppe Untertage e.V.",
+   "origin": "Forschungsgruppe Untertage, from mission reports and Bardua, Stuttgart im Luftkrieg",
+   "supports": "target, aircraft, tonnage, damage and deaths in Kornwestheim",
+   "url": "https://fgut.wordpress.com/zeitdokumente/heimatfront/luftangriff-auf-kornwestheim-16-12-1944/",
+   "claims": {
+    "date": "1944-12-16",
+    "place": "Kornwestheim",
+    "force": "Eighth AF, 3rd Bomb Division",
+    "aircraft": "B-17",
+    "aircraftCount": 81,
+    "tons": 225,
+    "target": "station and freight yard, Salamander and Kreidler works"
+   }
+  }
+ ],
+ "researched": "2026-12-24"
+}

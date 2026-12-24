@@ -1,0 +1,64 @@
+{
+ "date": "1944-02-20",
+ "place": "Kornwestheim and Mühlhäuser Höhe",
+ "lat": 48.8616,
+ "lon": 9.1857,
+ "locPrecision": "town",
+ "missionClass": "heavy",
+ "targetType": "town and flak battery (raid aimed at Stuttgart)",
+ "force": "RAF Bomber Command",
+ "summary": "Night raid of 20 to 21 February 1944 hit Kornwestheim and the flak battery on the Mühlhäuser Höhe.",
+ "short": "In the RAF night raid on Stuttgart of 20 to 21 February 1944 bombs also hit Kornwestheim. High-explosive and incendiary bombs fell on the flak battery on the Mühlhäuser Höhe, burnt its barracks and killed several of its people.",
+ "long": "A historical report published by the city of Kornwestheim counts the night of 20 to 21 February 1944 among the raids that destroyed or damaged many buildings in the town [1]. A former flak helper calls it the worst attack on the battery on the Mühlhäuser Höhe: high-explosive and incendiary bombs fell on the position, barracks and canteen burnt, and one bomb exploded beside a gun. A photograph in his article shows a burning house in Kornwestheim [3]. KAMI's THOR record has the RAF raid on Stuttgart on the same date [2]. The article also reports a later accident at this battery: on 13 April 1945 old ammunition with rusted fuzes exploded while it was being exchanged, and on 21 April the crew blew up its guns [3]. No source gives coordinates for the battery; the map shows the town.",
+ "disagreements": [
+  "Date: [3] says 21 February, [1] the night of 20 to 21 February."
+ ],
+ "rating": "strong",
+ "why": "The city's report and a crew member's article agree on night and place, and THOR confirms the raid.",
+ "searched": [
+  "Ludwigsburg Luftangriffe Zweiter Weltkrieg Bomben Eglosheim Kornwestheim Pflugfelden Stadtarchiv Datum 1943 1944 1945",
+  "Kornwestheim Zweiter Weltkrieg schwerster Luftangriff 28. Januar 1945 Tote zerstörte Häuser Stadtarchiv Kornwestheim"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Anlage 9: Kampfmittel, Luftbildauswertungen (historical section, 2026)",
+   "publisher": "Stadt Kornwestheim (report by LBA Luftbildauswertung GmbH)",
+   "origin": "LBA historical research for the city of Kornwestheim",
+   "supports": "night raid of 20 to 21 February 1944 on Kornwestheim, many buildings destroyed or damaged",
+   "url": "https://www.kornwestheim.de/site/Kornwestheim_Internet/get/params_E2012234572/25369040/Anlage%209_Kampfmittel_Luftbildauswertungen.pdf",
+   "claims": {
+    "date": "1944-02-20",
+    "place": "Kornwestheim"
+   },
+   "page": "8"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "supports": "the RAF raid on Stuttgart in the same night",
+   "kami": "thor-1944-02-20-5858"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Gerhard Würth: Schülerkanoniere aus Ludwigsburg im Bombenkrieg 1943-1945",
+   "publisher": "Ludwigsburger Geschichtsblätter 49 (1995), Historischer Verein Ludwigsburg",
+   "origin": "recollections of the Mühlhäuser Höhe flak battery crew",
+   "supports": "high-explosive and incendiary bombs on the battery, burning house in Kornwestheim",
+   "url": "https://regionalia.blb-karlsruhe.de/files/20008/BLB_Ludwigsburger_Geschichtsblaetter_1995.pdf",
+   "claims": {
+    "date": "1944-02-21",
+    "place": "Kornwestheim, flak battery Mühlhäuser Höhe",
+    "force": "RAF",
+    "target": "Stuttgart"
+   },
+   "page": "186, 189-191"
+  }
+ ],
+ "researched": "2026-12-24"
+}

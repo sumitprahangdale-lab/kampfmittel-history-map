@@ -1,0 +1,49 @@
+{
+ "date": "1943-04-15",
+ "place": "Kornwestheim, flak battery Mühlhäuser Höhe",
+ "lat": 48.8616,
+ "lon": 9.1857,
+ "locPrecision": "area",
+ "missionClass": "heavy",
+ "targetType": "flak battery (raid aimed at Stuttgart)",
+ "force": "RAF Bomber Command",
+ "summary": "Bombs of the RAF raid on Stuttgart fell on the flak battery Mühlhäuser Höhe near Kornwestheim.",
+ "short": "During the RAF raid on Stuttgart in the night of 14 to 15 April 1943 a high-explosive bomb fell close to the radar set of the flak battery on the Mühlhäuser Höhe near Kornwestheim. Several incendiaries did no damage.",
+ "long": "An article in the Ludwigsburg history journal quotes a former crew member of the flak battery on the Mühlhäuser Höhe near Kornwestheim. During the RAF night raid on Stuttgart one high-explosive bomb fell near the battery's radar set and briefly cut a cable; several incendiaries fell without doing damage [2]. KAMI's THOR record has the raid on Stuttgart under 14 April 1943, the evening on which the night began [1]. The source does not say what became of the incendiaries or whether every bomb went off. It gives no coordinates, so the map shows Kornwestheim and not the battery.",
+ "disagreements": [
+  "Date: 15 April in [2], 14 April in THOR [1]; both mean the same night."
+ ],
+ "rating": "moderate",
+ "why": "A local history journal quoting a crew member, and THOR for the raid itself; the bombs on the battery rest on one source.",
+ "searched": [
+  "Ludwigsburg Luftangriffe Zweiter Weltkrieg Bomben Eglosheim Kornwestheim Pflugfelden Stadtarchiv Datum 1943 1944 1945"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "supports": "the RAF raid on Stuttgart in the same night",
+   "kami": "thor-1943-04-14-4909"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Gerhard Würth: Schülerkanoniere aus Ludwigsburg im Bombenkrieg 1943-1945",
+   "publisher": "Ludwigsburger Geschichtsblätter 49 (1995), Historischer Verein Ludwigsburg",
+   "origin": "recollections of the Mühlhäuser Höhe flak battery crew",
+   "supports": "one high-explosive bomb near the radar set and incendiaries on the position",
+   "url": "https://regionalia.blb-karlsruhe.de/files/20008/BLB_Ludwigsburger_Geschichtsblaetter_1995.pdf",
+   "claims": {
+    "date": "1943-04-15",
+    "place": "Kornwestheim, flak battery Mühlhäuser Höhe",
+    "force": "RAF",
+    "target": "Stuttgart"
+   },
+   "page": "183"
+  }
+ ],
+ "researched": "2026-12-24"
+}

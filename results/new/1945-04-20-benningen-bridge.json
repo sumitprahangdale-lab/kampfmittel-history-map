@@ -1,0 +1,65 @@
+{
+ "date": "1945-04-20",
+ "place": "Benningen am Neckar, Neckar bridge",
+ "lat": 48.9467,
+ "lon": 9.2421,
+ "locPrecision": "town",
+ "missionClass": "ground",
+ "targetType": "bridge",
+ "force": "German demolition party",
+ "summary": "A German demolition party blew up the Neckar bridge at Benningen on the morning of 20 April 1945.",
+ "short": "In the early hours of 20 April 1945 several bridges at Benningen were blown up. A German demolition party destroyed half of the old wooden Neckar bridge at about 6:00. The eastern half remained.",
+ "long": "The local museum, using a report written by the pastor in 1946, describes several bridge demolitions at Benningen at about 1:30 on 20 April 1945 and the demolition of the covered Neckar bridge of 1787 at about 6:00. A German party carried it out; the eastern half of the bridge remained standing [2]. Two sources confirm the wider picture on this stretch of the Neckar: the state archive records that the motorway bridge at neighbouring Beihingen was blown up in April 1945, without a day [1], and a local history society reports that German troops blew up the bridge at Hochberg on the evening of 20 April [3]. No source names the explosives. The map position is the village, not the bridge.",
+ "rating": "moderate",
+ "why": "A local museum quoting a report of 1946 gives day and hour; independent sources confirm demolitions of neighbouring bridges.",
+ "searched": [
+  "Ludwigsburg Kriegsende 20. 21. April 1945 Neckarweihingen Brücke gesprengt Hoheneck Artilleriebeschuss Neckarfront Marbach Benningen"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Neckarbrücke Beihingen, Brücke gesprengt (EL 75 VI a Nr 6056)",
+   "publisher": "Landesarchiv Baden-Württemberg, Staatsarchiv Ludwigsburg",
+   "origin": "photo index of the state road office",
+   "supports": "the motorway bridge at neighbouring Beihingen was blown up in April 1945",
+   "url": "https://www.deutsche-digitale-bibliothek.de/item/4TNVNLCUPB6WJZILMLTYJQF62V3XWL55",
+   "claims": {
+    "place": "Beihingen, Neckar bridge",
+    "target": "bridge"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Die Benninger Neckarbrücke",
+   "publisher": "Museum im Adler, Bund für Heimatkunde Benningen (Deutsche Digitale Bibliothek)",
+   "origin": "report of the Benningen pastor, 1946, Gemeindearchiv Benningen",
+   "supports": "times and effect of the demolition in Benningen",
+   "url": "https://ausstellungen.deutsche-digitale-bibliothek.de/benninger-neckarbruecke",
+   "claims": {
+    "date": "1945-04-20",
+    "place": "Benningen am Neckar, Neckar bridge",
+    "force": "German demolition party",
+    "target": "bridge"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Das Kriegsende 1945 in Hochberg",
+   "publisher": "Beth Shalom Remseck",
+   "origin": "1948 questionnaire of the state statistical office, Poppenweiler",
+   "supports": "German troops blew up the next Neckar bridge upstream at Hochberg on the same day",
+   "url": "https://bethshalom-remseck.de/kriegsende-hochberg/",
+   "claims": {
+    "date": "1945-04-20",
+    "place": "Hochberg, Neckar bridge",
+    "force": "German troops",
+    "target": "bridge"
+   }
+  }
+ ],
+ "disagreements": [],
+ "researched": "2026-12-24"
+}

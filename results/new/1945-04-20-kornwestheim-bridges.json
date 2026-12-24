@@ -1,0 +1,38 @@
+{
+ "date": "1945-04-20",
+ "place": "Kornwestheim, Münsterbrücke and railway bridges",
+ "lat": 48.8616,
+ "lon": 9.1857,
+ "locPrecision": "town",
+ "missionClass": "ground",
+ "targetType": "bridges",
+ "force": "German troops",
+ "summary": "German troops blew up the Münsterbrücke and two railway bridges at Kornwestheim on 20 and 21 April 1945.",
+ "short": "On 20 and 21 April 1945 German troops blew up the Münsterbrücke and the railway bridges on the lines from Kornwestheim to Zuffenhausen and to Stammheim. French troops entered on 21 April without a fight.",
+ "long": "A historical report published by the city of Kornwestheim says that German troops blew up the Münsterbrücke and the railway bridges between Kornwestheim and Zuffenhausen and between Kornwestheim and Stammheim on 20 and 21 April 1945. French troops entered the town on 21 April without a fight [1]. The report does not say which bridge was blown up on which of the two days, so the event is filed under the first. It names no unit and no explosives. The map position is the town centre, not a bridge.",
+ "rating": "moderate",
+ "why": "One report published by the city with a two-day date and named bridges; no second source was found.",
+ "searched": [
+  "Ludwigsburg Kriegsende 20. 21. April 1945 Neckarweihingen Brücke gesprengt Hoheneck Artilleriebeschuss Neckarfront Marbach Benningen"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Anlage 9: Kampfmittel, Luftbildauswertungen (historical section, 2026)",
+   "publisher": "Stadt Kornwestheim (report by LBA Luftbildauswertung GmbH)",
+   "origin": "LBA historical research for the city of Kornwestheim",
+   "supports": "demolition of the Münsterbrücke and two railway bridges on 20 and 21 April 1945; French entry without a fight",
+   "url": "https://www.kornwestheim.de/site/Kornwestheim_Internet/get/params_E2012234572/25369040/Anlage%209_Kampfmittel_Luftbildauswertungen.pdf",
+   "claims": {
+    "date": "1945-04-20",
+    "place": "Kornwestheim, Münsterbrücke and railway bridges",
+    "force": "German troops",
+    "target": "bridges"
+   },
+   "page": "8"
+  }
+ ],
+ "disagreements": [],
+ "researched": "2026-12-24"
+}

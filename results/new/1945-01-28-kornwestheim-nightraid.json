@@ -1,0 +1,64 @@
+{
+ "date": "1945-01-28",
+ "place": "Kornwestheim",
+ "lat": 48.8616,
+ "lon": 9.1857,
+ "locPrecision": "town",
+ "missionClass": "heavy",
+ "targetType": "marshalling yard and industry",
+ "force": "RAF Bomber Command",
+ "summary": "Heaviest raid on Kornwestheim: two RAF waves in the night of 28 to 29 January 1945.",
+ "short": "Two RAF waves hit Kornwestheim and the north of Stuttgart in the night of 28 to 29 January 1945. It was the heaviest raid on the town: 41 people died and about 300 buildings were hit.",
+ "long": "The report published by the city calls the night of 28 to 29 January 1945 the heaviest raid on Kornwestheim [1]. A local research society describes two waves: 198 bombers from 20:35, spread from Feuerbach to Kornwestheim, and 353 bombers from 23:30 to 23:48, spread from Botnang to Kornwestheim. The railway installations and the Salamander and Kreidler works were the targets. The bombs were aimed through full cloud with navigation aids and fell widely. 41 people died in Kornwestheim and about 300 buildings were hit [3]. KAMI's THOR record has 86 Lancasters against a marshalling yard under the name Stuttgart on the same date [2]. The aircraft numbers cover the whole raid, not Kornwestheim alone. The sources read give no bomb types for the town.",
+ "disagreements": [
+  "Aircraft: 198 and 353 in two waves in [3], 86 for the marshalling yard in THOR [2]."
+ ],
+ "rating": "strong",
+ "why": "The city's report and a local research society agree on night, place and weight of the raid; THOR confirms a yard attack that night.",
+ "searched": [
+  "Ludwigsburg Luftangriffe Zweiter Weltkrieg Bomben Eglosheim Kornwestheim Pflugfelden Stadtarchiv Datum 1943 1944 1945",
+  "Kornwestheim Zweiter Weltkrieg schwerster Luftangriff 28. Januar 1945 Tote zerstörte Häuser Stadtarchiv Kornwestheim"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Anlage 9: Kampfmittel, Luftbildauswertungen (historical section, 2026)",
+   "publisher": "Stadt Kornwestheim (report by LBA Luftbildauswertung GmbH)",
+   "origin": "LBA historical research for the city of Kornwestheim",
+   "supports": "heaviest raid on Kornwestheim in the night of 28 to 29 January 1945",
+   "url": "https://www.kornwestheim.de/site/Kornwestheim_Internet/get/params_E2012234572/25369040/Anlage%209_Kampfmittel_Luftbildauswertungen.pdf",
+   "claims": {
+    "date": "1945-01-28",
+    "place": "Kornwestheim"
+   },
+   "page": "8"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "supports": "86 Lancasters on a marshalling yard recorded under Stuttgart",
+   "kami": "thor-1945-01-28-9327"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Luftangriff auf Kornwestheim, 28.01.1945",
+   "publisher": "Forschungsgruppe Untertage e.V.",
+   "origin": "Forschungsgruppe Untertage, from mission reports and Bardua, Stuttgart im Luftkrieg",
+   "supports": "two waves with times, numbers, targets, deaths and damage",
+   "url": "https://fgut.wordpress.com/bauwerke/wk2/luftangriff-auf-kornwestheim-28-01-1945/",
+   "claims": {
+    "date": "1945-01-28",
+    "place": "Kornwestheim",
+    "force": "RAF",
+    "aircraftCount": 551,
+    "target": "railway installations, Salamander and Kreidler works"
+   }
+  }
+ ],
+ "researched": "2026-12-24"
+}
