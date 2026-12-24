@@ -1,0 +1,58 @@
+{
+ "eventIds": [
+  "thor-1944-02-21-5874"
+ ],
+ "date": "1944-02-21",
+ "place": "Stuttgart",
+ "short": "Harassing raid by a few Mosquitoes on the night after the heavy raid of 20/21 February 1944. THOR gives 5 aircraft and 5 t. A day list has 17 Mosquitoes shared between Duisburg, Stuttgart and two flying-bomb sites.",
+ "long": "THOR records five light bombers with 5 t of high explosive on the city area [1]. A private copy of the Bomber Command day list, in the lines after the heavy Stuttgart raid of 598 aircraft, has 17 Mosquitoes sent to Duisburg, Stuttgart and two flying-bomb sites [2]. The page has no date, but the heavy raid it describes is that of 20/21 February 1944, for which Wikipedia gives the same 598 aircraft [3]. Five of 17 for Stuttgart would fit.\n\nWikipedia's table entry for 21 February, 03:57 to 05:09, with bombs in Bad Cannstatt and Feuerbach, belongs to the heavy raid of the night before and not to this event [3]. Its casualties must not be added here.\n\nNo source says where the bombs of this small raid fell. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 5 at Stuttgart; day list 17 for four targets together."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-02-21-5874",
+   "supports": "5 light bombers, 5 t high explosive"
+  },
+  {
+   "n": 2,
+   "tier": "D",
+   "title": "Bomber Command missions day by day (private copy, page shows no date and no source)",
+   "publisher": "Back to Normandy",
+   "origin": "Bomber Command Campaign Diary",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250262-bombercommand1360.html",
+   "supports": "17 Mosquitoes to Duisburg, Stuttgart and two flying-bomb sites",
+   "claims": {
+    "place": "Stuttgart",
+    "aircraft": "Mosquito",
+    "force": "RAF Bomber Command"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Mosquito flights on the two following nights; 598 aircraft on 20/21 February",
+   "claims": {
+    "date": "1944-02-21",
+    "place": "Stuttgart",
+    "aircraft": "Mosquito"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "THOR gives date and force; the day list and Wikipedia support a small Mosquito raid that night.",
+ "searched": [
+  "Mosquitos Stuttgart 21/22 February 1944 minor operations Bomber Command Duisburg diversions"
+ ],
+ "researched": "2026-12-24"
+}

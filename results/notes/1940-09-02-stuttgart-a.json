@@ -1,0 +1,74 @@
+{
+ "eventIds": [
+  "thor-1940-09-02-634",
+  "thor-1940-09-02-635"
+ ],
+ "date": "1940-09-02",
+ "place": "Stuttgart",
+ "short": "Small Hampden raid on the Bosch works on the night of 2/3 September 1940. The Air Ministry confirms the Bosch factory as target, for the second night running. THOR's single aircraft on an airfield is not confirmed.",
+ "long": "The Air Ministry's statement of 3 September 1940 names the Bosch ignition-plug factory at Stuttgart as a target of the night before, for the second night in succession [2]. THOR has four Hampdens on the 'Bosch Magneto Works' with 4 t of high explosive, and one Hampden with 1 t on an airfield [1]. A report of the previous day introduces the Bosch works as a new target of the RAF, which fits the first of the two nights [3].\n\nThe number of aircraft comes from THOR alone. The airfield attack by one aircraft is not mentioned in the opened reports, which does not disprove it. None of the reports says whether the factory was hit; Wikipedia only notes that the two raids after August 1940 caused no deaths [4].\n\nNo opened page says which of the Bosch plants was meant, so no position is suggested. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "Target: THOR adds one aircraft on an airfield, which the Air Ministry statement does not mention."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-09-02-635",
+   "supports": "Four Hampdens on the Bosch works; thor-1940-09-02-634 has one on an airfield"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Air Ministry communiqué, 4 September 1940, p. 5",
+   "publisher": "Wairarapa Times-Age (Papers Past)",
+   "origin": "Air Ministry communiqué",
+   "url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/WAITA19400904.2.40.6",
+   "supports": "Bosch works bombed for the second night",
+   "claims": {
+    "date": "1940-09-02",
+    "place": "Stuttgart",
+    "target": "Bosch ignition plugs factory",
+    "force": "RAF"
+   },
+   "quote": "for the second night in succession"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Munich Bombed, 3 September 1940, p. 6",
+   "publisher": "Waikato Times (Papers Past)",
+   "origin": "Air Ministry communiqué",
+   "url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/WT19400903.2.70",
+   "supports": "Bosch works as a new target the night before",
+   "claims": {
+    "date": "1940-09-01",
+    "place": "Stuttgart",
+    "target": "Bosch ignition plugs factory",
+    "force": "RAF"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Two raids after August 1940 without deaths",
+   "claims": {
+    "place": "Stuttgart"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the Air Ministry agree on night, city and the Bosch works; the airfield attack rests on THOR alone.",
+ "searched": [
+  "Air Ministry communique 3 September 1940 RAF bombers Stuttgart Bosch magneto Hampden"
+ ],
+ "researched": "2026-12-24"
+}

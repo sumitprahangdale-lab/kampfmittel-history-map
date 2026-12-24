@@ -1,0 +1,48 @@
+{
+ "eventIds": [
+  "thor-1940-11-08-1517",
+  "thor-1940-11-08-1518"
+ ],
+ "date": "1940-11-08",
+ "place": "Stuttgart",
+ "short": "Small night raid on 8 November 1940. THOR has two Whitleys on Daimler-Benz and two Wellingtons on a marshalling yard, 4 t in all. Wikipedia lists bombs in the city centre and about 20 aircraft. No independent source was found.",
+ "long": "THOR splits the raid into two small groups: two Whitleys against the Daimler-Benz aero-engine works and two Wellingtons against a marshalling yard, each with 2 t of high explosive [1].\n\nWikipedia lists an attack on Stuttgart on the same evening, from 21:16 to 24:00. It names the city centre as the area hit, with three injured and no deaths, and estimates 20 aircraft [2]. It gives no reference for this row. The long duration fits single aircraft arriving one after another, but that is only a reading.\n\nIf the bombs did fall in the centre, neither of THOR's targets need have been hit. Several newspapers of 9 and 11 November 1940 were opened; those reports concern other nights or other cities and do not name Stuttgart. A local chronicle or the city archive would be needed to settle the place. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "Area: factory and yard as targets in THOR, city centre as area hit in Wikipedia.",
+  "Aircraft: THOR 4, Wikipedia about 20."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-11-08-1517",
+   "supports": "Two Whitleys on Daimler-Benz; thor-1940-11-08-1518 has two Wellingtons on a marshalling yard"
+  },
+  {
+   "n": 2,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "21:16 to 24:00, centre, three injured",
+   "claims": {
+    "date": "1940-11-08",
+    "place": "Stuttgart-Mitte",
+    "aircraftCount": 20
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "THOR stands alone; Wikipedia confirms a raid that evening but without a source and with a different area.",
+ "searched": [
+  "Air Ministry communique 9 November 1940 RAF raid Stuttgart",
+  "Luftangriff Stuttgart 8. November 1940 Bomben Stadtteile Chronik",
+  "8/9 November 1940 RAF Bomber Command Munich Stuttgart Whitley Wellington"
+ ],
+ "researched": "2026-12-24"
+}

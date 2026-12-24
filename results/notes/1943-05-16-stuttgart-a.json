@@ -1,0 +1,57 @@
+{
+ "eventIds": [
+  "thor-1943-05-16-4961"
+ ],
+ "date": "1943-05-16",
+ "place": "Stuttgart",
+ "short": "THOR alone records seven Lancasters over Stuttgart on 16 May 1943 with 12 t of high explosive. The guide to the night raid reports names only the Dams raid for that night. No other source was found.",
+ "long": "THOR gives seven Lancasters on the city area with 12 t of high explosive [1]. Nothing else opened in this run confirms an attack on Stuttgart on this date.\n\nThe guide to the Bomber Command night raid reports describes 16/17 May 1943 as the night of Operation Chastise, the attack on the dams, and does not mention Stuttgart [2]. Wikipedia's table of raids on the city has no entry for the day [3]. Silence is not proof: such lists often leave out small raids, and the guide is only a short comment on each report.\n\nThe entry could be a small separate operation or an error of date or place in THOR. The opened sources do not allow a choice. The original night raid report or the Bomber Command operations record for 16/17 May 1943 would settle it. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "Attack: recorded in THOR, absent from the guide to the night raid reports and from Wikipedia's table."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1943-05-16-4961",
+   "supports": "Seven Lancasters, city area, 12 t high explosive"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Raid Report General Comments (guide to the scanned Bomber Command night raid reports)",
+   "publisher": "Bomber Command Museum of Canada",
+   "origin": "Bomber Command Night Raid Reports",
+   "url": "https://bombercommandmuseumarchives.ca/nightraidreports/raidreportscomments.pdf",
+   "supports": "Names only Operation Chastise for 16/17 May 1943",
+   "claims": {
+    "date": "1943-05-16",
+    "force": "RAF Bomber Command",
+    "target": "dams (Operation Chastise)"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "No entry for 16 May 1943",
+   "claims": {
+    "place": "Stuttgart"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR has this attack; two lists that were checked do not mention it.",
+ "searched": [
+  "Bomber Command 16/17 May 1943 Dams raid Lancaster Stuttgart",
+  "Bomber Command Stuttgart May 1943 Lancasters 16 May 1943"
+ ],
+ "researched": "2026-12-24"
+}

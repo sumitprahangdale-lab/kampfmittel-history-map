@@ -1,0 +1,42 @@
+{
+ "eventIds": [
+  "thor-1944-02-22-5890"
+ ],
+ "date": "1944-02-22",
+ "place": "Stuttgart",
+ "short": "Harassing raid by a few Mosquitoes two nights after the heavy raid of 20/21 February 1944. THOR gives 8 aircraft and 6 t of high explosive. Wikipedia speaks of 27 Mosquito flights over the two nights after that raid.",
+ "long": "THOR records eight light bombers over the city area with 6 t of high explosive [1]. Wikipedia mentions Mosquito flights to Stuttgart on the two nights after the heavy raid of 20/21 February, 27 aircraft in all, and cites the Bomber Command Campaign Diary for 21/22 and 22/23 February 1944 [2]. That supports a small raid on this night, although the 27 are not divided by night or, in the text read, by target.\n\nNo source was found that says where the bombs fell or what damage they did. THOR's tonnage is less than one ton per aircraft. It is worth knowing that the city had been bombed by 598 aircraft two nights earlier according to Wikipedia [2]; finds from this raid could hardly be told apart from those.\n\nA page of a wartime newspaper of 23 February 1944 could not be read because the site refused access. No opened source names bomb types or fuzes.",
+ "disagreements": [],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-02-22-5890",
+   "supports": "8 light bombers, 6 t high explosive"
+  },
+  {
+   "n": 2,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "27 Mosquito flights on the two nights after 20/21 February",
+   "claims": {
+    "date": "1944-02-22",
+    "place": "Stuttgart",
+    "aircraft": "Mosquito"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "THOR stands almost alone; Wikipedia supports small Mosquito raids on these nights but gives no detail.",
+ "searched": [
+  "Mosquitos Stuttgart 21/22 February 1944 minor operations Bomber Command 22/23 February 1944"
+ ],
+ "researched": "2026-12-24"
+}

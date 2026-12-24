@@ -1,0 +1,62 @@
+{
+ "eventIds": [
+  "thor-1940-09-29-919"
+ ],
+ "date": "1940-09-29",
+ "place": "Stuttgart",
+ "short": "Hampden raid on the Bosch works on the night of 29/30 September 1940. The Air Ministry reported a large fire near the works and explosions at a gasworks. One Hampden of 50 Squadron did not return.",
+ "long": "THOR records 16 Hampdens on the 'Bosch Magneto Works' with 16 t of high explosive [1]. An Air Ministry report of 30 September says heavy bombers attacked a large gasworks and the Bosch factory. The gasworks took a stick of heavy bombs with ten explosions, and a large fire was seen in the Bosch area as the raid ended [2]. The gasworks is missing in THOR, and its address is not given in the pages opened.\n\nAn aviation database quotes the record book of 50 Squadron: four Hampdens were sent to the Bosch works, three bombed and returned, and X2902 was lost with its crew of four [3]. It was never found [3], so a crash site is not known.\n\nBritish reports of 1940 describe what crews believed they saw. No German record of the damage was found, and Wikipedia's table has no attack on this night. The factory as the intended target is certain, the place where the bombs fell is not. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "Target: the Air Ministry also names a gasworks, which THOR does not have."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-09-29-919",
+   "supports": "16 Hampdens, Bosch works, 16 t high explosive"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "R.A.F. Bombers, 1 October 1940, p. 5",
+   "publisher": "Evening Star (Papers Past)",
+   "origin": "Air Ministry statement",
+   "url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/ESD19401001.2.53",
+   "supports": "Gasworks and Bosch factory attacked, fire and explosions",
+   "claims": {
+    "date": "1940-09-29",
+    "place": "Stuttgart",
+    "target": "gasworks and Bosch factory",
+    "force": "RAF"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Hampden X2902, 50 Squadron",
+   "publisher": "ASN Wikibase",
+   "origin": "Operations record book of 50 Squadron, as quoted",
+   "url": "https://cdn.aviation-safety.net/wikibase/213004",
+   "supports": "Four aircraft of 50 Squadron sent, three bombed, one lost",
+   "claims": {
+    "date": "1940-09-29",
+    "place": "Stuttgart",
+    "aircraft": "Hampden",
+    "aircraftCount": 4,
+    "target": "Bosch Ignition Components factory",
+    "force": "RAF Bomber Command"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the Air Ministry report agree on night and target; the squadron record as quoted fits.",
+ "searched": [
+  "Bomber Command September 1940 Hampden Bosch works Stuttgart 29/30 September 1940"
+ ],
+ "researched": "2026-12-24"
+}

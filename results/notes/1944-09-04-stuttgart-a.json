@@ -1,0 +1,92 @@
+{
+ "eventIds": [
+  "carter-1944-09-04-485-27",
+  "carter-1944-09-04-485-29"
+ ],
+ "date": "1944-09-04",
+ "place": "Stuttgart",
+ "short": "This entry is almost certainly the raid of 5 September 1944. Carter prints two blocks headed 4 September. The expanded Chronology and the American Air Museum place the same mission, Stuttgart, Ludwigshafen and Karlsruhe, on 5 September.",
+ "long": "The attack is real, the date is wrong. The source of this event, Carter and Mueller, puts the raid on the Stuttgart aero-engine plant, Ludwigshafen and Karlsruhe under 4 September [1]. The expanded edition of the same Chronology has no Eighth Air Force bomber mission in its entry for 4 September, and lists the three targets as Mission 605 on 5 September [2]. The American Air Museum also dates Mission 605, with exactly these targets, to 5 September [3].\n\nA web copy of Carter's text shows how the error may have come about: it has two blocks headed 9/4/44 and none headed 9/5/44. The raid stands in the second block [4]. That the second heading is a misprint is a conclusion, not something the page says.\n\nOn 5 September 203 of 218 B-17s attacked a Stuttgart aero-engine plant and, in four cases, other targets [2]. The fighter sweeps in the second part of this event stand in the same block, so they belong to 5 September too.\n\nFor desk studies this matters: KAMI now shows two raids on two days where the records support one. The event should be merged with that of 5 September. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "Date: 4 September in Carter and Mueller, 5 September in the expanded Chronology and the American Air Museum.",
+  "Aircraft: 'over 650' is the whole mission on three cities; 203 B-17s went to Stuttgart."
+ ],
+ "suggestions": [
+  {
+   "field": "date",
+   "to": "1944-09-05",
+   "why": "The expanded Chronology and the American Air Museum date Mission 605, with the same three targets, to 5 September; KAMI already has that raid as thor-1944-09-05-7240.",
+   "sources": [
+    2,
+    3
+   ]
+  },
+  {
+   "field": "aircraftCount",
+   "to": 203,
+   "why": "203 of 218 B-17s attacked at Stuttgart; the figure of over 650 covers all targets of the day.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "Center for Air Force History",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 485",
+   "page": "485",
+   "supports": "Raid and fighter sweeps under the heading 4 September"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1544-1546",
+   "page": "1544-1546",
+   "supports": "No Eighth Air Force bomber mission on 4 September; Mission 605 on 5 September with 203 B-17s"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "8th Air Force mission 605",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://www.americanairmuseum.com/archive/mission/605?page=7",
+   "supports": "Mission 605 on 5 September with Stuttgart, Ludwigshafen and Karlsruhe",
+   "claims": {
+    "date": "1944-09-05",
+    "place": "Stuttgart",
+    "force": "Eighth AF",
+    "tons": 464,
+    "target": "aircraft factory"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "September 1944, Army Air Forces chronology",
+   "publisher": "Army Air Corps Museum",
+   "origin": "USAAF Combat Chronology",
+   "url": "https://www.armyaircorpsmuseum.org/september-1944-army-air-forces.cfm",
+   "supports": "Two blocks headed 9/4/44, no block for 9/5/44",
+   "claims": {
+    "date": "1944-09-04",
+    "place": "Stuttgart",
+    "force": "Eighth AF",
+    "target": "aero engine plant"
+   }
+  }
+ ],
+ "rating": "disputed",
+ "why": "The records contradict each other on the date; the more detailed ones agree on 5 September 1944.",
+ "searched": [
+  "Eighth Air Force 4 September 1944 no heavy bomber operations; 5 September 1944 mission 605 Stuttgart Ludwigshafen Karlsruhe chronology"
+ ],
+ "researched": "2026-12-24"
+}

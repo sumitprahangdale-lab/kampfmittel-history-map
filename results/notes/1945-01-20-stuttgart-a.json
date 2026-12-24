@@ -1,0 +1,70 @@
+{
+ "eventIds": [
+  "thor-1945-01-20-9246",
+  "1945-01-20-stuttgart-city-area"
+ ],
+ "date": "1945-01-20",
+ "place": "Stuttgart",
+ "short": "24 B-17s of Eighth Air Force Mission 801 bombed Stuttgart on 20 January 1945. The Chronology calls it a target of opportunity for a force sent to Mannheim. THOR names a marshalling yard and 60 t of high explosive.",
+ "long": "Two records agree on 24 B-17s at Stuttgart on this day. The Combat Chronology lists them under Mission 801: 230 B-17s were sent out, 170 bombed the Mannheim marshalling yard and rail bridge, and 24 chose Stuttgart as a target of opportunity [1]. The mission used H2X radar [1]. THOR gives the same 24 aircraft with 60 t of high explosive and names a marshalling yard as target [2].\n\nThe two do not contradict each other: a yard can be the target of opportunity. But neither says which yard. Stuttgart had several, so the city-centre position in KAMI remains open.\n\nWikipedia lists an attack from 11:50 to 12:05 by about 30 aircraft, with Bad Cannstatt as the area hit, one dead and twelve injured [4]. It cites nothing for this. The American Air Museum page for the day does not name Stuttgart, but has a block for targets of opportunity [3]. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "Target: marshalling yard in THOR, city as target of opportunity in the Chronology.",
+  "Aircraft: 24 in both US records, about 30 in Wikipedia."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 703",
+   "page": "703",
+   "supports": "24 B-17s bombed Stuttgart as a target of opportunity in Mission 801"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-20-9246",
+   "supports": "24 B-17s, marshalling yard, 60 t high explosive"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "8th Air Force mission, 20 January 1945",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://www.americanairmuseum.com/mission/511?page=0",
+   "supports": "Mission date and unnamed targets of opportunity",
+   "claims": {
+    "date": "1945-01-20",
+    "force": "Eighth AF"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Bad Cannstatt, 11:50 to 12:05",
+   "claims": {
+    "date": "1945-01-20",
+    "place": "Stuttgart-Bad Cannstatt",
+    "aircraftCount": 30
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The Combat Chronology and THOR agree on date, city, aircraft type and number.",
+ "searched": [
+  "Eighth Air Force mission 801 20 January 1945 Heilbronn Rheine Stuttgart target of opportunity",
+  "B-17 bomb group 20 January 1945 bombed Stuttgart Bad Cannstatt marshalling yard"
+ ],
+ "researched": "2026-12-24"
+}

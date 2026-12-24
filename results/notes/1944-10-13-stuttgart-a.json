@@ -1,0 +1,61 @@
+{
+ "eventIds": [
+  "thor-1944-10-13-7766"
+ ],
+ "date": "1944-10-13",
+ "place": "Stuttgart",
+ "short": "Three or four Mosquitoes attacked Stuttgart on the night of 13/14 October 1944. THOR gives 3 aircraft and 6 t of high explosive. Wikipedia names Zuffenhausen, early on 14 October, with two dead and 40 injured.",
+ "long": "THOR records three light bombers with 6 t of high explosive on the city area [1]. A private copy of the Bomber Command day list has 57 Mosquitoes to Cologne and 4 to Stuttgart, without loss, just before the great Duisburg raids of 14 October 1944 [2]. The page shows no date. Wikipedia, citing the Campaign Diary for 13/14 October, also has four Mosquitoes [3].\n\nFor the place, Wikipedia names Zuffenhausen, from 04:35 to 04:56 on 14 October, with two dead and 40 injured [3]. That is a clear lead to a district some way north of the centre point KAMI shows, but it rests on one page without a reference for this detail. A local source for Zuffenhausen should be looked for before the position is moved.\n\nTHOR's figures come to two tons per aircraft. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 3, day list and Wikipedia 4.",
+  "Date: Wikipedia gives 14 October because the bombs fell after midnight."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-10-13-7766",
+   "supports": "3 light bombers, 6 t high explosive"
+  },
+  {
+   "n": 2,
+   "tier": "D",
+   "title": "Bomber Command missions day by day (private copy, page shows no date and no source)",
+   "publisher": "Back to Normandy",
+   "origin": "Bomber Command Campaign Diary",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250496-bombercommand1594.html",
+   "supports": "4 Mosquitoes to Stuttgart, no loss",
+   "claims": {
+    "place": "Stuttgart",
+    "aircraft": "Mosquito",
+    "aircraftCount": 4,
+    "force": "RAF Bomber Command"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "04:35 to 04:56 on 14 October, Zuffenhausen, casualties",
+   "claims": {
+    "date": "1944-10-14",
+    "place": "Stuttgart-Zuffenhausen",
+    "aircraft": "Mosquito",
+    "aircraftCount": 4
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "THOR gives date and force; the day list and Wikipedia fit but are only leads.",
+ "searched": [
+  "Bomber Command 13/14 October 1944 Mosquitos Cologne Stuttgart minor operations"
+ ],
+ "researched": "2026-12-24"
+}

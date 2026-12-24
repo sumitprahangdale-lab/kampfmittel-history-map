@@ -1,0 +1,67 @@
+{
+ "eventIds": [
+  "thor-1944-12-04-8372"
+ ],
+ "date": "1944-12-04",
+ "place": "Stuttgart",
+ "short": "A single Lancaster bombed Stuttgart on 4 December 1944, 6 t of high explosive according to THOR. Wikipedia lists one aircraft at 14:48 with bombs in Hofen and Mühlhausen. Not linked to the Heilbronn raid that night by any source.",
+ "long": "THOR records one Lancaster with 6 t of high explosive on the city area [2]. Wikipedia lists an attack by a single aircraft at 14:48 on the same day, with bombs in Hofen and Mühlhausen, one dead and two injured [4]. The two entries fit each other, which makes a lone daylight bomber likely. Hofen and Mühlhausen lie on the Neckar north-east of the centre point KAMI shows, but Wikipedia names no source for the row.\n\nThe US War Department summary for 4 December describes daylight attacks by RAF heavy bombers on Oberhausen and on a dam south-west of Cologne, and the night raids on Karlsruhe and Heilbronn. It does not name Stuttgart [1]. A private copy of the Bomber Command day list has the same main raids and no Stuttgart either [3].\n\nWhy one Lancaster came to Stuttgart is not explained in any opened page. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "Attack: in THOR and Wikipedia, absent from the War Department summary and the day list."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "US War Department Daily Operational Summary (Dec 44)",
+   "publisher": "US War Department",
+   "origin": "US War Department operational summaries",
+   "kami": "Operational Summary Dec 44, page 347",
+   "page": "347",
+   "supports": "RAF raids of 4 December without Stuttgart"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-04-8372",
+   "supports": "One Lancaster, 6 t high explosive"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bomber Command missions day by day (private copy, page shows no date and no source)",
+   "publisher": "Back to Normandy",
+   "origin": "Bomber Command Campaign Diary",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250545-bombercommand1643.html",
+   "supports": "Main raids of the day; Stuttgart not named",
+   "claims": {
+    "force": "RAF Bomber Command"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "14:48, Hofen and Mühlhausen, one aircraft, casualties",
+   "claims": {
+    "date": "1944-12-04",
+    "place": "Stuttgart-Hofen and Mühlhausen",
+    "aircraftCount": 1
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR and an unreferenced Wikipedia row have this attack; two summaries of the day do not name Stuttgart.",
+ "searched": [
+  "4 December 1944 Lancaster single aircraft bombed Stuttgart Hofen Mühlhausen Luftangriff",
+  "Lancaster 4 December 1944 daylight Oberhausen 3 Group aircraft bombed Stuttgart alone"
+ ],
+ "researched": "2026-12-24"
+}

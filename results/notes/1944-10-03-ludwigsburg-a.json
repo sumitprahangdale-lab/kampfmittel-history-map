@@ -1,0 +1,55 @@
+{
+ "eventIds": [
+  "thor-1944-10-03-7609"
+ ],
+ "date": "1944-10-03",
+ "place": "Ludwigsburg",
+ "short": "THOR alone records 39 B-17s dropping 99 t of incendiaries on an unidentified target at Ludwigsburg on 3 October 1944. The Combat Chronology and the American Air Museum list no attack on Ludwigsburg that day. The place is doubtful.",
+ "long": "THOR gives 39 B-17s and 99 t of incendiaries, with the target itself marked as unidentified [2]. No second source for this was found.\n\nThe Combat Chronology describes Mission 662 of that day in detail. For the B-17s it names Giebelstadt, Nuremberg, Ludwigshafen (13 aircraft), Ulm (11), Oettingen, Wesseling and Cologne. Ludwigsburg does not appear, and the largest unnamed group is 24 aircraft [1]. The American Air Museum page for the mission names no Ludwigsburg either, although it has several blocks of bombs without a place name [3].\n\nThe attack may therefore be hidden among the unnamed targets, or the place in THOR may be wrong. The opened sources do not decide this. It should not be read as proof that incendiaries fell on Ludwigsburg, nor as proof that they did not. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "Place: THOR names Ludwigsburg; the Combat Chronology and the American Air Museum list no such target.",
+  "Aircraft: THOR 39; the largest unnamed B-17 group in the Chronology is 24."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1443-1444",
+   "page": "1443-1444",
+   "supports": "Lists the targets of Mission 662 with aircraft counts; Ludwigsburg is not among them"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-10-03-7609",
+   "supports": "39 B-17s, 99 t incendiaries, unidentified target"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "8th Air Force mission 662",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://www.americanairmuseum.com/archive/mission/662?page=8",
+   "supports": "Targets of the day without Ludwigsburg",
+   "claims": {
+    "date": "1944-10-03",
+    "force": "Eighth AF"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR names Ludwigsburg; two detailed mission lists do not.",
+ "searched": [
+  "Eighth Air Force 3 October 1944 mission 662 Ludwigsburg B-17 target of opportunity",
+  "bomb group mission 3 October 1944 bombed Ludwigsburg B-17 incendiaries"
+ ],
+ "researched": "2026-12-24"
+}

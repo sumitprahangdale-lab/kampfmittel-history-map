@@ -1,0 +1,61 @@
+{
+ "eventIds": [
+  "thor-1941-10-01-3660"
+ ],
+ "date": "1941-10-01",
+ "place": "Stuttgart",
+ "short": "Whitleys were sent to Stuttgart in thick cloud on 1/2 October 1941. A day list has only ten aircraft claiming the area, and one bomb load recorded by the city, in woods nearby. THOR's 18 aircraft and 26 t say little about what hit Stuttgart.",
+ "long": "THOR records 18 Whitleys with 20 t of high explosive and 6 t of incendiaries on the city area [1]. A newspaper report of 3 October 1941 confirms that heavy bombers attacked targets in south-west Germany the night before 2 October, but names no city [2].\n\nA private copy of the Bomber Command day list describes a failed raid: 27 Whitleys and 4 Wellingtons sent out, no loss, and thick cloud over the area. Only ten crews claimed to have bombed near Stuttgart, and the city noted a single load, in woods outside [3]. The page carries no date and no source, so its link to this night rests on target and aircraft type.\n\nIf the day list is right, most of the 26 t fell somewhere else in the region. The location of the woods is not given. The city-centre position in KAMI should therefore not be read as a bombed area for this night. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 18 attacking; day list 31 sent, ten claiming to have bombed.",
+  "Place: day list has only one bomb load near Stuttgart, in woods."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1941-10-01-3660",
+   "supports": "18 Whitleys, 20 t high explosive, 6 t incendiaries"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Targets in Southwest Germany, 3 October 1941, p. 7",
+   "publisher": "Dominion (Papers Past)",
+   "origin": "Air Ministry statement",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/DOM19411003.2.40",
+   "supports": "Heavy bombers over south-west Germany on the night of 1/2 October",
+   "claims": {
+    "date": "1941-10-01",
+    "place": "south-west Germany",
+    "force": "RAF"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bomber Command missions day by day (private copy, page shows no date and no source)",
+   "publisher": "Back to Normandy",
+   "origin": "Bomber Command Campaign Diary",
+   "url": "https://www.backtonormandy.org/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/249470-bombercommand0568.html",
+   "supports": "27 Whitleys and 4 Wellingtons, thick cloud, one load in woods",
+   "claims": {
+    "place": "Stuttgart",
+    "aircraft": "Whitley and Wellington",
+    "aircraftCount": 31,
+    "force": "RAF Bomber Command"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "THOR gives date and target and the press confirms the region; the account of the failed raid is only a lead.",
+ "searched": [
+  "Whitley squadrons Stuttgart 1/2 October 1941 Bomber Command",
+  "Papers Past 3 October 1941 R.A.F. bombers Stuttgart Karlsruhe Air Ministry communique"
+ ],
+ "researched": "2026-12-24"
+}

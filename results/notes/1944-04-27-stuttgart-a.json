@@ -1,0 +1,74 @@
+{
+ "eventIds": [
+  "thor-1944-04-27-6343"
+ ],
+ "date": "1944-04-27",
+ "place": "Stuttgart",
+ "short": "24 Mosquitoes made a diversion raid on Stuttgart on the night of 27/28 April 1944, while the main force bombed Friedrichshafen. THOR gives 33 t of high explosive. Wikipedia names the centre, Feuerbach and Bad Cannstatt.",
+ "long": "THOR records 24 light bombers with 33 t of high explosive on the city area [1]. A private war chronology has the same number and explains the purpose: 24 Mosquitoes flew a diversion to Stuttgart while 322 Lancasters attacked Friedrichshafen [3]. A guide to the Bomber Command night raid reports counts 961 sorties that night against targets in France and Germany, but does not name Stuttgart [2].\n\nWikipedia lists the attack at 01:50 to 02:20 on 28 April with 13 aircraft, bombs in the centre, Feuerbach and Bad Cannstatt, and nine injured [4]. If this is right, the bombs were spread over a wide area, which would fit a diversion. The row has no reference.\n\nDate and target are supported by an official database; the districts are not confirmed. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "Aircraft: 24 in THOR and the chronology, 13 in Wikipedia.",
+  "Date: Wikipedia gives 28 April because the bombs fell after midnight."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-04-27-6343",
+   "supports": "24 light bombers, 33 t high explosive"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Raid Report General Comments (guide to the scanned Bomber Command night raid reports)",
+   "publisher": "Bomber Command Museum of Canada",
+   "origin": "Bomber Command Night Raid Reports",
+   "url": "https://bombercommandmuseumarchives.ca/nightraidreports/raidreportscomments.pdf",
+   "supports": "961 sorties that night; Stuttgart not named",
+   "claims": {
+    "date": "1944-04-27",
+    "force": "RAF Bomber Command"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "27 April 1944",
+   "publisher": "Chronology of World War II (private site)",
+   "origin": "Private war chronology, no source given",
+   "url": "https://ron84z.neocities.org/44/04/440427.html",
+   "supports": "24 Mosquitoes on a diversion raid",
+   "claims": {
+    "date": "1944-04-27",
+    "place": "Stuttgart",
+    "aircraft": "Mosquito",
+    "aircraftCount": 24,
+    "force": "RAF Bomber Command"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "01:50 to 02:20 on 28 April, three districts",
+   "claims": {
+    "date": "1944-04-28",
+    "place": "Stuttgart-Mitte, Feuerbach, Bad Cannstatt",
+    "aircraftCount": 13
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "THOR and a private chronology agree on 24 aircraft; no archive or scholarly source was found.",
+ "searched": [
+  "Bomber Command 27/28 April 1944 Friedrichshafen Montzen Mosquitos Stuttgart diversion"
+ ],
+ "researched": "2026-12-24"
+}

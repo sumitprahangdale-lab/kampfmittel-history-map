@@ -1,0 +1,80 @@
+{
+ "eventIds": [
+  "thor-1944-07-27-6918"
+ ],
+ "date": "1944-07-27",
+ "place": "Stuttgart",
+ "short": "Mosquito raid on the night of 27/28 July 1944, one night before the last heavy raid of the July series. A War Department summary has 27 Mosquitoes on Stuttgart and Aachen, dropping 40 tons including 18 two-ton bombs.",
+ "long": "The US War Department summary says that on the night of 27 July 27 Mosquitoes attacked Stuttgart and Aachen with 40 tons, among them 18 two-ton 'block-busters' [1]. THOR has the same 27 aircraft and 42 t of high explosive, but gives them all to Stuttgart [2]. A private copy of the Bomber Command day list has 30 Mosquitoes to Stuttgart without loss [3], and Wikipedia, citing the Campaign Diary for 27/28 July, has 30 as well [4].\n\nWikipedia sets the attack at 01:22 to 01:50 on 28 July and names Stuttgart-North and the surrounding area [4]. This is a lead only.\n\nFor ordnance work the bomb type matters: the summary shows that most of the weight was in two-ton high-explosive bombs [1]. It does not say how many of the 18 fell at Stuttgart and how many at Aachen. No opened source names fuzes.",
+ "disagreements": [
+  "Aircraft: 27 in THOR and the War Department summary (there with Aachen), 30 in the day list and Wikipedia.",
+  "Date: Wikipedia gives 28 July because the bombs fell after midnight."
+ ],
+ "suggestions": [
+  {
+   "field": "summary",
+   "to": "RAF Bomber Command: 27 Mosquitoes attacked Stuttgart and Aachen on the night of 27/28 July 1944 with about 40 tons, including 18 two-ton bombs.",
+   "why": "The War Department summary names the aircraft, the second target and the bomb type.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "US War Department Daily Operational Summary (Jul 44)",
+   "publisher": "US War Department",
+   "origin": "US War Department operational summaries",
+   "kami": "Operational Summary Jul 44, page 50",
+   "page": "50",
+   "supports": "27 Mosquitoes on Stuttgart and Aachen, 40 tons with 18 two-ton bombs"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-07-27-6918",
+   "supports": "27 light bombers, 42 t high explosive"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bomber Command missions day by day (private copy, page shows no date and no source)",
+   "publisher": "Back to Normandy",
+   "origin": "Bomber Command Campaign Diary",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250419-bombercommand1517.html",
+   "supports": "30 Mosquitoes to Stuttgart, no loss",
+   "claims": {
+    "place": "Stuttgart",
+    "aircraft": "Mosquito",
+    "aircraftCount": 30,
+    "force": "RAF Bomber Command"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "01:22 to 01:50 on 28 July, Stuttgart-North and surroundings",
+   "claims": {
+    "date": "1944-07-28",
+    "place": "Stuttgart-Nord",
+    "aircraft": "Mosquito",
+    "aircraftCount": 30
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The War Department summary and THOR agree on date, type and 27 aircraft; only the share of Aachen is open.",
+ "searched": [
+  "Bomber Command 27/28 July 1944 30 Mosquitos Stuttgart minor operations"
+ ],
+ "researched": "2026-12-24"
+}

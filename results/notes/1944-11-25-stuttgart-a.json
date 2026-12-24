@@ -1,0 +1,56 @@
+{
+ "eventIds": [
+  "thor-1944-11-25-8231"
+ ],
+ "date": "1944-11-25",
+ "place": "Stuttgart",
+ "short": "Small Mosquito raid on the night of 25/26 November 1944, part of attacks on Nuremberg, Stuttgart, Hagen and Erfurt. THOR gives 8 aircraft and 13 t for Stuttgart. Wikipedia names Bad Cannstatt.",
+ "long": "The US War Department summary says that on the night of 25/26 November 65 Mosquitoes attacked Nuremberg, Stuttgart, Hagen and Erfurt [1]. It does not divide them by city. THOR gives eight light bombers with 13 t of high explosive for Stuttgart [2].\n\nWikipedia, citing the Bomber Command Campaign Diary, has nine Mosquitoes at Stuttgart from 01:57 to 02:00 on 26 November, bombs in Bad Cannstatt and ten injured [3]. This fits the small number in THOR. The district is a lead only.\n\nDate and target are certain, the exact place is not. The bombs of eight or nine aircraft in three minutes probably fell close together, but no opened source maps them. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 8, Wikipedia 9.",
+  "Date: Wikipedia gives 26 November because the bombs fell after midnight."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "US War Department Daily Operational Summary (Nov 44)",
+   "publisher": "US War Department",
+   "origin": "US War Department operational summaries",
+   "kami": "Operational Summary Nov 44, page 58",
+   "page": "58",
+   "supports": "65 Mosquitoes on Nuremberg, Stuttgart, Hagen and Erfurt on the night of 25/26 November"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-11-25-8231",
+   "supports": "8 light bombers, 13 t high explosive"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "01:57 to 02:00 on 26 November, Bad Cannstatt, ten injured",
+   "claims": {
+    "date": "1944-11-26",
+    "place": "Stuttgart-Bad Cannstatt",
+    "aircraft": "Mosquito",
+    "aircraftCount": 9
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The War Department summary and THOR agree on night, city and aircraft type.",
+ "searched": [
+  "Bomber Command 25/26 November 1944 Mosquitos Nuremberg Hagen Erfurt Stuttgart"
+ ],
+ "researched": "2026-12-24"
+}

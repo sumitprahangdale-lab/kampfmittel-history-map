@@ -1,0 +1,59 @@
+{
+ "eventIds": [
+  "thor-1944-11-05-8041"
+ ],
+ "date": "1944-11-05",
+ "place": "Stuttgart",
+ "short": "Mosquito raid on Stuttgart in two waves on the night of 5/6 November 1944. THOR gives 64 aircraft and 88 t, a copy of the Campaign Diary 65. Wikipedia names Bad Cannstatt and Münster as the areas hit.",
+ "long": "THOR records 64 light bombers over Stuttgart with 88 t of high explosive [1]. A private copy of the Bomber Command day list has 65 Mosquitoes to Stuttgart in two waves, without loss, on the same night as the raids on Bochum and Solingen [2]. That page carries no date; Wikipedia, which cites the Campaign Diary for 5/6 November, also speaks of two waves [3].\n\nWikipedia lists the waves at 20:00 to 20:30 and 23:32 to 23:48. For both it names Bad Cannstatt and Münster, with 24 dead and 46 injured in all. It gives 132 aircraft for the first wave and 65 for the second [3]. The 132 fits neither THOR nor the day list, which has 65 for both waves together.\n\nThe raid itself is well supported. The districts rest on Wikipedia alone and need a local source. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 64, day list 65 in two waves, Wikipedia 132 in the first wave and 65 in the second."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-11-05-8041",
+   "supports": "64 light bombers, 88 t high explosive"
+  },
+  {
+   "n": 2,
+   "tier": "D",
+   "title": "Bomber Command missions day by day (private copy, page shows no date and no source)",
+   "publisher": "Back to Normandy",
+   "origin": "Bomber Command Campaign Diary",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250518-bombercommand1616.html",
+   "supports": "65 Mosquitoes in two waves, no loss",
+   "claims": {
+    "place": "Stuttgart",
+    "aircraft": "Mosquito",
+    "aircraftCount": 65,
+    "force": "RAF Bomber Command"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Two waves, times, Bad Cannstatt and Münster, casualties",
+   "claims": {
+    "date": "1944-11-05",
+    "place": "Stuttgart-Bad Cannstatt and Münster",
+    "aircraft": "Mosquito"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "THOR gives date and force; the day list and Wikipedia fit but are only leads.",
+ "searched": [
+  "Bomber Command missions day by day 5/6 November 1944 65 Mosquitos Stuttgart two raids"
+ ],
+ "researched": "2026-12-24"
+}

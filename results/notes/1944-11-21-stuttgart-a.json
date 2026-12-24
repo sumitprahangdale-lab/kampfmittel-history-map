@@ -1,0 +1,83 @@
+{
+ "eventIds": [
+  "thor-1944-11-21-8191"
+ ],
+ "date": "1944-11-21",
+ "place": "Stuttgart",
+ "short": "Evening raid by Mosquitoes on 21 November 1944, a minor operation beside the attacks on Aschaffenburg and Castrop-Rauxel. THOR gives 25 aircraft and 32 t, other lists 29. Wikipedia names Stuttgart-South.",
+ "long": "THOR records 25 light bombers with 32 t of high explosive on the city area [2]. A private copy of the Bomber Command day list has 29 Mosquitoes to Stuttgart among the minor operations [4]. The page has no date, but the main raids it names, Aschaffenburg, Castrop-Rauxel and Sterkrade, are the ones the guide to the night raid reports gives for 21/22 November [3].\n\nThe US War Department summary for the period mentions Aschaffenburg, Castrop-Rauxel and other points and says 89 Mosquitoes made follow-up attacks, without naming Stuttgart [1].\n\nWikipedia gives a short attack from 19:10 to 19:16, 29 Mosquitoes, bombs in Stuttgart-South, one dead and one injured [5]. The district is a lead only. The difference between 25 and 29 may be that between aircraft that bombed and aircraft sent out; no source says so. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 25, day list and Wikipedia 29."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "US War Department Daily Operational Summary (Nov 44)",
+   "publisher": "US War Department",
+   "origin": "US War Department operational summaries",
+   "kami": "Operational Summary Nov 44, page 109",
+   "page": "109",
+   "supports": "Aschaffenburg and Castrop-Rauxel raids and 89 Mosquitoes on follow-up attacks; Stuttgart not named"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-11-21-8191",
+   "supports": "25 light bombers, 32 t high explosive"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Raid Report General Comments (guide to the scanned Bomber Command night raid reports)",
+   "publisher": "Bomber Command Museum of Canada",
+   "origin": "Bomber Command Night Raid Reports",
+   "url": "https://bombercommandmuseumarchives.ca/nightraidreports/raidreportscomments.pdf",
+   "supports": "Main raids of 21/22 November 1944, which date the undated day list",
+   "claims": {
+    "date": "1944-11-21",
+    "force": "RAF Bomber Command"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bomber Command missions day by day (private copy, page shows no date and no source)",
+   "publisher": "Back to Normandy",
+   "origin": "Bomber Command Campaign Diary",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250533-bombercommand1631.html",
+   "supports": "29 Mosquitoes to Stuttgart",
+   "claims": {
+    "place": "Stuttgart",
+    "aircraft": "Mosquito",
+    "aircraftCount": 29,
+    "force": "RAF Bomber Command"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "19:10 to 19:16, Stuttgart-South, casualties",
+   "claims": {
+    "date": "1944-11-21",
+    "place": "Stuttgart-Süd",
+    "aircraft": "Mosquito",
+    "aircraftCount": 29
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "THOR gives date and force; the sources that repeat Stuttgart are only leads.",
+ "searched": [
+  "Bomber Command 21/22 November 1944 Aschaffenburg Castrop-Rauxel Mosquitos Stuttgart minor operations"
+ ],
+ "researched": "2026-12-24"
+}

@@ -1,0 +1,70 @@
+{
+ "eventIds": [
+  "thor-1945-02-12-9559"
+ ],
+ "date": "1945-02-12",
+ "place": "Stuttgart",
+ "short": "Mosquito night raid on Stuttgart on 12 February 1945. A US War Department summary gives 68 Mosquitoes, the same number as THOR. London reported no losses. Wikipedia places the bombs in Bad Cannstatt.",
+ "long": "Date, target and force are well supported. The US War Department summary says that late on 12 February 68 RAF Mosquitoes attacked Stuttgart, while others went to an oil refinery near Hannover [1]. THOR has the same number, 68 light bombers, with 93 t of high explosive [2]. A newspaper report from London, dated 13 February, says a force of Mosquitoes attacked Stuttgart and targets in western Germany without loss [3].\n\nWikipedia lists an attack from 19:30 to 19:46 with Bad Cannstatt as the area hit, 68 dead and 139 injured, but only about 30 aircraft [4]. It gives no source for this row, so the district is a lead and not proven. The lower number may describe one part of the raid; no source says so.\n\nTHOR lists high explosive only. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "Aircraft: War Department and THOR 68, Wikipedia about 30."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "US War Department Daily Operational Summary (Feb 45)",
+   "publisher": "US War Department",
+   "origin": "US War Department operational summaries",
+   "kami": "Operational Summary Feb 45, page 227",
+   "page": "227",
+   "supports": "68 Mosquitoes attacked Stuttgart on the night of 12 February"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-12-9559",
+   "supports": "68 light bombers, 93 t high explosive"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Targets for Allies, 14 February 1945, p. 5",
+   "publisher": "Auckland Star (Papers Past)",
+   "origin": "Wartime press report from London",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/AS19450214.2.52",
+   "supports": "Mosquitoes attacked Stuttgart without loss",
+   "claims": {
+    "date": "1945-02-12",
+    "place": "Stuttgart",
+    "aircraft": "Mosquito",
+    "force": "RAF"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Bad Cannstatt, 19:30 to 19:46, casualties",
+   "claims": {
+    "date": "1945-02-12",
+    "place": "Stuttgart-Bad Cannstatt",
+    "aircraftCount": 30
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "A War Department summary, THOR and a press report agree on date, target and aircraft type; the first two on 68 aircraft.",
+ "searched": [
+  "Bomber Command missions day by day 12/13 February 1945 Mosquitos Stuttgart",
+  "Mosquito log book 12 February 1945 Stuttgart Light Night Striking Force"
+ ],
+ "researched": "2026-12-24"
+}

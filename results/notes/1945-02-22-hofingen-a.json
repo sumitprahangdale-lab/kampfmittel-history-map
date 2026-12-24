@@ -1,0 +1,58 @@
+{
+ "eventIds": [
+  "thor-1945-02-22-9852"
+ ],
+ "date": "1945-02-22",
+ "place": "Hofingen",
+ "short": "Ten B-17s bombed a railway target on 22 February 1945 during Operation CLARION. THOR writes Hofingen, the Combat Chronology Hafingen, listed beside Black Forest and Baar rail towns. Whether this is Höfingen near Leonberg is not proven.",
+ "long": "The attack is well recorded, its place is not. THOR has ten B-17s with 29 t of high explosive on a railway centre at 'Hofingen' [2]. The Combat Chronology has ten B-17s on 'Hafingen' as a target of opportunity in Mission 841, the opening of Operation CLARION against the German railways [1]. The American Air Museum repeats 'Hafingen (10)' and files it under railways [3].\n\nKAMI places the event at Höfingen near Leonberg. No opened page confirms this. The spelling with 'a' and the company it keeps raise doubt: the same list names Donaueschingen, Schwenningen, Villingen, Singen and Freiburg, all far to the south-west [1]. Hüfingen near Donaueschingen should be checked as a possible reading. This is KAMI's own question; no source states it.\n\nLocal articles on wartime Leonberg were searched; none that could be read mentions an attack on Höfingen on this day.\n\nUntil a group report or a local record is found, the position should be treated as uncertain. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "Place: Hofingen in THOR, Hafingen in the Combat Chronology and the American Air Museum; the neighbouring targets lie in the south-west."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 517",
+   "page": "517",
+   "supports": "Ten B-17s on 'Hafingen', Mission 841, with neighbouring targets"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-22-9852",
+   "supports": "Ten B-17s, railway centre 'Hofingen', 29 t high explosive"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "8th Air Force mission 841",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://www.americanairmuseum.com/archive/mission/841?page=6",
+   "supports": "Hafingen (10), under railways",
+   "claims": {
+    "date": "1945-02-22",
+    "place": "Hafingen",
+    "force": "Eighth AF",
+    "aircraft": "B-17",
+    "aircraftCount": 10,
+    "target": "railway"
+   }
+  }
+ ],
+ "rating": "disputed",
+ "why": "Date, force and railway target agree, but the place name differs between the records and Höfingen near Leonberg is unconfirmed.",
+ "searched": [
+  "Hofingen Leonberg 22. Februar 1945 Luftangriff Bahn B-17 Clarion",
+  "Höfingen Leonberg 22. Februar 1945 Bomben Bahnhof Fliegerangriff Ditzingen Strohgäu"
+ ],
+ "researched": "2026-12-24"
+}

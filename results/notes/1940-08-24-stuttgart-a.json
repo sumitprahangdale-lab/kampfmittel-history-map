@@ -1,0 +1,71 @@
+{
+ "eventIds": [
+  "thor-1940-08-24-488"
+ ],
+ "date": "1940-08-24",
+ "place": "Stuttgart",
+ "short": "First air raid on Stuttgart, on the night of 24/25 August 1940. Whitleys were sent to the Daimler-Benz works. Wikipedia names Gaisburg and Untertürkheim as the areas hit, with four dead.",
+ "long": "THOR records nine Whitleys against the Daimler-Benz aero-engine works, with 11 t of high explosive and 1 t of incendiaries [1]. A private history site also has Bomber Command attacking the Daimler-Benz factory at Stuttgart on 24 August 1940 [3].\n\nWikipedia calls it the first air raid on the city and cites a book by Stephenson (2006). It gives 00:16 to 01:24 on 25 August, bombs in Gaisburg and Untertürkheim, four dead and five injured, and an estimate of 20 aircraft [4]. The Bomber's Baedeker, already used in KAMI, places the main Daimler-Benz plant in Untertürkheim [2], so the area fits the target.\n\nIt is well supported that the plant was the aim. That bombs fell in Gaisburg and Untertürkheim is plausible, but it was read only in Wikipedia; the book it cites was not opened. For this reason no new position is suggested. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 9, Wikipedia about 20.",
+  "Date: Wikipedia gives 25 August because the bombs fell after midnight."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-08-24-488",
+   "supports": "Nine Whitleys, Daimler-Benz works, 11 t high explosive, 1 t incendiaries"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "Foreign Office and Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber’s Baedeker, 2nd edition (1944), page 657",
+   "page": "657",
+   "supports": "Main Daimler-Benz plant lies in Untertürkheim"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "24 August 1940",
+   "publisher": "History of War (private site)",
+   "origin": "Private war chronology, no source given",
+   "url": "https://www.historyofwar.org/secondworldwar/date/1940_08_24.html",
+   "supports": "Daimler-Benz factory attacked",
+   "claims": {
+    "date": "1940-08-24",
+    "place": "Stuttgart",
+    "target": "Daimler-Benz factory",
+    "force": "RAF Bomber Command"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "00:16 to 01:24 on 25 August, Gaisburg and Untertürkheim, casualties",
+   "claims": {
+    "date": "1940-08-25",
+    "place": "Stuttgart-Gaisburg and Untertürkheim",
+    "aircraftCount": 20
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "THOR gives date, force and target; the other pages fit but are only leads.",
+ "searched": [
+  "Luftangriff Stuttgart 25. August 1940 erster Luftangriff Gaisburg Untertürkheim Whitley Daimler-Benz",
+  "Bomber Command August 1940 Whitley Stuttgart Daimler-Benz 24/25 August 1940 squadron"
+ ],
+ "researched": "2026-12-24"
+}
