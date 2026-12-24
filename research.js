@@ -7,7 +7,11 @@ var RSC=(()=>{
   const TIER={A:"Original records",B:"Official histories and archives",C:"Research and local history",D:"Leads only"};
   let ix=null, neu=[], loading=null, err=false; const notes={}, byId=new Map(), byKey=new Map();
   const hid=(()=>{ try{ return new Set(JSON.parse(localStorage.getItem("khm-rs-hidden")||"[]")); }catch{ return new Set(); } })();
-  const hide=k=>{ hid.add(k); try{ localStorage.setItem("khm-rs-hidden",JSON.stringify([...hid])); }catch{} };
+  const done=(()=>{ try{ return new Set(JSON.parse(localStorage.getItem("khm-rs-done")||"[]")); }catch{ return new Set(); } })();
+  const hide=(k,ok)=>{ hid.add(k); if(ok) done.add(k); try{ localStorage.setItem("khm-rs-hidden",JSON.stringify([...hid])); localStorage.setItem("khm-rs-done",JSON.stringify([...done])); }catch{} };
+  /* rejected results only leave this browser's list; the agents' files stay. This brings them back. */
+  function restoreHidden(){ const n=[...hid].filter(k=>!done.has(k)).length; for(const k of [...hid]) if(!done.has(k)) hid.delete(k); try{ localStorage.setItem("khm-rs-hidden",JSON.stringify([...hid])); }catch{} panel(); return n; }
+  const hiddenCount=()=>[...hid].filter(k=>!done.has(k)).length;
   const web=u=>/^https?:\/\//i.test(u||"")?u:null;
   const get=async f=>{ const r=await fetch(BASE+f+"?t="+Math.floor(Date.now()/3e5)); if(!r.ok) throw new Error(r.status); return r.json(); };
   const key=(d,p)=>d+"|"+norm(String(p||"").replace(/\(.*?\)|\/.*|,.*/g,"")).trim();
@@ -65,7 +69,7 @@ var RSC=(()=>{
     box.querySelectorAll("[data-rsno]").forEach(b=>b.onclick=()=>{ hide(k+"#"+b.dataset.rsno); event(e); });
     box.querySelectorAll("[data-rsok]").forEach(b=>b.onclick=async()=>{ const s=r.suggestions[+b.dataset.rsok]; b.disabled=true;
       const u=s.field==="location"?{lat:s.lat,lon:s.lon,locPrecision:s.precision,locNote:"Position from research: "+s.why}:{[s.field]:s.field==="aircraftCount"?+s.to:s.to};
-      try{ for(const m of real) await save(m,u); hide(k+"#"+b.dataset.rsok); b.closest(".find").innerHTML=`<span class="hint">Accepted and saved.</span>`; }catch{ say("Could not be saved."); b.disabled=false; } });
+      try{ for(const m of real) await save(m,u); hide(k+"#"+b.dataset.rsok,true); b.closest(".find").innerHTML=`<span class="hint">Accepted and saved.</span>`; }catch{ say("Could not be saved."); b.disabled=false; } });
   }
 
   /* panel in the Area tab, owner only */
@@ -76,9 +80,10 @@ var RSC=(()=>{
     const wait=Object.entries(ix.sites||{}).filter(([k,s])=>["strong","moderate"].includes(s.rating)&&!(siteDoc(k)?.researched>=s.on)).length;
     g.innerHTML=`<span class="hint">${N.length} of ${ix.groups.toLocaleString("en-GB")} attacks and actions researched. Last update ${new Date(ix.updated).toLocaleString("en-GB",{dateStyle:"medium",timeStyle:"short"})}.</span>
       ${ix.nsites?`<span class="hint">${Object.keys(ix.sites||{}).length} of ${ix.nsites.toLocaleString("en-GB")} historical targets described. Tap a target on the map to read it.</span>${wait?`<button class="btn" id="rs-c">Publish ${wait} supported target descriptions</button>`:""}`:""}
-      <button class="btn" id="rs-ag">Research agents: what they collected and when</button><button class="btn" id="rs-a">Research to check (${open.length})</button><button class="btn" id="rs-b">New events found (${fresh.length})</button>`;
+      <button class="btn" id="rs-ag">Research agents: what they collected and when</button>${hiddenCount()?`<button class="btn" id="rs-un">Show ${hiddenCount()} rejected results again</button>`:""}<button class="btn" id="rs-a">Research to check (${open.length})</button><button class="btn" id="rs-b">New events found (${fresh.length})</button>`;
     if ($("#rs-c")) $("#rs-c").onclick=e=>confirmDlg("Publish all target descriptions rated well or partly supported? Visitors can then read them with their sources. Weak and disputed ones stay with you.",()=>publishAll(e.target));
     $("#rs-ag").onclick=()=>AGENTS.open();
+    if ($("#rs-un")) $("#rs-un").onclick=()=>{ const n=restoreHidden(); toast(`${n} results are back in your lists.`); };
     $("#rs-a").onclick=()=>listNotes(open); $("#rs-b").onclick=()=>listNew(fresh);
   }
   const show=(t,h,f="")=>{ $("#ms-title").textContent=t; $("#ms-body").innerHTML=h; $("#ms-foot").innerHTML=f; openModal("#m-source"); };
@@ -94,5 +99,5 @@ var RSC=(()=>{
         try{ await S.db.doc("events/"+e.id).set({date:e.date,place:e.place,lat:e.lat,lon:e.lon,locPrecision:e.locPrecision,missionClass:e.missionClass,targetType:e.targetType||"other",force:e.force||"",summary:e.summary,role:"unknown",sourceId:"research-agent",sourceUrl:web(s.url),sourceRef:s.title||"",research:pub(e)}); d.innerHTML=`<span class="hint">Added to the map.</span>`; setTimeout(panel,600); }catch{ ev.target.disabled=false; toast("Could not be saved."); } }; });
   }
   setTimeout(auth,2500);
-  return {get ix(){ return ix; },get neu(){ return neu; },listNew,auth,event,load,panel,site,siteBrief,siteFacts,body,publishSite,_set(i,n,m){ ix=i; neu=n; Object.assign(notes,m); loading=Promise.resolve(); for(const [k,x] of Object.entries(ix.notes)){ x.ids.forEach(q=>byId.set(q,k)); byKey.set(key(x.date,x.place),k); } panel(); }};
+  return {restoreHidden,hiddenCount,get ix(){ return ix; },get neu(){ return neu; },listNew,auth,event,load,panel,site,siteBrief,siteFacts,body,publishSite,_set(i,n,m){ ix=i; neu=n; Object.assign(notes,m); loading=Promise.resolve(); for(const [k,x] of Object.entries(ix.notes)){ x.ids.forEach(q=>byId.set(q,k)); byKey.set(key(x.date,x.place),k); } panel(); }};
 })();
