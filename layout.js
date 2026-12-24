@@ -162,7 +162,7 @@ var LAYOUT=(()=>{
     $("#ly-fs")&&($("#ly-fs").onchange=e=>{ it.fs=Math.max(5,+e.target.value||it.fs); save(); paint(); });
     $("#ly-text")&&($("#ly-text").oninput=e=>{ it.text=e.target.value; save(); paint(); });
     $("#ly-snap").onclick=async()=>{ close(true); $("#ly-msg").textContent=""; await new Promise(r=>setTimeout(r,60)); await shoot(); dlg.hidden=false; paint(); };
-    $("#ly-reset").onclick=()=>confirmDlg("Put every item back where it started?",()=>{ st=fresh(st.tpl,st.paper,st.orient,st.style); save(); paint(); side(); });
+    $("#ly-reset").onclick=()=>confirmDlg("Put every item back where it started?",()=>{ st=fresh(st.tpl,st.paper,st.orient,st.style); save(); paint(); side(); },"Reset");
     $("#ly-png").onclick=()=>exportIt("png"); $("#ly-pdf").onclick=()=>exportIt("pdf");
   }
   function refreshAll(){ paint(); side(); }
