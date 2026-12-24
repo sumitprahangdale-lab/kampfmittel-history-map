@@ -1223,7 +1223,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261224-2230"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261224-2330"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js?v=20261223h"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -2591,7 +2591,7 @@ function glossLeft(P){
   P.querySelectorAll("[data-glf]").forEach(b=>b.onclick=()=>{ GLV.filter=b.dataset.glf; revRenderLeft(); });
   P.querySelectorAll("[data-gl]").forEach(b=>b.onclick=()=>{ GLV.sel=b.dataset.gl; revRenderLeft(); glossShow(); if(isPhone()) mview("report"); });
   $("#gl-add").onclick=()=>{ GLV.sel="__new"; glossShow(); if(isPhone()) mview("report"); };
-  $("#gl-okall")&&($("#gl-okall").onclick=()=>confirmDlg(`Confirm all ${c.builtin} built-in terms? They will then be used when documents are read.`,async()=>{ const at=new Date().toISOString(); await KHM.putMany("glossary", all.filter(g=>g.status==="builtin").map(g=>[g._id,{term:g.term,meaning:g.meaning,category:g.category,effects:g.effects,status:"confirmed",at}])); }));
+  $("#gl-okall")&&($("#gl-okall").onclick=()=>confirmDlg(`Confirm all ${c.builtin} built-in terms? They will then be used when documents are read.`,async()=>{ const at=new Date().toISOString(); await KHM.putMany("glossary", all.filter(g=>g.status==="builtin").map(g=>[g._id,{term:g.term,meaning:g.meaning,category:g.category,effects:g.effects,status:"confirmed",at}])); },"Confirm all"));
   $("#gl-scan").onclick=async()=>{ const b=$("#gl-scan"); b.disabled=true; b.textContent="Searching…"; const found=glossScan();
     { const at=new Date().toISOString(); await KHM.putMany("glossary", found.filter(f=>!S.gloss[glossId(f.term)]).map(f=>[glossId(f.term),{term:f.term,meaning:"",category:"other",effects:{},status:"suggested",n:f.n,examples:f.ex,at}])); }
     if (S.sample && found.length){ b.textContent="Asking for meanings…";
@@ -2738,7 +2738,7 @@ function revRenderLeft(){
   $("#rev-qall")&&($("#rev-qall").onclick=()=>{ REV.src="*"; REV.idx=0; revRenderLeft(); revShow(); if(isPhone()) mview("report"); });
   $("#rev-all")&&($("#rev-all").onchange=e=>{ REV.showAll=e.target.checked; revShow(true); });
   $("#rev-ctxall")&&($("#rev-ctxall").onclick=()=>{ const sug=REV.items.filter(p=>p.ctx?.strong&&!p.ctx.here&&revMatch(p));
-    confirmDlg(`Move ${sug.length} events to the place their nearby places point to? Each change is saved as your review and can be checked later under “All locations”.`,async()=>{ const b=$("#rev-ctxall"); if(b){ b.disabled=true; b.textContent="Saving…"; } const n=await revAcceptCtx(sug); if(b) b.textContent=`Saved ${n} events`; }); });
+    confirmDlg(`Move ${sug.length} events to the place their nearby places point to? Each change is saved as your review and can be checked later under “All locations”.`,async()=>{ const b=$("#rev-ctxall"); if(b){ b.disabled=true; b.textContent="Saving…"; } const n=await revAcceptCtx(sug); if(b) b.textContent=`Saved ${n} events`; },"Move events"); });
 }
 function bindBots(P){ P.querySelectorAll("[data-bot]").forEach(b=>b.onclick=()=>{ REV.bot=b.dataset.bot; REV.pick=false; revRenderLeft(); revShow(); }); }
 function revMatch(p){ const cc=parseCoords(REV.q||""); if(cc) return km(cc.lat,cc.lon,p.e.lat,p.e.lon)<=(REV.qr||10); const q=norm((REV.q||"").trim()); if(!q) return true; const e=p.e; return norm(e.place).includes(q)||norm(e.placeAsWritten||"").includes(q)||norm(e.summary||"").includes(q)||String(e.date).includes(q); }
@@ -3664,8 +3664,8 @@ function editEvent(e){
   };
   $("#ed-del").onclick=()=>confirmDlg(`Delete the event “${esc(e.date)} ${esc(e.place)}”? This cannot be undone.`, async()=>{ if(e._static) await S.db.doc("events/"+e._id).set({deleted:true,date:e.date}); else await S.db.doc("events/"+e._id).delete(); $("#m-source").hidden=true; });
 }
-function confirmDlg(html, fn){
-  $("#mc-body").innerHTML=html; $("#m-confirm").hidden=false; $("#mc-yes").focus();
+function confirmDlg(html, fn, label){
+  $("#mc-body").innerHTML=html; $("#mc-yes").textContent=label||"Delete"; $("#m-confirm").hidden=false; $("#mc-yes").focus();
   $("#mc-no").onclick=()=>$("#m-confirm").hidden=true;
   $("#mc-yes").onclick=async()=>{ $("#mc-yes").disabled=true; try{ await fn(); }catch{} $("#mc-yes").disabled=false; $("#m-confirm").hidden=true; };
 }
@@ -4169,9 +4169,9 @@ function subscribe(col, onDocs){
 </script>
 <script src="targets.js?v=20261224d"></script>
 <script src="offshore.js?v=20261224b"></script>
-<script src="research.js?v=20261224f"></script>
+<script src="research.js?v=20261224g"></script>
 <script src="xcheck.js?v=20261224b"></script>
-<script src="layout.js?v=20261224d"></script>
+<script src="layout.js?v=20261224g"></script>
 <script src="agents.js?v=20261224f"></script>
 </body>
 </html>

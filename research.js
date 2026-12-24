@@ -81,7 +81,7 @@ var RSC=(()=>{
     g.innerHTML=`<span class="hint">${N.length} of ${ix.groups.toLocaleString("en-GB")} attacks and actions researched. Last update ${new Date(ix.updated).toLocaleString("en-GB",{dateStyle:"medium",timeStyle:"short"})}.</span>
       ${ix.nsites?`<span class="hint">${Object.keys(ix.sites||{}).length} of ${ix.nsites.toLocaleString("en-GB")} historical targets described. Tap a target on the map to read it.</span>${wait?`<button class="btn" id="rs-c">Publish ${wait} supported target descriptions</button>`:""}`:""}
       <button class="btn" id="rs-ag">Research agents: what they collected and when</button>${hiddenCount()?`<button class="btn" id="rs-un">Show ${hiddenCount()} rejected results again</button>`:""}<button class="btn" id="rs-a">Research to check (${open.length})</button><button class="btn" id="rs-b">New events found (${fresh.length})</button>`;
-    if ($("#rs-c")) $("#rs-c").onclick=e=>confirmDlg("Publish all target descriptions rated well or partly supported? Visitors can then read them with their sources. Weak and disputed ones stay with you.",()=>publishAll(e.target));
+    if ($("#rs-c")) $("#rs-c").onclick=e=>confirmDlg("Publish all target descriptions rated well or partly supported? Visitors can then read them with their sources. Weak and disputed ones stay with you.",()=>publishAll(e.target),"Publish");
     $("#rs-ag").onclick=()=>AGENTS.open();
     if ($("#rs-un")) $("#rs-un").onclick=()=>{ const n=restoreHidden(); toast(`${n} results are back in your lists.`); };
     $("#rs-a").onclick=()=>listNotes(open); $("#rs-b").onclick=()=>listNew(fresh);
