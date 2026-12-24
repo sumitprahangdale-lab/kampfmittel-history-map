@@ -1223,7 +1223,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261224-0300"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261224-1800"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js?v=20261223h"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -3232,11 +3232,12 @@ function renderAuth(){
   document.body.classList.toggle("owner",!!KHM.isOwner); if(typeof SEA!=="undefined") SEA.auth(); if(typeof RSC!=="undefined") RSC.auth();
   if (!KHM.isOwner && S.layers.sens){ S.layers.sens=false; const l=document.querySelector('[data-ly="sens"]'); if(l) l.checked=false; drawSens(); }
   if (!KHM.configured) box.innerHTML=`<span class="pill" style="color:var(--warn)">Local only · set up config.js</span>`;
-  else if (KHM.isOwner) box.innerHTML=`<span class="pill" style="color:var(--ok)">Owner · ${esc(KHM.email)}</span><button class="btn" id="rev-btn">Review</button><button class="btn" id="vis-btn">Visitors</button><button class="btn" id="logout">Sign out</button>`;
+  else if (KHM.isOwner) box.innerHTML=`<span class="pill" style="color:var(--ok)">Owner · ${esc(KHM.email)}</span><button class="btn" id="rev-btn">Review</button><button class="btn" id="ag-btn" title="The three nightly research runs: what they collected and when">Research agents</button><button class="btn" id="vis-btn">Visitors</button><button class="btn" id="logout">Sign out</button>`;
   else box.innerHTML=`<span class="pill">Visitor</span><button class="btn" id="login">Owner sign-in</button>`;
   $("#logout")&&($("#logout").onclick=()=>KHM.signOut());
   $("#t-rev").hidden=!KHM.isOwner;
   $("#rev-btn")&&($("#rev-btn").onclick=()=>{ if(document.body.classList.contains("reviewing")){ document.querySelector(".tabs button").click(); $("#rev-btn").textContent="Review"; return; } $("#t-rev").click(); $("#rev-btn").textContent="Close review"; if(isPhone()) mview("side"); });
+  $("#ag-btn")&&($("#ag-btn").onclick=()=>AGENTS.open());
   $("#vis-btn")&&($("#vis-btn").onclick=()=>{ openModal("#m-vis"); renderAccess($("#m-acc-body")); renderVisitors($("#m-vis-body")); });
   $("#login")&&($("#login").onclick=()=>{ openModal("#m-login"); $("#li-email").focus(); });
   const mb=$("#modebox");
@@ -4168,8 +4169,9 @@ function subscribe(col, onDocs){
 </script>
 <script src="targets.js?v=20261224d"></script>
 <script src="offshore.js?v=20261224b"></script>
-<script src="research.js?v=20261224b"></script>
+<script src="research.js?v=20261224e"></script>
 <script src="xcheck.js?v=20261224b"></script>
 <script src="layout.js?v=20261224d"></script>
+<script src="agents.js?v=20261224e"></script>
 </body>
 </html>

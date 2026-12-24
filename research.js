@@ -76,8 +76,9 @@ var RSC=(()=>{
     const wait=Object.entries(ix.sites||{}).filter(([k,s])=>["strong","moderate"].includes(s.rating)&&!(siteDoc(k)?.researched>=s.on)).length;
     g.innerHTML=`<span class="hint">${N.length} of ${ix.groups.toLocaleString("en-GB")} attacks and actions researched. Last update ${new Date(ix.updated).toLocaleString("en-GB",{dateStyle:"medium",timeStyle:"short"})}.</span>
       ${ix.nsites?`<span class="hint">${Object.keys(ix.sites||{}).length} of ${ix.nsites.toLocaleString("en-GB")} historical targets described. Tap a target on the map to read it.</span>${wait?`<button class="btn" id="rs-c">Publish ${wait} supported target descriptions</button>`:""}`:""}
-      <button class="btn" id="rs-a">Research to check (${open.length})</button><button class="btn" id="rs-b">New events found (${fresh.length})</button>`;
+      <button class="btn" id="rs-ag">Research agents: what they collected and when</button><button class="btn" id="rs-a">Research to check (${open.length})</button><button class="btn" id="rs-b">New events found (${fresh.length})</button>`;
     if ($("#rs-c")) $("#rs-c").onclick=e=>confirmDlg("Publish all target descriptions rated well or partly supported? Visitors can then read them with their sources. Weak and disputed ones stay with you.",()=>publishAll(e.target));
+    $("#rs-ag").onclick=()=>AGENTS.open();
     $("#rs-a").onclick=()=>listNotes(open); $("#rs-b").onclick=()=>listNew(fresh);
   }
   const show=(t,h,f="")=>{ $("#ms-title").textContent=t; $("#ms-body").innerHTML=h; $("#ms-foot").innerHTML=f; openModal("#m-source"); };
@@ -93,5 +94,5 @@ var RSC=(()=>{
         try{ await S.db.doc("events/"+e.id).set({date:e.date,place:e.place,lat:e.lat,lon:e.lon,locPrecision:e.locPrecision,missionClass:e.missionClass,targetType:e.targetType||"other",force:e.force||"",summary:e.summary,role:"unknown",sourceId:"research-agent",sourceUrl:web(s.url),sourceRef:s.title||"",research:pub(e)}); d.innerHTML=`<span class="hint">Added to the map.</span>`; setTimeout(panel,600); }catch{ ev.target.disabled=false; toast("Could not be saved."); } }; });
   }
   setTimeout(auth,2500);
-  return {auth,event,load,panel,site,siteBrief,siteFacts,body,publishSite,_set(i,n,m){ ix=i; neu=n; Object.assign(notes,m); loading=Promise.resolve(); for(const [k,x] of Object.entries(ix.notes)){ x.ids.forEach(q=>byId.set(q,k)); byKey.set(key(x.date,x.place),k); } panel(); }};
+  return {get ix(){ return ix; },get neu(){ return neu; },listNew,auth,event,load,panel,site,siteBrief,siteFacts,body,publishSite,_set(i,n,m){ ix=i; neu=n; Object.assign(notes,m); loading=Promise.resolve(); for(const [k,x] of Object.entries(ix.notes)){ x.ids.forEach(q=>byId.set(q,k)); byKey.set(key(x.date,x.place),k); } panel(); }};
 })();
