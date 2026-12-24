@@ -62,6 +62,7 @@ var AGENTS=(()=>{
   }
   function paint(){
     if (!dlg||dlg.hidden) return;
+    const u=dlg.querySelector("#ag-un"), hc=RSC.hiddenCount?RSC.hiddenCount():0; u.hidden=!hc; u.textContent=`Restore ${hc} rejected results`;
     dlg.querySelector("#ag-body").innerHTML=`<div class="agcards">${LIST.map(card).join("")}</div>${detail()}`;
     dlg.querySelectorAll("[data-ag]").forEach(b=>b.onclick=()=>{ cur=b.dataset.ag; paint(); });
     dlg.querySelectorAll("[data-ago]").forEach(b=>b.onclick=()=>go(b.dataset.ago,b.dataset.agk));
@@ -88,11 +89,12 @@ var AGENTS=(()=>{
     @media (max-width:800px){.agcards,.agdetail{grid-template-columns:1fr}}`;
     document.head.appendChild(css);
     dlg=document.createElement("div"); dlg.className="agmodal"; dlg.hidden=true; dlg.setAttribute("role","dialog"); dlg.setAttribute("aria-modal","true"); dlg.setAttribute("aria-label","Research agents");
-    dlg.innerHTML=`<div class="agwrap"><div class="aghead"><h2>Research agents</h2><span class="hint">Three scheduled runs search the web each night and save what they find to the research branch.</span><button class="btn" id="ag-re" style="margin-left:auto">Refresh</button><button class="btn" id="ag-x">Close</button></div><div id="ag-body"><span class="hint">Loading…</span></div></div>`;
+    dlg.innerHTML=`<div class="agwrap"><div class="aghead"><h2>Research agents</h2><span class="hint">Three scheduled runs search the web each night and save what they find to the research branch.</span><button class="btn" id="ag-un" style="margin-left:auto" hidden>Restore rejected results</button><button class="btn" id="ag-re">Refresh</button><button class="btn" id="ag-x">Close</button></div><div id="ag-body"><span class="hint">Loading…</span></div></div>`;
     document.body.appendChild(dlg);
     dlg.querySelector("#ag-x").onclick=close; dlg.addEventListener("click",e=>{ if(e.target===dlg) close(); });
     dlg.addEventListener("keydown",e=>{ if(e.key==="Escape") close(); });
     dlg.querySelector("#ag-re").onclick=()=>{ busy=null; open(true); };
+    dlg.querySelector("#ag-un").onclick=()=>{ const n=RSC.restoreHidden(); toast(`${n} rejected results are back in your lists.`); paint(); };
   }
   function close(){ if(dlg) dlg.hidden=true; }
   async function open(force){
