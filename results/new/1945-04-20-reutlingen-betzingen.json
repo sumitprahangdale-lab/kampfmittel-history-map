@@ -1,0 +1,55 @@
+{
+ "date": "1945-04-20",
+ "place": "Reutlingen, Betzingen and town centre",
+ "lat": 48.5,
+ "lon": 9.1833,
+ "locPrecision": "area",
+ "missionClass": "ground",
+ "targetType": "town",
+ "force": "French troops against a German battle group",
+ "summary": "French troops shelled Betzingen and took Reutlingen on 20 April 1945; street fighting followed.",
+ "short": "On the morning of 20 April 1945 French troops shelled Betzingen, broke the resistance of a German battle group and entered Reutlingen with tanks. A German attempt to retake the town led to street fighting at night.",
+ "long": "The local newspaper, with diary extracts, says that French troops advanced on the morning of 20 April 1945 and shelled Betzingen. After a pause they broke the resistance of a German battle group in the afternoon and drove into Betzingen with tanks; the town was handed over that evening. Later a German group tried to retake Reutlingen. There was shooting at Marienkirche, Burgplatz, Albtorplatz and Karlsplatz, houses at Karlsplatz, Lederstraße and Karlstraße were set on fire, and the Nikolaikirche burnt out [2]. The city museum confirms that the entry on 20 April was not without a fight and that both sides had dead in the shooting at night [1]. Neither source names calibres or the number of shells. The map position is Betzingen, where the shelling fell.",
+ "disagreements": [
+  "Night fighting: the night after 20 April in the museum text [1], the night of 21 to 22 April in the newspaper [2].",
+  "KAMI's ground record has the US 103d Division clearing Reutlingen on 23 April; both sources here have French troops taking it on 20 April."
+ ],
+ "rating": "moderate",
+ "why": "City museum and local newspaper agree on day and fighting; the shelling of Betzingen itself rests on the newspaper.",
+ "searched": [
+  "Reutlingen Bombenangriff 15. Januar 1945 1. März 1945 Stadtgeschichte Opfer Kriegsende 20. April 1945 Geiselerschießung Panzer Beschuss Brücken",
+  "Reutlingen 20. April 1945 französische Truppen Einmarsch Nikolaikirche abgebrannt Brücken Echaz gesprengt Kämpfe Tote Stadtarchiv"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Kriegsende! Kriegsende? Reutlingen nach 1945",
+   "publisher": "Heimatmuseum Reutlingen (museum-digital)",
+   "origin": "exhibition of the city museum and city archive, Reutlingen",
+   "supports": "the French entry on 20 April was not without fighting; shooting with dead on both sides in the following night",
+   "url": "https://themator.museum-digital.de/scroll/1278",
+   "claims": {
+    "date": "1945-04-20",
+    "place": "Reutlingen",
+    "force": "French troops"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Heute vor 75 Jahren marschierten die Franzosen in Reutlingen ein",
+   "publisher": "Reutlinger General-Anzeiger, 20 April 2020",
+   "origin": "Reutlinger General-Anzeiger with diary extracts",
+   "supports": "shelling of Betzingen, resistance, tanks, later fighting in the centre",
+   "url": "https://www.gea.de/reutlingen_artikel,-heute-vor-75-jahren-marschierten-die-franzosen-in-reutlingen-ein-_arid,6257303.html",
+   "claims": {
+    "date": "1945-04-20",
+    "place": "Reutlingen-Betzingen",
+    "force": "French troops",
+    "target": "Betzingen"
+   }
+  }
+ ],
+ "researched": "2026-12-24"
+}

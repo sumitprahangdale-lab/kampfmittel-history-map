@@ -1,0 +1,51 @@
+{
+ "date": "1945-04-20",
+ "place": "Reutlingen, railway bridge over Hohenzollernstraße",
+ "lat": 48.4914,
+ "lon": 9.2043,
+ "locPrecision": "town",
+ "missionClass": "ground",
+ "targetType": "railway bridge",
+ "force": "German side, on party orders",
+ "summary": "The railway bridge over Hohenzollernstraße and the Echaz in Reutlingen was blown up before the French entry.",
+ "short": "On 20 April 1945 the railway bridge over Hohenzollernstraße and the Echaz in Reutlingen was blown up and the telephone and telegraph office was set on fire. Most other planned demolitions were prevented.",
+ "long": "The local newspaper reports that on 20 April 1945 the railway bridge over Hohenzollernstraße and the river Echaz was blown up and that the telephone and telegraph office was set on fire. Most of the other planned demolitions, among them the power supply, were prevented [2]. The city museum says that, on orders of the Nazi party, buildings such as the telephone exchange and bridges were damaged [1]. Neither source says what explosives were used, or what became of charges prepared at other places. The map position is the town centre, not the bridge.",
+ "rating": "moderate",
+ "why": "City museum and local newspaper agree that bridges and the exchange were destroyed on orders; only the newspaper names the bridge.",
+ "searched": [
+  "Reutlingen Bombenangriff 15. Januar 1945 1. März 1945 Stadtgeschichte Opfer Kriegsende 20. April 1945 Geiselerschießung Panzer Beschuss Brücken",
+  "Reutlingen 20. April 1945 französische Truppen Einmarsch Nikolaikirche abgebrannt Brücken Echaz gesprengt Kämpfe Tote Stadtarchiv"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Kriegsende! Kriegsende? Reutlingen nach 1945",
+   "publisher": "Heimatmuseum Reutlingen (museum-digital)",
+   "origin": "exhibition of the city museum and city archive, Reutlingen",
+   "supports": "bridges and the telephone exchange were damaged on party orders",
+   "url": "https://themator.museum-digital.de/scroll/1278",
+   "claims": {
+    "date": "1945-04-20",
+    "place": "Reutlingen",
+    "target": "telephone exchange and bridges"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Heute vor 75 Jahren marschierten die Franzosen in Reutlingen ein",
+   "publisher": "Reutlinger General-Anzeiger, 20 April 2020",
+   "origin": "Reutlinger General-Anzeiger with diary extracts",
+   "supports": "railway bridge over Hohenzollernstraße and the Echaz blown up, fire in the telephone exchange",
+   "url": "https://www.gea.de/reutlingen_artikel,-heute-vor-75-jahren-marschierten-die-franzosen-in-reutlingen-ein-_arid,6257303.html",
+   "claims": {
+    "date": "1945-04-20",
+    "place": "Reutlingen, railway bridge over Hohenzollernstraße and the Echaz",
+    "target": "railway bridge"
+   }
+  }
+ ],
+ "disagreements": [],
+ "researched": "2026-12-24"
+}
