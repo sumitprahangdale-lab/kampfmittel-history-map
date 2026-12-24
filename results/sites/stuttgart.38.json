@@ -1,0 +1,89 @@
+{
+ "name": "G. Boley Werkzeugmaschinenfabrik, Esslingen am Neckar",
+ "what": "Maker of lathes and other machine tools at Mettinger Straße in Esslingen, with some 350 workers before the war.",
+ "period": "from 1870",
+ "today": "Boley site; Citizen Machinery Europe, with a move planned for 2026",
+ "short": "Lathe maker in Esslingen, at the corner of Mettinger and Berliner Straße. The factory was not in Untertürkheim, where KAMI placed its street. It has belonged to Citizen since 1992. No war damage was found.",
+ "long": "Gustav Boley, a watchmaker, founded a factory for watchmakers' tools at Mettinger Straße in Esslingen in 1870, the first of its kind in Germany. Lathes, milling and drilling machines followed [2]. The 1944 guide lists the firm in Mettinger Straße as a maker of lathes and grinding machines, with some 350 workers before the war [1].\n\nThe opened pages say nothing on the war years, forced labour or bomb damage.\n\nThe Japanese Citizen group took the firm over in 1992 [2]. In 2025 its successor still worked on the Boley site at the corner of Berliner and Mettinger Straße, on the edge of the old town [3]. A directory gives Mettinger Straße 11 [5]. The firm planned to move to Ostfildern by the end of 2026 [4].\n\nKAMI had placed the entry at a Mettinger Straße in Stuttgart-Untertürkheim. The museum and the newspaper show that this is the wrong street.",
+ "attacks": [],
+ "position": {
+  "lat": 48.7396,
+  "lon": 9.3047,
+  "plusMinusM": 1000,
+  "confidence": "medium",
+  "basis": "district",
+  "why": "The site is the corner of Mettinger and Berliner Straße on the edge of Esslingen's town centre. The opened pages give no coordinates, so the point is Esslingen in KAMI's list of guide entries.",
+  "sources": [
+   2,
+   3
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 665",
+   "page": "665",
+   "supports": "Street, products, 350 workers"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Holzkästchen mit Uhrmacherwerkzeugen (Boley)",
+   "publisher": "Stadtmuseum im Gelben Haus, Esslingen (museum-digital)",
+   "origin": "Stadtmuseum Esslingen",
+   "url": "https://bawue.museum-digital.de/pdf/object/70175.pdf?lang=de",
+   "supports": "Factory at Mettinger Straße, Esslingen, from 1870; Citizen 1992",
+   "claims": {
+    "place": "Esslingen am Neckar, Mettinger Straße"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Citizen Machinery, früher Boley: Der letzte Industriebetrieb verlässt die Esslinger Innenstadt",
+   "publisher": "Stuttgarter Zeitung",
+   "origin": "Stuttgarter Zeitung",
+   "url": "https://www.stuttgarter-zeitung.de/lokales/esslingen/citizen-machinery-frueher-boley-der-letzte-industriebetrieb-verlaesst-die-esslinger-innenstadt-78913225.html",
+   "supports": "Boley site, corner of Berliner and Mettinger Straße",
+   "claims": {
+    "place": "Esslingen am Neckar"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Citizen Machinery, früher Boley: Maschinenbauer zieht von Esslingen nach Ostfildern",
+   "publisher": "Stuttgarter Zeitung",
+   "origin": "Stuttgarter Zeitung",
+   "url": "https://www.stuttgarter-zeitung.de/lokales/esslingen/citizen-machinery-frueher-boley-maschinenbauer-zieht-von-esslingen-nach-ostfildern-78866402.html",
+   "supports": "Planned move by the end of 2026",
+   "claims": {
+    "place": "Esslingen am Neckar"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Citizen Machinery Europe GmbH",
+   "publisher": "11880.com",
+   "origin": "Business directory",
+   "url": "https://www.11880.com/branchenbuch/esslingen-am-neckar/251093550B36327871/citizen-machinery-europe-gmbh.html",
+   "supports": "Address Mettinger Straße 11",
+   "claims": {
+    "place": "Esslingen am Neckar, Mettinger Straße 11"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide, the town museum and the local newspaper agree on firm and street.",
+ "searched": [
+  "G. Boley Maschinenfabrik Esslingen Mettinger Straße Geschichte Drehmaschinen Uhrmacher Areal Zweiter Weltkrieg",
+  "Boley-Areal Esslingen Mettinger Straße Bebauungsplan Fabrikgebäude Adresse Citizen Machinery Mettinger Straße 11"
+ ],
+ "researched": "2026-12-24"
+}

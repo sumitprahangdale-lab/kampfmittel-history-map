@@ -1,0 +1,37 @@
+{
+ "name": "Julius Ortlieb, Esslingen am Neckar",
+ "what": "According to the 1944 guide a maker of pressure gauges and thermometers in Esslingen, about as large as J.C. Eckardt.",
+ "short": "Known here only from the 1944 guide, which gives 'Mettingenstr.' and says that the works were in Esslingen. KAMI's present position in central Stuttgart is therefore wrong.",
+ "long": "The 1944 guide lists Julius Ortlieb in 'Mettingenstr.'. Its text says that two firms named beside J.C. Eckardt had their works in Esslingen, made a similar range of pressure gauges and thermometers, and were about equal in size, which would mean some 200 workers before the war [1].\n\nThe street is probably Mettinger Straße in Esslingen, where the lathe maker Boley also stood. No page found in this run names the firm, so its products, any damage and its later history remain unconfirmed.",
+ "attacks": [],
+ "position": {
+  "lat": 48.7396,
+  "lon": 9.3047,
+  "plusMinusM": 2500,
+  "confidence": "low",
+  "basis": "district",
+  "why": "The guide says the works were in Esslingen. The point is the town in KAMI's list of guide entries, and the plus/minus covers the length of Mettinger Straße only roughly.",
+  "sources": [
+   1
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 663",
+   "page": "663",
+   "supports": "The only source: street, Esslingen, products and size"
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the 1944 guide mentions the firm.",
+ "searched": [
+  "Julius Ortlieb Esslingen Mettinger Straße Manometer Messwerkzeuge Fabrik"
+ ],
+ "researched": "2026-12-24"
+}

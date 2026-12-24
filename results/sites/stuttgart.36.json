@@ -1,0 +1,64 @@
+{
+ "name": "Alfred Knecht Metallwarenfabrik (later Knecht Filterwerke), Bad Cannstatt",
+ "what": "Maker of filters for motor vehicles at Haldenstraße 48 in Bad Cannstatt. The 1944 guide calls it a specialist in petrol filters.",
+ "period": "from 1899",
+ "short": "Filter maker at Haldenstraße 48, founded in 1899 and mass-producing car filters from 1929. It became Germany's largest filter maker and later part of Mahle. No opened page describes damage to the factory.",
+ "long": "Adolf Knecht founded a metal goods firm in Heusteigstraße, Stuttgart, in 1899. The factory later stood at Haldenstraße 48 in Cannstatt and expanded towards Rosenaustraße. It mass-produced car filters from 1929 and was renamed Alfred Knecht Metallwarenfabrik in 1933 [3]. The 1944 guide lists it in Haldenstraße as a maker of small engine parts and petrol filters [1].\n\nThe Stuttgart forced-labour map connects the Knecht filter works with a place called Freiberg in Löwentorstraße [2]. The local history blog mentions raids on Cannstatt, but no hit on the factory [3].\n\nIn 1949 the firm had 800 employees and was Germany's largest filter maker. It became Knecht Filterwerke GmbH in 1965; Mahle bought shares from 1972 and later took it over [3].",
+ "attacks": [],
+ "position": {
+  "lat": 48.81034,
+  "lon": 9.20938,
+  "plusMinusM": 400,
+  "confidence": "medium",
+  "basis": "street",
+  "why": "The guide names Haldenstraße and the local history page number 48. The point is the middle of the street in the KAMI street table (OpenStreetMap); the plus/minus covers its length, because the house number could not be placed.",
+  "sources": [
+   1,
+   3
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 664",
+   "page": "664",
+   "supports": "Street, petrol filters"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Orte der NS-Zwangsarbeit in Stuttgart (map entries, result page 6)",
+   "publisher": "zwangsarbeit-in-stuttgart.de",
+   "origin": "Stuttgart forced-labour map",
+   "url": "https://www.zwangsarbeit-in-stuttgart.de/ns-zwangsarbeit-in-stuttgart/ns-zwangsarbeit/orte-der-ns-zwangsarbeit-karte?tx_zilmap_pi1%5Baction%5D=search&tx_zilmap_pi1%5Bcontroller%5D=ZilMap&tx_zilmap_pi1%5BcurrentPage%5D=6&type=776776",
+   "supports": "Entry Freiberg, Löwentorstraße, Knecht filter works. Read through an automatic summary of a long page, so check the page itself.",
+   "claims": {
+    "place": "Stuttgart"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Die Familie Knecht zwischen Filtern und Frauenklinik",
+   "publisher": "Cannstatter Frauengeschichten (local history blog)",
+   "origin": "Cannstatter Frauengeschichten",
+   "url": "https://cannstatterfrauengeschichten.wordpress.com/2025/06/06/die-familie-knecht-zwischen-filtern-und-frauenklinik/",
+   "supports": "Address Haldenstraße 48, history of the firm",
+   "claims": {
+    "place": "Stuttgart-Bad Cannstatt, Haldenstraße 48"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide and a local history page agree on firm, street and product.",
+ "searched": [
+  "Alfred Knecht Filterwerke Bad Cannstatt Haldenstraße Geschichte Lorch Verlagerung 1944 Kraftstofffilter",
+  "Knecht Filterwerke Bad Cannstatt Haldenstraße Fabrik 1899 Gründung Gelände Adolf Friz Maschinenfabrik Haldenstraße Wilhelm Grupp Gießerei Hofener Straße"
+ ],
+ "researched": "2026-12-24"
+}

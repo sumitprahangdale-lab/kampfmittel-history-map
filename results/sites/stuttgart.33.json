@@ -1,0 +1,66 @@
+{
+ "name": "Maschinenfabrik R. Stahl, Stuttgart-Wangen",
+ "what": "Lift, hoist and crane factory in Stuttgart-Wangen. The making of electric hoists moved to Künzelsau in 1944.",
+ "period": "from 1876",
+ "short": "Lift and crane maker, employer of a quarter of Wangen's industrial workers in the mid-1920s. In 1944 production of electric hoists moved to Künzelsau. The firm became today's R. Stahl AG in Waldenburg.",
+ "long": "Rafael Stahl and Gustav Weineck founded a workshop in Stuttgart in 1876 [2], [3]. It became Maschinenfabrik R. Stahl, a maker of hoists, lifts and cranes. In the mid-1920s it employed a quarter of all industrial workers in Stuttgart-Wangen [3]. The 1944 guide gives Ulmer Straße and counts it among the leading German makers of lifts, cranes and escalators [1].\n\nIn 1944 production was moved to Künzelsau [2]; Wikipedia limits this to the electric hoists [3]. Neither page gives the reason or mentions bomb damage or forced labour.\n\nThe firm merged with the Stuttgart lift maker Zaiser in 1965 and sold its lift division in 1970 [3]. The headquarters moved to Künzelsau in 1993 [2]. Today R. Stahl AG is based in Waldenburg and makes explosion-proof equipment; the crane business went to another group [3].",
+ "attacks": [],
+ "position": {
+  "lat": 48.7726,
+  "lon": 9.2426,
+  "plusMinusM": 1000,
+  "confidence": "low",
+  "basis": "district",
+  "why": "Wikipedia ties the works to Stuttgart-Wangen, the guide to Ulmer Straße. The point is Wangen in the KAMI gazetteer. The street is long, so the district is safer than its middle.",
+  "sources": [
+   1,
+   3
+  ]
+ },
+ "disagreements": [
+  "Company page: production moved in 1944; Wikipedia: only electric hoists."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 664",
+   "page": "664",
+   "supports": "Street, products, importance"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "The development of the company (STAHL CraneSystems)",
+   "publisher": "Columbus McKinnon",
+   "origin": "STAHL CraneSystems company history",
+   "url": "https://cmco.com/en-ZA/our-brands/stahlcranes/companyhistory/company",
+   "supports": "Founding 1876, move to Künzelsau in 1944. Read through an automatic summary of a long page, so check the page itself.",
+   "claims": {
+    "place": "Stuttgart"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "R. Stahl",
+   "publisher": "Wikipedia (German)",
+   "origin": "Wikipedia",
+   "url": "https://de.wikipedia.org/wiki/R._Stahl",
+   "supports": "Wangen, relocation in 1944, later history",
+   "claims": {
+    "place": "Stuttgart-Wangen"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "Guide and company history agree on the firm, and both later sources report the move of 1944.",
+ "searched": [
+  "R. Stahl Aufzüge Stuttgart Ulmer Straße Wangen Geschichte Fabrik Zweiter Weltkrieg zerstört Bomben",
+  "Adolf Zaiser Maschinenfabrik Stuttgart Aufzug Hersteller R. Stahl Ulmer Straße Stuttgart-Wangen Fabrik Geschichte 1944 ausgebombt"
+ ],
+ "researched": "2026-12-24"
+}

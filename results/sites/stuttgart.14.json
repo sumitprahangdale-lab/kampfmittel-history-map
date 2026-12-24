@@ -1,0 +1,86 @@
+{
+ "name": "Elektronmetall GmbH, Stuttgart-Cannstatt (from 1938 Mahle KG)",
+ "what": "Light-metal works of the Mahle brothers. The 1944 guide lists pistons, piston rings, brakes and shock absorbers for aircraft.",
+ "short": "Forerunner of Mahle. The company had already become Mahle KG in 1938, so the 1944 guide uses an old name. The works stood in Pragstraße. A local research group names it as a target of the British attack of 21 February 1944.",
+ "long": "The 1944 guide describes Elektronmetall as a specialist for pistons, piston rings, brakes and shock absorbers for the aircraft industry, with light-metal parts for aircraft instruments and radio equipment [1].\n\nThe MAHLE company timeline, carried on a parts dealer's site, says the firm took the name Elektronmetall GmbH, Stuttgart-Cannstatt, in 1924 and was converted into MAHLE KG in 1938 [3]. The guide therefore lists the same firm under its old name; KAMI also has a separate entry for Mahle KG in Bad Cannstatt.\n\nThe Forschungsgruppe Untertage places Mahle at Pragstraße 26 to 46 and names it among the targets of the British attack of 21 February 1944 on the Pragstraße industrial area ('Elektron-Co./Mahle') [2]. What was hit in the works is not known from the opened pages. An air-raid tunnel ran along Pragstraße and linked several factories [2].\n\nThe Stuttgart map of forced-labour places has several camps of the Mahle firm, for example at Brunnenstraße 49, and lists a 'Mahle Werk 2' at Haldenstraße 94 to 114 [4]. It is open which of the two works the guide means.",
+ "attacks": [
+  {
+   "date": "1944-02-21",
+   "text": "Named as a target of the British attack on the Pragstraße industrial area. The opened text does not say what was hit.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "position": {
+  "lat": 48.80693,
+  "lon": 9.19879,
+  "plusMinusM": 850,
+  "confidence": "low",
+  "basis": "street",
+  "why": "The research group gives Pragstraße 26-46. The point is the middle of Pragstraße in the KAMI street table (OpenStreetMap); the plus/minus covers the street, because no opened page gives coordinates for the house numbers. A second Mahle works stood in Haldenstraße.",
+  "sources": [
+   2
+  ]
+ },
+ "disagreements": [
+  "The 1944 guide still uses the name Elektronmetall; the company timeline says it became MAHLE KG in 1938."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 660",
+   "page": "660",
+   "supports": "Products for the aircraft industry"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Pragstraße (works air-raid tunnel)",
+   "publisher": "Forschungsgruppe Untertage e.V.",
+   "origin": "Forschungsgruppe Untertage",
+   "url": "https://fgut.wordpress.com/bauwerke/wk2/werkluftschutz/stollen/pragstrasse/",
+   "supports": "Address Pragstraße 26-46; named target on 21 February 1944; tunnel. Read through an automatic summary of a long page, so check the page itself.",
+   "claims": {
+    "place": "Stuttgart-Bad Cannstatt, Pragstraße",
+    "date": "1944-02-21",
+    "target": "Elektron-Co./Mahle"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Mahle - History",
+   "publisher": "carid.com, carrying the MAHLE timeline",
+   "origin": "MAHLE company timeline",
+   "url": "https://www.carid.com/mahle/info/history.html",
+   "supports": "Name Elektronmetall from 1924, MAHLE KG from 1938",
+   "claims": {
+    "place": "Stuttgart-Cannstatt"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Orte der NS-Zwangsarbeit in Stuttgart (map entries, result page 6)",
+   "publisher": "zwangsarbeit-in-stuttgart.de",
+   "origin": "Stuttgart forced-labour map",
+   "url": "https://www.zwangsarbeit-in-stuttgart.de/ns-zwangsarbeit-in-stuttgart/ns-zwangsarbeit/orte-der-ns-zwangsarbeit-karte?tx_zilmap_pi1%5Baction%5D=search&tx_zilmap_pi1%5Bcontroller%5D=ZilMap&tx_zilmap_pi1%5BcurrentPage%5D=6&type=776776",
+   "supports": "Mahle camps; Mahle Werk 2 in Haldenstraße (address from a summary)",
+   "claims": {
+    "place": "Stuttgart"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide, the company timeline and a local research group describe the same firm; damage is not documented.",
+ "searched": [
+  "Bad Cannstatt Industriegeschichte Fabriken Pragstraße Eckardt Fortuna Hesser Mahle Elektronmetall Haldenstraße Friz Knecht Wizemann",
+  "Zwangsarbeit Stuttgart Firmen Liste Lager Bad Cannstatt Fortuna Hesser Eckardt Kreidler Hirth Mahle Adresse Straße 1944"
+ ],
+ "researched": "2026-12-24"
+}

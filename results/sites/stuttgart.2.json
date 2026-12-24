@@ -1,0 +1,93 @@
+{
+ "name": "Rangierbahnhof Untertürkheim",
+ "what": "Marshalling yard in Stuttgart-Untertürkheim. The 1944 guide gives a capacity of up to 2,200 wagons in 24 hours.",
+ "today": "Former yard site, chosen for a depot for passenger trains (Stuttgart 21)",
+ "short": "Marshalling yard about 1.7 km long and 95 m wide. The US Combat Chronology names it as the target of 262 B-17s on 9 December 1944. After its closure the site was chosen for a new depot for passenger trains.",
+ "long": "The 1944 guide says the Untertürkheim marshalling yards could handle up to 2,200 wagons in 24 hours [1]. A later planning study quoted by Wikipedia describes the yard as about 1.7 km long and 95 m wide [5].\n\nThe Combat Chronology of the US Army Air Forces names the Untertürkheim yard as the target of 262 B-17s on 9 December 1944, bombing with radar equipment [2]. The THOR database has 257 B-17s on a marshalling yard at Stuttgart on that day [3]. No opened page describes the damage in the yard. Other raids on 'a marshalling yard at Stuttgart' in these records cannot be tied to Untertürkheim.\n\nPhotographs in the Staatsarchiv Ludwigsburg show the B 14 bridge being built at the yard in September 1989 [4]. In 1995 the site was proposed for a depot for passenger trains as part of Stuttgart 21, with the yard's work moving to Kornwestheim; the plans were approved in December 2021 and building was announced for July 2022 [5].",
+ "attacks": [
+  {
+   "date": "1944-12-09",
+   "text": "262 B-17s sent against this yard, bombing with radar equipment (THOR: 257 on a marshalling yard at Stuttgart).",
+   "sources": [
+    2,
+    3
+   ]
+  }
+ ],
+ "position": {
+  "lat": 48.7802,
+  "lon": 9.2509,
+  "plusMinusM": 2000,
+  "confidence": "low",
+  "basis": "district",
+  "why": "No opened page gives coordinates. The point is Untertürkheim in the KAMI gazetteer; the plus/minus allows for a yard 1.7 km long that may lie beside this point.",
+  "sources": [
+   5
+  ]
+ },
+ "disagreements": [
+  "9 December 1944: Combat Chronology 262 aircraft, THOR 257."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 657",
+   "page": "657",
+   "supports": "Capacity 2,200 wagons in 24 hours"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 399",
+   "page": "399",
+   "supports": "262 B-17s on the Untertürkheim yard, 9 December 1944"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-09-8434",
+   "supports": "257 aircraft on a marshalling yard at Stuttgart"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "Fotosammlung zum Eisenbahnwesen in Württemberg, PL 734 FK 614",
+   "publisher": "Landesarchiv Baden-Württemberg, Staatsarchiv Ludwigsburg",
+   "origin": "Staatsarchiv Ludwigsburg",
+   "url": "https://www.archivportal-d.de/item/CITZN5ISV5426L7OJAV43DO52XOOVD5U",
+   "supports": "B 14 bridge at the yard, photographed September 1989",
+   "claims": {
+    "place": "Stuttgart-Untertürkheim"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Abstellbahnhof Untertürkheim",
+   "publisher": "Wikipedia (German)",
+   "origin": "Wikipedia",
+   "url": "https://de.wikipedia.org/wiki/Abstellbahnhof_Untert%C3%BCrkheim",
+   "supports": "Size of the old yard; later plans",
+   "claims": {
+    "place": "Stuttgart-Untertürkheim"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide and the Combat Chronology both name the yard; its damage is not described.",
+ "searched": [
+  "Rangierbahnhof Stuttgart-Untertürkheim Geschichte Koordinaten Luftangriff 1944 Güterbahnhof",
+  "Rangierbahnhof Untertürkheim Stuttgart Wikipedia Lage Gleise Geschichte Güterbahnhof Untertürkheim Kriegszerstörung"
+ ],
+ "researched": "2026-12-24"
+}

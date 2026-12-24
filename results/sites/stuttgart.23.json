@@ -1,0 +1,40 @@
+{
+ "name": "Kühlerfabrik Längerer & Reich, Stuttgart",
+ "what": "Radiator factory. According to the 1944 guide it also made radiators for aircraft.",
+ "short": "Radiator maker. The Stuttgart map of forced-labour places has an entry for the firm at Hackstraße 25 to 29. It is not clear whether this was the factory or only a camp, so no position is given.",
+ "long": "The 1944 guide says that H. Längerer in Stuttgart made radiators, including aircraft radiators, and had earlier been called Kühlerfabrik Längerer & Reich AG [1]. It gives no street.\n\nThe map of places of Nazi forced labour in Stuttgart has an entry 'Fa. Längerer & Reich' at Hackstraße 25 to 29 [2]. The part of the entry read in this run does not say whether this was the works, a camp, or both, nor how many people were there. No opened page reports damage or the later history of the Stuttgart works.",
+ "attacks": [],
+ "positionNote": "The forced-labour map gives Hackstraße 25-29, but without coordinates, and it is open whether this was the factory. A good lead for an address book check.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 663",
+   "page": "663",
+   "supports": "Radiators, aircraft radiators, former name"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Orte der NS-Zwangsarbeit in Stuttgart (map entries, result page 6)",
+   "publisher": "zwangsarbeit-in-stuttgart.de",
+   "origin": "Stuttgart forced-labour map",
+   "url": "https://www.zwangsarbeit-in-stuttgart.de/ns-zwangsarbeit-in-stuttgart/ns-zwangsarbeit/orte-der-ns-zwangsarbeit-karte?tx_zilmap_pi1%5Baction%5D=search&tx_zilmap_pi1%5Bcontroller%5D=ZilMap&tx_zilmap_pi1%5BcurrentPage%5D=6&type=776776",
+   "supports": "Entry for Längerer & Reich at Hackstraße 25-29. Read through an automatic summary of a long page, so check the page itself.",
+   "claims": {
+    "place": "Stuttgart, Hackstraße 25-29"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "The guide and one map entry name the firm, but the entry leaves the kind of place open.",
+ "searched": [
+  "Längerer & Reich Kühlerfabrik Stuttgart Geschichte Flugzeugkühler Werk Standort Bernhausen",
+  "Längerer & Reich Kühlerfabrik Stuttgart 1930er Flugzeugkühler Zwangsarbeiter Standort Filderstadt Bernhausen Geschichte Modine"
+ ],
+ "researched": "2026-12-24"
+}

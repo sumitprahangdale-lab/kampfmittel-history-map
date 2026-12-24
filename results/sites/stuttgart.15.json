@@ -1,0 +1,28 @@
+{
+ "name": "Leichtmetallbau GmbH, Bad Cannstatt",
+ "what": "According to the 1944 guide a firm with 300 to 400 workers making shock absorbers, undercarriage parts and brakes for aircraft.",
+ "short": "Known here only from the 1944 guide, which itself writes 'it is believed'. No opened page mentions a works of this firm in Bad Cannstatt.",
+ "long": "The British target guide of 1944 believed that Leichtmetallbau GmbH in Bad Cannstatt employed 300 to 400 workers on aircraft components, in particular shock absorbers, undercarriage parts and brakes [1]. The same guide has another entry for a firm of this name in Stuttgart-Feuerbach.\n\nNeither the opened pages on the industry of Bad Cannstatt nor the part of the Stuttgart forced-labour map read in this run names the firm. Its street, its fate and any damage remain unknown.",
+ "attacks": [],
+ "positionNote": "No street in the guide and no address on any opened page.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 660",
+   "page": "660",
+   "supports": "The only source: products and number of workers, marked as belief"
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the 1944 guide mentions these works, and it is unsure itself.",
+ "searched": [
+  "Bad Cannstatt Industriegeschichte Fabriken Pragstraße Eckardt Fortuna Hesser Mahle Elektronmetall Haldenstraße Friz Knecht Wizemann",
+  "Zwangsarbeit Stuttgart Firmen Liste Lager Bad Cannstatt Fortuna Hesser Eckardt Kreidler Hirth Mahle Adresse Straße 1944"
+ ],
+ "researched": "2026-12-24"
+}

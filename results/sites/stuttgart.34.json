@@ -1,0 +1,50 @@
+{
+ "name": "Wilhelm Grupp Eisengießerei GmbH, Bad Cannstatt",
+ "what": "Iron foundry in Bad Cannstatt. According to the 1944 guide it supplied castings to Bosch.",
+ "short": "Iron foundry in Hofener Straße. The Stuttgart forced-labour map says that French men who worked for Grupp and other firms were housed in the Bellevue inn. No opened page reports bomb damage.",
+ "long": "The 1944 guide lists the Wilhelm Grupp iron foundry in Hofener Straße, Bad Cannstatt, and reports that it supplied castings to the Bosch concern [1].\n\nThe map of places of Nazi forced labour in Stuttgart says that 30 to 40 French men lived in the Bellevue inn at Schurwaldstraße 45. They worked for Grupp, Magirus and other employers, among them the city slaughterhouse [2]. It also links Grupp with a camp called Obere Ziegelei in Schmidener Straße, together with Hesser and AEG [2].\n\nNo opened page gives the history of the foundry, its exact address, damage in the war or its end.",
+ "attacks": [],
+ "position": {
+  "lat": 48.81323,
+  "lon": 9.22407,
+  "plusMinusM": 450,
+  "confidence": "low",
+  "basis": "street",
+  "why": "The guide names Hofener Straße in Bad Cannstatt. The point is the middle of that street in the KAMI street table (OpenStreetMap). No second source confirms it.",
+  "sources": [
+   1
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 664",
+   "page": "664",
+   "supports": "Street, castings for Bosch"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Orte der NS-Zwangsarbeit in Stuttgart (map entries, result page 6)",
+   "publisher": "zwangsarbeit-in-stuttgart.de",
+   "origin": "Stuttgart forced-labour map",
+   "url": "https://www.zwangsarbeit-in-stuttgart.de/ns-zwangsarbeit-in-stuttgart/ns-zwangsarbeit/orte-der-ns-zwangsarbeit-karte?tx_zilmap_pi1%5Baction%5D=search&tx_zilmap_pi1%5Bcontroller%5D=ZilMap&tx_zilmap_pi1%5BcurrentPage%5D=6&type=776776",
+   "supports": "French workers of Grupp in the Bellevue inn; Obere Ziegelei camp (the latter from a summary)",
+   "claims": {
+    "place": "Stuttgart"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide and the forced-labour map both name the firm; its history remains thin.",
+ "searched": [
+  "Wilhelm Grupp Eisengießerei Bad Cannstatt Hofener Straße Geschichte",
+  "Zwangsarbeit Stuttgart Firmen Liste Lager Bad Cannstatt Fortuna Hesser Eckardt Kreidler Hirth Mahle Adresse Straße 1944"
+ ],
+ "researched": "2026-12-24"
+}

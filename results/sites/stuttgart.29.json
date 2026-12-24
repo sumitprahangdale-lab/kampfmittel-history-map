@@ -1,0 +1,53 @@
+{
+ "name": "Hänni & Co. GmbH (Haenni), Bad Cannstatt",
+ "what": "Branch of the Swiss gauge maker Haenni of Jegenstorf. According to the 1944 guide it made pressure gauges for aircraft and submarines.",
+ "period": "from 1927",
+ "short": "German branch of a Swiss maker of pressure gauges. The Swiss historical dictionary says that Haenni bought factory buildings in Bad Cannstatt in 1927. KAMI's point in Olgastraße, south of the city centre, is therefore doubtful.",
+ "long": "The Historical Dictionary of Switzerland describes Haenni as a family firm from Jegenstorf that made pressure gauges and thermometers. It became a stock company in 1919 and bought factory buildings in Bad Cannstatt near Stuttgart in 1927 [2].\n\nThe 1944 guide gives the address Olgastraße. In the text it says that Hänni and Wizemann both had their works in Bad Cannstatt and made pressure gauges and measuring instruments, mainly for aircraft and submarines [1]. The two sources agree on Bad Cannstatt. The Olgastraße near the city centre may have been an office, or the guide may mean another street of that name.\n\nWhat became of the Cannstatt works is not stated. The Swiss company made measuring instruments after the war and was sold in 1976 [2].",
+ "attacks": [],
+ "position": {
+  "lat": 48.8056,
+  "lon": 9.2141,
+  "plusMinusM": 1500,
+  "confidence": "medium",
+  "basis": "district",
+  "why": "Both sources say Bad Cannstatt. The point is the district in the KAMI gazetteer; the plus/minus covers its built-up core. No street in Cannstatt was found.",
+  "sources": [
+   1,
+   2
+  ]
+ },
+ "disagreements": [
+  "The guide's address is Olgastraße, but its text and the Swiss dictionary place the works in Bad Cannstatt."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 664",
+   "page": "664",
+   "supports": "Street, Bad Cannstatt, products for aircraft and submarines"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Haenni",
+   "publisher": "Historisches Lexikon der Schweiz",
+   "origin": "Historisches Lexikon der Schweiz",
+   "url": "https://hls-dhs-dss.ch/de/articles/029771/",
+   "supports": "Purchase of factory buildings in Bad Cannstatt in 1927",
+   "claims": {
+    "place": "Bad Cannstatt"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "Two independent sources place the works in Bad Cannstatt and agree on pressure gauges.",
+ "searched": [
+  "Hänni & Co Manometerfabrik Stuttgart Olgastraße Jegenstorf Haenni Geschichte Tochtergesellschaft"
+ ],
+ "researched": "2026-12-24"
+}

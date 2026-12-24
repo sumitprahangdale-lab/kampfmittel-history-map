@@ -1,0 +1,76 @@
+{
+ "name": "J. Eberspächer, Esslingen am Neckar",
+ "what": "Metalworking factory in Esslingen, known for silencers. In the war it was drawn into arms production and made aircraft engine parts.",
+ "period": "on this site since 1914",
+ "today": "Eberspächer headquarters, Eberspächerstraße 24",
+ "short": "Silencer and heater maker in Esslingen, on the same site since 1914. The company says it was integrated into the arms industry, was assigned forced labourers and made aircraft engine parts. Its present address is Eberspächerstraße 24. No opened page reports bomb damage.",
+ "long": "Jakob Eberspächer founded a tinsmith's workshop in Esslingen in 1865, which soon specialised in glass roofs. In 1914 the factory started on the site of the present plant. Silencers for cars followed in 1931, vehicle heaters from 1933, and in 1934 a second factory section was begun; the firm then had 700 employees [2]. The town museum also dates the move into the car supply trade to the 1930s and links it to Daimler-Benz [3].\n\nFor the war years the company writes that it was made part of the armaments industry, was assigned forced labourers, and made aircraft engine parts for the first time [2]. This fits the 1944 guide, which lists aircraft parts, silencers and air filters and says the factory had been much enlarged since 1939 [1]. The guide also reports parts for flame throwers and suspects their assembly here [1]; no opened page confirms this.\n\nAfter 1945 the works made emergency goods, then silencers and heaters again. The headquarters are still in Esslingen, at Eberspächerstraße 24 [2]. No opened page mentions bomb damage.",
+ "attacks": [],
+ "position": {
+  "lat": 48.7333,
+  "lon": 9.3333,
+  "plusMinusM": 1500,
+  "confidence": "low",
+  "basis": "district",
+  "why": "The company gives Eberspächerstraße 24 and says the plant has stood on this site since 1914; the newspaper puts it in Oberesslingen. The point is Oberesslingen in the KAMI gazetteer, which is rounded, so the plus/minus is wide. No page gives coordinates.",
+  "sources": [
+   2,
+   4
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 660",
+   "page": "660",
+   "supports": "Aircraft parts, silencers, air filters, flame thrower parts; enlargement since 1939"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Eberspächer history from 1865 to today",
+   "publisher": "Eberspächer",
+   "origin": "Eberspächer company history",
+   "url": "https://www.eberspaecher.com/en/company/history",
+   "supports": "Site since 1914, war production, forced labour, address",
+   "claims": {
+    "place": "Esslingen am Neckar"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Werbeprospekt einer Eberspächer Standheizung",
+   "publisher": "Stadtmuseum im Gelben Haus, Esslingen (museum-digital)",
+   "origin": "Stadtmuseum Esslingen",
+   "url": "https://bawue.museum-digital.de/pdf/object/70298.pdf?lang=de",
+   "supports": "Car supply business from the 1930s",
+   "claims": {
+    "place": "Esslingen am Neckar"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "160 Jahre Eberspächer (free part of the article)",
+   "publisher": "Stuttgarter Zeitung",
+   "origin": "Stuttgarter Zeitung",
+   "url": "https://www.stuttgarter-zeitung.de/lokales/esslingen/160-jahre-eberspaecher-wie-ein-giesskannen-hersteller-zum-weltunternehmen-wurde-78987500.html",
+   "supports": "Early factory in Oberesslingen, Eberspächerstraße",
+   "claims": {
+    "place": "Esslingen-Oberesslingen"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The 1944 guide and the company history agree on aircraft parts; the site is the same since 1914.",
+ "searched": [
+  "Eberspächer Esslingen Geschichte Zweiter Weltkrieg Werk Rüstungsproduktion Flammenwerfer Zwangsarbeiter Eberspächerstraße"
+ ],
+ "researched": "2026-12-24"
+}

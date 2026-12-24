@@ -1,0 +1,40 @@
+{
+ "name": "Adolf Zaiser Maschinenfabrik GmbH, Stuttgart",
+ "what": "Maker of lifts and steel frames. The 1944 guide gives about 400 workers before the war.",
+ "short": "Stuttgart lift maker, named in the 1944 guide with the street Bahnhofstraße. Wikipedia says that it merged with its competitor R. Stahl in 1965. Nothing was found on the war years.",
+ "long": "The 1944 guide lists the Adolf Zaiser Maschinenfabrik in Bahnhofstraße, a maker of elevators and framed steel structures with some 400 workers before the war [1].\n\nWikipedia calls A. Zaiser a Stuttgart maker of lifts and escalators and says it merged with R. Stahl in 1965; the lift division of the joint firm was sold to Rheinstahl in 1970 [2]. No opened page covers war production, forced labour or bomb damage at Zaiser.",
+ "attacks": [],
+ "positionNote": "Two searches gave no address. KAMI's street point is the Bahnhofstraße in Bad Cannstatt, a common street name. No opened page confirms that this is the right one.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 663",
+   "page": "663",
+   "supports": "Street, products, about 400 workers"
+  },
+  {
+   "n": 2,
+   "tier": "D",
+   "title": "R. Stahl",
+   "publisher": "Wikipedia (German)",
+   "origin": "Wikipedia",
+   "url": "https://de.wikipedia.org/wiki/R._Stahl",
+   "supports": "Merger of A. Zaiser with R. Stahl in 1965",
+   "claims": {
+    "place": "Stuttgart-Wangen"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the guide covers the wartime firm; the later merger rests on Wikipedia.",
+ "searched": [
+  "Adolf Zaiser Maschinenfabrik Stuttgart Aufzüge Krane Geschichte Bahnhofstraße",
+  "Adolf Zaiser Maschinenfabrik Stuttgart Aufzug Hersteller R. Stahl Ulmer Straße Stuttgart-Wangen Fabrik Geschichte 1944 ausgebombt"
+ ],
+ "researched": "2026-12-24"
+}

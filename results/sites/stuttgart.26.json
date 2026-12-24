@@ -1,0 +1,110 @@
+{
+ "name": "J. C. Eckardt AG, Stuttgart-Bad Cannstatt",
+ "what": "Pressure gauge and instrument factory in Pragstraße. In the war it made aircraft instruments for the Luftwaffe and gauges for submarines.",
+ "period": "from 1873",
+ "short": "Instrument maker founded in 1873, in Pragstraße. British experts investigated the firm in July 1945. A local research group names it as a target of the British attack of 21 February 1944.",
+ "long": "The firm was founded in 1873 [3] as the 'Erste Süddeutsche Manometer Fabrik' [4]. The 1944 guide says it made pressure gauges for submarines and thermometers for aircraft, with some 200 workers before the war [1]. The Forschungsgruppe Untertage places it at Pragstraße 72 to 82 and says it made aircraft instruments for the Luftwaffe [4].\n\nIn July 1945 an instrument expert of the Royal Aircraft Establishment reported on the firm for British intelligence. The index of report BIOS 1109 lists pressure gauges, flow meters, potentiometer winding and work linked to the Patin compass [2]. The scanned report has no readable text, so its content could not be used here. It is the best lead for more detail.\n\nThe research group names it among the targets of the British attack of 21 February 1944 on the Pragstraße industrial area [4]. What was hit is not stated in the text read. An air-raid tunnel along Pragstraße linked several factories [4]. The Stuttgart forced-labour map links the firm to a camp in the gymnasium at Moselstraße 25 in Münster [6]. A later newspaper article says that the firm came under the Foxboro name [5].",
+ "attacks": [
+  {
+   "date": "1944-02-21",
+   "text": "Named as a target of the British attack on the Pragstraße industrial area. The text read does not say what was hit.",
+   "sources": [
+    4
+   ]
+  }
+ ],
+ "position": {
+  "lat": 48.80693,
+  "lon": 9.19879,
+  "plusMinusM": 850,
+  "confidence": "medium",
+  "basis": "street",
+  "why": "The research group gives Pragstraße 72-82 and the guide names the same street. The point is the middle of Pragstraße in the KAMI street table (OpenStreetMap); the plus/minus covers the street, because no opened page gives coordinates for the house numbers.",
+  "sources": [
+   1,
+   4
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 663",
+   "page": "663",
+   "supports": "Products, about 200 workers before the war"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "BIOS 1109: The Activities and Products of the Firm of J.C. Eckardt A.G. (index page)",
+   "publisher": "British Intelligence Objectives Sub-Committee, on cdvandt.org",
+   "origin": "BIOS report 1109",
+   "url": "https://cdvandt.org/bios-1109.htm",
+   "supports": "Allied inspection in July 1945; keywords of the report",
+   "claims": {
+    "place": "Bad Cannstatt, Stuttgart"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "J. C. Eckardt AG, company folder",
+   "publisher": "ZBW Pressearchiv 20. Jahrhundert",
+   "origin": "ZBW press archive",
+   "url": "https://pm20.zbw.eu/folder/co/043067",
+   "supports": "Founded 1873, precision engineering",
+   "claims": {
+    "place": "Stuttgart"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Pragstraße (works air-raid tunnel)",
+   "publisher": "Forschungsgruppe Untertage e.V.",
+   "origin": "Forschungsgruppe Untertage",
+   "url": "https://fgut.wordpress.com/bauwerke/wk2/werkluftschutz/stollen/pragstrasse/",
+   "supports": "Pragstraße 72-82; Luftwaffe instruments; named target on 21 February 1944. Read through an automatic summary of a long page, so check the page itself.",
+   "claims": {
+    "place": "Stuttgart-Bad Cannstatt, Pragstraße",
+    "date": "1944-02-21",
+    "target": "C.J. Eckardt"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Industrieareal Pragstraße: Wasser für ein verdorrtes Quartier",
+   "publisher": "Stuttgarter Nachrichten",
+   "origin": "Stuttgarter Nachrichten",
+   "url": "https://www.stuttgarter-nachrichten.de/inhalt.industrieareal-pragstrasse-wasser-fuer-ein-verdorrtes-quartier.9df02025-c5d0-4c84-8cf3-38d0475e971e.html",
+   "supports": "Original name; later under the Foxboro name",
+   "claims": {
+    "place": "Stuttgart-Bad Cannstatt"
+   }
+  },
+  {
+   "n": 6,
+   "tier": "C",
+   "title": "Orte der NS-Zwangsarbeit in Stuttgart (map entries, result page 6)",
+   "publisher": "zwangsarbeit-in-stuttgart.de",
+   "origin": "Stuttgart forced-labour map",
+   "url": "https://www.zwangsarbeit-in-stuttgart.de/ns-zwangsarbeit-in-stuttgart/ns-zwangsarbeit/orte-der-ns-zwangsarbeit-karte?tx_zilmap_pi1%5Baction%5D=search&tx_zilmap_pi1%5Bcontroller%5D=ZilMap&tx_zilmap_pi1%5BcurrentPage%5D=6&type=776776",
+   "supports": "Camp at Moselstraße 25. Read through an automatic summary of a long page, so check the page itself.",
+   "claims": {
+    "place": "Stuttgart"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide, the BIOS index and a local research group agree on what the firm made; damage is not documented.",
+ "searched": [
+  "Bad Cannstatt Industriegeschichte Fabriken Pragstraße Eckardt Fortuna Hesser Mahle Elektronmetall Haldenstraße Friz Knecht Wizemann",
+  "J.C. Eckardt AG Stuttgart-Bad Cannstatt Manometerfabrik Pragstraße Geschichte Messgeräte U-Boote Flugzeug"
+ ],
+ "researched": "2026-12-24"
+}

@@ -1,0 +1,53 @@
+{
+ "name": "Carl Mahr, Messwerkzeugfabrik, Esslingen am Neckar",
+ "what": "Maker of precision measuring tools in Esslingen, founded in 1861. The 1944 guide groups it with makers of gauges.",
+ "period": "from 1861",
+ "short": "Measuring tool maker in Esslingen. The guide's 'Plichingerstr.' is probably a misprint for Plochinger Straße. The works were in Esslingen, not in central Stuttgart. Nothing was found on war damage.",
+ "long": "The 1944 guide lists Carl Mahr in 'Plichingerstr.', which is probably a misprint for Plochinger Straße. In the text that follows it says that the two firms listed beside J.C. Eckardt had their works in Esslingen and made a similar range of pressure gauges and thermometers [1].\n\nThe company's own history gives a different range. Carl Mahr founded the firm in Esslingen in 1861 and began with a slide gauge; precise length measuring tools followed. A picture shows Schelztorstraße in Esslingen in 1888. In 1936 Feinprüf GmbH was set up in Göttingen, where the group has a plant today [2]. The history does not cover the war years, and no opened page mentions bomb damage or the wartime address.",
+ "attacks": [],
+ "position": {
+  "lat": 48.7396,
+  "lon": 9.3047,
+  "plusMinusM": 2500,
+  "confidence": "low",
+  "basis": "district",
+  "why": "Both sources give only the town of Esslingen. The point is the town in KAMI's list of guide entries. It replaces the centre of Stuttgart; the street could not be confirmed.",
+  "sources": [
+   1,
+   2
+  ]
+ },
+ "disagreements": [
+  "The guide implies pressure gauges and thermometers; the company history describes length measuring tools."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 663",
+   "page": "663",
+   "supports": "Street name, Esslingen, range of products"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "History",
+   "publisher": "Mahr GmbH",
+   "origin": "Mahr company history",
+   "url": "https://metrology.mahr.com/ja/company/history",
+   "supports": "Founding 1861 in Esslingen, products, Göttingen 1936. Read through an automatic summary of a long page, so check the page itself.",
+   "claims": {
+    "place": "Esslingen am Neckar"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Firm and town are clear, but the war years rest on the 1944 guide alone.",
+ "searched": [
+  "Carl Mahr Esslingen Plochinger Straße Messwerkzeuge Fabrik Geschichte 1861 Zweiter Weltkrieg"
+ ],
+ "researched": "2026-12-24"
+}

@@ -1,0 +1,93 @@
+{
+ "name": "Fortuna-Werke Spezialmaschinenfabrik AG, Stuttgart-Cannstatt",
+ "what": "Machine-tool factory in Pragstraße. It made grinding, sawing and special machines and measuring tools; the 1944 guide gives 950 workers for 1939.",
+ "period": "1903 to 1994",
+ "short": "Machine-tool maker in Pragstraße, founded in 1903. A company handbook of 1933 gives number 158, a local research group 138 to 142. The firm later moved to Weil der Stadt. No opened page describes bomb hits on the works.",
+ "long": "Albert Hirth founded the Fortuna-Werke in Stuttgart in 1903, with Emil Lilienfein as partner [3]. The company handbook of 1933 lists it as Fortuna-Werke Spezialmaschinenfabrik AG, Stuttgart-Cannstatt, Pragstraße 158, making machine tools, special machines and measuring tools; as a stock company it dated from 1922, and until 1927 it was called Sägemaschinenfabrik Fortuna [2]. The 1944 guide adds sawing, planing and grinding machines, some for ball bearings, and about 950 workers in 1939 [1].\n\nThe Forschungsgruppe Untertage gives Pragstraße 138 to 142. It describes an air-raid tunnel along the street that linked several factories, and says that anti-aircraft guns stood at the neighbouring Norma works in 1943 with a sister battery at Fortuna and Mahle [4]. The Stuttgart forced-labour map lists camps connected with Fortuna, one shared with Mahle in the Hallschlag [5].\n\nThe American raid of 25 February 1944 was aimed at the ball-bearing works in the same street, at number 136 [4]. Whether Fortuna was hit is not stated. The firm opened a branch in Weil der Stadt in 1965 and moved there completely in 1994 [3].",
+ "attacks": [],
+ "position": {
+  "lat": 48.80693,
+  "lon": 9.19879,
+  "plusMinusM": 850,
+  "confidence": "medium",
+  "basis": "street",
+  "why": "The handbook of 1933 gives Pragstraße 158, the research group 138-142. The point is the middle of Pragstraße in the KAMI street table (OpenStreetMap); the plus/minus covers the street, because no opened page gives coordinates for the house numbers.",
+  "sources": [
+   2,
+   4
+  ]
+ },
+ "disagreements": [
+  "House number: 158 in the handbook of 1933, 138-142 at the Forschungsgruppe Untertage."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 663",
+   "page": "663",
+   "supports": "Products, 950 workers in 1939"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Handbuch der deutschen Aktiengesellschaften 1933, page 1749",
+   "publisher": "Universitätsbibliothek Mannheim (scan)",
+   "origin": "Handbuch der deutschen Aktiengesellschaften",
+   "url": "https://digi.bib.uni-mannheim.de/~jkamlah/Handbuch_dt_AG_old/Auflage_25-45/1006345701_193300382/pdf/1006345701_0569.pdf",
+   "supports": "Address Pragstraße 158, purpose, dates of the company",
+   "claims": {
+    "place": "Stuttgart-Cannstatt, Pragstraße 158"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "History",
+   "publisher": "Fortuna GmbH",
+   "origin": "Fortuna company history",
+   "url": "https://fortuna-gmbh.de/EN/WORD_OF_FORTUNA/HISTORY/content.php",
+   "supports": "Founding in 1903; move to Weil der Stadt",
+   "claims": {
+    "place": "Stuttgart"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Pragstraße (works air-raid tunnel)",
+   "publisher": "Forschungsgruppe Untertage e.V.",
+   "origin": "Forschungsgruppe Untertage",
+   "url": "https://fgut.wordpress.com/bauwerke/wk2/werkluftschutz/stollen/pragstrasse/",
+   "supports": "Pragstraße 138-142; tunnel; flak in 1943; raid on the bearing works. Read through an automatic summary of a long page, so check the page itself.",
+   "claims": {
+    "place": "Stuttgart-Bad Cannstatt, Pragstraße",
+    "date": "1944-02-25",
+    "target": "ball-bearing works"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Orte der NS-Zwangsarbeit in Stuttgart (map entries, result page 6)",
+   "publisher": "zwangsarbeit-in-stuttgart.de",
+   "origin": "Stuttgart forced-labour map",
+   "url": "https://www.zwangsarbeit-in-stuttgart.de/ns-zwangsarbeit-in-stuttgart/ns-zwangsarbeit/orte-der-ns-zwangsarbeit-karte?tx_zilmap_pi1%5Baction%5D=search&tx_zilmap_pi1%5Bcontroller%5D=ZilMap&tx_zilmap_pi1%5BcurrentPage%5D=6&type=776776",
+   "supports": "Camps connected with Fortuna. Read through an automatic summary of a long page, so check the page itself.",
+   "claims": {
+    "place": "Stuttgart"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "Handbook, guide and research group agree on the firm and the street; damage is not documented.",
+ "searched": [
+  "Bad Cannstatt Industriegeschichte Fabriken Pragstraße Eckardt Fortuna Hesser Mahle Elektronmetall Haldenstraße Friz Knecht Wizemann",
+  "Fortuna-Werke Spezialmaschinenfabrik Bad Cannstatt Pragstraße Geschichte Zweiter Weltkrieg Gelände",
+  "Fortuna-Werke Stuttgart Bad Cannstatt Pragstraße 140 Areal Römerkastell ehemaliges Fabrikgelände Eckardt-Areal"
+ ],
+ "researched": "2026-12-24"
+}

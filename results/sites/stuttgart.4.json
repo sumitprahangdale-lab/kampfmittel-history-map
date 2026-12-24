@@ -1,0 +1,64 @@
+{
+ "name": "Güterbahnhof Cannstatt",
+ "what": "Goods yard in Bad Cannstatt on the right bank of the Neckar, beside the railway repair works.",
+ "today": "NeckarPark, a new city quarter",
+ "short": "Goods yard beside the railway repair works. The city bought the land in 2000, and the NeckarPark quarter has been growing on about 25 hectares since. No opened page describes the yard in the war or its damage.",
+ "long": "The 1944 guide describes extensive goods yards on the western side of the large railway repair shops, south of the station of Bad Cannstatt on the right bank of the Neckar [1].\n\nPhotographs of September 1989 in the Staatsarchiv Ludwigsburg show the yard still at work, with a goods shed, loading ramp and gantry crane; the access was from Benzstraße [2].\n\nThe city bought the land in 2000 for its bid for the 2012 Olympic Games. The NeckarPark quarter is being built on about 25 hectares. A park opened in 2017, offices were finished in 2019 and a swimming hall opened in 2022; about 850 homes are planned [3].\n\nNo opened page mentions wartime use, forced labour or bomb hits on this yard.",
+ "attacks": [],
+ "position": {
+  "lat": 48.8056,
+  "lon": 9.2141,
+  "plusMinusM": 1500,
+  "confidence": "low",
+  "basis": "district",
+  "why": "The yard is today's NeckarPark at Benzstraße, but no opened page gives coordinates. The point is Bad Cannstatt in the KAMI gazetteer. The yard lay south of the station, so the plus/minus is wide.",
+  "sources": [
+   1,
+   3
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 658",
+   "page": "658",
+   "supports": "Position beside the repair shops"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Fotosammlung zum Eisenbahnwesen in Württemberg, PL 734 FK 614",
+   "publisher": "Landesarchiv Baden-Württemberg, Staatsarchiv Ludwigsburg",
+   "origin": "Staatsarchiv Ludwigsburg",
+   "url": "https://www.archivportal-d.de/item/CITZN5ISV5426L7OJAV43DO52XOOVD5U",
+   "supports": "Yard in September 1989, access from Benzstraße",
+   "claims": {
+    "place": "Stuttgart-Bad Cannstatt"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "NeckarPark",
+   "publisher": "Landeshauptstadt Stuttgart",
+   "origin": "City of Stuttgart",
+   "url": "https://www.stuttgart.de/leben/stadtentwicklung/neckarpark",
+   "supports": "Purchase in 2000, 25 hectares, new quarter",
+   "claims": {
+    "place": "Stuttgart-Bad Cannstatt"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide, an archive and the city describe the same yard; its war years are not covered.",
+ "searched": [
+  "Güterbahnhof Bad Cannstatt Neckarpark Areal Geschichte Güterbahnhof eröffnet stillgelegt Hektar Kampfmittel Zweiter Weltkrieg",
+  "Güterbahnhof Cannstatt Geschichte Veielbrunnen Güterbahnhof 1944 Bomben Stadtlexikon Stuttgart ehemaliger Güterbahnhof"
+ ],
+ "researched": "2026-12-24"
+}

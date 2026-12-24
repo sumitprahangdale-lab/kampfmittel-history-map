@@ -1,0 +1,40 @@
+{
+ "name": "AEG, Werk Stuttgart-Bad Cannstatt",
+ "what": "Works of the electrical firm AEG. According to the 1944 guide it made electric tools, motors, generators, switchgear and transformers.",
+ "short": "AEG works in Bad Cannstatt. The Stuttgart forced-labour map mentions a barrack by the railway embankment for forced labourers of AEG and Auer. No address, damage or later history was found.",
+ "long": "The 1944 guide says that the Stuttgart works of AEG in Bad Cannstatt made mainly electric tools, generators for water turbines, electric motors of all types, switchboard gear and transformers [1].\n\nThe map of places of Nazi forced labour in Stuttgart records a barrack at the railway embankment, by the railway air-raid shelter, for forced labourers of the firms AEG and Auer [2]. It also links AEG with a camp called Obere Ziegelei in Schmidener Straße, shared with Hesser and Grupp [2].\n\nNo opened page gives the address of the works, reports bomb damage or says what became of it.",
+ "attacks": [],
+ "positionNote": "No street in the guide, and one search gave no address. The forced-labour map names a barrack by the railway embankment, but not the works.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 665",
+   "page": "665",
+   "supports": "Products of the works"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Orte der NS-Zwangsarbeit in Stuttgart (map entries, result page 6)",
+   "publisher": "zwangsarbeit-in-stuttgart.de",
+   "origin": "Stuttgart forced-labour map",
+   "url": "https://www.zwangsarbeit-in-stuttgart.de/ns-zwangsarbeit-in-stuttgart/ns-zwangsarbeit/orte-der-ns-zwangsarbeit-karte?tx_zilmap_pi1%5Baction%5D=search&tx_zilmap_pi1%5Bcontroller%5D=ZilMap&tx_zilmap_pi1%5BcurrentPage%5D=6&type=776776",
+   "supports": "Barrack for forced labourers of AEG and Auer; Obere Ziegelei camp (the latter from a summary)",
+   "claims": {
+    "place": "Stuttgart"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide and the forced-labour map independently show AEG at work in Stuttgart; details are missing.",
+ "searched": [
+  "AEG Stuttgart Bad Cannstatt Fabrik Elektrowerkzeuge Geschichte Werk Deckerstraße Fein Transformatoren Weltkrieg",
+  "Zwangsarbeit Stuttgart Firmen Liste Lager Bad Cannstatt Fortuna Hesser Eckardt Kreidler Hirth Mahle Adresse Straße 1944"
+ ],
+ "researched": "2026-12-24"
+}

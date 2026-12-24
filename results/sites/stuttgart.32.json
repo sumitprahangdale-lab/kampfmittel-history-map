@@ -1,0 +1,51 @@
+{
+ "name": "C. Haushahn, Maschinenfabrik, Stuttgart-Feuerbach",
+ "what": "Lift and crane factory in Feuerbach. The 1944 guide calls it one of the leading German firms in this trade.",
+ "short": "Lift and crane maker; the guide misspells the name as 'Haushann'. The firm belongs to Feuerbach, where Borsigstraße lies. It has been part of Schindler since 1998. Nothing was found on the war years.",
+ "long": "The 1944 guide lists 'C. Haushann' in Borsigstraße and, together with R. Stahl, calls it one of the leading German makers of lifts, cranes, weighbridges and escalators [1]. The correct name is Haushahn.\n\nAccording to Wikipedia, Immanuel Hahn took over the workshop of Carl Haushahn in Stuttgart in 1889. The first lifts followed in 1895, and in 1922 the firm built lifts for the tower of the main station. The seat is Stuttgart-Feuerbach. Crane building ended in 1970, and Schindler took the firm over in 1998 [2]. The article says nothing on war production, forced labour or bomb damage.",
+ "attacks": [],
+ "position": {
+  "lat": 48.81514,
+  "lon": 9.16962,
+  "plusMinusM": 300,
+  "confidence": "low",
+  "basis": "street",
+  "why": "The guide names Borsigstraße, Wikipedia gives Feuerbach as the seat. The point is the middle of Borsigstraße in Feuerbach in the KAMI street table (OpenStreetMap). The house number is not known.",
+  "sources": [
+   1,
+   2
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 664",
+   "page": "664",
+   "supports": "Street, products, importance"
+  },
+  {
+   "n": 2,
+   "tier": "D",
+   "title": "Haushahn Aufzüge",
+   "publisher": "Wikipedia (German)",
+   "origin": "Wikipedia",
+   "url": "https://de.wikipedia.org/wiki/Haushahn_Aufz%C3%BCge",
+   "supports": "History, seat in Feuerbach",
+   "claims": {
+    "place": "Stuttgart-Feuerbach"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "The wartime role rests on the guide alone; Wikipedia supports the name and the district.",
+ "searched": [
+  "C. Haushahn Aufzüge Stuttgart Borsigstraße Feuerbach Geschichte Maschinenfabrik Krieg zerstört",
+  "Haushahn Aufzugsfabrik Stuttgart-Feuerbach Borsigstraße 24 Geschichte Carl Haushahn 1889 Zweiter Weltkrieg"
+ ],
+ "researched": "2026-12-24"
+}

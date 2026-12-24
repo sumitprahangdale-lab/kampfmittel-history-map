@@ -1,0 +1,75 @@
+{
+ "name": "Wizemann & Co., Bad Cannstatt",
+ "what": "Metalworking factory by Pragstraße. In the war it made aircraft engine parts and instruments for submarines.",
+ "today": "Wizemann-Areal, cultural venues in the former main building",
+ "short": "Engine parts and instrument maker in the Pragstraße industrial area, at Quellenstraße and Im Schwenkrain. A local research group names it as a target of the British attack of 21 February 1944. The main building is now used for culture.",
+ "long": "The 1944 guide gives the address Im Schwenkrain and says that Wizemann made pressure gauges and measuring instruments, mainly for aircraft and submarines [1]. The Forschungsgruppe Untertage names aircraft engine parts and submarine instruments as the wartime products, and gives Quellenstraße and Im Schwenkrain as the place [2].\n\nThe group names it among the targets of the British attack of 21 February 1944 on the Pragstraße industrial area [2]. What was hit is not stated in the text read. It also describes an air-raid tunnel along Pragstraße that linked several factories; parts were still found walled off in 2006 [2].\n\nAfter the war Wizemann made engine parts, with jobs until the late 1970s. Later a club and a stage of the state theatre moved into the halls [3]. The former main building houses cultural institutions today [2].",
+ "attacks": [
+  {
+   "date": "1944-02-21",
+   "text": "Named as a target of the British attack on the Pragstraße industrial area. The text read does not say what was hit.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "position": {
+  "lat": 48.80693,
+  "lon": 9.19879,
+  "plusMinusM": 1000,
+  "confidence": "medium",
+  "basis": "district",
+  "why": "The research group counts the works among the Pragstraße industrial area. The point is the middle of Pragstraße in the KAMI street table (OpenStreetMap). Quellenstraße and Im Schwenkrain could not be placed more exactly.",
+  "sources": [
+   1,
+   2
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 664",
+   "page": "664",
+   "supports": "Street, products for aircraft and submarines"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Pragstraße (works air-raid tunnel)",
+   "publisher": "Forschungsgruppe Untertage e.V.",
+   "origin": "Forschungsgruppe Untertage",
+   "url": "https://fgut.wordpress.com/bauwerke/wk2/werkluftschutz/stollen/pragstrasse/",
+   "supports": "Place, wartime products, named target on 21 February 1944, use today. Read through an automatic summary of a long page, so check the page itself.",
+   "claims": {
+    "place": "Stuttgart-Bad Cannstatt, Pragstraße",
+    "date": "1944-02-21",
+    "target": "Wizemann"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Industrieareal Pragstraße: Wasser für ein verdorrtes Quartier",
+   "publisher": "Stuttgarter Nachrichten",
+   "origin": "Stuttgarter Nachrichten",
+   "url": "https://www.stuttgarter-nachrichten.de/inhalt.industrieareal-pragstrasse-wasser-fuer-ein-verdorrtes-quartier.9df02025-c5d0-4c84-8cf3-38d0475e971e.html",
+   "supports": "Later production and reuse of the halls",
+   "claims": {
+    "place": "Stuttgart-Bad Cannstatt"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide and a local research group agree on place and products; damage is not documented.",
+ "searched": [
+  "Bad Cannstatt Industriegeschichte Fabriken Pragstraße Eckardt Fortuna Hesser Mahle Elektronmetall Haldenstraße Friz Knecht Wizemann",
+  "Wizemann & Co Bad Cannstatt Schwenkrain Fabrik Geschichte Wizemann-Areal Manometer Automobilteile",
+  "Wizemann Areal Stuttgart Quellenstraße Geschichte Im Wizemann ehemalige Fabrik Bad Cannstatt Automobilzulieferer Schwenkrain"
+ ],
+ "researched": "2026-12-24"
+}

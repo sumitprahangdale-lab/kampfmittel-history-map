@@ -1,0 +1,79 @@
+{
+ "name": "Fr. Hesser Maschinenfabrik AG, Stuttgart-Bad Cannstatt",
+ "what": "Maker of packing machines in Bad Cannstatt. About half of its buildings were damaged in the war, but not the machines.",
+ "period": "from 1861",
+ "short": "Packing machine maker in Nauheimer Straße, not in Olgastraße as the 1944 guide says. A company handbook of 1949 puts war damage to the buildings at about 50 per cent and says that the machines were unharmed.",
+ "long": "The business worked in Cannstatt under the name Fr. Hesser from 1861 and became a stock company in 1911. It made packing machines for food and consumer goods [2]. The 1944 guide describes automatic packing, folding, weighing and labelling machines, many of them for export [1].\n\nThe company handbook of 1949 gives the address Nauheimer Straße 59 in Bad Cannstatt. It says that war damage to the buildings came to about 50 per cent, while the machines suffered none. The workforce fell from 373 workers and 153 staff in 1938/39 to 248 and 94 in 1944/45. In 1935 Hesser had also bought the machine works of Carl Drohmann in Stuttgart-Münster [2]. The date of the damage is not given, and no opened page says what the firm made for the war.\n\nThe Stuttgart forced-labour map gives the works as Nauheimer Straße 99 and links Hesser with a camp on the Killesberg and with the Obere Ziegelei camp in Schmidener Straße [4].\n\nHesser later passed to Robert Bosch GmbH [3].",
+ "attacks": [],
+ "position": {
+  "lat": 48.8056,
+  "lon": 9.2141,
+  "plusMinusM": 1500,
+  "confidence": "medium",
+  "basis": "district",
+  "why": "The handbook gives Nauheimer Straße 59 in Bad Cannstatt, but the street is not in KAMI's street table and no page gives coordinates. The point is the district in the KAMI gazetteer. It is safer than KAMI's Olgastraße near the city centre.",
+  "sources": [
+   2,
+   4
+  ]
+ },
+ "disagreements": [
+  "Street: Olgastraße in the 1944 guide, Nauheimer Straße in the handbook and on the forced-labour map.",
+  "House number: 59 in the handbook of 1949, 99 on the forced-labour map."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 665",
+   "page": "665",
+   "supports": "Products; street given as Olgastraße"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Handbuch der deutschen Aktiengesellschaften 1949, page 684",
+   "publisher": "Universitätsbibliothek Mannheim (scan)",
+   "origin": "Handbuch der deutschen Aktiengesellschaften",
+   "url": "https://digi.bib.uni-mannheim.de/~jkamlah/Handbuch_dt_AG_old/Auflage_25-45/1006345701_194900502/pdf/1006345701_0104.pdf",
+   "supports": "Address, war damage, workforce, history",
+   "claims": {
+    "place": "Stuttgart-Bad Cannstatt, Nauheimer Straße 59"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Fr. Hesser Maschinenfabrik AG, company folder",
+   "publisher": "ZBW Pressearchiv 20. Jahrhundert",
+   "origin": "ZBW press archive",
+   "url": "https://pm20.zbw.eu/folder/co/042601",
+   "supports": "Cannstatt; succeeded by Robert Bosch GmbH",
+   "claims": {
+    "place": "Cannstatt"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Orte der NS-Zwangsarbeit in Stuttgart (map entries, result page 6)",
+   "publisher": "zwangsarbeit-in-stuttgart.de",
+   "origin": "Stuttgart forced-labour map",
+   "url": "https://www.zwangsarbeit-in-stuttgart.de/ns-zwangsarbeit-in-stuttgart/ns-zwangsarbeit/orte-der-ns-zwangsarbeit-karte?tx_zilmap_pi1%5Baction%5D=search&tx_zilmap_pi1%5Bcontroller%5D=ZilMap&tx_zilmap_pi1%5BcurrentPage%5D=6&type=776776",
+   "supports": "Works at Nauheimer Straße 99; camps Killesberg and Obere Ziegelei. Read through an automatic summary of a long page, so check the page itself.",
+   "claims": {
+    "place": "Stuttgart-Bad Cannstatt, Nauheimer Straße 99"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The company handbook gives address and war damage; the forced-labour map confirms the street.",
+ "searched": [
+  "Bad Cannstatt Industriegeschichte Fabriken Pragstraße Eckardt Fortuna Hesser Mahle Elektronmetall Haldenstraße Friz Knecht Wizemann",
+  "Fr. Hesser Maschinenfabrik AG Bad Cannstatt Verpackungsmaschinen Geschichte Nauheimer Straße Werk Krieg"
+ ],
+ "researched": "2026-12-24"
+}

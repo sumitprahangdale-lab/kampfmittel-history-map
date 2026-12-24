@@ -1,0 +1,42 @@
+{
+ "name": "G. Lufft, Metallbarometerfabrik GmbH, Stuttgart",
+ "what": "Maker of barometers, altimeters and weather instruments. In the war it did indirect war production.",
+ "period": "1881 to 1989 in Stuttgart",
+ "short": "Barometer and altimeter maker, founded in Stuttgart in 1881. The firm's own booklet says that indirect war work gradually replaced its peacetime goods. It moved to Fellbach in 1989. Bomb damage is not mentioned.",
+ "long": "Gotthilf Lufft founded his workshop in Stuttgart in 1881 and became known for metal barometers. In the First World War the firm made only altimeters for aviation [2]. The 1944 guide lists altimeters, recording barometers and other weather instruments, and gives the address Neue Weinsteige [1].\n\nThe firm's anniversary booklet says that after 1939 indirect war production gradually took the place of peacetime goods. It names no products, no forced labour and no bomb damage. It places the works in the inner city of Stuttgart, without a street, and mentions moves only in 1881 and 1897 [2]. This does not clearly fit Neue Weinsteige.\n\nAfter 1945 the firm concentrated on weather stations and had about 300 employees in the late 1950s. In September 1989 it moved to Fellbach-Schmiden [2].",
+ "attacks": [],
+ "positionNote": "The guide gives Neue Weinsteige, the company booklet only the inner city. No opened page gives a house number or coordinates, so no position is set.",
+ "disagreements": [
+  "The guide gives Neue Weinsteige; the company booklet speaks of the inner city."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 664",
+   "page": "664",
+   "supports": "Street, altimeters and weather instruments"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "125 Jahre 1881-2006",
+   "publisher": "G. Lufft (company booklet), on analogweather.com",
+   "origin": "Lufft company history",
+   "url": "https://www.analogweather.com/uploads/7/7/7/5/77750690/lufft_-_125_jahre_1881-2006_-_2006.pdf",
+   "supports": "History, indirect war production, move in 1989",
+   "claims": {
+    "place": "Stuttgart, inner city"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide and the company booklet agree on the products; place and damage remain open.",
+ "searched": [
+  "G. Lufft Metallbarometerfabrik Stuttgart Neue Weinsteige Geschichte Fellbach Krieg zerstört"
+ ],
+ "researched": "2026-12-24"
+}

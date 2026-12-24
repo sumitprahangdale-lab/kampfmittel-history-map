@@ -1,0 +1,50 @@
+{
+ "name": "Adolf Friz GmbH, Maschinenfabrik, Bad Cannstatt",
+ "what": "Maker of woodworking machines. The 1944 guide reports a wartime switch to submarine parts, with about 300 workers in 1943.",
+ "period": "from 1906",
+ "short": "Woodworking machine maker, founded in 1906. The 1944 guide places the works in Haldenstraße, Cannstatt, and reports parts for submarines. No opened page confirms this wartime work.",
+ "long": "The 1944 guide places Adolf Friz in Haldenstraße, Cannstatt. Before the war the firm made woodworking machines. By 1943 it was reported to be making moving parts of watertight compartments for submarines on a large scale, and to be assembling steering-gear parts, with some 300 workers [1]. This is what the British had heard, not proof.\n\nA trade encyclopedia of woodworking machines dates the firm to 1906 and names its first profile wrapping machine (1936) and first membrane press (1937). Around 1950 the Dieffenbacher firm bought the rights of Adolf Friz; the later company belonged to the Homag group from 1980 and was based in Weinsberg [2]. The encyclopedia does not mention Stuttgart or the war years. No opened page reports bomb damage.",
+ "attacks": [],
+ "position": {
+  "lat": 48.81034,
+  "lon": 9.20938,
+  "plusMinusM": 400,
+  "confidence": "low",
+  "basis": "street",
+  "why": "The guide names Haldenstraße in Cannstatt. The point is the middle of that street in the KAMI street table (OpenStreetMap). No second source confirms it.",
+  "sources": [
+   1
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 663",
+   "page": "663",
+   "supports": "Street, products, submarine parts, 300 workers"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "FRIZ",
+   "publisher": "Höchsmann GmbH, Wood Tec Pedia",
+   "origin": "Wood Tec Pedia",
+   "url": "https://wtp.hoechsmann.com/en/lexikon/3371/friz",
+   "supports": "Founding and later history of the firm",
+   "claims": {
+    "place": "Weinsberg"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "The wartime role and the place rest on the 1944 guide alone.",
+ "searched": [
+  "Adolf Friz Maschinenfabrik Bad Cannstatt Holzbearbeitungsmaschinen Furnierpressen Geschichte Haldenstraße"
+ ],
+ "researched": "2026-12-24"
+}

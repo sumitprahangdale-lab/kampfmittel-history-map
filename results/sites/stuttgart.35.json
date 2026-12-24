@@ -1,0 +1,27 @@
+{
+ "name": "Süddeutsche Kolbenbolzenfabrik GmbH, Stuttgart",
+ "what": "Maker of piston parts for engines. The 1944 guide believed it had some 800 workers and supplied the aircraft engine industry.",
+ "short": "Known here only from the 1944 guide. The German name means piston pins, while the guide speaks of piston rings. No opened page mentions the works.",
+ "long": "The 1944 guide lists the Süddeutsche Kolbenbolzen Fabrik in Rotebühlstraße. It believed that the firm had some 800 workers and was an important supplier of piston rings to the aircraft engine industry [1]. The German word 'Kolbenbolzen' means piston pins, so the guide may have the product wrong.\n\nThe search for this firm led only to pages about other companies. Whether the address was the factory or an office, and what became of the firm, remains open.",
+ "attacks": [],
+ "positionNote": "One search gave nothing. KAMI's point in the middle of Rotebühlstraße stays unconfirmed; the street is long and the house number unknown.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 664",
+   "page": "664",
+   "supports": "The only source: street, workers, products"
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the 1944 guide mentions the firm.",
+ "searched": [
+  "Süddeutsche Kolbenbolzenfabrik SKF GmbH Stuttgart Rotebühlstraße Geschichte Waiblingen Kolbenbolzen"
+ ],
+ "researched": "2026-12-24"
+}

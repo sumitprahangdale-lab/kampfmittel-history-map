@@ -1,0 +1,77 @@
+{
+ "name": "Güterbahnhof Stuttgart (Hauptgüterbahnhof)",
+ "what": "Main goods station of Stuttgart beside the tracks of the main station, for parcels and wagon loads, with large storage buildings.",
+ "period": "until the 1980s",
+ "today": "Europaviertel",
+ "short": "The city's main goods yard, about 16 hectares between the main station tracks, Heilbronner Straße and Wolframstraße. It was given up in the 1980s. The Europaviertel stands there now. No opened page describes the war damage.",
+ "long": "The 1944 guide describes the principal goods yards as a large area north-east of the main station with extensive storage [1]. Wikipedia places the goods station between the tracks of the main station, Heilbronner Straße and Wolframstraße. It covered 16 hectares and had 13 loading tracks for parcels, 14 for wagon loads and a small hump for sorting [4].\n\nGoods traffic moved to Kornwestheim in the 1980s [2], [4]. From 1998 the tracks were taken up, and the Europaviertel was built on the land [2].\n\nThe raid records speak of a 'marshalling yard at Stuttgart' on several days, but none says that this goods yard was meant, so no attack is listed here. The Stuttgart forced-labour map lists a Reichsbahn camp in a customs building with the address Warengutbahnhof 30 [3]; it is not certain that this belongs to this yard.",
+ "attacks": [],
+ "position": {
+  "lat": 48.78389,
+  "lon": 9.18167,
+  "plusMinusM": 1000,
+  "confidence": "low",
+  "basis": "district",
+  "why": "Wikipedia describes the area beside the main station up to Wolframstraße but gives no coordinates. The point is the main station from KAMI's own facility entry; the yard began beside it and stretched north.",
+  "sources": [
+   1,
+   4
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 657",
+   "page": "657",
+   "supports": "Position north-east of the main station, storage"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "The history of the Rosenstein development area",
+   "publisher": "Landeshauptstadt Stuttgart, Rosenstein",
+   "origin": "City of Stuttgart, Rosenstein",
+   "url": "https://rosenstein-stuttgart.de/en/background/the-past",
+   "supports": "Goods traffic moved in the 1980s; tracks removed from 1998",
+   "claims": {
+    "place": "Stuttgart"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Orte der NS-Zwangsarbeit in Stuttgart (map entries, result page 6)",
+   "publisher": "zwangsarbeit-in-stuttgart.de",
+   "origin": "Stuttgart forced-labour map",
+   "url": "https://www.zwangsarbeit-in-stuttgart.de/ns-zwangsarbeit-in-stuttgart/ns-zwangsarbeit/orte-der-ns-zwangsarbeit-karte?tx_zilmap_pi1%5Baction%5D=search&tx_zilmap_pi1%5Bcontroller%5D=ZilMap&tx_zilmap_pi1%5BcurrentPage%5D=6&type=776776",
+   "supports": "Reichsbahn camp, Warengutbahnhof 30. Read through an automatic summary of a long page, so check the page itself.",
+   "claims": {
+    "place": "Stuttgart"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Güterbahnhof Stuttgart",
+   "publisher": "Wikipedia (German)",
+   "origin": "Wikipedia",
+   "url": "https://de.wikipedia.org/wiki/G%C3%BCterbahnhof_Stuttgart",
+   "supports": "Bounds, size, tracks, end of use",
+   "claims": {
+    "place": "Stuttgart"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide and the city's own page agree on the yard and its end; the war years are not covered.",
+ "searched": [
+  "Stuttgart Hauptgüterbahnhof Rosensteinviertel Geschichte Güterbahnhof Abbruch Wolframstraße Nordbahnhof Innerer Zweiter Weltkrieg Bomben",
+  "Güterbahnhof Cannstatt Geschichte Veielbrunnen Güterbahnhof 1944 Bomben Stadtlexikon Stuttgart ehemaliger Güterbahnhof"
+ ],
+ "researched": "2026-12-24"
+}

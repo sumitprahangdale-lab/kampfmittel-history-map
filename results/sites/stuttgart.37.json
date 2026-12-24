@@ -1,0 +1,79 @@
+{
+ "name": "Kreidler's Metall- und Drahtwerke, Werk 1, Stuttgart-Zuffenhausen",
+ "what": "Metal and wire works. The 1944 guide calls it an important producer of rods, bars and sections in light and heavy metals.",
+ "period": "until 1982",
+ "today": "Some factory buildings still stood in 2018",
+ "short": "Parent works of Kreidler, later known for mopeds. A private history site gives Schwieberdinger Straße 5 to 9 in Zuffenhausen. The firm had its own forced-labour camp from 1943. It went bankrupt in 1982.",
+ "long": "Anton Kreidler started a cable factory in Stuttgart in 1889 and Kreidler's metal works in 1903. The firm made wire, copper sheet and pipes, and aluminium from 1930. Its Werk 1 was at Schwieberdinger Straße 5 to 9 in Zuffenhausen; Werk 2 was in Kornwestheim [3]. The 1944 guide calls Zuffenhausen the parent works and an important producer of pressed and drawn rods, bars and sections [1].\n\nThe Stuttgart forced-labour map describes a separate camp for Kreidler in the hut of the former ice rink at Schlotwiese, occupied from 1943 [2]. No opened page names wartime products more closely or mentions bomb damage.\n\nKreidler became known for mopeds after 1951 and went bankrupt in 1982 [3], [4]. Photographs of 2018 show buildings of Werk 1 still standing [3].",
+ "attacks": [],
+ "position": {
+  "lat": 48.8323,
+  "lon": 9.1685,
+  "plusMinusM": 1000,
+  "confidence": "low",
+  "basis": "district",
+  "why": "A private site gives Schwieberdinger Straße 5-9, but no coordinates. The point is Zuffenhausen in the KAMI gazetteer.",
+  "sources": [
+   1,
+   3
+  ]
+ },
+ "disagreements": [
+  "The guide calls Zuffenhausen the parent works; Wikipedia gives Kornwestheim as the headquarters."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 664",
+   "page": "664",
+   "supports": "Parent works, products"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Orte der NS-Zwangsarbeit in Stuttgart (map entries, result page 6)",
+   "publisher": "zwangsarbeit-in-stuttgart.de",
+   "origin": "Stuttgart forced-labour map",
+   "url": "https://www.zwangsarbeit-in-stuttgart.de/ns-zwangsarbeit-in-stuttgart/ns-zwangsarbeit/orte-der-ns-zwangsarbeit-karte?tx_zilmap_pi1%5Baction%5D=search&tx_zilmap_pi1%5Bcontroller%5D=ZilMap&tx_zilmap_pi1%5BcurrentPage%5D=6&type=776776",
+   "supports": "Kreidler camp at the former ice rink, Schlotwiese, from 1943",
+   "claims": {
+    "place": "Stuttgart-Zuffenhausen, Schlotwiese"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Kreidler Werk",
+   "publisher": "kreidler-winkelmann.de (private site)",
+   "origin": "Private Kreidler history site",
+   "url": "https://www.kreidler-winkelmann.de/sonstiges/kreidler-werk/",
+   "supports": "Address of Werk 1, history, buildings in 2018",
+   "claims": {
+    "place": "Stuttgart-Zuffenhausen, Schwieberdinger Straße 5-9"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Kreidler",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Kreidler",
+   "supports": "Founding 1903, end in 1982",
+   "claims": {
+    "place": "Kornwestheim"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide and the forced-labour map confirm the wartime works; the address rests on a private site.",
+ "searched": [
+  "Kreidler Metall- und Drahtwerke Zuffenhausen Geschichte Werk Zweiter Weltkrieg Luftangriff Areal Schwieberdinger Straße",
+  "\"Kreidler\" Zuffenhausen Kreidler-Areal Metall- und Drahtwerke Fabrikgelände Kreidlerstraße Stuttgart ehemaliges Werk Wohnquartier"
+ ],
+ "researched": "2026-12-24"
+}
