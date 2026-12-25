@@ -1,0 +1,90 @@
+{
+ "eventIds": [
+  "gr-19450416-1687"
+ ],
+ "date": "1945-04-16",
+ "place": "Neustadt",
+ "short": "The 42nd Infantry Division took Neustadt an der Aisch in Franconia on its way from Schweinfurt to Fürth, not Neustadt near Waiblingen, where KAMI shows the event. The chronology gives 16 April 1945, another account 15 April.",
+ "long": "The US Army chronology says that the 42nd Division of XXI Corps overran 'Neustadt' on 16 April 1945 [1]. KAMI placed this at Neustadt near Waiblingen, east of Stuttgart. That cannot be right. The official history has the division advancing on Fürth, the western suburb of Nuremberg, on 16 April [2], and a summary of its unit history has it taking Schweinfurt before and Fürth on 18 and 19 April [3]. The area around Stuttgart was the sector of VI Corps and the French.\n\nA site on US divisions names the place clearly: two of the division's regiments, the 222nd and 232nd Infantry, reached the Aisch at Neustadt on 15 April [4]. Neustadt an der Aisch lies between Schweinfurt and Fürth.\n\nThe date differs by one day. Reaching the river and overrunning the town may be two steps of the same advance. No opened page describes fighting or destruction in the town.\n\nThe same error affects two neighbouring entries of 16 and 18 April in KAMI: 'Fuerth' was placed at Fürth in the Odenwald, but the official history means Fürth near Nuremberg [2].",
+ "disagreements": [
+  "Place: KAMI shows Neustadt near Waiblingen; the division was on its way to Fürth and Nuremberg.",
+  "Date: 16 April in the chronology, 15 April on armydivs.com."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 49.5833,
+   "lon": 10.6,
+   "precision": "town",
+   "why": "The 42nd Division was advancing from Schweinfurt to Fürth; the Neustadt on this route is Neustadt an der Aisch (coordinates from KAMI's own place list).",
+   "sources": [
+    2,
+    3,
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "US Army Chronology 1941-1945",
+   "publisher": "US Army Center of Military History",
+   "origin": "US Army chronology",
+   "kami": "gr-19450416-1687",
+   "supports": "42nd Division overruns Neustadt"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "The Last Offensive, chapter XVIII",
+   "publisher": "US Army, digitised by HyperWar",
+   "origin": "US Army official history (The Last Offensive)",
+   "url": "https://ibiblio.org/hyperwar/USA/USA-E-Last/USA-E-Last-18.html",
+   "supports": "42nd Division advances on Fürth near Nuremberg on 16 April",
+   "claims": {
+    "date": "1945-04-16",
+    "place": "Fürth near Nuremberg",
+    "force": "US XXI Corps, 42nd Division"
+   },
+   "page": "424",
+   "quote": "advanced on the western suburb of Fuerth"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "42nd Infantry Division unit history",
+   "publisher": "LoneSentry.com, after The Army Almanac (1950)",
+   "origin": "The Army Almanac",
+   "url": "https://lonesentry.com/usdivisions/history/infantry/division/42nd_infantry_division.html",
+   "supports": "Route from Schweinfurt to Fürth",
+   "claims": {
+    "date": "1945-04-18",
+    "place": "Fürth near Nuremberg",
+    "force": "42nd Infantry Division"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "42nd Infantry Division",
+   "publisher": "armydivs.com",
+   "origin": "armydivs.com, no source named",
+   "url": "https://armydivs.com/42nd-infantry-division",
+   "supports": "Names Neustadt on the Aisch, 15 April",
+   "claims": {
+    "date": "1945-04-15",
+    "place": "Neustadt on the Aisch",
+    "force": "42nd Infantry Division"
+   },
+   "quote": "reached the Aisch River at Neustadt on April 15"
+  }
+ ],
+ "rating": "moderate",
+ "why": "The route of the division in two good sources rules out the Stuttgart area; the exact Neustadt is named only by a lead source.",
+ "searched": [
+  "42nd Infantry Division Neustadt 16 April 1945 Aisch Rainbow Division Fürth Nürnberg",
+  "Neustadt an der Aisch 16. April 1945 Einmarsch amerikanische Truppen Kriegsende"
+ ],
+ "researched": "2026-12-25"
+}

@@ -1,0 +1,72 @@
+{
+ "eventIds": [
+  "thor-1945-03-02-10222"
+ ],
+ "date": "1945-03-02",
+ "place": "Stuttgart",
+ "short": "THOR has three light aircraft bombing Stuttgart on 2 March 1945. The day list and the US War Department summary send the Mosquitos of these nights to Berlin, Erfurt and Kassel. The attack is unconfirmed.",
+ "long": "THOR records three light aircraft with 1 t of high explosive on the city area [2]. No other source was found.\n\nFor the night of 1/2 March 1945 the US War Department summary names Berlin and Erfurt as Mosquito targets [1]. A copy of the Bomber Command day list agrees and adds three Mosquitos on nuisance raids over northern Germany. For the night of 2/3 March it gives 67 Mosquitos to Kassel and three to Berlin [3]. Stuttgart is not named on either night.\n\nWikipedia's table has no attack on 2 March 1945; the nearest is a daylight attack by about eight aircraft on the north of the city on 3 March at 14:32 [4]. It is not clear that this is the same event.\n\nThe two passages from KAMI's documents that the work list gave for this event belong to the large raid of 1/2 March 1944, a year earlier, and say nothing about 1945. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "The day list names Kassel and Berlin, not Stuttgart, for the night of 2/3 March."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "US War Department Daily Operational Summary (Mar 45)",
+   "publisher": "US War Department",
+   "origin": "US War Department operational summaries",
+   "kami": "Operational Summary Mar 45, page 461",
+   "supports": "Night of 1 March: Mosquitos to Berlin and Erfurt",
+   "page": "461"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-02-10222",
+   "supports": "Three light aircraft, 1 t high explosive"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "RAF Bomber Command diary, January to March 1945 (copy in a forum)",
+   "publisher": "ww2aircraft.net",
+   "origin": "Bomber Command Campaign Diary",
+   "url": "https://ww2aircraft.net/forum/threads/raf-bomber-command-diary-jan-1945.635",
+   "supports": "Mosquito targets of 1/2 and 2/3 March; Stuttgart not named",
+   "claims": {
+    "date": "1945-03-02",
+    "place": "Kassel and Berlin",
+    "force": "RAF Bomber Command",
+    "aircraft": "Mosquito",
+    "aircraftCount": 70
+   },
+   "quote": "67 Mosquitos to Kassel and 3 to Berlin"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Nearest entry is 3 March, 14:32, Stuttgart-North",
+   "claims": {
+    "date": "1945-03-03",
+    "place": "Stuttgart-North",
+    "aircraftCount": 8
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR has this attack; two records of the nights in question name other targets.",
+ "searched": [
+  "RAF Bomber Command campaign diary January 1945 Munich Mosquito Stuttgart February 1945",
+  "Luftangriffe auf Stuttgart Liste Störangriff Mosquito 1. Februar 1945 März 1945 Stadtarchiv"
+ ],
+ "researched": "2026-12-25"
+}

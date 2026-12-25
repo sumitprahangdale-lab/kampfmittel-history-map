@@ -1,0 +1,61 @@
+{
+ "eventIds": [
+  "thor-1945-01-07-9044"
+ ],
+ "date": "1945-01-07",
+ "place": "Stuttgart",
+ "short": "One Lancaster dropped 5 t of high explosive on Stuttgart on the evening of 7 January 1945, while the main force went to Munich. Wikipedia lists bombs in Feuerbach at 21:49 without casualties, but names no source.",
+ "long": "THOR records one Lancaster with 5 t of high explosive on the city area [1]. Wikipedia's raid table has an attack on Stuttgart on 7 January 1945 at 21:49, with bombs in Feuerbach, no casualties and the number of aircraft unknown [3]. The two entries fit each other.\n\nA copy of the Bomber Command day list shows what happened that night: 645 Lancasters and 9 Mosquitos went to Munich, and small Mosquito forces to Hannover, Nuremberg and Hanau. Stuttgart is not named [2]. A single Lancaster of the Munich force that dropped its load on Stuttgart instead would explain the entry, but no opened page says so. It is a conclusion, not a finding.\n\nFeuerbach lies in the north of the city, away from the centre point KAMI shows. Because the district rests on Wikipedia alone, no new position is suggested. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "Target: THOR says city area, Wikipedia names Feuerbach.",
+  "The copied Bomber Command day list for the night does not name Stuttgart."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-07-9044",
+   "supports": "One Lancaster, 5 t high explosive, city area"
+  },
+  {
+   "n": 2,
+   "tier": "D",
+   "title": "RAF Bomber Command diary, January to March 1945 (copy in a forum)",
+   "publisher": "ww2aircraft.net",
+   "origin": "Bomber Command Campaign Diary",
+   "url": "https://ww2aircraft.net/forum/threads/raf-bomber-command-diary-jan-1945.635",
+   "supports": "Main force to Munich that night; Stuttgart not named",
+   "claims": {
+    "date": "1945-01-07",
+    "place": "Munich",
+    "force": "RAF Bomber Command",
+    "aircraft": "Lancaster and Mosquito",
+    "aircraftCount": 654
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Attack at 21:49 on Feuerbach, no casualties",
+   "claims": {
+    "date": "1945-01-07",
+    "place": "Stuttgart-Feuerbach"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "THOR gives date and city and an unreferenced Wikipedia row fits; the day list does not name Stuttgart.",
+ "searched": [
+  "RAF Bomber Command campaign diary January 1945 Munich Mosquito Stuttgart February 1945",
+  "Luftangriffe auf Stuttgart Liste Störangriff Mosquito 1. Februar 1945 März 1945 Stadtarchiv"
+ ],
+ "researched": "2026-12-25"
+}

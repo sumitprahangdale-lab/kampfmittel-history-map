@@ -1,0 +1,60 @@
+{
+ "eventIds": [
+  "thor-1940-11-08-1509"
+ ],
+ "date": "1940-11-08",
+ "place": "Ludwigsburg",
+ "short": "THOR has one Whitley attacking an airfield at Ludwigsburg on 8 November 1940. No other source was found. The press reported Munich as the main target, and Wikipedia lists bombs on central Stuttgart that evening.",
+ "long": "THOR records one Whitley with 2 t of high explosive on an airfield at Ludwigsburg [1]. No opened page confirms this.\n\nThe Air Ministry's news service reported a heavy raid on Munich for the night of Friday, 8 November 1940, and the article names no other German target [2]. Wikipedia lists about 20 aircraft over Stuttgart from 21:16 to 24:00 that evening, with bombs in the city centre and three injured [3]. This shows only that aircraft were over the region.\n\nReports of the night before, 7/8 November, were also read; they name Essen and unnamed aerodromes in Germany, but not Ludwigsburg. Which airfield the crew meant is unknown, so the point on the map shows the town and not a place where bombs fell. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "No opened report of the night names Ludwigsburg."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-11-08-1509",
+   "supports": "One Whitley on an airfield at Ludwigsburg"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Raid on London, section on Munich, 12 November 1940, p. 5",
+   "publisher": "Wairarapa Times-Age (Papers Past)",
+   "origin": "Air Ministry news service",
+   "url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/WAITA19401112.2.38.2",
+   "supports": "Munich as target of the night; Ludwigsburg not named",
+   "claims": {
+    "date": "1940-11-08",
+    "place": "Munich",
+    "force": "RAF"
+   },
+   "page": "5"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Raid on central Stuttgart the same evening",
+   "claims": {
+    "date": "1940-11-08",
+    "place": "Stuttgart centre",
+    "aircraftCount": 20
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "THOR stands alone; no opened page names Ludwigsburg or its airfield for this night.",
+ "searched": [
+  "Papers Past RAF raid night 8 November 1940 Munich Stuttgart aerodrome railway Whitley",
+  "Papers Past November 11 1940 RAF Munich raid locomotive sheds Stuttgart aerodromes"
+ ],
+ "researched": "2026-12-25"
+}

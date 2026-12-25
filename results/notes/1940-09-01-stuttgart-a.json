@@ -1,0 +1,58 @@
+{
+ "eventIds": [
+  "thor-1940-09-01-619"
+ ],
+ "date": "1940-09-01",
+ "place": "Stuttgart",
+ "short": "Six Hampdens attacked the Bosch works in Stuttgart on the night of 1/2 September 1940. The Air Ministry confirms it indirectly: its next report says the Bosch factory was bombed for the second night running.",
+ "long": "THOR has six Hampdens with 4 t of high explosive on the 'Bosch Magneto Works' [1]. The Air Ministry statement of 3 September 1940 lists a Bosch ignition-plug factory at Stuttgart among the targets of the night before and adds that this was the second night in succession [2]. The first of these two nights is therefore 1/2 September, the date in THOR.\n\nThe number of aircraft and the tonnage come from THOR alone. Wikipedia's raid table has no entry for September 1940; it goes from 25 August straight to 8 November [3]. This may mean that the bombs caused no recorded damage in the city, or that the table has a gap.\n\nNo opened page says which Bosch plant was meant or whether it was hit, so no position is suggested. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "Wikipedia's raid table has no attack on Stuttgart in September 1940."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-09-01-619",
+   "supports": "Six Hampdens on the Bosch works, 4 t high explosive"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "New Targets, 4 September 1940, p. 7",
+   "publisher": "Waikato Times (Papers Past)",
+   "origin": "Air Ministry communiqué",
+   "url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/WT19400904.2.50",
+   "supports": "Bosch factory bombed on two nights in a row, 1/2 and 2/3 September",
+   "claims": {
+    "place": "Stuttgart",
+    "force": "RAF",
+    "target": "Bosch ignition plugs factory"
+   },
+   "page": "7",
+   "quote": "for the second night in succession"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "No entry for September 1940",
+   "claims": {
+    "place": "Stuttgart"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the Air Ministry agree on night, city and the Bosch works; the number of aircraft rests on THOR alone.",
+ "searched": [
+  "Papers Past September 1940 Stuttgart Bosch works sparking plugs magneto RAF bombed Sunday night September 1"
+ ],
+ "researched": "2026-12-25"
+}

@@ -1,0 +1,58 @@
+{
+ "eventIds": [
+  "gr-19450420-1945"
+ ],
+ "date": "1945-04-20",
+ "place": "Winnenden (Württemberg)",
+ "short": "The US Army chronology has the 399th Infantry Regiment in the Winnenden area on 20 April 1945. Nearby places were reached on the same days, but no opened local source gives the date for Winnenden or mentions fighting there.",
+ "long": "The US Army chronology says that the 399th Infantry of the 100th Division reached the Winnenden area on 20 April 1945. Its entry for the next day has the division's 398th Infantry assembling at Winnenden [1].\n\nLocal research from Urbach, further up the Rems valley, supports the picture: US tanks were in Plüderhausen on 20 April, and the 398th Infantry entered Urbach at dawn on 21 April before most of the troops moved on down the Rems valley [2]. An occupation chapter from the division's history shows soldiers of the 398th Infantry with prisoners in Winnenden, without a date [3].\n\nNo opened page describes fighting, shelling or blown bridges in Winnenden itself. For Urbach the local study does report US shelling on the evening of 20 April and a footbridge over the Rems blown up by German troops [2]. This cannot be transferred to Winnenden. Two articles in the Backnang local yearbook that may cover the area could not be opened.",
+ "disagreements": [
+  "Unit: the chronology names the 399th Infantry on 20 April; a division history shows the 398th in Winnenden, which fits the entry of 21 April."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "US Army Chronology 1941-1945",
+   "publisher": "US Army Center of Military History",
+   "origin": "US Army chronology",
+   "kami": "gr-19450420-1945",
+   "supports": "399th Infantry reaches the Winnenden area; gr-19450421-2012 has the 398th there on 21 April"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Das Ende des Zweiten Weltkriegs in Urbach (Joachim Wilke, 2025)",
+   "publisher": "Geschichtsverein Urbach",
+   "origin": "Geschichtsverein Urbach",
+   "url": "https://www.urbach.de/site/Urbach-2023/get/params_E-194055459_Dattachment/23883370/Das%20Ende%20des%20zweiten%20Weltkriegs%20in%20Urbach.pdf",
+   "supports": "398th Infantry in Urbach on 21 April, shelling and a blown footbridge there",
+   "claims": {
+    "date": "1945-04-21",
+    "place": "Urbach",
+    "force": "US 398th Infantry Regiment"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Occupation (chapter from a history of the 100th Infantry Division)",
+   "publisher": "George C. Marshall Foundation",
+   "origin": "100th Infantry Division history",
+   "url": "https://www.marshallfoundation.org/100th-infantry/wp-content/uploads/sites/27/2014/06/Occupation2.pdf",
+   "supports": "398th Infantry in Winnenden, undated",
+   "claims": {
+    "place": "Winnenden",
+    "force": "US 398th Infantry Regiment"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The official chronology gives date and unit, and a local study confirms the division nearby on the same days.",
+ "searched": [
+  "Winnenden Kriegsende 20. April 1945 amerikanische Truppen Einmarsch 100th Infantry Division 399th Infantry",
+  "Winnenden Stadtgeschichte April 1945 Amerikaner besetzen Winnenden Panzer Stadtarchiv"
+ ],
+ "researched": "2026-12-25"
+}

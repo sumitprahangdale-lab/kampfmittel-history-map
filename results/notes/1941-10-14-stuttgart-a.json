@@ -1,0 +1,74 @@
+{
+ "eventIds": [
+  "thor-1941-10-14-3730"
+ ],
+ "date": "1941-10-14",
+ "place": "Stuttgart",
+ "short": "One Whitley bombed Stuttgart on the night of 14/15 October 1941, probably as a substitute for Nuremberg. The press confirms raids on southern Germany in bad weather; a day list says 51 aircraft bombed alternative targets that it does not name.",
+ "long": "THOR records one Whitley with 2 t of high explosive on the city area [1]. A press report sent from Rugby on 15 October 1941 says that Bomber Command attacked southern Germany in bad weather the night before and lost four aircraft [2].\n\nA private copy of the Bomber Command day list describes a raid on Nuremberg by 80 aircraft, 13 of them Whitleys, in icing and thick cloud. Fifty-one aircraft bombed alternative targets and four Wellingtons were lost [3]. The page shows no date, but the weather and the four losses match the press report. A Whitley that could not find Nuremberg and bombed Stuttgart fits this picture, but no page names Stuttgart.\n\nWikipedia's raid table has no entry for October 1941 [4]. Where the bombs fell is unknown. They may have fallen well outside the city. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "No opened page besides THOR names Stuttgart; Wikipedia's table has no raid in October 1941."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1941-10-14-3730",
+   "supports": "One Whitley, 2 t high explosive, city area"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "R.A.F. Activity, 16 October 1941, p. 6",
+   "publisher": "Nelson Evening Mail (Papers Past)",
+   "origin": "Wartime press report from Rugby",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/NEM19411016.2.84",
+   "supports": "Raids on southern Germany in bad weather, four aircraft lost",
+   "claims": {
+    "date": "1941-10-14",
+    "place": "southern Germany",
+    "force": "RAF Bomber Command"
+   },
+   "page": "6",
+   "quote": "objectives in southern Germany in bad weather last night"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bomber Command missions day by day (private copy, page shows no date and no source)",
+   "publisher": "Fred Vogels",
+   "origin": "Bomber Command Campaign Diary",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/249478-bombercommand0576.html",
+   "supports": "Nuremberg raid in which most aircraft bombed other targets",
+   "claims": {
+    "place": "Nuremberg",
+    "force": "RAF Bomber Command",
+    "aircraft": "Wellington, Whitley, Halifax, Stirling",
+    "aircraftCount": 80
+   },
+   "quote": "51 aircraft bombed alternative targets"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "No entry for October 1941",
+   "claims": {
+    "place": "Stuttgart"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "THOR gives date and city and the press confirms the region; the link to the Nuremberg raid rests on an undated lead source.",
+ "searched": [
+  "Bomber Command 14/15 October 1941 Nuremberg raid scattered aircraft bombed Stuttgart Lauingen Lauffen Whitley"
+ ],
+ "researched": "2026-12-25"
+}

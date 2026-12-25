@@ -1,0 +1,89 @@
+{
+ "eventIds": [
+  "thor-1942-12-21-4677"
+ ],
+ "date": "1942-12-21",
+ "place": "Stuttgart",
+ "short": "THOR has a single aircraft bombing Stuttgart on 21 December 1942. That night Bomber Command sent 137 aircraft to Munich. None of the five accounts opened mentions Stuttgart, so where this load fell stays unknown.",
+ "long": "THOR records one aircraft, given only as 'Medium', with 2 t of high explosive on the city area [1].\n\nThe Air Ministry reported a raid on Munich for this night, with twelve aircraft lost [2]. Later accounts give 119 Lancasters, 9 Stirlings and 9 Wellingtons [3][4]. If THOR's aircraft belonged to this force, 'Medium' would fit one of the Wellingtons, but this is only a possibility. One of the accounts says that nearly all bombs fell in open country instead of on Munich [4]. None of them mentions Stuttgart or another alternative target.\n\nWikipedia's table lists a raid on 22 November 1942 but none on this date [5]. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "All other opened accounts name Munich as the target of the night and do not mention Stuttgart."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1942-12-21-4677",
+   "supports": "One aircraft, 2 t high explosive, city area"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Raid on Munich, 23 December 1942, p. 5",
+   "publisher": "Greymouth Evening Star (Papers Past)",
+   "origin": "Air Ministry communiqué",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/GEST19421223.2.32",
+   "supports": "Munich as target of the night, twelve aircraft lost",
+   "claims": {
+    "date": "1942-12-21",
+    "place": "Munich",
+    "force": "RAF"
+   },
+   "page": "5"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "No Christmas for them 75 years ago",
+   "publisher": "RAF Memorial Flight Club",
+   "origin": "RAF Memorial Flight Club",
+   "url": "https://memorialflightclub.com/node/301",
+   "supports": "Composition of the Munich force",
+   "claims": {
+    "date": "1942-12-21",
+    "place": "Munich",
+    "force": "RAF Bomber Command",
+    "aircraft": "Lancaster, Stirling, Wellington",
+    "aircraftCount": 137
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Chronology of World War II, December 1942",
+   "publisher": "Private website (ron84z)",
+   "origin": "Private war chronology, no source named",
+   "url": "https://ron84z.neocities.org/42/12/421221.html",
+   "supports": "Munich force and bombs in open country",
+   "claims": {
+    "date": "1942-12-21",
+    "place": "Munich",
+    "aircraft": "Lancaster, Stirling, Wellington",
+    "aircraftCount": 137
+   },
+   "quote": "almost all of the bombs fall in open country"
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "No entry for December 1942",
+   "claims": {
+    "place": "Stuttgart"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR places an aircraft over Stuttgart; all other accounts of the night speak of Munich.",
+ "searched": [
+  "Bomber Command 21/22 December 1942 Munich raid Lancasters Stirlings alternative target Stuttgart bombed"
+ ],
+ "researched": "2026-12-25"
+}

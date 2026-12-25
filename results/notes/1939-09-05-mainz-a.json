@@ -1,0 +1,88 @@
+{
+ "eventIds": [
+  "thor-1939-09-05-4"
+ ],
+ "date": "1939-09-05",
+ "place": "Mainz, Darmstadt, Mannheim, Frankfurt",
+ "short": "Leaflet flight, no bombs. THOR names Mainz, Darmstadt, Mannheim and Frankfurt for 5 September 1939. The opened sources confirm such flights in these days but name other areas. The point near Stuttgart is wrong for all four cities.",
+ "long": "THOR records four Whitleys dropping leaflets over Mainz, Darmstadt, Mannheim and Frankfurt, without bombs [1]. No opened page confirms these four cities for this date.\n\nThe RAF history describes the first leaflet flight, by ten aircraft of Nos. 51 and 58 Squadrons over Hamburg, Bremen and the Ruhr, on the first night of the war. The flights went on for about a week before a pause [2]. A Polish historical institute dates this first flight to 3/4 September [3]. A newspaper report sent from London on 5 September speaks of six million leaflets over northern and western Germany [4]. A flight over the Rhine-Main area on 5 September fits into this week.\n\nKAMI shows the event near Stuttgart, but THOR does not name Stuttgart, and the four cities lie far to the north. Darmstadt is in the middle of the area they form. The event has no meaning for ordnance, because THOR itself says that no bombs were dropped.",
+ "disagreements": [
+  "Area: the opened sources name Hamburg, Bremen and the Ruhr, not the four cities in THOR.",
+  "Position: KAMI shows the event near Stuttgart, which its own record does not name."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 49.8706,
+   "lon": 8.6494,
+   "precision": "area",
+   "why": "THOR names Mainz, Darmstadt, Mannheim and Frankfurt, not Stuttgart. Darmstadt (coordinates from KAMI's own place list) lies in the middle of the four.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1939-09-05-4",
+   "supports": "Four Whitleys with leaflets, no bombs, four cities named"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Royal Air Force 1939-1945, volume I: The Fight at Odds, chapter II",
+   "publisher": "RAF history, digitised by HyperWar",
+   "origin": "RAF history (The Fight at Odds)",
+   "url": "https://ibiblio.org/hyperwar/UN/UK/UK-RAF-I/UK-RAF-I-2.html",
+   "supports": "Leaflet flights from the first night of the war, for about a week",
+   "claims": {
+    "place": "Hamburg, Bremen, Ruhr",
+    "force": "RAF Bomber Command",
+    "aircraft": "Whitley",
+    "aircraftCount": 10
+   },
+   "quote": "These had begun on the first night of hostilities"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Royal Air Force in September '39",
+   "publisher": "Institute of National Remembrance (IPN)",
+   "origin": "Institute of National Remembrance",
+   "url": "https://eng.ipn.gov.pl/en/digital-resources/articles/7411,Royal-Air-Force-in-September-39.html",
+   "supports": "First leaflet flight dated 3/4 September 1939",
+   "claims": {
+    "date": "1939-09-03",
+    "place": "Hamburg, Bremen, Ruhr",
+    "force": "RAF",
+    "aircraft": "Whitley",
+    "aircraftCount": 10
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Greatest Propaganda Raid in History, 7 September 1939, p. 6",
+   "publisher": "Northern Advocate (Papers Past)",
+   "origin": "Daily Express report",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/NA19390907.2.76",
+   "supports": "Six million leaflets over northern and western Germany",
+   "claims": {
+    "place": "northern and western Germany",
+    "force": "RAF"
+   },
+   "page": "6"
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR names these cities and this date; other sources confirm leaflet flights in the same week over other areas.",
+ "searched": [
+  "September 1939 RAF leaflets dropped Germany Whitley night 5 September 1939 Frankfurt Mannheim Darmstadt Mainz"
+ ],
+ "researched": "2026-12-25"
+}

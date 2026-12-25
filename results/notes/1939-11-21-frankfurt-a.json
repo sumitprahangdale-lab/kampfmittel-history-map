@@ -1,0 +1,59 @@
+{
+ "eventIds": [
+  "thor-1939-11-21-22"
+ ],
+ "date": "1939-11-21",
+ "place": "Frankfurt, Stuttgart",
+ "short": "The Air Ministry announced flights over Stuttgart and Frankfurt on 20 and 21 November 1939, and German radio as quoted put them on the 21st, as THOR does. THOR adds that two Whitleys dropped leaflets, not bombs.",
+ "long": "THOR records two Whitleys dropping leaflets over Frankfurt and Stuttgart, without bombs [1]. A newspaper report sent from London on 22 November 1939 quotes the Air Ministry: aircraft had flown on Monday and Tuesday, 20 and 21 November, over Stuttgart, Frankfurt, Hamburg and Bremen, and all had returned. The same report quotes Hamburg radio, which puts Bremen and Hamburg on the 20th and Düsseldorf, Stuttgart and Frankfurt on the 21st [3]. This is the date in THOR.\n\nThe report does not mention leaflets, the type or the number of aircraft, or whether the flights were made by day or by night. These details come from THOR alone. The RAF history confirms that leaflets were being dropped over Germany in these weeks and names 25 November for a new leaflet, but it does not describe this flight [2].\n\nFor ordnance the event has no direct meaning, because THOR says that no bombs were dropped.",
+ "disagreements": [
+  "The press report does not say that leaflets were dropped."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1939-11-21-22",
+   "supports": "Two Whitleys with leaflets over Frankfurt and Stuttgart"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Royal Air Force 1939-1945, volume I: The Fight at Odds, chapter II",
+   "publisher": "RAF history, digitised by HyperWar",
+   "origin": "RAF history (The Fight at Odds)",
+   "url": "https://ibiblio.org/hyperwar/UN/UK/UK-RAF-I/UK-RAF-I-2.html",
+   "supports": "Leaflet flights in November 1939 in general; this flight not described",
+   "claims": {
+    "force": "RAF Bomber Command",
+    "target": "leaflets"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Nazis Swept from Skies, 24 November 1939, p. 7",
+   "publisher": "Manawatu Times (Papers Past)",
+   "origin": "Air Ministry announcement",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/MT19391124.2.83",
+   "supports": "Flights over Stuttgart and Frankfurt on 20 and 21 November",
+   "claims": {
+    "date": "1939-11-21",
+    "place": "Stuttgart, Frankfurt",
+    "force": "RAF"
+   },
+   "page": "7",
+   "quote": "flights on Monday and Tuesday over Stuttgart, Frankfurt, Hamburg and Bremen"
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the Air Ministry announcement agree on date and both cities; leaflets and aircraft type rest on THOR.",
+ "searched": [
+  "Whitley leaflet raid 20/21 November 1939 Stuttgart Frankfurt 77 Squadron 102 Squadron nickel southern Germany"
+ ],
+ "researched": "2026-12-25"
+}

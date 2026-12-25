@@ -1,0 +1,75 @@
+{
+ "eventIds": [
+  "gr-19450419-1897"
+ ],
+ "date": "1945-04-19",
+ "place": "Stuttgart",
+ "short": "The French drive on Stuttgart continued on 19 April 1945, but German resistance stiffened and gains were small. The fighting was south and west of the city. The French reached Stuttgart itself on 21 April.",
+ "long": "The US Army chronology says that the French II Corps continued towards Stuttgart on 19 April 1945 [1]. The official history describes the day in more detail: German troops, threatened with encirclement, held the French to small gains on 19 and 20 April. A German counterattack towards Tübingen was planned but did not get going. On the American side, the 10th Armored Division broke free on 19 April and passed east of Stuttgart [2].\n\nThe front was still outside the city. French troops reached the district of Böblingen on 17 April and Sindelfingen on 21 April [3], and they entered Stuttgart the same day [2].\n\nWikipedia lists a separate air attack on this day: one aircraft at 22:12, with one dead and seven injured in the north of the city [4]. It names no source, and no confirmation was sought in this run. Shelling or demolitions inside Stuttgart on 19 April are not mentioned in any opened source.",
+ "disagreements": [
+  "Position: the point in the city centre shows the goal of the attack; the front was still outside the city."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "US Army Chronology 1941-1945",
+   "publisher": "US Army Center of Military History",
+   "origin": "US Army chronology",
+   "kami": "gr-19450419-1897",
+   "supports": "French II Corps continues towards Stuttgart"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "The Last Offensive, chapter XVIII",
+   "publisher": "US Army, digitised by HyperWar",
+   "origin": "US Army official history (The Last Offensive)",
+   "url": "https://ibiblio.org/hyperwar/USA/USA-E-Last/USA-E-Last-18.html",
+   "supports": "Small French gains on 19 and 20 April",
+   "claims": {
+    "date": "1945-04-19",
+    "place": "south of Stuttgart",
+    "force": "First French Army"
+   },
+   "page": "428-429",
+   "quote": "relatively minor gains all through the 19th and 20th"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Am 21. April endet für Sindelfingen der Krieg (Horst Zecha)",
+   "publisher": "Stadt Sindelfingen",
+   "origin": "Sindelfingen municipal archive",
+   "url": "https://www.sindelfingen.de/site/Sindelfingen-Internet/get/params_E942970911/23873669/April%201945.pdf",
+   "supports": "French in the district of Böblingen on 17 April, in Sindelfingen on 21 April",
+   "claims": {
+    "date": "1945-04-21",
+    "place": "Sindelfingen",
+    "force": "First French Army"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Air attack at 22:12 on 19 April",
+   "claims": {
+    "date": "1945-04-19",
+    "place": "Stuttgart-North",
+    "aircraftCount": 1
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "Two official US Army works agree on the slow advance, but they are not fully independent of each other.",
+ "searched": [
+  "Einnahme Stuttgart April 1945 französische Truppen 18. April 19. April 20. April II. Korps Monsabert",
+  "The Last Offensive April 1945 VI Corps Stuttgart French Tübingen Neckar hyperwar chapter XVIII"
+ ],
+ "researched": "2026-12-25"
+}

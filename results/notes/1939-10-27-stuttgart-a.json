@@ -1,0 +1,65 @@
+{
+ "eventIds": [
+  "thor-1939-10-27-19"
+ ],
+ "date": "1939-10-27",
+ "place": "Stuttgart, Munich, Frankfurt",
+ "short": "Leaflet and reconnaissance flight by Whitleys of No. 51 Squadron on the night of 27 October 1939 to Stuttgart, Munich and Frankfurt. The RAF history confirms it: five set out, one turned back, two were lost. No bombs.",
+ "long": "THOR records four Whitleys dropping leaflets over Stuttgart, Munich and Frankfurt, without bombs [1]. The RAF history tells the same story in detail. On 27 October 1939 five Whitleys of No. 51 Squadron were ordered off from Villeneuve in France to look at southern Germany and drop leaflets over some of the main towns. One turned back, so four flew on, which is THOR's number. The first went to Stuttgart, where the crew suffered from lack of oxygen. The third, sent to Frankfurt, and the fourth, sent to Munich, were lost [2].\n\nAn accident database lists the Munich aircraft, Whitley K8984, under 28 October 1939 and says that it was abandoned over France after severe icing [3]. The one-day difference may come from the night flight or from a different way of counting.\n\nFor ordnance the event has no direct meaning: THOR says that no bombs were dropped, and the history calls it a leaflet and reconnaissance flight.",
+ "disagreements": [
+  "Number: THOR has four Whitleys, the RAF history five, of which one turned back.",
+  "Date: an accident database gives 28 October for the Munich aircraft."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1939-10-27-19",
+   "supports": "Four Whitleys with leaflets over the three cities, no bombs"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Royal Air Force 1939-1945, volume I: The Fight at Odds, chapter II",
+   "publisher": "RAF history, digitised by HyperWar",
+   "origin": "RAF history (The Fight at Odds)",
+   "url": "https://ibiblio.org/hyperwar/UN/UK/UK-RAF-I/UK-RAF-I-2.html",
+   "supports": "Five Whitleys sent, one turned back, two lost",
+   "claims": {
+    "date": "1939-10-27",
+    "place": "Stuttgart, Frankfurt, Munich",
+    "force": "RAF Bomber Command, No. 51 Squadron",
+    "aircraft": "Whitley",
+    "aircraftCount": 5,
+    "target": "leaflets and reconnaissance"
+   },
+   "quote": "to reconnoitre southern Germany, and to drop leaflets"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Accident Armstrong Whitworth Whitley B Mk III K8984",
+   "publisher": "Aviation Safety Network (user entry)",
+   "origin": "Chorley, Bomber Command Losses",
+   "url": "https://aviation-safety.net/wikibase/526178",
+   "supports": "Loss of the Munich aircraft over France",
+   "claims": {
+    "date": "1939-10-28",
+    "place": "Munich",
+    "force": "RAF, 51 Squadron",
+    "aircraft": "Whitley",
+    "target": "leaflets"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the RAF history agree on date, cities, type and, after one aircraft turned back, on the number.",
+ "searched": [
+  "Whitley leaflet raid Nickel 27/28 October 1939 51 Squadron Stuttgart Munich Frankfurt Villeneuve"
+ ],
+ "researched": "2026-12-25"
+}

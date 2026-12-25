@@ -1,0 +1,77 @@
+{
+ "eventIds": [
+  "thor-1944-12-18-8525"
+ ],
+ "date": "1944-12-18",
+ "place": "Stuttgart",
+ "short": "THOR has one light aircraft bombing Stuttgart on 18 December 1944. The US War Department summary for that night puts the Mosquitos over Nuremberg and Münster and does not name Stuttgart. The attack is unconfirmed.",
+ "long": "THOR records one aircraft, given only as 'Light', with 2 t of high explosive on the city area [3].\n\nThe US War Department summary reports for the night of 18/19 December a heavy raid on shipping at Gdynia and 52 Mosquitos over Nuremberg and Münster [1]. A private chronology gives 40 Mosquitos for Nuremberg and 16 for Münster [4]. For the night before, the War Department names Ulm, Duisburg and Munich as main targets and says that Mosquitos also struck other places in Germany, without naming them [2].\n\nA single Mosquito over Stuttgart is therefore possible on either night but is not confirmed. Wikipedia's table has no attack on Stuttgart between 11 December 1944 and 7 January 1945 [5]. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "The War Department summary names Nuremberg and Münster as Mosquito targets, not Stuttgart."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "US War Department Daily Operational Summary (Dec 44)",
+   "publisher": "US War Department",
+   "origin": "US War Department operational summaries",
+   "kami": "Operational Summary Dec 44, page 159",
+   "supports": "Night of 18/19 December: Gdynia, Nuremberg and Münster",
+   "page": "159"
+  },
+  {
+   "n": 2,
+   "tier": "A",
+   "title": "US War Department Daily Operational Summary (Dec 44)",
+   "publisher": "US War Department",
+   "origin": "US War Department operational summaries",
+   "kami": "Operational Summary Dec 44, page 170",
+   "supports": "Night of 17 December: Ulm, Duisburg, Munich and unnamed other places",
+   "page": "170"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-18-8525",
+   "supports": "One light aircraft, 2 t high explosive, city area"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Chronology of World War II, December 1944",
+   "publisher": "Private website (ron84z)",
+   "origin": "Private war chronology, no source named",
+   "url": "https://ron84z.neocities.org/44/12/441218.html",
+   "supports": "Mosquito targets of the night; Stuttgart not named",
+   "claims": {
+    "date": "1944-12-18",
+    "place": "Nuremberg and Münster",
+    "aircraft": "Mosquito",
+    "aircraftCount": 56
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "No entry between 11 December 1944 and 7 January 1945",
+   "claims": {
+    "place": "Stuttgart"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR has this attack; the War Department summary of the night names other targets.",
+ "searched": [
+  "Bomber Command campaign diary 18/19 December 1944 Mosquito minor operations Nuremberg Münster Stuttgart"
+ ],
+ "researched": "2026-12-25"
+}

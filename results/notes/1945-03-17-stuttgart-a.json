@@ -1,0 +1,60 @@
+{
+ "eventIds": [
+  "thor-1945-03-17-10688"
+ ],
+ "date": "1945-03-17",
+ "place": "Stuttgart",
+ "short": "Two Mosquitos raided Stuttgart on the night of 17/18 March 1945. THOR and a copy of the Bomber Command day list agree on date and number. Where the 1 t of high explosive fell is not known.",
+ "long": "THOR records two light aircraft with 1 t of high explosive on the city area [1]. A copy of the Bomber Command day list gives the same: on the night of 17/18 March 1945 two Mosquitos each went to Mannheim and Stuttgart, while larger groups went to Nuremberg and Berlin [2]. This makes it a small harassing raid, not an attack on a particular works.\n\nWikipedia's table has no entry for this night; it goes from 12 to 25 March 1945 [3]. No opened page names a district, so the point on the map stands for the city only.\n\nThe passage from KAMI's documents that the work list gave for this event belongs to March 1944 and is not about this raid. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "Wikipedia's table has no raid on this date."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-17-10688",
+   "supports": "Two light aircraft, 1 t high explosive"
+  },
+  {
+   "n": 2,
+   "tier": "D",
+   "title": "RAF Bomber Command diary, January to March 1945 (copy in a forum)",
+   "publisher": "ww2aircraft.net",
+   "origin": "Bomber Command Campaign Diary",
+   "url": "https://ww2aircraft.net/forum/threads/raf-bomber-command-diary-jan-1945.635",
+   "supports": "Two Mosquitos to Stuttgart",
+   "claims": {
+    "date": "1945-03-17",
+    "place": "Stuttgart",
+    "force": "RAF Bomber Command",
+    "aircraft": "Mosquito",
+    "aircraftCount": 2
+   },
+   "quote": "2 each to Mannheim and Stuttgart"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "No entry between 12 and 25 March 1945",
+   "claims": {
+    "place": "Stuttgart"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "THOR and the day list agree on date, city and two aircraft, but the day list was read only as a copy in a forum.",
+ "searched": [
+  "RAF Bomber Command campaign diary January 1945 Munich Mosquito Stuttgart February 1945",
+  "Luftangriffe auf Stuttgart Liste Störangriff Mosquito 1. Februar 1945 März 1945 Stadtarchiv"
+ ],
+ "researched": "2026-12-25"
+}

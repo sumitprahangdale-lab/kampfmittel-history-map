@@ -1,0 +1,89 @@
+{
+ "eventIds": [
+  "gr-19450418-1832"
+ ],
+ "date": "1945-04-18",
+ "place": "Obertal",
+ "short": "French I Corps cleared the valleys of the Black Forest around Oppenau on 18 April 1945. The Obertal meant is most likely the village near Baiersbronn, not the Obertal in Esslingen where KAMI shows the event.",
+ "long": "The US Army chronology says that the French I Corps cleared 'Obertal' on 18 April 1945 [1]. KAMI placed it at Obertal in Esslingen, east of Stuttgart. The French reached this area only on 21 April, when a column came down the Neckar by way of Esslingen [2]. On 18 April they were at Tübingen [2], and the troops there are not those of I Corps.\n\nKAMI's other entries for the French I Corps on the same day name Oppenau, Gengenbach and Lahr, all in or at the edge of the Black Forest [1]. The Obertal closest to Oppenau is a village in Baiersbronn, in the district of Freudenstadt [3].\n\nA small doubt remains. Other places in the Black Forest have the same name, for example a locality near Furtwangen [4], and no opened page describes how the village near Baiersbronn was taken. The correction is therefore well founded for the region and likely, but not proven, for the village. No opened source mentions fighting, shelling or mines there.",
+ "disagreements": [
+  "Place: KAMI shows Obertal in Esslingen, which the French reached only on 21 April."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 48.53376,
+   "lon": 8.28781,
+   "precision": "area",
+   "why": "French I Corps was in the Black Forest around Oppenau that day; the nearest Obertal is the village near Baiersbronn. The region is certain, the village likely.",
+   "sources": [
+    1,
+    2,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "US Army Chronology 1941-1945",
+   "publisher": "US Army Center of Military History",
+   "origin": "US Army chronology",
+   "kami": "gr-19450418-1832",
+   "supports": "French I Corps clears Obertal; the entries gr-19450418-1833 to 1835 name Oppenau, Gengenbach and Lahr"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "The Last Offensive, chapter XVIII",
+   "publisher": "US Army, digitised by HyperWar",
+   "origin": "US Army official history (The Last Offensive)",
+   "url": "https://ibiblio.org/hyperwar/USA/USA-E-Last/USA-E-Last-18.html",
+   "supports": "French at Tübingen on 18 April and in the Esslingen area only on 21 April",
+   "claims": {
+    "date": "1945-04-18",
+    "place": "Tübingen",
+    "force": "First French Army"
+   },
+   "page": "428-429"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Obertal, village in Baiersbronn",
+   "publisher": "Mapcarta",
+   "origin": "OpenStreetMap and GeoNames",
+   "url": "https://mapcarta.com/18063342",
+   "supports": "Position of Obertal near Baiersbronn",
+   "claims": {
+    "place": "Obertal (Baiersbronn)",
+    "lat": 48.53376,
+    "lon": 8.28781
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Obertal, locality in Furtwangen im Schwarzwald",
+   "publisher": "Mapcarta",
+   "origin": "OpenStreetMap and GeoNames",
+   "url": "https://mapcarta.com/18063360",
+   "supports": "A second Obertal in the Black Forest",
+   "claims": {
+    "place": "Obertal (Furtwangen)",
+    "lat": 48.09584,
+    "lon": 8.26689
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The chronology gives event and date, and the neighbouring entries and the official history rule out Esslingen; the exact village is a conclusion.",
+ "searched": [
+  "Obertal Baiersbronn Kriegsende April 1945 französische Truppen Einmarsch Freudenstadt",
+  "Baiersbronn Obertal Buhlbach 1945 Franzosen Besetzung Murgtal",
+  "US Army Chronology April 1945 Obertal French 1st Corps",
+  "Obertal Baiersbronn Ortsteil Koordinaten Murgtal"
+ ],
+ "researched": "2026-12-25"
+}

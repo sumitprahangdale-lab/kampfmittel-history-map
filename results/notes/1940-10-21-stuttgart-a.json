@@ -1,0 +1,59 @@
+{
+ "eventIds": [
+  "thor-1940-10-21-1231"
+ ],
+ "date": "1940-10-21",
+ "place": "Stuttgart",
+ "short": "THOR has one Whitley attacking the Daimler-Benz aircraft engine works on 21 October 1940 with 2 t of high explosive. The Air Ministry report for that night names other targets and mentions only further industrial objectives, not Stuttgart.",
+ "long": "THOR records one Whitley with 2 t of high explosive on the Daimler-Benz aircraft engine works [1]. No second source for it was found.\n\nThe Air Ministry reported that bad weather reduced the operations of the night of 21/22 October. It names the dockyards at Hamburg, the oil plant at Reisholz, goods yards at Düsseldorf and the aerodrome at Stade, and adds various industrial objectives without naming them [2]. THOR lists the same four places for this day, so the two records describe the same night. A single aircraft over Stuttgart could be hidden in the unnamed objectives, but the report does not prove it.\n\nWikipedia's raid table has nothing between 25 August and 8 November 1940 [3]. Whether bombs fell in or near Stuttgart is open. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "The Air Ministry report of the night does not name Stuttgart."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-10-21-1231",
+   "supports": "One Whitley on the Daimler-Benz aircraft engine works"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Raid on Hamburg, 23 October 1940, p. 9",
+   "publisher": "Evening Post (Papers Past)",
+   "origin": "Air Ministry communiqué",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/EP19401023.2.60",
+   "supports": "Targets of the night 21/22 October; Stuttgart not named",
+   "claims": {
+    "date": "1940-10-21",
+    "place": "Hamburg, Reisholz, Düsseldorf, Stade",
+    "force": "RAF"
+   },
+   "page": "9",
+   "quote": "adverse weather reduced the scale of our bomber offensive"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "No entry for October 1940",
+   "claims": {
+    "place": "Stuttgart"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR has this attack; the Air Ministry report of the night does not name Stuttgart.",
+ "searched": [
+  "Papers Past October 22 1940 RAF raid Stuttgart Daimler-Benz aero engine works Whitley",
+  "Papers Past October 1940 RAF raid Stuttgart aero-engine works Air Ministry list of targets"
+ ],
+ "researched": "2026-12-25"
+}

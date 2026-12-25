@@ -1,0 +1,75 @@
+{
+ "eventIds": [
+  "thor-1940-08-01-209"
+ ],
+ "date": "1940-08-01",
+ "place": "Stuttgart",
+ "short": "THOR has one Hampden bombing a marshalling yard in Stuttgart on 1 August 1940. The Air Ministry report for that night names oil plants, Essen and three supply depots, but not Stuttgart. No confirmation was found.",
+ "long": "THOR records one Hampden with 1 t of high explosive on a marshalling yard at Stuttgart [1]. No opened page confirms it.\n\nThe report of 2 August 1940 lists the targets of the night: oil plants at Gelsenkirchen, Kamen, Homberg and Reisholz, the Krupp works at Essen, supply depots at Hamm, Krefeld and Mannheim, and aerodromes in north-west Germany [2]. THOR has nearly all of these places for the same day, so both describe the same night, but Stuttgart appears only in THOR.\n\nThe War Illustrated compiled the Air Ministry reports for August 1940 and gives only the 24th for Stuttgart [3]. Wikipedia's table begins with the raid of 25 August 1940 [4]. An attack by one aircraft may have gone unnoticed or missed the city. Which yard was meant is not stated. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "The Air Ministry reports for the night and the whole month do not list Stuttgart on 1 August."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-08-01-209",
+   "supports": "One Hampden on a marshalling yard"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Air Successes, 3 August 1940, p. 11",
+   "publisher": "Evening Post (Papers Past)",
+   "origin": "Air Ministry communiqué",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/EP19400803.2.84",
+   "supports": "Targets of the night 1/2 August; Stuttgart not named",
+   "claims": {
+    "date": "1940-08-01",
+    "place": "Gelsenkirchen, Kamen, Homberg, Reisholz, Essen, Hamm, Krefeld, Mannheim",
+    "force": "RAF"
+   },
+   "page": "11",
+   "quote": "Bombers during the night attacked synthetic oil plants"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "What the RAF Did to Germany in August",
+   "publisher": "The War Illustrated no. 54, on TracesOfWar",
+   "origin": "Air Ministry communiqué",
+   "url": "https://www.tracesofwar.com/thewarillustrated/54/What-the-RAF-Did-to-Germany-in-August.asp",
+   "supports": "Only 24 August listed for Stuttgart",
+   "claims": {
+    "date": "1940-08-24",
+    "place": "Stuttgart",
+    "force": "RAF",
+    "target": "Daimler-Benz motor works"
+   },
+   "page": "262-263"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "Table begins on 25 August 1940",
+   "claims": {
+    "date": "1940-08-25",
+    "place": "Stuttgart"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR has this attack; the official reports for the night and the month do not name Stuttgart.",
+ "searched": [
+  "Air Ministry communique August 2 1940 RAF bombers raid Germany Hampden Stuttgart goods yards marshalling yard"
+ ],
+ "researched": "2026-12-25"
+}

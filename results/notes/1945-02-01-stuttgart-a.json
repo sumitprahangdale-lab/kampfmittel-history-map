@@ -1,0 +1,74 @@
+{
+ "eventIds": [
+  "thor-1945-02-01-9384"
+ ],
+ "date": "1945-02-01",
+ "place": "Stuttgart",
+ "short": "Four Mosquitos over Stuttgart on the evening of 1 February 1945, as THOR says. A copy of the Bomber Command day list describes them as a decoy dropping dummy target markers. Wikipedia lists 13 injured in Bad Cannstatt at 19:47.",
+ "long": "THOR records four light aircraft with 2 t of high explosive on the city area [2]. A copy of the Bomber Command day list has the same number: four Mosquitos each over Mannheim and Stuttgart, dropping dummy target markers [3]. They were a diversion for the large raids of that night on Ludwigshafen, Mainz and Siegen.\n\nThe US War Department summary confirms these three raids and small attacks on other cities, including Mannheim, but does not name Stuttgart [1]. Wikipedia lists an attack at 19:47 by one aircraft, with 13 injured in Bad Cannstatt [4]. If this is right, more than markers fell, which agrees with THOR's high explosive.\n\nWhat was dropped is therefore not settled: markers, bombs or both. The district rests on Wikipedia alone, so no new position is suggested. No opened source names bomb types or fuzes; the day list speaks of target markers only.",
+ "disagreements": [
+  "Load: THOR gives 2 t of high explosive, the day list only dummy target markers.",
+  "Number: four aircraft in THOR and the day list, one in Wikipedia.",
+  "The War Department summary names Mannheim but not Stuttgart."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "US War Department Daily Operational Summary (Feb 45)",
+   "publisher": "US War Department",
+   "origin": "US War Department operational summaries",
+   "kami": "Operational Summary Feb 45, page 352",
+   "supports": "Main raids of the night and small attacks on other cities; Stuttgart not named",
+   "page": "352"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-01-9384",
+   "supports": "Four light aircraft, 2 t high explosive"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "RAF Bomber Command diary, January to March 1945 (copy in a forum)",
+   "publisher": "ww2aircraft.net",
+   "origin": "Bomber Command Campaign Diary",
+   "url": "https://ww2aircraft.net/forum/threads/raf-bomber-command-diary-jan-1945.635",
+   "supports": "Four Mosquitos over Stuttgart with dummy target markers",
+   "claims": {
+    "date": "1945-02-01",
+    "place": "Stuttgart",
+    "force": "RAF Bomber Command",
+    "aircraft": "Mosquito",
+    "aircraftCount": 4
+   },
+   "quote": "dropping dummy target indicators at both Mannheim and Stuttgart"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bombing of Stuttgart in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Stuttgart_in_World_War_II",
+   "supports": "19:47, Bad Cannstatt, 13 injured, one aircraft",
+   "claims": {
+    "date": "1945-02-01",
+    "place": "Stuttgart-Bad Cannstatt",
+    "aircraftCount": 1
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "THOR and the day list agree on date, city and four aircraft, but the day list is only a copy and the load differs.",
+ "searched": [
+  "RAF Bomber Command campaign diary January 1945 Munich Mosquito Stuttgart February 1945",
+  "Luftangriffe auf Stuttgart Liste Störangriff Mosquito 1. Februar 1945 März 1945 Stadtarchiv"
+ ],
+ "researched": "2026-12-25"
+}

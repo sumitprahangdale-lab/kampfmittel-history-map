@@ -1,0 +1,77 @@
+{
+ "eventIds": [
+  "gr-19450420-1940"
+ ],
+ "date": "1945-04-20",
+ "place": "Stuttgart",
+ "short": "On 20 April 1945 Stuttgart was almost surrounded. US tanks cut the motorway to Ulm at Kirchheim, south-east of the city, while the French made only small gains. The French entered Stuttgart the next day.",
+ "long": "The US Army chronology says that on 20 April 1945 the 100th Division drove towards Stuttgart and the French II Corps almost completed the ring around the city [1]. The official history shows how the ring closed: tanks of the 10th Armored Division reached Kirchheim, about 14 miles south-east of Stuttgart, and cut the motorway to Ulm. The French themselves made only small gains on 19 and 20 April. On the same day General Devers moved the boundary between the armies, which allowed the French to enter the American zone [2].\n\nOn 21 April a French column came down the Neckar by way of Esslingen and entered the north-eastern edge of the city early in the afternoon; others followed from the south, west and north-west. Stuttgart was clear on 22 April [2]. The Stuttgarter Zeitung reports minor skirmishes with deaths on both sides [3]. In Sindelfingen, west of the city, German troops blew up a railway bridge on 21 April shortly before the French arrived [4].\n\nThis also points to an error in another entry: KAMI has the 10th Armored Division on 20 April (gr-19450420-1937) at Kirchheim am Neckar, north of Stuttgart. The description in the official history fits Kirchheim unter Teck instead.",
+ "disagreements": [
+  "Progress: the chronology has the French almost completing the ring; the official history speaks of small French gains and credits US tanks with cutting the motorway.",
+  "Position: the point in the city centre shows the goal, not the place of the fighting on this day."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "US Army Chronology 1941-1945",
+   "publisher": "US Army Center of Military History",
+   "origin": "US Army chronology",
+   "kami": "gr-19450420-1940",
+   "supports": "100th Division drives towards Stuttgart; French almost complete the ring"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "The Last Offensive, chapter XVIII",
+   "publisher": "US Army, digitised by HyperWar",
+   "origin": "US Army official history (The Last Offensive)",
+   "url": "https://ibiblio.org/hyperwar/USA/USA-E-Last/USA-E-Last-18.html",
+   "supports": "Motorway to Ulm cut at Kirchheim on 20 April; Stuttgart entered on 21 April",
+   "claims": {
+    "date": "1945-04-20",
+    "place": "Kirchheim, south-east of Stuttgart",
+    "force": "US VI Corps, 10th Armored Division",
+    "target": "motorway from Stuttgart to Ulm"
+   },
+   "page": "429",
+   "quote": "there cutting the autobahn leading from Stuttgart to Ulm"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Ende des Zweiten Weltkriegs in Stuttgart: Drei furchtbare Tage im April",
+   "publisher": "Stuttgarter Zeitung",
+   "origin": "Stuttgarter Zeitung",
+   "url": "https://www.stuttgarter-zeitung.de/lokales/stuttgart/ende-des-zweiten-weltkriegs-in-stuttgart-drei-furchtbare-tage-im-april-79218098.html",
+   "supports": "Entry on 21 April and minor skirmishes",
+   "claims": {
+    "date": "1945-04-21",
+    "place": "Stuttgart",
+    "force": "French troops"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Am 21. April endet für Sindelfingen der Krieg (Horst Zecha)",
+   "publisher": "Stadt Sindelfingen",
+   "origin": "Sindelfingen municipal archive",
+   "url": "https://www.sindelfingen.de/site/Sindelfingen-Internet/get/params_E942970911/23873669/April%201945.pdf",
+   "supports": "Railway bridge in Sindelfingen blown on 21 April",
+   "claims": {
+    "date": "1945-04-21",
+    "place": "Sindelfingen",
+    "force": "First French Army"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "Two official US Army works agree that the ring was closing on 20 April, but they are not fully independent of each other.",
+ "searched": [
+  "Einnahme Stuttgart April 1945 französische Truppen 18. April 19. April 20. April II. Korps Monsabert",
+  "The Last Offensive April 1945 VI Corps Stuttgart French Tübingen Neckar hyperwar chapter XVIII"
+ ],
+ "researched": "2026-12-25"
+}
