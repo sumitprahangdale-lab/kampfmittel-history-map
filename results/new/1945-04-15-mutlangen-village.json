@@ -1,0 +1,42 @@
+{
+ "lat": 48.8167,
+ "lon": 9.8,
+ "locPrecision": "town",
+ "missionClass": "fighter-bomber",
+ "force": "USAAF",
+ "rating": "moderate",
+ "disagreements": [],
+ "searched": [
+  "Schwäbisch Gmünd Luftangriff 1944 1945 Bomben Tiefflieger Kriegsende April 1945 Stadtarchiv",
+  "Mutlangen Fliegerangriff 15. April 1945 19. April 1945 Behelfsflugplatz Mutlanger Heide Jabos Pfarrhaus Kirche St. Georg"
+ ],
+ "date": "1945-04-15",
+ "place": "Mutlangen, village centre",
+ "targetType": "village",
+ "aircraftCount": 4,
+ "summary": "Four aircraft dropped eight bomb loads on Mutlangen; about half fell in the centre, half in fields and gardens.",
+ "short": "On Sunday 15 April 1945, about 08:00, four aircraft dropped two loads each on Mutlangen, just north of Schwäbisch Gmünd. Half fell around the main street, half on gardens, meadows and fields. Two people died. KAMI has no air attack here.",
+ "long": "The municipality's account describes the attack on Sunday 15 April 1945 at about eight in the morning. Four aircraft released two loads each. About half came down in the village centre along the Hauptstraße, the other half in the surrounding gardens, meadows and fields [1]. A house in the Hauptstraße was destroyed, the neighbouring house was badly damaged, and a mother and her small child were killed [1]. The account does not name the aircraft type, the unit or the kind of bombs. It names no source of its own, and no second source could be opened in this run. The map position is the village and not a point of impact.",
+ "why": "One detailed account published by the municipality; no second source could be opened.",
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Kriegsereignisse im April 1945 in Mutlangen",
+   "publisher": "Gemeinde Mutlangen",
+   "origin": "municipal account of April 1945 in Mutlangen",
+   "url": "https://www.mutlangen.de/site/Mutlangen-2017/get/documents_E-711078786/mutlangen/Mediathek_Mutlangen/Bilder/Kriegsereignisse%20im%20April%201945%20in%20Mutlangen%20%28002%29.pdf",
+   "supports": "day, hour, four aircraft with two loads each, main street and surrounding fields, two dead",
+   "quote": "Vier Bombenflugzeuge werfen jeweils zwei Ladungen ab",
+   "claims": {
+    "date": "1945-04-15",
+    "place": "Mutlangen, Hauptstraße",
+    "aircraftCount": 4,
+    "target": "village"
+   }
+  }
+ ],
+ "researched": "2026-12-25",
+ "confidence": 75,
+ "plusMinusM": 1000
+}

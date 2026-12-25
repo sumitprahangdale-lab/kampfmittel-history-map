@@ -1,0 +1,96 @@
+{
+ "eventIds": [
+  "thor-1944-09-13-7395"
+ ],
+ "date": "1944-09-13",
+ "place": "Schwäbisch Hall-Hessental airfield",
+ "short": "The THOR entry 'Schwabisch' is the airfield Schwäbisch Hall-Hessental. B-24s of the 8th Air Force bombed it around noon on 13 September 1944. Some bombs missed and hit Hessental village, where two people died. KAMI's point lies about 14 km east of the airfield.",
+ "long": "THOR gives 192 B-24s, 420 t high explosive and 84 t incendiaries on an airdrome 'Schwabisch', without a full name [1]. Two unit-based sources name the target: Schwäbisch Hall airfield. The American Air Museum page for mission 335 lists it with 65 aircraft, next to Ulm and Weissenhorn [2]. The 392nd Bomb Group's page says that one of its squadrons, 12 B-24s, released 153 bombs of 500 lb five seconds late, with impacts about 3,000 feet from the aiming point [3].\n\nA local teaching unit based on the city archive describes the same attack on the Hessental airfield around noon: 12 aircraft and several hangars were destroyed. Some bombs missed the airfield and fell on Hessental village, where two people died [4].\n\nThe target and the day are therefore certain. The number of aircraft is not: THOR's 192 is far above the 65 of the mission page, and may include aircraft that bombed the day's other targets. The late release and the hits in the village mean that bombs fell outside the airfield.",
+ "disagreements": [
+  "Aircraft: 192 in THOR [1], 65 on the mission page [2]; 12 in [3] is one squadron only.",
+  "Position: KAMI's point is about 14 km east of the airfield."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 49.118,
+   "lon": 9.783,
+   "precision": "site",
+   "why": "Sources name the airfield Schwäbisch Hall-Hessental; the coordinates are those of the same airfield in KAMI's records of 25 February and 22 March 1945.",
+   "sources": [
+    2,
+    3,
+    4
+   ]
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, a mission page, a unit history and a local account agree on day and kind of target; three name the airfield.",
+ "searched": [
+  "Schwäbisch Hall Luftangriff 1945 Hessental Fliegerhorst Tiefflieger Bombardierung Stadtarchiv Kriegsende Tote Bahnhof",
+  "Hessental Fliegerhorst Me 262 bombing 1944 1945 strafing airfield attack Schwäbisch Hall fighter group 13 September 1944"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-13-7395",
+   "supports": "day, B-24s, airfield, bomb load"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "8th Air Force mission, 13 September 1944",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force mission lists (Freeman, Carter/Mueller and others)",
+   "url": "https://americanairmuseum.com/mission/335?page=1",
+   "supports": "Schwäbisch Hall airfield as a target, 65 aircraft",
+   "claims": {
+    "date": "1944-09-13",
+    "place": "Schwäbisch Hall airfield",
+    "force": "Eighth AF",
+    "aircraft": "B-24",
+    "aircraftCount": 65,
+    "target": "airfield"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Schwabisch Hall, mission of 13 September 1944",
+   "publisher": "392nd Bomb Group Memorial Association",
+   "origin": "392nd Bomb Group records",
+   "url": "https://b24.net/MM091344.htm",
+   "supports": "one squadron bombed the airfield, late release, 153 bombs of 500 lb",
+   "quote": "released (153) 500# GPs five seconds late",
+   "claims": {
+    "date": "1944-09-13",
+    "place": "Schwäbisch Hall",
+    "force": "392nd Bomb Group",
+    "aircraft": "B-24",
+    "aircraftCount": 12,
+    "target": "airfield"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Das Ende des 2. Weltkrieges in Schwäbisch Hall (Otto Windmüller)",
+   "publisher": "Kaufmännische Schule Schwäbisch Hall",
+   "origin": "Stadtarchiv Schwäbisch Hall and Koziol, Fliegerhorst",
+   "url": "https://silo.tips/download/das-ende-des-2-weltkrieges-in-schwbisch-hall",
+   "page": "3, 16",
+   "supports": "noon, 12 aircraft and hangars destroyed, bombs on Hessental village, two dead",
+   "claims": {
+    "date": "1944-09-13",
+    "place": "Hessental",
+    "force": "American",
+    "target": "airfield"
+   }
+  }
+ ],
+ "researched": "2026-12-25"
+}

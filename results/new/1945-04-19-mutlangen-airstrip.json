@@ -1,0 +1,57 @@
+{
+ "lat": 48.8167,
+ "lon": 9.8,
+ "locPrecision": "town",
+ "missionClass": "fighter-bomber",
+ "force": "USAAF",
+ "rating": "moderate",
+ "disagreements": [],
+ "searched": [
+  "Schwäbisch Gmünd Luftangriff 1944 1945 Bomben Tiefflieger Kriegsende April 1945 Stadtarchiv",
+  "Mutlangen Fliegerangriff 15. April 1945 19. April 1945 Behelfsflugplatz Mutlanger Heide Jabos Pfarrhaus Kirche St. Georg"
+ ],
+ "date": "1945-04-19",
+ "place": "Mutlangen, village and Mutlanger Heide",
+ "targetType": "village and landing ground",
+ "aircraft": "fighter-bombers",
+ "summary": "American fighter-bombers hit Mutlangen with high explosive, incendiaries and gunfire because of the landing ground on the Mutlanger Heide.",
+ "short": "On 19 April 1945, about 14:00, American fighter-bombers attacked Mutlangen with high-explosive and phosphorus bombs, petrol canisters and guns. Seven people died and many houses and farms burned. The municipality links it to Luftwaffe men at the landing ground on the Mutlanger Heide.",
+ "long": "According to the municipality, American fighter-bombers came back at about two in the afternoon of 19 April 1945 and bombed Mutlangen within a few minutes [1]. It gives the presence of Luftwaffe personnel at the makeshift landing ground on the Mutlanger Heide as the reason. An airfield site confirms a landing ground there until 1945, about one kilometre north of Schwäbisch Gmünd [2]. The account lists air mines, phosphorus bombs, petrol canisters and high-explosive bombs, and gunfire on a military lorry and on people [1]. Seven people died. The parsonage and several farms were destroyed; the church of St. Georg and the gymnasium, where aircraft were stored, were badly damaged. American tanks and infantry entered on the same day [1].\n\nThe account does not name the unit or the number of aircraft. The bomb types are those named by the village account and are not confirmed by a military record. The map position is the village; the landing ground lies to the south-east of it.",
+ "why": "One detailed account published by the municipality; the second source confirms only the landing ground.",
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Kriegsereignisse im April 1945 in Mutlangen",
+   "publisher": "Gemeinde Mutlangen",
+   "origin": "municipal account of April 1945 in Mutlangen",
+   "url": "https://www.mutlangen.de/site/Mutlangen-2017/get/documents_E-711078786/mutlangen/Mediathek_Mutlangen/Bilder/Kriegsereignisse%20im%20April%201945%20in%20Mutlangen%20%28002%29.pdf",
+   "supports": "day, hour, fighter-bombers, bomb types, gunfire, seven dead, damaged buildings",
+   "quote": "Gegen 14.00 Uhr tauchen wieder amerikanische Jabos am nördlichen Himmel auf",
+   "claims": {
+    "date": "1945-04-19",
+    "place": "Mutlangen",
+    "force": "American",
+    "aircraft": "fighter-bombers",
+    "target": "village"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "D",
+   "title": "Schwäbisch Gmünd: Flugplatz US Army",
+   "publisher": "mil-airfields.de",
+   "origin": "mil-airfields.de",
+   "url": "https://mil-airfields.de/deutschland/flugplatz-mutlangen-schwaebisch-gmuend.htm",
+   "supports": "landing ground on the Mutlanger Heide until 1945; no attack mentioned",
+   "claims": {
+    "place": "Mutlanger Heide",
+    "lat": 48.815,
+    "lon": 9.8056
+   }
+  }
+ ],
+ "researched": "2026-12-25",
+ "confidence": 78,
+ "plusMinusM": 1500
+}
