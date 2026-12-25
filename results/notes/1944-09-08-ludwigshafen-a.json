@@ -1,0 +1,86 @@
+{
+ "eventIds": [
+  "thor-1944-09-08-7250"
+ ],
+ "date": "1944-09-08",
+ "place": "Ludwigshafen",
+ "short": "On 8 September 1944, 348 B-17s attacked the oil refinery at Ludwigshafen and Oppau in visual conditions. One group's lead bombs overshot the target considerably. THOR's 692 aircraft and 2,030 t are exactly twice the figures in the regional attack list.",
+ "long": "The Combat Chronology for Mission 611 counts 348 B-17s on the oil refinery at Ludwigshafen/Oppau, bombing visually; one B-24 also hit Ludwigshafen [1]. THOR gives 692 aircraft, 2,030 t of high explosive and 6 t of incendiaries [2]. The regional attack list has 346 aircraft, 1,015 and 3 short tons [3], so every THOR figure is exactly double. The raid was probably entered twice.\n\nThe 457th Bomb Group sent 36 aircraft against the same parts of the I.G. Farben works as on its previous mission. Cloud covered three to five tenths. The bombs of the leading formation fell considerably beyond the aiming point, those of the lower one about 870 feet from it, and nobody photographed the third [4]. Bombs beyond the works are therefore documented, but the page does not say in which direction.\n\nMannheim appears in the attack list for this day too, without figures of its own; a German report there mentions several direct hits on the Strebelwerke [3]. No source names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: THOR 692, Combat Chronology 348, attack list 346.",
+  "Tonnage: THOR 2,036 t, attack list 1,018 short tons (exactly half)."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 348,
+   "why": "The Combat Chronology gives 348 and the attack list 346; THOR is exactly double the list.",
+   "sources": [
+    1,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1551",
+   "supports": "348 B-17s on the Ludwigshafen/Oppau oil refinery, visual bombing",
+   "page": "1551"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-08-7250",
+   "supports": "Date and industry as target"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "Mull & Partner for the City of Mannheim",
+   "origin": "Mull & Partner attack list (USSBS data, Stadtarchiv Mannheim, German wartime reports)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "346 aircraft, 1,015 and 3 short tons",
+   "claims": {
+    "date": "1944-09-08",
+    "place": "Ludwigshafen",
+    "force": "Eighth AF",
+    "aircraftCount": 346,
+    "tons": 1018,
+    "target": "city area"
+   },
+   "page": "annex, attack list"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Mission No. 118, 8 September 1944",
+   "publisher": "457th Bomb Group Association",
+   "origin": "457th Bomb Group records",
+   "url": "https://457thbombgroupassoc.org/mission-no-118/",
+   "supports": "36 aircraft on the I.G. Farben works; bombs beyond the aiming point",
+   "claims": {
+    "date": "1944-09-08",
+    "place": "Ludwigshafen",
+    "aircraftCount": 36,
+    "target": "oil refinery"
+   },
+   "quote": "considerably beyond the MPI"
+  }
+ ],
+ "rating": "strong",
+ "why": "Combat Chronology, attack list and a unit account agree on date, place and target.",
+ "searched": [
+  "Luftangriffe Ludwigshafen I.G. Farben 30. Dezember 1943 7. Januar 1944 31. Juli 1944 8. September 1944 5. November 1944 Stadtarchiv",
+  "Ludwigshafen Kampfmittelvorerkundung Luftbildauswertung Angriffsliste"
+ ],
+ "researched": "2026-12-25"
+}

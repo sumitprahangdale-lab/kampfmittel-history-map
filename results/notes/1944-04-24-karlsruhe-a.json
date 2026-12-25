@@ -1,0 +1,89 @@
+{
+ "eventIds": [
+  "thor-1944-04-24-6320"
+ ],
+ "date": "1944-04-24",
+ "place": "Karlsruhe",
+ "short": "RAF raid in the night of 24 to 25 April 1944. A thunderstorm blew the target markers away, so the centre was largely spared and bombs fell on Rintheim, Hagsfeld, Grötzingen and Berghausen to the north-east and east.",
+ "long": "The raid is well attested. An RAF photograph taken over Karlsruhe is marked 24/25 April 1944, 00:35 [1], so the bombs fell after midnight. The city chronicle therefore lists it on 25 April [3].\n\nThe chronicle explains the damage. A thunderstorm drove off the target markers and the inner city was spared. The suburbs were hit, above all Rintheim, Hagsfeld and Grötzingen, with some damage at Mühlburger Tor and around the St. Vincentius hospital [3]. The parish report from Berghausen, beyond Grötzingen, says a night raid burned about a quarter of the village, mostly through incendiaries; five people died [4]. A private copy of the Bomber Command diary agrees: cloud and wind pushed the markers north and most bombs fell outside the city [5].\n\nThis matters for ordnance work. The point in the city does not show where most bombs fell; the villages to the north-east and east are the better search area.\n\nThe diary gives 637 aircraft, THOR only 98 [2][5]. The one photographed aircraft is marked with six bombs of 2,000 lb [1]. No page opened names fuzes or duds.",
+ "disagreements": [
+  "Date: THOR has 24 April (start of the night), the city chronicle 25 April; the photograph shows 00:35.",
+  "Aircraft: THOR 98, Bomber Command diary 637.",
+  "Position: KAMI shows the city; the chronicle has the main damage in the suburbs to the north-east and east."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Karlsruhe, vertical target photograph, 24/25 April 1944",
+   "publisher": "IBCC Digital Archive",
+   "origin": "RAF target photograph",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/3539",
+   "supports": "RAF photograph over Karlsruhe, 00:35, load marked 6 x 2000",
+   "claims": {
+    "date": "1944-04-25",
+    "place": "Karlsruhe",
+    "force": "RAF Bomber Command"
+   },
+   "quote": "Karlsruhe B 6 X 2000 31 secs"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-04-24-6320",
+   "supports": "Date, city area, tonnages"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Karlsruher Stadtchronik, 1940 to 1949",
+   "publisher": "Stadt Karlsruhe",
+   "origin": "City of Karlsruhe chronicle",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/epoche.php?suchstring=194",
+   "supports": "Thunderstorm, centre spared, suburbs hit",
+   "claims": {
+    "date": "1944-04-25",
+    "place": "Karlsruhe (Rintheim, Hagsfeld, Grötzingen)"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Pfarramtliche Berichte zum Kriegsende (Ulrich Bayer)",
+   "publisher": "Badische Landesbibliothek, Regionalia",
+   "origin": "Berghausen parish report of 11 May 1945",
+   "url": "https://regionalia.blb-karlsruhe.de/files/20890/BLB_Bayer_Pfarramtliche_Berichte_Kriegsende.pdf",
+   "supports": "A quarter of Berghausen burned, five dead",
+   "claims": {
+    "place": "Berghausen"
+   },
+   "page": "349"
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Bomber Command missions day by day",
+   "publisher": "Fred Vogels (private site)",
+   "origin": "RAF Bomber Command campaign diary",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250325-bombercommand1423.html",
+   "supports": "637 aircraft, markers pushed north, most bombs outside the city (the page shows no date; matched by its figures)",
+   "claims": {
+    "place": "Karlsruhe",
+    "force": "RAF Bomber Command",
+    "aircraft": "Lancaster, Halifax, Mosquito",
+    "aircraftCount": 637
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "An RAF photograph, THOR and the city chronicle agree on night and place, and local reports show where the bombs fell.",
+ "searched": [
+  "Karlsruhe Luftangriff 25. April 1944 4. Dezember 1944 2./3. Februar 1945 Stadtlexikon Karlsruhe Bomben Lancaster",
+  "Bomber Command 24/25 April 1944 Karlsruhe 637 aircraft"
+ ],
+ "researched": "2026-12-25"
+}

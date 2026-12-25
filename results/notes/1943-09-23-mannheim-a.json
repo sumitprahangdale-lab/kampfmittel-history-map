@@ -1,0 +1,86 @@
+{
+ "eventIds": [
+  "thor-1943-09-23-5251",
+  "carter-1943-09-23-223-01"
+ ],
+ "date": "1943-09-23",
+ "place": "Mannheim",
+ "short": "RAF night raid of 23/24 September 1943 on Mannheim, joined by a few B-17s. The industrial districts across the Neckar, the harbour and the gasworks were hit; Neckarau and Almenhof were spared. Parts of Ludwigshafen, Oppau and Frankenthal were bombed too.",
+ "long": "The night is certain. The Combat Chronology has four B-17s of the 422nd Bombardment Squadron hitting Mannheim between 22:11 and 22:22 together with the RAF [1]. THOR and the regional attack list give identical tonnages, 1,072 high explosive and 1,124 incendiaries [2][3]; they probably go back to the same data. The list counts 571 RAF aircraft [3], against 71 in THOR, perhaps a lost digit. A private copy of the Bomber Command diary has 628 aircraft sent [4].\n\nGerman reports quoted in the list say where the bombs fell. The main damage lay in the industrial districts across the Neckar and in the harbour; the gasworks was badly hit. Neckarau, Almenhof and Bismarckplatz stayed free. A local record counts 34 blast mines, 1,200 high-explosive bombs, 150,000 stick and 25,000 phosphorus incendiary bombs, and says two bunkers were pierced [3].\n\nThe diary copy adds that the later bombing crept back over northern Ludwigshafen, Oppau and Frankenthal, whose centre burned out, and gives 102 dead in Mannheim [4]. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: THOR 71, attack list 571, Bomber Command diary 628 (sent)."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 571,
+   "why": "The attack list has the same tonnage as THOR but 571 aircraft instead of 71.",
+   "sources": [
+    2,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1531",
+   "supports": "Four B-17s joined the RAF over Mannheim at 22:11 to 22:22",
+   "page": "1531"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1943-09-23-5251",
+   "supports": "Date, city area, tonnages"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "Mull & Partner for the City of Mannheim",
+   "origin": "Mull & Partner attack list (USSBS data, Stadtarchiv Mannheim, German wartime reports)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "571 aircraft, 2,196 short tons, districts hit and spared, bomb numbers",
+   "claims": {
+    "date": "1943-09-23",
+    "place": "Mannheim",
+    "force": "RAF Bomber Command",
+    "aircraftCount": 571,
+    "tons": 2196,
+    "target": "city area"
+   },
+   "quote": "Es wurde das Gaswerk stark getroffen.",
+   "page": "annex, attack list"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bomber Command missions day by day",
+   "publisher": "Fred Vogels (private site)",
+   "origin": "RAF Bomber Command campaign diary",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250132-bombercommand1230.html",
+   "supports": "628 aircraft and 5 B-17s; Ludwigshafen, Oppau and Frankenthal also hit; casualties (the page shows no date; matched by its figures)",
+   "claims": {
+    "place": "Mannheim",
+    "force": "RAF Bomber Command",
+    "aircraft": "Lancaster, Halifax, Stirling, Mosquito",
+    "aircraftCount": 628
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Combat Chronology, THOR and German wartime reports agree on night and place.",
+ "searched": [
+  "Luftangriffe auf Mannheim Zweiter Weltkrieg 1. März 1945 19. Oktober 1944 23. September 1943 Marchivum Chronik",
+  "Bomber Command 23/24 September 1943 Mannheim 628 aircraft Ludwigshafen"
+ ],
+ "researched": "2026-12-25"
+}

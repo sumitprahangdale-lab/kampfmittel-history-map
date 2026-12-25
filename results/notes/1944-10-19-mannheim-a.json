@@ -1,0 +1,97 @@
+{
+ "eventIds": [
+  "thor-1944-10-19-7823",
+  "carter-1944-10-19-522-43"
+ ],
+ "date": "1944-10-19",
+ "place": "Mannheim",
+ "short": "About 500 B-17s bombed Mannheim around midday on 19 October 1944, aiming at the Lanz tractor works but mostly hitting the city through cloud. THOR's 2,008 aircraft and its tonnage are four times the figures in an independent list.",
+ "long": "The attack is certain. The Combat Chronology for Mission 683 counts 25 B-17s on the artillery tractor plant and 217 and 257 on Mannheim as secondary target, 499 in all [2]. The War Department summary names Mannheim among the targets [1].\n\nTHOR's figures are wrong. It gives 2,008 aircraft, 3,016 t of high explosive and 2,676 t of incendiaries [3]. An attack list made for the City of Mannheim gives 501 aircraft, 754 and 669 short tons [4]. THOR's tonnages are exactly four times these. Repeated counting is the likely reason, though no source says so.\n\nThe bombs did not fall on the works alone. The 457th Bomb Group, sent against tank component and gun tractor works, found the target under complete cloud, and its results were unobserved [5]. German reports quoted in the list describe a heavy attack at 12:15 on the whole city, the industrial quarter and the harbour, with 140 dead and an air raid shelter in square H1 destroyed. One of them speaks of 3,000 high-explosive bombs, 2 blast mines and 175,000 stick incendiaries [4]. Ordnance from this day can therefore lie all over the city. No fuzes are named.",
+ "disagreements": [
+  "Aircraft: THOR 2,008; Combat Chronology 499; Mannheim attack list 501; a German report quoted there about 1,000 including fighters.",
+  "Tonnage: THOR 3,016 t + 2,676 t; Mannheim attack list 754 + 669 short tons (exactly a quarter)."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 499,
+   "why": "The Combat Chronology counts 25, 217 and 257 B-17s; the Mannheim attack list has 501.",
+   "sources": [
+    2,
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "US War Department Daily Operational Summary (Oct 44)",
+   "publisher": "US War Department",
+   "origin": "US War Department operational summaries",
+   "kami": "Operational Summary Oct 44, page 165",
+   "supports": "8th Air Force attacked targets at Mainz, Mannheim and Ludwigshafen",
+   "page": "165"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1471",
+   "supports": "Mission 683: 25, 217 and 257 B-17s on Mannheim",
+   "page": "1471"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-10-19-7823",
+   "supports": "Date and Lanz works as target"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "Mull & Partner for the City of Mannheim",
+   "origin": "Mull & Partner attack list (USSBS data, Stadtarchiv Mannheim, German wartime reports)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "501 aircraft, 754 and 669 short tons, bomb numbers, city, industry and harbour hit",
+   "claims": {
+    "date": "1944-10-19",
+    "place": "Mannheim",
+    "force": "Eighth AF",
+    "aircraftCount": 501,
+    "tons": 1423,
+    "target": "tractor works and city area"
+   },
+   "quote": "Schwerer Angriff auf gesamtes Stadtgebiet",
+   "page": "annex, attack list"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Mission No. 137, 19 October 1944",
+   "publisher": "457th Bomb Group Association",
+   "origin": "457th Bomb Group records",
+   "url": "https://457thbombgroupassoc.org/mission-no-137/",
+   "supports": "35 of its aircraft attacked Mannheim through complete cloud",
+   "claims": {
+    "date": "1944-10-19",
+    "place": "Mannheim",
+    "target": "tank component and gun tractor works"
+   },
+   "quote": "the target area was covered by ten-tenths clouds"
+  }
+ ],
+ "rating": "strong",
+ "why": "War Department summary, Combat Chronology, German reports and a unit account agree; only the THOR numbers are far too high.",
+ "searched": [
+  "Luftangriffe auf Mannheim Zweiter Weltkrieg 1. März 1945 19. Oktober 1944 23. September 1943 Marchivum Chronik",
+  "Mannheim Lanz works bombing 19 October 1944 B-17 bomb group mission"
+ ],
+ "researched": "2026-12-25"
+}

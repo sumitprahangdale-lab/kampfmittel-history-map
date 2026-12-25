@@ -1,0 +1,82 @@
+{
+ "eventIds": [
+  "thor-1944-12-04-8367"
+ ],
+ "date": "1944-12-04",
+ "place": "Karlsruhe",
+ "short": "The heaviest high-explosive raid on Karlsruhe, night of 4 December 1944, by 535 RAF aircraft. It began in Durlach and was worst over the Weststadt and Mühlburg; 375 people died. THOR's 14 aircraft are a clear error.",
+ "long": "The city chronicle calls this the largest high-explosive attack on Karlsruhe. It began in Durlach and reached its height over the Weststadt and Mühlburg, where whole rows of houses were destroyed. It names 375 dead, about 100 of them in the public shelter under the inn Drei Linden in Mühlburg [3].\n\nThe 460 Squadron association gives 535 aircraft (369 Lancasters, 154 Halifaxes and 12 Mosquitos). It has the southern and western districts worst hit, and the Durlacher machine-tool factory, the main Protestant church and the concert hall destroyed; 375 Germans and 39 foreigners died [4]. The War Department summary counts 781 heavy bombers for Karlsruhe and Heilbronn together that night [1].\n\nTHOR's 14 aircraft cannot be right, since the same record has over 2,000 t of high explosive [2].\n\nOne photographed Lancaster carried thirteen 1,000 lb SAP bombs, that is semi-armour-piercing, for this raid [4]. That is one aircraft of 460 Squadron, not proof for the whole force. No page opened names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: THOR 14, 460 Squadron association 535.",
+  "Dead: city chronicle 375; the squadron page adds 39 foreigners."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 535,
+   "why": "The squadron association gives 535 aircraft by type; THOR has 14 aircraft with more than 2,000 t.",
+   "sources": [
+    1,
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "US War Department Daily Operational Summary (Dec 44)",
+   "publisher": "US War Department",
+   "origin": "US War Department operational summaries",
+   "kami": "Operational Summary Dec 44, page 347",
+   "supports": "781 RAF heavy bombers attacked Karlsruhe and Heilbronn on the night of 4 December",
+   "page": "347"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-04-8367",
+   "supports": "Date, city area, 2,015 t high explosive and 619 t incendiaries"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Karlsruher Stadtchronik, 1940 to 1949",
+   "publisher": "Stadt Karlsruhe",
+   "origin": "City of Karlsruhe chronicle",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/epoche.php?suchstring=194",
+   "supports": "Course of the raid, districts and 375 dead",
+   "claims": {
+    "date": "1944-12-04",
+    "place": "Karlsruhe (Durlach, Weststadt, Mühlburg)"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Raid on Karlsruhe: 4-5 December 1944",
+   "publisher": "460 Squadron RAAF association",
+   "origin": "460 Squadron RAAF records",
+   "url": "https://460squadronraaf.com/raids/dunn_bomb07.html",
+   "supports": "Aircraft numbers, districts and buildings hit, bomb load of one Lancaster",
+   "claims": {
+    "date": "1944-12-04",
+    "place": "Karlsruhe",
+    "force": "RAF Bomber Command",
+    "aircraft": "Lancaster, Halifax, Mosquito",
+    "aircraftCount": 535,
+    "target": "industrial area"
+   },
+   "quote": "13 x 1,000 SAP bombs"
+  }
+ ],
+ "rating": "strong",
+ "why": "War Department summary, city chronicle and squadron records agree on date, place and force.",
+ "searched": [
+  "Karlsruhe Luftangriff 25. April 1944 4. Dezember 1944 2./3. Februar 1945 Stadtlexikon Karlsruhe Bomben Lancaster"
+ ],
+ "researched": "2026-12-25"
+}

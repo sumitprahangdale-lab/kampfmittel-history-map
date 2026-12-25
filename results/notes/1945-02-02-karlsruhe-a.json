@@ -1,0 +1,86 @@
+{
+ "eventIds": [
+  "thor-1945-02-02-9388"
+ ],
+ "date": "1945-02-02",
+ "place": "Karlsruhe",
+ "short": "RAF raid on Karlsruhe in the night of 2 to 3 February 1945. Date and target are certain, the effect is not: the city chronicle calls it heavy, while a copy of the Bomber Command diary calls it a failure in cloud with few bombs on the city.",
+ "long": "The War Department summary has more than 1,000 RAF heavy bombers in three missions that night, against Wiesbaden, Karlsruhe and an oil plant [1]. A crew report from RAF Spilsby confirms the night. The Lancaster bombed at 23:31 through complete cloud, aiming at the red glow of fires, with one 4,000 lb mine and 1,800 incendiaries of 4 lb [2].\n\nSources differ on the result. The city chronicle records another heavy air raid on 2/3 February, without details [4]. A private copy of the Bomber Command diary gives 250 Lancasters and 11 Mosquitos, 14 of them lost, and says that cloud made the raid a failure: Karlsruhe reported only a few bombs and no casualties [5].\n\nIf most bombs missed the city, they fell somewhere around it. No page opened says where, so the point in the city may be misleading and the surroundings should not be taken as clear. THOR's 77 aircraft do not fit the 261 of the diary [3][5]. No source names fuzes or duds.",
+ "disagreements": [
+  "Effect: the city chronicle calls it a heavy raid; the Bomber Command diary a failure with few bombs on Karlsruhe.",
+  "Aircraft: THOR 77, Bomber Command diary 261."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "US War Department Daily Operational Summary (Feb 45)",
+   "publisher": "US War Department",
+   "origin": "US War Department operational summaries",
+   "kami": "Operational Summary Feb 45, page 338",
+   "supports": "Karlsruhe one of three targets of more than 1,000 RAF heavy bombers",
+   "page": "338"
+  },
+  {
+   "n": 2,
+   "tier": "A",
+   "title": "Raid Assessments, RAF Spilsby (sortie report 2/3 February 1945)",
+   "publisher": "IBCC Digital Archive",
+   "origin": "RAF Spilsby sortie report",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/11445",
+   "supports": "One Lancaster over Karlsruhe at 23:31, complete cloud, bomb load",
+   "claims": {
+    "date": "1945-02-02",
+    "place": "Karlsruhe",
+    "force": "RAF Bomber Command",
+    "aircraft": "Lancaster"
+   },
+   "quote": "one big red glow from fires"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-02-9388",
+   "supports": "Date, city area, tonnages"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "Karlsruher Stadtchronik, 1940 to 1949",
+   "publisher": "Stadt Karlsruhe",
+   "origin": "City of Karlsruhe chronicle",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/epoche.php?suchstring=194",
+   "supports": "Another heavy raid on 2/3 February 1945",
+   "claims": {
+    "date": "1945-02-02",
+    "place": "Karlsruhe"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Bomber Command missions day by day",
+   "publisher": "Fred Vogels (private site)",
+   "origin": "RAF Bomber Command campaign diary",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250603-bombercommand1701.html",
+   "supports": "250 Lancasters and 11 Mosquitos, failure in cloud, few bombs on the city (the page shows no date; matched by its figures)",
+   "claims": {
+    "place": "Karlsruhe",
+    "force": "RAF Bomber Command",
+    "aircraft": "Lancaster, Mosquito",
+    "aircraftCount": 261
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "War Department summary, a crew report and the city chronicle agree on night and place; only the effect is disputed.",
+ "searched": [
+  "Karlsruhe Luftangriff 25. April 1944 4. Dezember 1944 2./3. Februar 1945 Stadtlexikon Karlsruhe Bomben Lancaster",
+  "Karlsruhe 2./3. Februar 1945 Luftangriff Lancaster Bomben gefallen Umgebung Fehlwurf Kampfmittel"
+ ],
+ "researched": "2026-12-25"
+}

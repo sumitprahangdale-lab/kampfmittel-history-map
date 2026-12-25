@@ -1,0 +1,109 @@
+{
+ "eventIds": [
+  "thor-1944-12-15-8490"
+ ],
+ "date": "1944-12-15",
+ "place": "Mannheim",
+ "short": "RAF night raid of 15/16 December 1944 on the I.G. Farben works at Ludwigshafen and Oppau, by about 320 heavy bombers. Mannheim was hit too: 114 dead. German reports mention nine unexploded or time-fuzed bombs. THOR's tonnage is double.",
+ "long": "THOR files this raid under Mannheim, but its own target, the I.G. Farben chemical works [2], lies across the Rhine: the Bomber's Baedeker puts it along the left bank between Ludwigshafen and Oppau [3]. The War Department summary also names Ludwigshafen as the target, with 320 heavy bombers that night [1]. A private site that repeats the Bomber Command diary gives 327 Lancasters and 14 Mosquitos [5].\n\nMannheim was hit as well. German reports quoted in the attack list for the city speak of 250 to 300 aircraft, 1,200 high-explosive bombs, 15 or 16 blast mines and many stick incendiaries. The harbour quarter and railways suffered most, four barracks were hit, and 114 people died. One of the reports counts nine duds or time-fuzed bombs among the 1,200 [4]. A German report quoted there for 16 December names Oppau, Friesenheim, Oggersheim, Mundenheim and Gartenstadt as heavily hit in Ludwigshafen [4].\n\nTHOR's 3,030 t and 300 t are exactly twice the 1,515 and 150 short tons in that list, and its 38 aircraft are far too few [2][4].",
+ "disagreements": [
+  "Place: THOR says Mannheim; the target was the I.G. Farben works at Ludwigshafen and Oppau. Both cities were hit.",
+  "Aircraft: THOR 38, War Department summary 320, attack list 319, Bomber Command diary 341.",
+  "Tonnage: THOR is exactly double the attack list.",
+  "Incendiaries: the report body says 20,000 stick incendiaries, a quoted wartime report 2,000."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 319,
+   "why": "The attack list gives 319 and the War Department summary 320 heavy bombers; THOR has 38.",
+   "sources": [
+    1,
+    4
+   ]
+  },
+  {
+   "field": "summary",
+   "to": "RAF Bomber Command: about 320 heavy bombers attacked the I.G. Farben works at Ludwigshafen and Oppau at night; Mannheim was also hit",
+   "why": "The works lie on the left bank of the Rhine, not in Mannheim.",
+   "sources": [
+    1,
+    3,
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "US War Department Daily Operational Summary (Dec 44)",
+   "publisher": "US War Department",
+   "origin": "US War Department operational summaries",
+   "kami": "Operational Summary Dec 44, page 197",
+   "supports": "Night attack by 320 RAF heavy bombers on a nitric acid and oil plant at Ludwigshafen",
+   "page": "197"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-15-8490",
+   "supports": "Date and I.G. Farben chemical works as target"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "Foreign Office and Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber’s Baedeker, 2nd edition (1944), page 468",
+   "supports": "Position of the I.G. Farben works on the left bank of the Rhine",
+   "page": "468"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "Mull & Partner for the City of Mannheim",
+   "origin": "Mull & Partner attack list (USSBS data, Stadtarchiv Mannheim, German wartime reports)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "319 aircraft, 1,515 and 150 short tons, damage in Mannheim, 114 dead, nine duds or time-fuzed bombs",
+   "claims": {
+    "date": "1944-12-15",
+    "place": "Mannheim",
+    "force": "RAF Bomber Command",
+    "aircraftCount": 319,
+    "tons": 1665,
+    "target": "chemical works"
+   },
+   "quote": "1200 Sprengbomben, davon 9 Blindgänger bzw. LZZ",
+   "page": "annex, attack list"
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Bomber Command missions day by day",
+   "publisher": "Fred Vogels (private site)",
+   "origin": "RAF Bomber Command campaign diary",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250556-bombercommand1654.html",
+   "supports": "327 Lancasters and 14 Mosquitos on the two I.G. Farben works; 450 high-explosive bombs on the works (the page shows no date; matched by its figures)",
+   "claims": {
+    "place": "Ludwigshafen and Oppau",
+    "force": "RAF Bomber Command",
+    "aircraft": "Lancaster, Mosquito",
+    "aircraftCount": 341,
+    "target": "I.G. Farben chemical factories"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "War Department summary, THOR and German reports agree on night, force and works; place name and numbers in THOR need correction.",
+ "searched": [
+  "Luftangriffe auf Mannheim Zweiter Weltkrieg 1. März 1945 19. Oktober 1944 23. September 1943 Marchivum Chronik",
+  "Bomber Command 15/16 December 1944 Ludwigshafen Lancasters IG Farben Oppau"
+ ],
+ "researched": "2026-12-25"
+}

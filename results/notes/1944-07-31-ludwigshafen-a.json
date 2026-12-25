@@ -1,0 +1,104 @@
+{
+ "eventIds": [
+  "thor-1944-07-31-6941",
+  "cart-1944-07-31-1744-3"
+ ],
+ "date": "1944-07-31",
+ "place": "Ludwigshafen",
+ "short": "On 31 July 1944, 447 B-24s bombed the chemical works at Ludwigshafen and the south-western part of Mannheim by radar through cloud. One squadron dropped its bombs 20 miles too early. THOR's figures are about twice too high.",
+ "long": "The Combat Chronology has 447 B-24s bombing the chemical works and city of Ludwigshafen and the south-western part of Mannheim [1]. The regional attack list also gives 447 aircraft, with 950 short tons of high explosive and 212 of incendiaries [3]. THOR's 1,900 t and 424 t are exactly twice that, and its 874 aircraft are nearly double [2]. The American Air Museum lists 1,230.3 T for the chemical works, close to the lower figure [4].\n\nIn Mannheim the harbour and the Lindenhof district were the centre of the attack. A local record names a bunker in square Qu 6, Güterhallenstraße and Pfalzplatz as hit, and counts 1,500 high-explosive bombs [3].\n\nThe July account of the 458th Bomb Group matters most for ordnance work. Its 32 aircraft carried 744 bombs of 250 lb. One squadron of ten mistook rockets for marker flares and dropped 20 miles short of the target [5]. The page does not say where that was; those bombs belong to no known town. No source names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: THOR 874, Combat Chronology and attack list 447.",
+  "Tonnage: THOR 2,324 t; attack list 1,162 short tons (exactly half); American Air Museum 1,230.3 T."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 447,
+   "why": "Combat Chronology and attack list both give 447; THOR is nearly double.",
+   "sources": [
+    1,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 826",
+   "supports": "447 B-24s on Ludwigshafen and south-western Mannheim",
+   "page": "826"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-07-31-6941",
+   "supports": "Date and industry as target"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "Mull & Partner for the City of Mannheim",
+   "origin": "Mull & Partner attack list (USSBS data, Stadtarchiv Mannheim, German wartime reports)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "447 aircraft, 950 and 212 short tons, places hit in Mannheim",
+   "claims": {
+    "date": "1944-07-31",
+    "place": "Ludwigshafen / Mannheim",
+    "force": "Eighth AF",
+    "aircraftCount": 447,
+    "tons": 1162
+   },
+   "quote": "Angriffsschwerpunkt Hafengebiet und Stadtteil Lindenhof.",
+   "page": "annex, attack list"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission 507, 31 July 1944",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://www.americanairmuseum.com/archive/mission/507?page=3",
+   "supports": "Ludwigshafen chemical works, 1,230.3 T",
+   "claims": {
+    "date": "1944-07-31",
+    "place": "Ludwigshafen",
+    "force": "Eighth AF",
+    "tons": 1230.3,
+    "target": "chemical works"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Mission narratives, July 1944",
+   "publisher": "458th Bombardment Group (H)",
+   "origin": "458th Bomb Group records",
+   "url": "https://458bg.com/?p=3482",
+   "supports": "32 aircraft, 744 bombs of 250 lb, one squadron dropped 20 miles short",
+   "claims": {
+    "date": "1944-07-31",
+    "place": "Ludwigshafen",
+    "aircraftCount": 32,
+    "target": "chemical plant"
+   },
+   "quote": "dispatched to attack a CHEMICAL PLANT at LUDWIGSHAFEN"
+  }
+ ],
+ "rating": "strong",
+ "why": "Combat Chronology, German reports in the attack list and a unit account agree on date, force and target.",
+ "searched": [
+  "Luftangriffe Ludwigshafen I.G. Farben 30. Dezember 1943 7. Januar 1944 31. Juli 1944 8. September 1944 5. November 1944 Stadtarchiv",
+  "Ludwigshafen Kampfmittelvorerkundung Luftbildauswertung Angriffsliste",
+  "31 July 1944 Ludwigshafen B-24 mission 392nd OR 445th OR 44th OR 458th Bomb Group"
+ ],
+ "researched": "2026-12-25"
+}

@@ -1,0 +1,89 @@
+{
+ "eventIds": [
+  "thor-1944-11-05-8035",
+  "thor-1944-11-05-8036",
+  "cart-1944-11-05-2102-2"
+ ],
+ "date": "1944-11-05",
+ "place": "Ludwigshafen",
+ "short": "On 5 November 1944, 396 B-17s bombed Ludwigshafen by radar: 219 aimed at the marshalling yard and 177 at the industrial area. THOR's more than 1,000 aircraft and almost 3,000 t are far above every other figure.",
+ "long": "The Combat Chronology for Mission 702 splits the attack into 219 B-17s on the marshalling yard and 177 on the industrial area of Ludwigshafen, all using H2X radar [1]. The American Air Museum lists the same two targets [5]. An attack list for the Mannheim region gives 394 aircraft and 1,144 short tons of high explosive on the I.G. Farben oil plants and the yard, without incendiaries [4].\n\nTHOR's two records add up to 1,030 aircraft and 2,977 t [3]. That is more than two and a half times both other figures, so part of the raid is probably counted more than once. The third KAMI record is a chronology summary for the whole day: its 1,200 aircraft cover Frankfurt, Karlsruhe and other places as well as Ludwigshafen [2].\n\nRadar bombing makes a wide scatter likely, but no page opened describes where the bombs fell in Ludwigshafen. For Mannheim a German report quoted in the list mentions heavy track damage and considerable damage in the port on this day [4]. No source names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: THOR 848 + 182 = 1,030; Combat Chronology 177 + 219 = 396; attack list 394.",
+  "Tonnage: THOR 2,977 t; attack list 1,144 short tons.",
+  "The 1,200 aircraft in the chronology record are the total of the day, not of Ludwigshafen."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1342",
+   "supports": "219 B-17s marshalling yard, 177 industrial area, radar bombing",
+   "page": "1342"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "Center for Air Force History",
+   "origin": "USAAF Combat Chronology",
+   "kami": "cart-1944-11-05-2102-2",
+   "supports": "Whole-day total of more than 1,200 heavy bombers for eight places",
+   "page": "535"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-11-05-8035, thor-1944-11-05-8036",
+   "supports": "Date, industry and marshalling yard"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "Mull & Partner for the City of Mannheim",
+   "origin": "Mull & Partner attack list (USSBS data, Stadtarchiv Mannheim, German wartime reports)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "394 aircraft, 1,144 short tons of high explosive",
+   "claims": {
+    "date": "1944-11-05",
+    "place": "Ludwigshafen",
+    "force": "Eighth AF",
+    "aircraftCount": 394,
+    "tons": 1144,
+    "target": "I.G. Farben oil refinery and marshalling yard"
+   },
+   "page": "annex, attack list"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "8th Air Force mission 702, 5 November 1944",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://americanairmuseum.com/mission/412?page=1",
+   "supports": "Ludwigshafen industrial complex and marshalling yards as targets",
+   "claims": {
+    "date": "1944-11-05",
+    "place": "Ludwigshafen",
+    "force": "Eighth AF",
+    "target": "industrial complex and marshalling yards"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Combat Chronology, THOR and the regional attack list agree on date, force and targets; only THOR numbers differ.",
+ "searched": [
+  "Luftangriffe Ludwigshafen I.G. Farben 30. Dezember 1943 7. Januar 1944 31. Juli 1944 8. September 1944 5. November 1944 Stadtarchiv",
+  "Ludwigshafen Kampfmittelvorerkundung Luftbildauswertung Angriffsliste",
+  "5 November 1944 Ludwigshafen mission bomb group B-17 marshalling yard I.G. Farben"
+ ],
+ "researched": "2026-12-25"
+}

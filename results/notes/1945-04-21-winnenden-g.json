@@ -1,0 +1,68 @@
+{
+ "eventIds": [
+  "gr-19450421-2012"
+ ],
+ "date": "1945-04-21",
+ "place": "Winnenden (Württemberg)",
+ "short": "On 21 April 1945 the US 398th Infantry Regiment gathered at Winnenden. The division's history confirms it: a battalion came by motor transport from Urbach, and the town then served as a base for patrols. No fighting in Winnenden is reported.",
+ "long": "The US Army chronology says the 398th Infantry of the 100th Division assembled at Winnenden on 21 April 1945 [1]. The division's own history confirms this. On 21 April the regiment's 3rd Battalion went from Urbach to Winnenden by motor transport, and by then the rest of the regiment had already assembled there. The town became a base for patrols [2]. The same history has the 2nd Battalion of the 399th Infantry reaching Winnenden from Waldrems, as its regiment's reserve [2].\n\nThis was an assembly behind the front, not a battle. The pages read describe no fighting, shelling or blown bridges in Winnenden. Bridges over the Murr at Backnang, further north, were found blown on 20 April [2]; this does not concern Winnenden itself. A second chapter from the division's history shows prisoners taken by the 398th Infantry in Winnenden, without a date [3].\n\nThe entry therefore gives little ground to expect ordnance from this day, but no source rules it out.",
+ "disagreements": [],
+ "suggestions": [
+  {
+   "field": "summary",
+   "to": "US 398th Infantry (100th Div) assembles at Winnenden by motor transport; no fighting reported in the town",
+   "why": "The division history describes an assembly and a patrol base, not combat.",
+   "sources": [
+    1,
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "US Army Chronology 1941-1945",
+   "publisher": "US Army Center of Military History",
+   "origin": "US Army chronology",
+   "kami": "gr-19450421-2012",
+   "supports": "398th Infantry assembles at Winnenden"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "The End of the War (chapter of the 100th Infantry Division history)",
+   "publisher": "George C. Marshall Foundation",
+   "origin": "100th Infantry Division history",
+   "url": "https://marshallfoundation.org/100th-infantry/wp-content/uploads/sites/27/2014/06/TheEndoftheWar_000.pdf",
+   "supports": "3rd Battalion moves by motor to Winnenden, regiment assembled, base for patrols",
+   "claims": {
+    "date": "1945-04-21",
+    "place": "Winnenden",
+    "force": "US 398th Infantry Regiment"
+   },
+   "quote": "proceeded by motor to Winnenden",
+   "page": "187, 190, 194-195"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Occupation (chapter from a history of the 100th Infantry Division)",
+   "publisher": "George C. Marshall Foundation",
+   "origin": "100th Infantry Division history",
+   "url": "https://www.marshallfoundation.org/100th-infantry/wp-content/uploads/sites/27/2014/06/Occupation2.pdf",
+   "supports": "398th Infantry in Winnenden, undated",
+   "claims": {
+    "place": "Winnenden",
+    "force": "US 398th Infantry Regiment"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The official chronology and the division history agree on date, place and unit.",
+ "searched": [
+  "100th Infantry Division 397th Infantry Köngen Winnenden April 1945 Neckar Stuttgart 398th Infantry",
+  "Kriegsende 1945 Winnenden amerikanische Truppen Einmarsch 20. April 21. April 1945 Rems-Murr"
+ ],
+ "researched": "2026-12-25"
+}

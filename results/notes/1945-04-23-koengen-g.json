@@ -1,0 +1,46 @@
+{
+ "eventIds": [
+  "gr-19450423-2098"
+ ],
+ "date": "1945-04-23",
+ "place": "Köngen",
+ "short": "The US Army chronology says the 397th Infantry cleared Köngen on 23 April 1945. The division's history has the regiment crossing the Neckar at Altbach that day and clearing nearby Deizisau, but the pages read do not name Köngen.",
+ "long": "The US Army chronology has the 397th Infantry of the 100th Division clearing Köngen on 23 April 1945 [1]. The division's history supports the unit, the day and the area. The regiment reached the Neckar on 22 April and had a fire-fight in the woods north of Plochingen. On 23 April its 2nd Battalion found three intact bridges over the Neckar at Altbach, crossed and cleared Deizisau. For 24 April the history records no actual combat operations of the regiment [2].\n\nKöngen itself is not mentioned in the pages read, so the clearing of the village rests on the chronology alone. Whether there was fighting there, and in what state the Neckar bridge at Köngen was, stays open. Two searches for local accounts found nothing usable.",
+ "disagreements": [],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "US Army Chronology 1941-1945",
+   "publisher": "US Army Center of Military History",
+   "origin": "US Army chronology",
+   "kami": "gr-19450423-2098",
+   "supports": "397th Infantry clears Köngen"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "The End of the War (chapter of the 100th Infantry Division history)",
+   "publisher": "George C. Marshall Foundation",
+   "origin": "100th Infantry Division history",
+   "url": "https://marshallfoundation.org/100th-infantry/wp-content/uploads/sites/27/2014/06/TheEndoftheWar_000.pdf",
+   "supports": "397th Infantry at the Neckar: Plochingen, Altbach, Deizisau",
+   "claims": {
+    "date": "1945-04-23",
+    "place": "Altbach and Deizisau",
+    "force": "US 397th Infantry Regiment"
+   },
+   "quote": "found three bridges intact across the Neckar at Altbach",
+   "page": "191-192"
+  }
+ ],
+ "rating": "moderate",
+ "why": "The official chronology names Köngen; the division history confirms unit, day and area but not the village.",
+ "searched": [
+  "100th Infantry Division 397th Infantry Köngen Winnenden April 1945 Neckar Stuttgart 398th Infantry",
+  "Kriegsende 1945 Köngen April 1945 Amerikaner Einmarsch Neckarbrücke gesprengt",
+  "Köngen Neckar 1945 Kriegsende 23. April Ulrichsbrücke Sprengung Amerikaner Deizisau"
+ ],
+ "researched": "2026-12-25"
+}

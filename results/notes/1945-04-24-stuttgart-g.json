@@ -1,0 +1,82 @@
+{
+ "eventIds": [
+  "gr-19450424-2146"
+ ],
+ "date": "1945-04-24",
+ "place": "Stuttgart",
+ "short": "On 24 April 1945 the US 100th Division stood in the Stuttgart area. Its history reports a battalion of the 398th Infantry moving into Stuttgart that day and no combat for the 397th Infantry. This was occupation, not battle.",
+ "long": "The US Army chronology notes only that the 100th Division remained in the Stuttgart area on 24 April 1945 [1]. The division's history adds detail. On that day the 1st Battalion of the 398th Infantry, attached to the Seventh Army, moved into Stuttgart. The 397th Infantry had no actual combat operations; its 1st Battalion was billeted in Plochingen and patrolled the northern bank of the Neckar [2]. On 25 April the division went into Seventh Army reserve and afterwards patrolled the area around the city [2][3].\n\nFrench troops had held Stuttgart since 21 April and stayed until 8 July [4].\n\nNo source opened in this run reports fighting, shelling or bombing in Stuttgart on 24 April. This record is a unit position. It does not point to ordnance from this day.",
+ "disagreements": [],
+ "suggestions": [
+  {
+   "field": "summary",
+   "to": "US 100th Division in the Stuttgart area; one battalion of the 398th Infantry moves into the city; no combat reported",
+   "why": "The division history records a move and patrols, not fighting.",
+   "sources": [
+    1,
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "US Army Chronology 1941-1945",
+   "publisher": "US Army Center of Military History",
+   "origin": "US Army chronology",
+   "kami": "gr-19450424-2146",
+   "supports": "100th Division remains in the Stuttgart area"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "The End of the War (chapter of the 100th Infantry Division history)",
+   "publisher": "George C. Marshall Foundation",
+   "origin": "100th Infantry Division history",
+   "url": "https://marshallfoundation.org/100th-infantry/wp-content/uploads/sites/27/2014/06/TheEndoftheWar_000.pdf",
+   "supports": "1st Battalion 398th Infantry moves into Stuttgart; 397th Infantry without combat",
+   "claims": {
+    "date": "1945-04-24",
+    "place": "Stuttgart",
+    "force": "US 398th Infantry Regiment, 1st Battalion"
+   },
+   "quote": "still attached to Seventh Army, moved into Stuttgart",
+   "page": "192, 195"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Occupation (chapter from a history of the 100th Infantry Division)",
+   "publisher": "George C. Marshall Foundation",
+   "origin": "100th Infantry Division history",
+   "url": "https://www.marshallfoundation.org/100th-infantry/wp-content/uploads/sites/27/2014/06/Occupation2.pdf",
+   "supports": "Division in reserve from 25 April, patrols around Stuttgart",
+   "claims": {
+    "date": "1945-04-25",
+    "place": "Stuttgart area",
+    "force": "US 100th Infantry Division"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Ende des Zweiten Weltkriegs in Stuttgart: drei furchtbare Tage im April",
+   "publisher": "Stuttgarter Zeitung",
+   "origin": "Stuttgarter Zeitung",
+   "url": "https://www.stuttgarter-zeitung.de/lokales/stuttgart/ende-des-zweiten-weltkriegs-in-stuttgart-drei-furchtbare-tage-im-april-79218098.html",
+   "supports": "French entry on 21 April and occupation until 8 July",
+   "claims": {
+    "date": "1945-04-21",
+    "place": "Stuttgart",
+    "force": "French troops"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The official chronology and the division history agree on unit, day and area.",
+ "searched": [
+  "100th Infantry Division 397th Infantry Köngen Winnenden April 1945 Neckar Stuttgart 398th Infantry"
+ ],
+ "researched": "2026-12-25"
+}

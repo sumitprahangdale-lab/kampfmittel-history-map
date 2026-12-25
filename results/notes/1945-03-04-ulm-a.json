@@ -1,0 +1,89 @@
+{
+ "eventIds": [
+  "thor-1945-03-04-10302",
+  "thor-1945-03-04-10303",
+  "thor-1945-03-04-10304",
+  "1945-03-04-ulm-industry",
+  "1945-03-04-ulm-marshalling-yard",
+  "carter-1945-03-04-637-69",
+  "carter-1945-03-04-637-70"
+ ],
+ "date": "1945-03-04",
+ "place": "Ulm",
+ "short": "On 4 March 1945 about 360 B-17s bombed Ulm: 223 aimed at the vehicle plant and ordnance depot, 59 and 75 at the marshalling yard. Neu-Ulm was hit too: 154 dead, 11,500 homeless. No source names the streets.",
+ "long": "The Combat Chronology for Mission 863 gives 223 B-17s on the military vehicle plant and ordnance depot at Ulm. A further 59 hit the marshalling yard as secondary target, bombing by Gee-H, and 75 more hit the yard by H2X radar: 357 in all [2]. The War Department summary confirms armoured vehicle plants at Ulm among the few targets reached in bad weather [1]. The KAMI record with 75 aircraft on the yard leaves out the other 59.\n\nTHOR has 896 aircraft in three records [3], two and a half times as many, so it probably counts part of the raid more than once. It is the only source for the loads, among them 333 t of fragmentation bombs on the depot. That tonnage is just as uncertain.\n\nThe raid did not stop at the Danube. The town history of Neu-Ulm records 154 dead, 321 injured and 11,500 homeless there on 4 March. It says the bomb load was only slightly smaller than on 1 March, when 420 aircraft dropped 1,950 high-explosive bombs, 10 blast mines and over 100,000 incendiaries [4]. The two raids must not be confused. No page opened names streets hit in Ulm, fuzes or duds.",
+ "disagreements": [
+  "Aircraft: THOR 402 + 368 + 126 = 896; Combat Chronology 223 + 59 + 75 = 357.",
+  "Marshalling yard: one KAMI record has 75 aircraft; the Combat Chronology adds another 59 from a different force.",
+  "Place: the records name only Ulm; Neu-Ulm across the Danube was also hit."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "US War Department Daily Operational Summary (Mar 45)",
+   "publisher": "US War Department",
+   "origin": "US War Department operational summaries",
+   "kami": "Operational Summary Mar 45, page 430",
+   "supports": "Armoured vehicle plants at Ulm among the targets reached in bad weather",
+   "page": "430"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1085",
+   "supports": "223 B-17s on plant and depot, 59 and 75 on the marshalling yard",
+   "page": "1085"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-04-10302, thor-1945-03-04-10303, thor-1945-03-04-10304",
+   "supports": "Date, depot, Magirus works and marshalling yard, bomb loads"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "Die Angriffe am 1. und 4. März 1945",
+   "publisher": "Stadt Neu-Ulm, Stadtgeschichte",
+   "origin": "Neu-Ulm town history",
+   "url": "https://stadtgeschichte.neu-ulm.de/die-angriffe-am-1-und-4-maerz-1945/",
+   "supports": "Second March raid on Neu-Ulm with casualties",
+   "claims": {
+    "date": "1945-03-04",
+    "place": "Neu-Ulm"
+   },
+   "quote": "Nochmal 154 Tote, 321 Verletzte und 11.500 Obdachlose."
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "8th Air Force mission 863, 4 March 1945",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://www.americanairmuseum.com/archive/mission/863?page=1",
+   "supports": "Ulm marshalling yards and military vehicle plant as targets",
+   "claims": {
+    "date": "1945-03-04",
+    "place": "Ulm",
+    "force": "Eighth AF",
+    "target": "marshalling yards, military vehicle plant"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "War Department summary, Combat Chronology and the Neu-Ulm town history agree on the day and the raid.",
+ "searched": [
+  "Ulm Luftangriff 4. März 1945 Magirus Weststadt Bomben Tote Stadtarchiv Ulm",
+  "4 March 1945 Ulm Magirus ordnance depot B-17 bomb group mission",
+  "Ulm 4. März 1945 Luftangriff Söflingen Magirus-Deutz Donautal Zeugamt"
+ ],
+ "researched": "2026-12-25"
+}

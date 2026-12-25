@@ -1,0 +1,90 @@
+{
+ "eventIds": [
+  "thor-1945-01-02-8903"
+ ],
+ "date": "1945-01-02",
+ "place": "Mannheim",
+ "short": "RAF night raid of 2/3 January 1945 on the I.G. Farben works at Ludwigshafen and Oppau. Mannheim's railways and harbour were hit as well, and a German report counts nine unexploded or time-fuzed bombs. THOR's tonnage is double, its aircraft number too low.",
+ "long": "THOR lists this raid under Mannheim, but with the I.G. Farben chemical works as target [1]. Those works lie on the left bank of the Rhine between Ludwigshafen and Oppau [2]. A forum copy of the Bomber Command diary gives 389 aircraft, mostly Halifaxes, aimed at the two factories, with an estimated 500 high-explosive and 10,000 incendiary bombs inside them; production stopped [4].\n\nThe attack list made for the City of Mannheim has 375 aircraft with 1,130 short tons of high explosive and 232 of incendiaries. Two German sources quoted there speak of 700 high-explosive and 30,000 incendiary bombs. One notes damage at BASF and Oppau; the other gives transport and harbour installations as the main area and counts nine duds or time-fuzed bombs [3]. For ordnance work both banks of the Rhine matter.\n\nTHOR's 2,260 t and 464 t are exactly twice the tonnage in the list, and its 134 aircraft are about a third of the true force [1][3].",
+ "disagreements": [
+  "Place: THOR says Mannheim; the target was the I.G. Farben works at Ludwigshafen and Oppau. Mannheim was hit as well.",
+  "Aircraft: THOR 134, attack list 375, Bomber Command diary 389.",
+  "Tonnage: THOR is exactly double the attack list.",
+  "Aircraft type: THOR says Lancaster; the Bomber Command diary has 351 Halifaxes and 22 Lancasters."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 375,
+   "why": "The Mannheim attack list gives 375, close to the 389 of the Bomber Command diary; THOR has 134.",
+   "sources": [
+    3,
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-02-8903",
+   "supports": "Date and I.G. Farben chemical works as target"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "Foreign Office and Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber’s Baedeker, 2nd edition (1944), page 468",
+   "supports": "Position of the I.G. Farben works on the left bank of the Rhine",
+   "page": "468"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "Mull & Partner for the City of Mannheim",
+   "origin": "Mull & Partner attack list (USSBS data, Stadtarchiv Mannheim, German wartime reports)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "375 aircraft, 1,130 and 232 short tons, damage, nine duds or time-fuzed bombs",
+   "claims": {
+    "date": "1945-01-02",
+    "place": "Mannheim",
+    "force": "RAF Bomber Command",
+    "aircraftCount": 375,
+    "tons": 1362,
+    "target": "chemical works"
+   },
+   "quote": "Schwerpunkt: Verkehrs- und Hafenanlagen.",
+   "page": "annex, attack list"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "RAF Bomber Command Diary, January 1945",
+   "publisher": "ww2aircraft.net (forum)",
+   "origin": "RAF Bomber Command campaign diary",
+   "url": "https://ww2aircraft.net/forum/threads/raf-bomber-command-diary-jan-1945.635",
+   "supports": "389 aircraft on the two I.G. Farben factories, 2/3 January 1945",
+   "claims": {
+    "date": "1945-01-02",
+    "place": "Ludwigshafen and Oppau",
+    "force": "RAF Bomber Command",
+    "aircraft": "Halifax, Lancaster, Mosquito",
+    "aircraftCount": 389,
+    "target": "I.G. Farben chemical factories"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and German wartime reports quoted in the attack list agree on night, force and works.",
+ "searched": [
+  "Luftangriffe auf Mannheim Zweiter Weltkrieg 1. März 1945 19. Oktober 1944 23. September 1943 Marchivum Chronik",
+  "Bomber Command 2/3 January 1945 Ludwigshafen 389 aircraft IG Farben Oppau"
+ ],
+ "researched": "2026-12-25"
+}

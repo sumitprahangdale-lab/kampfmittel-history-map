@@ -1,0 +1,80 @@
+{
+ "eventIds": [
+  "carter-1944-12-09-565-51"
+ ],
+ "date": "1944-12-09",
+ "place": "Stuttgart area airfields (not named)",
+ "short": "The two airfields that this chronology leaves unnamed were Böblingen (94 B-17s) and Echterdingen (25 B-17s), attacked on 9 December 1944. One bomb group reports that its bombs fell mostly in fields between Böblingen airfield and the Sindelfingen works.",
+ "long": "This record quotes a chronology that speaks only of two airfields near Stuttgart. The expanded chronology names them for Mission 743: 94 B-17s attacked Böblingen and 25 Echterdingen, using G-H radar equipment, while 262 hit the Untertürkheim marshalling yard [2]. The American Air Museum lists the same two airfields and the yard for that mission [4]. The US War Department summary confirms railway yards, airfields and towns in the Stuttgart area as targets [1].\n\nThe 457th Bomb Group, sent to the Böblingen airfield, bombed through about seven tenths cloud. Most bombs of one squadron fell in fields between the north-western edge of the airfield and the already destroyed Daimler-Benz works at Sindelfingen, with about ten scattered hits on the landing ground. Another squadron covered open fields at its south-western end [3]. For ordnance work this means that the surrounding fields matter as much as the airfield.\n\nThe present point at Echterdingen fits the smaller of the two attacks only. The same raid is also in KAMI under Stuttgart and Böblingen for this day, so this record is probably a duplicate. No page opened names bomb types or fuzes.",
+ "disagreements": [
+  "Position: the point at Echterdingen covers only 25 of 119 aircraft; 94 attacked Böblingen."
+ ],
+ "suggestions": [
+  {
+   "field": "summary",
+   "to": "94 B-17s bombed Böblingen airfield and 25 Echterdingen airfield, through cloud with G-H radar equipment",
+   "why": "The expanded chronology names the two airfields.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "US War Department Daily Operational Summary (Dec 44)",
+   "publisher": "US War Department",
+   "origin": "US War Department operational summaries",
+   "kami": "Operational Summary Dec 44, page 280",
+   "supports": "Escorted 8th Air Force bombers attacked railway yards, airfields and towns in the Stuttgart area",
+   "page": "280"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 399",
+   "supports": "94 B-17s Böblingen, 25 Echterdingen, 262 Untertürkheim yard",
+   "page": "399"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Mission No. 157, 9 December 1944",
+   "publisher": "457th Bomb Group Association",
+   "origin": "457th Bomb Group records",
+   "url": "https://457thbombgroupassoc.org/?p=37277",
+   "supports": "Target Böblingen airfield, position of the bomb patterns",
+   "claims": {
+    "date": "1944-12-09",
+    "place": "Stuttgart-Böblingen airfield",
+    "target": "airfield"
+   },
+   "quote": "about ten scattered hits on the landing ground itself"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission 743, 9 December 1944",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://americanairmuseum.com/mission/453?page=4",
+   "supports": "Both airfields and the Untertürkheim yard as targets",
+   "claims": {
+    "date": "1944-12-09",
+    "place": "Stuttgart/Böblingen and Stuttgart/Echterdingen",
+    "force": "Eighth AF",
+    "target": "airfields"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The expanded chronology names both airfields, and the War Department summary and a unit account confirm the attack.",
+ "searched": [
+  "Echterdingen Flugplatz Luftangriff 9. Dezember 1944 Böblingen Flugplatz Bomben B-17"
+ ],
+ "researched": "2026-12-25"
+}

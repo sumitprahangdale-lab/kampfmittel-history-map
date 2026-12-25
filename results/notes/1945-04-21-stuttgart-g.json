@@ -1,0 +1,58 @@
+{
+ "eventIds": [
+  "gr-19450421-2011"
+ ],
+ "date": "1945-04-21",
+ "place": "Stuttgart",
+ "short": "French troops entered Stuttgart on 21 April 1945 while the US 100th Division came close from the north-east. A local newspaper and the division's history support the official chronology. Americans marched into Luginsland on 22 April.",
+ "long": "The US Army chronology has the French 5th Armored Division entering Stuttgart on 21 April 1945, while the US 100th Division came to within two miles of the city [1]. The Stuttgarter Zeitung agrees on the day: French North African troops entered on 21 April, and French orders were posted in the city that same day. When French troops already stood in Degerloch, the German commander withdrew [3].\n\nThe American side stayed at the edge. The history of the 100th Division describes its units moving south towards the Neckar and finding two bridges over the Rems at Waiblingen intact. On 22 April Esslingen surrendered [2]. The newspaper says the Americans marched into the Luginsland district on 22 April [3].\n\nNo source opened in this run describes air attacks, shelling or the types of ammunition used in the city on 21 April. The point in the city centre stands for the whole city, not for a place of fighting.",
+ "disagreements": [],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "US Army Chronology 1941-1945",
+   "publisher": "US Army Center of Military History",
+   "origin": "US Army chronology",
+   "kami": "gr-19450421-2011",
+   "supports": "French enter Stuttgart; 100th Division within 2 miles"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "The End of the War (chapter of the 100th Infantry Division history)",
+   "publisher": "George C. Marshall Foundation",
+   "origin": "100th Infantry Division history",
+   "url": "https://marshallfoundation.org/100th-infantry/wp-content/uploads/sites/27/2014/06/TheEndoftheWar_000.pdf",
+   "supports": "Advance towards the Neckar, intact Rems bridges at Waiblingen, French advance into Stuttgart, Esslingen surrendered",
+   "claims": {
+    "place": "Stuttgart, Waiblingen, Esslingen",
+    "force": "US 100th Infantry Division"
+   },
+   "quote": "found two bridges across the Rems River intact in Waiblingen",
+   "page": "187-188"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Ende des Zweiten Weltkriegs in Stuttgart: drei furchtbare Tage im April",
+   "publisher": "Stuttgarter Zeitung",
+   "origin": "Stuttgarter Zeitung",
+   "url": "https://www.stuttgarter-zeitung.de/lokales/stuttgart/ende-des-zweiten-weltkriegs-in-stuttgart-drei-furchtbare-tage-im-april-79218098.html",
+   "supports": "French entry on 21 April, Americans in Luginsland on 22 April",
+   "claims": {
+    "date": "1945-04-21",
+    "place": "Stuttgart",
+    "force": "French troops"
+   },
+   "quote": "Noch am 21. April hängen Plakate aus"
+  }
+ ],
+ "rating": "strong",
+ "why": "The official chronology and the local newspaper agree independently on date, place and force.",
+ "searched": [
+  "100th Infantry Division 397th Infantry Köngen Winnenden April 1945 Neckar Stuttgart 398th Infantry"
+ ],
+ "researched": "2026-12-25"
+}

@@ -1,0 +1,97 @@
+{
+ "eventIds": [
+  "thor-1944-01-07-5647",
+  "cart-1944-01-07-1072-1"
+ ],
+ "date": "1944-01-07",
+ "place": "Ludwigshafen",
+ "short": "On 7 January 1944, 420 US heavy bombers attacked the I.G. Farben works at Ludwigshafen by pathfinder flares through complete cloud, so nobody saw where the bombs fell. Mannheim was hit as well. THOR's tonnage is about twice too high.",
+ "long": "The Combat Chronology counts 351 B-17s and 69 B-24s on the I.G. Farben plant at Ludwigshafen, 420 in all [1]. The American Air Museum has the same number and 1,000.86 T of bombs [4]. The regional attack list gives 403 aircraft and 1,064 short tons [3].\n\nTHOR has 2,235 t, more than twice that. Its 1,088 t of high explosive are exactly double the 544 short tons in the list [2][3]. THOR's target, a power plant, may mean the one inside the I.G. Farben works, which the Bomber's Baedeker describes; this is only a reading.\n\nThe bombs were dropped on pathfinder flares. The 392nd Bomb Group reports complete cloud and results that could not be observed; it carried 500 lb incendiary clusters [5]. A German report quoted in the list times an attack on Mannheim, across the Rhine, at 11:35 to 12:20, and a local record there counts 250 high-explosive and 6,000 stick incendiary bombs [3]. A wide scatter over both cities is therefore documented, but the places are not. No source names fuzes or duds.",
+ "disagreements": [
+  "Tonnage: THOR 2,235 t; attack list 1,064 short tons; American Air Museum 1,000.86 T.",
+  "Aircraft: Combat Chronology 420, attack list 403."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 629",
+   "supports": "351 B-17s and 69 B-24s on the I.G. Farben plant",
+   "page": "629"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-01-07-5647",
+   "supports": "Date and power plant as target"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "Mull & Partner for the City of Mannheim",
+   "origin": "Mull & Partner attack list (USSBS data, Stadtarchiv Mannheim, German wartime reports)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "403 aircraft, 544 and 520 short tons; attack on Mannheim 11:35 to 12:20",
+   "claims": {
+    "date": "1944-01-07",
+    "place": "Ludwigshafen",
+    "force": "Eighth AF",
+    "aircraftCount": 403,
+    "tons": 1064,
+    "target": "city area"
+   },
+   "quote": "11:35 - 12:20 Uhr, Angriff auf Mannheim.",
+   "page": "annex, attack list"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission 178, 7 January 1944",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://www.americanairmuseum.com/mission/1579",
+   "supports": "420 effective aircraft, 1,000.86 T, I.G. Farben plant",
+   "claims": {
+    "date": "1944-01-07",
+    "place": "Ludwigshafen",
+    "force": "Eighth AF",
+    "aircraft": "B-17, B-24",
+    "aircraftCount": 420,
+    "tons": 1000.86,
+    "target": "I.G. Farben plant"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Mission #24, Ludwigshafen, 7 January 1944",
+   "publisher": "392nd Bomb Group (b24.net)",
+   "origin": "392nd Bomb Group records",
+   "url": "https://www.b24.net/MM010744.htm",
+   "supports": "Bombed on flares through complete cloud, incendiary clusters",
+   "claims": {
+    "date": "1944-01-07",
+    "place": "Ludwigshafen",
+    "aircraft": "B-24",
+    "target": "chemical plant"
+   },
+   "quote": "The bomb load was 12 ANM-50 500-pound incendiary bomb clusters."
+  }
+ ],
+ "rating": "strong",
+ "why": "Combat Chronology, German reports in the attack list and a unit account agree on date, force and target.",
+ "searched": [
+  "Luftangriffe Ludwigshafen I.G. Farben 30. Dezember 1943 7. Januar 1944 31. Juli 1944 8. September 1944 5. November 1944 Stadtarchiv",
+  "Ludwigshafen Kampfmittelvorerkundung Luftbildauswertung Angriffsliste",
+  "American Air Museum mission Ludwigshafen 7 January 1944"
+ ],
+ "researched": "2026-12-25"
+}

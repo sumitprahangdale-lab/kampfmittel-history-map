@@ -1,0 +1,89 @@
+{
+ "eventIds": [
+  "thor-1945-03-01-10165"
+ ],
+ "date": "1945-03-01",
+ "place": "Mannheim",
+ "short": "Large RAF daylight raid on Mannheim on 1 March 1945, 15:05 to 15:45, with firestorms in the centre. A German report counts 3,000 high-explosive bombs, 80 of them time-fuzed, and 40 blast mines. About 460 aircraft took part, not 66.",
+ "long": "This was a daylight attack on the city area. The War Department summary counts 458 escorted RAF heavy bombers on Mannheim [1]; the regional attack list has 466 aircraft [3], and a private site 478 aircraft with skymarking through complete cloud [4]. THOR's 66 aircraft are far too few for its own tonnage [2].\n\nA German Wehrmacht report quoted in the list gives the time as 15:05 to 15:45 and speaks of firestorms in the inner city. It counts 3,000 high-explosive bombs, 80 of them with long-delay fuzes, 40 blast mines and 250,000 to 300,000 incendiaries, with 222 houses destroyed. A local record puts it at 50 mines and names damage to bunkers at Friedrichspark, Paradeplatz, Meerfeldstraße and 48er-Platz [3].\n\nThe 80 bombs with long-delay fuzes are the most important detail for ordnance work: this raid is documented as one that left time-fuzed bombs in the city.\n\nHigh explosive agrees in THOR (930 t) and the list (926 short tons), but incendiaries do not: 1,290 t against 290 short tons, which may be a slip in one digit [2][3].",
+ "disagreements": [
+  "Aircraft: THOR 66, War Department summary 458, attack list 466, private site 478.",
+  "Incendiaries: THOR 1,290 t, attack list 290 short tons.",
+  "Blast mines: 40 in one German report, 50 in another."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 466,
+   "why": "The attack list gives 466 and the War Department summary 458; THOR has 66.",
+   "sources": [
+    1,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "US War Department Daily Operational Summary (Mar 45)",
+   "publisher": "US War Department",
+   "origin": "US War Department operational summaries",
+   "kami": "Operational Summary Mar 45, page 461",
+   "supports": "458 escorted RAF heavy bombers attacked Mannheim on 1 March",
+   "page": "461"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-01-10165",
+   "supports": "Date, city area, tonnages"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "Mull & Partner for the City of Mannheim",
+   "origin": "Mull & Partner attack list (USSBS data, Stadtarchiv Mannheim, German wartime reports)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "466 aircraft, 926 and 290 short tons, time, bomb numbers, 80 long-delay fuzes, places",
+   "claims": {
+    "date": "1945-03-01",
+    "place": "Mannheim",
+    "force": "RAF Bomber Command",
+    "aircraftCount": 466,
+    "tons": 1216,
+    "target": "city area"
+   },
+   "quote": "3000 Sprengbomben (80 LZZ), 40 Minenbomben",
+   "page": "annex, attack list"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "RAF Bomber Command, last large-scale raid on Mannheim, 1 March 1945",
+   "publisher": "backtonormandy.org (private site)",
+   "origin": "RAF Bomber Command campaign diary",
+   "url": "https://backtonormandy.org/the-history/air-force-operations/airplanes-in-actions/lancaster/16036-raf-bomber-command-372-lancasters-last-large-scale-raid-on-mannheim-1-march-1945.html",
+   "supports": "478 aircraft, general attack on the city, complete cloud",
+   "claims": {
+    "date": "1945-03-01",
+    "place": "Mannheim",
+    "force": "RAF Bomber Command",
+    "aircraft": "Lancaster, Halifax, Mosquito",
+    "aircraftCount": 478,
+    "target": "city area"
+   },
+   "quote": "This was a general attack on the city area"
+  }
+ ],
+ "rating": "strong",
+ "why": "War Department summary, THOR and German wartime reports agree on date, place and force.",
+ "searched": [
+  "Luftangriffe auf Mannheim Zweiter Weltkrieg 1. März 1945 19. Oktober 1944 23. September 1943 Marchivum Chronik"
+ ],
+ "researched": "2026-12-25"
+}
