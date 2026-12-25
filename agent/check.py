@@ -57,6 +57,12 @@ def main():
         if r.get("locPrecision") not in ("site", "town", "area"): bad.append(f"new/{k}: locPrecision must be site, town or area")
         if r.get("rating") not in ("strong", "moderate"): bad.append(f"new/{k}: a new event needs rating strong or moderate, otherwise leave it out")
         if not r.get("summary"): bad.append(f"new/{k}: summary is missing")
+        cp, pm = r.get("confidence"), r.get("plusMinusM")
+        if str(r.get("researched", "")) >= "2026-12-25" or cp is not None or pm is not None:
+            if not (isinstance(cp, int) and 0 <= cp <= 100): bad.append(f"new/{k}: confidence must be a whole number from 0 to 100")
+            elif cp > 80 and r.get("rating") != "strong": bad.append(f"new/{k}: confidence over 80 needs rating strong")
+            if not (isinstance(pm, (int, float)) and pm >= 100): bad.append(f"new/{k}: plusMinusM must be the metres the true spot can be away, at least 100")
+            elif pm <= 500 and r.get("locPrecision") != "site": bad.append(f"new/{k}: plusMinusM up to 500 needs locPrecision site (a named street, works, building or square)")
         twin = [e["id"] for e in ev if e["date"] == r.get("date") and km(e["lat"], e["lon"], r["lat"], r["lon"]) < 5 and kind(e) == kind(r)]
         if twin: bad.append(f"new/{k}: already in KAMI as {twin[0]}; write a note for that event instead")
     fac = results("sites"); A = sites()
@@ -74,6 +80,10 @@ def main():
             if bs not in BASIS: bad.append(f"sites/{k}: position basis must be one of {list(BASIS)}")
             elif not isinstance(pm, (int, float)) or pm < BASIS[bs]: bad.append(f"sites/{k}: plusMinusM must be a number of metres, at least {BASIS[bs]} for basis {bs}")
             if cf not in ("high", "medium", "low"): bad.append(f"sites/{k}: position confidence must be high, medium or low")
+            pc = p.get("confidencePct")
+            if pc is not None or str(r.get("researched", "")) >= "2026-12-25":
+                if not (isinstance(pc, int) and 0 <= pc <= 100): bad.append(f"sites/{k}: position confidencePct must be a whole number from 0 to 100")
+                elif pc > 80 and cf != "high": bad.append(f"sites/{k}: confidencePct over 80 needs confidence high")
             used = [s for s in r.get("sources") or [] if s.get("n") in (p.get("sources") or [])]; good = [s for s in used if s.get("tier") in ("A", "B", "C")]
             if cf == "high" and not (good and len({s.get("origin") for s in used}) >= 2 and bs in ("coordinates", "address", "map")): bad.append(f"sites/{k}: high confidence needs two independent sources, one of them tier A to C, and basis coordinates, address or map")
             if cf == "medium" and not good: bad.append(f"sites/{k}: medium confidence needs a tier A to C source")
@@ -87,7 +97,7 @@ def main():
     os.makedirs(RES, exist_ok=True); dump = lambda n, o: json.dump(o, open(os.path.join(RES, n), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     dump("state.json", st); dump("new.json", list({**r, "id": "res-" + k} for k, r in new.items()))
     dump("index.json", {"updated": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="minutes"), "groups": len(G), "towns": len(st["towns"]), "nsites": len(A),
-        "sites": {k: {"name": r["name"], "what": r["what"], "rating": r["rating"], "nsrc": len(r["sources"]), "pos": {x: r["position"][x] for x in ("lat", "lon", "plusMinusM", "confidence")} if r.get("position") else None, "on": r["researched"]} for k, r in fac.items()},
+        "sites": {k: {"name": r["name"], "what": r["what"], "rating": r["rating"], "nsrc": len(r["sources"]), "pos": {x: r["position"][x] for x in ("lat", "lon", "plusMinusM", "confidence", "confidencePct") if x in r["position"]} if r.get("position") else None, "on": r["researched"]} for k, r in fac.items()},
         "notes": {k: {"ids": r["eventIds"], "date": r["date"], "place": r["place"], "short": r["short"], "rating": r["rating"], "nsrc": len(r["sources"]), "sugg": len(r.get("suggestions") or []), "on": r["researched"]} for k, r in notes.items()}})
     print(f"ok: {len(notes)} notes, {len(new)} new events, {len(fac)} facilities, {len(st['towns'])} towns searched")
 main()

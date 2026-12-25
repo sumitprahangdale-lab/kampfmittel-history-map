@@ -163,7 +163,7 @@ async function loadGuide(){
     BK.sites=BK.t.flatMap(t=>t.sites); BK.sites.forEach(x=>BK.byId.set(x.id,x));
     /* sites the book places only at the town, but with a street: placed on that street (OpenStreetMap, data/baedeker_streets.json) */
     if (st&&st.sites) for (const [id,[la,lo,pm,nm,gen]] of Object.entries(st.sites)){ const x=BK.byId.get(id); if(x&&x.how==="t"){ x.lat=la; x.lon=lo; x.how="s"; x.pm=pm; x.by=nm; x.gen=!!gen; } }
-    POI.applyPos(); if(typeof TL!=="undefined"){ TL.init(BK.t,POI.err); mergeEvents(); } }
+    POI.applyPos(); window.AUTO&&AUTO.applySites(); if(typeof TL!=="undefined"){ TL.init(BK.t,POI.err); mergeEvents(); } }
   BK.refs=r||[]; BK.failed=!b; renderRefs(); POI.panel(); drawGuide(); renderSoon();
 }
 setTimeout(loadGuide,1500);

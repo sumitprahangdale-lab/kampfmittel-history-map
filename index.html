@@ -1223,7 +1223,7 @@ header.top{flex-wrap:nowrap}header.top .sub{white-space:nowrap;overflow:hidden;t
 </div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
-<script>window.APP_VERSION="20261224-2330"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
+<script>window.APP_VERSION="20261225-0200"; window.V=u=>u+(u.includes("?")?"&":"?")+"v="+window.APP_VERSION;</script>
 <script src="config.js"></script>
 <script src="backend.js?v=20261223h"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
@@ -4127,7 +4127,7 @@ async function loadStatic(){
 function mergeEvents(){
   const db = new Map(S.dbEvents.map(e=>[e._id,e]));
   const out = [];
-  for (const e of S.staticEvents){ const o=db.get(e._id); if(o){ db.delete(e._id); if(!o.deleted) out.push({...e,...o,_static:true}); } else out.push(e); }
+  for (const e of [...S.staticEvents,...(typeof AUTO!=="undefined"?AUTO.events():[])]){ const o=db.get(e._id); if(o){ db.delete(e._id); if(!o.deleted) out.push({...e,...o,_static:true}); } else out.push(e); }
   for (const e of db.values()) if(!e.deleted) out.push(KHM.isLocal?.("events",e._id)?{...e,_mine:true}:e);
   S.seaDb = out.filter(e=>e.sea); // events at sea belong to the Offshore Study Desk
   S.events = TL.apply(out.filter(e=>!e.sea)); S.evVer++; S.mineCount = S.events.filter(e=>e._mine).length;
@@ -4159,7 +4159,7 @@ function subscribe(col, onDocs){
   try{ const c = user ? await user.can("data.write") : null; S.canWrite = c!==false; }catch{ S.canWrite=true; }
   subscribe("events", docs=>{ S.dbEvents=docs; S.loaded.db=true; mergeEvents(); });
   subscribe("sources", docs=>{ S.sources=Object.fromEntries(docs.map(d=>[d._id,d])); renderSources(); renderSoon(); if (typeof SEA!=="undefined") SEA.refresh(); });
-  subscribe("rules", docs=>{ S.rules=Object.fromEntries(docs.map(d=>[d._id,d])); if(window.POI) POI.applyPos(); });
+  subscribe("rules", docs=>{ S.rules=Object.fromEntries(docs.map(d=>[d._id,d])); if(window.POI) POI.applyPos(); if(window.AUTO&&AUTO.ready){ AUTO.applySites(); mergeEvents(); } });
   subscribe("glossary", docs=>{ S.gloss=Object.fromEntries(docs.map(d=>[d._id,d])); S.glossVer=(S.glossVer||0)+1; if(REV.bot==="gloss"&&document.body.classList.contains("reviewing")){ revRenderLeft(); if(GLV.sel&&GLV.sel!=="__new") glossShow(); } });
   subscribe("ordnance", docs=>{ S.ord=docs; renderDict(); renderSources(); renderSoon(); });
   claude.use("sample").then(s=>{ S.sample=s; renderSoon(); renderSources(); renderAuth(); });
@@ -4167,11 +4167,12 @@ function subscribe(col, onDocs){
   claude.use("assets").then(a=>{ S.assets=a; if(!a) $("#srchint").textContent=""; });
 })();
 </script>
-<script src="targets.js?v=20261224d"></script>
+<script src="targets.js?v=20261225a"></script>
 <script src="offshore.js?v=20261224b"></script>
 <script src="research.js?v=20261224g"></script>
 <script src="xcheck.js?v=20261224b"></script>
 <script src="layout.js?v=20261224g"></script>
-<script src="agents.js?v=20261224f"></script>
+<script src="auto.js?v=20261225a"></script>
+<script src="agents.js?v=20261225a"></script>
 </body>
 </html>
