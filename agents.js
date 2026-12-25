@@ -37,6 +37,14 @@ var AGENTS=(()=>{
     if (id==="find") return neu.map(e=>({on:e.researched,title:`${e.date} · ${e.place}`,text:e.short||e.summary,rating:e.rating,meta:`${(e.sources||[]).length} sources · ${esc(e.force||"")}`,act:"new",key:e.id}));
     return Object.entries(ix.sites||{}).map(([k,s])=>({on:s.on,title:s.name,text:s.what,rating:s.rating,meta:`${s.nsrc||0} sources${s.pos?` · position ±${s.pos.plusMinusM>=1000?(s.pos.plusMinusM/1000)+" km":s.pos.plusMinusM+" m"}, ${s.pos.confidence} confidence`:" · no exact position found"}`,act:"site",key:k}));
   }
+  const autoL=id=>{ if(typeof AUTO==="undefined"||!AUTO.ready) return null; const l=AUTO.list;
+    return id==="find"?l.events.map(e=>({id:e._id,title:`${e.date} · ${e.place}`,conf:e.autoConf,pm:e.autoPm,kind:"event"}))
+      :id==="sites"?Object.entries(l.sites).map(([k,x])=>({id:k,title:x.name,conf:x.pos.confidencePct,pm:x.pos.plusMinusM,kind:"site"})):null; };
+  const autoN=id=>{ const l=autoL(id); return l?l.filter(x=>!AUTO.off(x.id)).length:null; };
+  function autoBox(){
+    const l=autoL(cur); if(!l) return "";
+    return `<span class="lbl">On the public map automatically · over ${AUTO.MIN} % sure and within ${AUTO.MAXM} m</span>${l.length?l.map(x=>`<div class="find"><b>${esc(x.title)}</b><span class="hint">${x.conf} % sure · within ${x.pm} m${AUTO.off(x.id)?" · taken off the map":""}</span><div class="row">${AUTO.off(x.id)?`<button class="btn" data-agback="${esc(x.id)}">Put back on the map</button>`:`<button class="btn" data-agoff="${esc(x.id)}" data-agkind="${x.kind}">Take off the map</button>`}</div></div>`).join(""):`<span class="hint">None yet. From now on the agents rate every result from 0 to 100 %; results over ${AUTO.MIN} % that they place within ${AUTO.MAXM} m appear here and on the map without your review.</span>`}`;
+  }
   function card(a){
     const l=items(a.id), r=runs(commits[a.id]||[]), last=r[0], n=next(a.at), hrs=Math.round((n-Date.now())/36e5*10)/10, stale=!last||Date.now()-new Date(last.end)>36*3600e3;
     const byR={}; l.forEach(x=>byR[x.rating]=(byR[x.rating]||0)+1);
@@ -46,6 +54,7 @@ var AGENTS=(()=>{
       <span class="agbig">${l.length}<small> collected</small></span>
       <span class="agrow">${Object.entries(RT).filter(([k])=>byR[k]).map(([k,v])=>`<span style="color:var(${v[1]})">${byR[k]} ${v[0].toLowerCase()}</span>`).join(" · ")||"&nbsp;"}</span>
       <span class="hint">${last?`Last saved ${fmt(last.start)}${last.c.length>1&&new Date(last.end)-new Date(last.start)>=60e3?`–${new Date(last.end).toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit",timeZone:"Europe/Berlin"})}`:""} · ${last.c.length} save${last.c.length>1?"s":""}`:"No run recorded yet"}</span>
+      ${autoN(a.id)!=null?`<span class="hint"><b>${autoN(a.id)}</b> put on the public map automatically</span>`:""}
       ${stale?`<span class="hint" style="color:var(--warn)">No results in the last night.</span>`:""}</button>`;
   }
   function detail(){
@@ -58,7 +67,7 @@ var AGENTS=(()=>{
         ${r.length?r.slice(0,10).map(x=>`<details class="agrun"><summary><b>Night of ${new Date(x.night+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short"})}</b> · from ${fmt(x.start)} · ${x.c.length} save${x.c.length>1?"s":""}</summary>${x.c.map(c=>`<span class="hint"><span class="mono">${new Date(c.date).toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit",timeZone:"Europe/Berlin"})}</span> ${esc(c.msg.replace(/^Research:\s*/,""))}</span>`).join("")}</details>`).join(""):`<span class="hint">No runs found. GitHub may be limiting requests; try again in an hour.</span>`}
         ${towns.length?`<span class="lbl" style="margin-top:10px">Towns searched</span><span class="hint">${towns.map(([t,d])=>`${esc(t[0].toUpperCase()+t.slice(1))} (${day(d)})`).join(", ")}</span>`:""}
         <span class="hint" style="margin-top:10px">Results wait on the research branch. Nothing reaches visitors until you accept or publish it.</span></div>
-      <div class="agcol aglist">${Object.keys(groups).length?Object.entries(groups).map(([d,xs])=>`<span class="lbl">Collected ${d==="undated"?"(no date)":day(d)} · ${xs.length}</span>${xs.slice(0,80).map(x=>`<div class="find"><b>${esc(x.title)}</b><div class="meta-line">${pill(x.rating)}<span class="hint">${esc(x.meta)}</span></div><span>${esc(x.text||"")}</span><div class="row"><button class="btn" data-ago="${x.act}" data-agk="${esc(x.key)}">${x.act==="site"?"Read on the map":x.act==="new"?"Show on the map":"Open the event"}</button></div></div>`).join("")}`).join(""):`<span class="hint">Nothing collected yet.</span>`}</div></div>`;
+      <div class="agcol aglist">${autoBox()}${Object.keys(groups).length?Object.entries(groups).map(([d,xs])=>`<span class="lbl">Collected ${d==="undated"?"(no date)":day(d)} · ${xs.length}</span>${xs.slice(0,80).map(x=>`<div class="find"><b>${esc(x.title)}</b><div class="meta-line">${pill(x.rating)}<span class="hint">${esc(x.meta)}</span></div><span>${esc(x.text||"")}</span><div class="row"><button class="btn" data-ago="${x.act}" data-agk="${esc(x.key)}">${x.act==="site"?"Read on the map":x.act==="new"?"Show on the map":"Open the event"}</button></div></div>`).join("")}`).join(""):`<span class="hint">Nothing collected yet.</span>`}</div></div>`;
   }
   function paint(){
     if (!dlg||dlg.hidden) return;
@@ -66,6 +75,8 @@ var AGENTS=(()=>{
     dlg.querySelector("#ag-body").innerHTML=`<div class="agcards">${LIST.map(card).join("")}</div>${detail()}`;
     dlg.querySelectorAll("[data-ag]").forEach(b=>b.onclick=()=>{ cur=b.dataset.ag; paint(); });
     dlg.querySelectorAll("[data-ago]").forEach(b=>b.onclick=()=>go(b.dataset.ago,b.dataset.agk));
+    dlg.querySelectorAll("[data-agoff]").forEach(b=>b.onclick=async()=>{ b.disabled=true; try{ await AUTO.takeOff(b.dataset.agoff,b.dataset.agkind); toast("Taken off the map for everyone."); }catch{ toast("Could not be saved."); } setTimeout(paint,800); });
+    dlg.querySelectorAll("[data-agback]").forEach(b=>b.onclick=async()=>{ b.disabled=true; try{ await AUTO.putBack(b.dataset.agback); toast("Back on the map."); }catch{ toast("Could not be saved."); } setTimeout(paint,800); });
   }
   function go(kind,k){
     if (kind==="site"){ const x=window.BK&&BK.byId?.get(k); if(!x) return toast("Turn on “Show on the map” under Historical targets first."); close(); map.flyTo([x.lat,x.lon],14,{duration:.6}); setTimeout(()=>POI.detail(x),700); return; }
