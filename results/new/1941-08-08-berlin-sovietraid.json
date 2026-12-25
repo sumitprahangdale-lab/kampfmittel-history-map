@@ -1,0 +1,61 @@
+{
+ "date": "1941-08-08",
+ "place": "Berlin",
+ "lat": 52.5247,
+ "lon": 13.4054,
+ "locPrecision": "area",
+ "missionClass": "medium",
+ "targetType": "city area",
+ "force": "Soviet naval aviation",
+ "aircraft": "DB-3",
+ "summary": "First Soviet air raid on Berlin: 15 DB-3 bombers took off from the island of Saaremaa, and only part of them reached the city.",
+ "short": "In the night of 7 to 8 August 1941 Soviet DB-3 bombers from the island of Saaremaa bombed Berlin for the first time. Fifteen took off; one source says that five reached the city. KAMI has only RAF attacks for this month.",
+ "long": "Two articles describe the raid. Fifteen DB-3 bombers of a naval torpedo regiment took off on 7 August 1941 from airfields on Saaremaa (Ösel) in the Baltic Sea and flew to Berlin; the attack fell into the night of 7 to 8 August [1][2]. One article relies on the memoirs of the Soviet navy commander Kuznetsov. It says that five of the aircraft made it to Berlin and dropped their bombs, that others bombed suburbs and Stettin, and that German radio at first took the attackers for British aircraft [2]. The other article calls the damage minor and gives a bomb load of 500 kg [1].\n\nMore raids followed until early September 1941; no opened page gives their days. No source names a street or district that was hit, so the map position is only the city as a whole. The type of the bombs is not stated.",
+ "disagreements": [
+  "Aircraft over Berlin: five in [2]; [1] speaks only of the 15 that took off.",
+  "End of the raids: 5 September in [2], October in [1]."
+ ],
+ "rating": "moderate",
+ "why": "Two independent press articles agree on night, base, type and number sent; neither names a place that was hit.",
+ "searched": [
+  "sowjetischer Luftangriff Berlin August 1941 7./8. August 1941 Bomben Berlin sowjetische Bomber Orte getroffen"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "C",
+   "title": "In August 1941 an Allied Power Bombed Berlin, but it Might not be Who You Think",
+   "publisher": "The Aviationist",
+   "origin": "The Aviationist (Darrick Leiker)",
+   "url": "https://theaviationist.com/2024/07/07/in-august-1941-an-allied-power-bombed-berlin-but-it-might-not-be-who-you-think/",
+   "supports": "15 DB-3T from Saaremaa, take-off on 7 August at 21:00, minor damage",
+   "claims": {
+    "date": "1941-08-07",
+    "place": "Berlin",
+    "force": "1st Torpedo Bomber Regiment",
+    "aircraft": "DB-3T",
+    "aircraftCount": 15
+   }
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Why did Soviet pilots bomb Berlin when the Nazis were at Moscow's gates?",
+   "publisher": "Russia Beyond",
+   "origin": "memoirs of Admiral Kuznetsov",
+   "url": "https://www.rbth.com/history/328995-soviet-pilots-bomb-berlin",
+   "supports": "15 DB-3 sent, five over Berlin, early hours of 8 August",
+   "quote": "Five Soviet planes made it to Berlin and dropped bombs",
+   "claims": {
+    "date": "1941-08-08",
+    "place": "Berlin",
+    "force": "Soviet naval aviation",
+    "aircraft": "DB-3",
+    "aircraftCount": 5
+   }
+  }
+ ],
+ "researched": "2026-12-25",
+ "confidence": 65,
+ "plusMinusM": 15000
+}

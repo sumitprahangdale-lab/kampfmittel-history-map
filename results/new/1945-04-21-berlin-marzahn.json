@@ -1,0 +1,56 @@
+{
+ "missionClass": "ground",
+ "force": "Red Army",
+ "disagreements": [
+  "KAMI's US chronology dates the entry into Berlin to 23 April 1945."
+ ],
+ "searched": [
+  "Schlacht um Berlin April 1945 Bezirk Chronologie Artilleriebeschuss Stadtzentrum Teltowkanal Tempelhof Museum Bezirksamt",
+  "Kriegsende 1945 Berlin Bezirksmuseum Spandau Reinickendorf Tempelhof Neukölln Steglitz April 1945 Brücke gesprengt Teltowkanal Kämpfe"
+ ],
+ "date": "1945-04-21",
+ "place": "Berlin-Marzahn",
+ "lat": 52.5447,
+ "lon": 13.5644,
+ "locPrecision": "town",
+ "targetType": "city edge",
+ "summary": "Soviet troops crossed the outer defence ring and entered the city area of Berlin at Marzahn.",
+ "short": "Soviet troops first entered the city area of Berlin on 21 April 1945, at Marzahn, then part of Lichtenberg. KAMI's only record of the Soviet entry is dated 23 April and stands in the city centre.",
+ "long": "Two institutions describe the same step. The Bundesarchiv writes that one day after the shelling of 20 April 1945 the Red Army crossed the outer defence ring and reached the edge of the city at Marzahn; from there it moved on towards Weißensee, Hohenschönhausen, Lichtenberg and Mahlsdorf [1]. The museums of Treptow-Köpenick date the first entry into the city area to 21 April, also at Marzahn, which then belonged to Lichtenberg. They add that Buch, Karow, Blankenburg, Blankenfelde and Rahnsdorf were taken on the same day [2].\n\nKAMI's record from a US chronology has Soviet forces entering Berlin on 23 April. The sources here show that this is two days late for the outer districts. Neither names units, weapons, damage or losses at Marzahn, so it is not known how heavy the fighting was there.",
+ "rating": "strong",
+ "why": "Bundesarchiv and district museums agree on place and day.",
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Lagekarte zur Schlacht um Berlin",
+   "publisher": "Bundesarchiv",
+   "origin": "Bundesarchiv",
+   "url": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/dokumente-zur-zeitgeschichte/lagekarte-zur-schlacht-um-berlin/",
+   "supports": "edge of the city reached at Marzahn one day after 20 April",
+   "quote": "Bei Marzahn erreichten die sowjetischen Truppen die Außenbezirke der Stadt",
+   "claims": {
+    "date": "1945-04-21",
+    "place": "Marzahn",
+    "force": "Red Army"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "75 Jahre Kriegsende und Befreiung vom Nationalsozialismus in Treptow-Köpenick",
+   "publisher": "Museen Treptow-Köpenick, Bezirksamt",
+   "origin": "Museen Treptow-Köpenick",
+   "url": "https://www.berlin.de/museum-treptow-koepenick/aktuelles/artikel.920338.php",
+   "supports": "first entry into the city area at Marzahn on 21 April; other districts the same day",
+   "claims": {
+    "date": "1945-04-21",
+    "place": "Marzahn",
+    "force": "Red Army"
+   }
+  }
+ ],
+ "researched": "2026-12-25",
+ "confidence": 88,
+ "plusMinusM": 3000
+}

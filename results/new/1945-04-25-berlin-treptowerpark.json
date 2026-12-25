@@ -1,0 +1,40 @@
+{
+ "missionClass": "ground",
+ "force": "Red Army",
+ "disagreements": [],
+ "searched": [
+  "Schlacht um Berlin April 1945 Bezirk Chronologie Artilleriebeschuss Stadtzentrum Teltowkanal Tempelhof Museum Bezirksamt",
+  "Kriegsende 1945 Berlin Bezirksmuseum Spandau Reinickendorf Tempelhof Neukölln Steglitz April 1945 Brücke gesprengt Teltowkanal Kämpfe"
+ ],
+ "date": "1945-04-25",
+ "place": "Berlin, Treptower Park, Schmollerplatz and Lohmühlenstraße",
+ "lat": 52.4899,
+ "lon": 13.4494,
+ "locPrecision": "town",
+ "targetType": "city area",
+ "summary": "Heavy fighting between the Red Army and Wehrmacht and Waffen-SS around Treptower Park, Schmollerplatz and Lohmühlenstraße, until 26 April.",
+ "short": "Heavy fighting took place around Treptower Park on 25 April 1945. The S-Bahn station fell in the night to 26 April. There was fighting at Schmollerplatz on the 25th and in the Lohmühlenstraße until the 26th.",
+ "long": "The museums of Treptow-Köpenick report heavy fighting between the Red Army on one side and the Wehrmacht and Waffen-SS on the other at Treptower Park [1]. The S-Bahn station Treptower Park was taken in the night of 25 to 26 April 1945; at the same time Soviet troops pushed forward to the Flutgraben. Fighting went on at Schmollerplatz on 25 April, and in the Lohmühlenstraße until 26 April [1].\n\nThe page names no units, no weapons and no losses, so nothing can be said about the ammunition used. KAMI had only one general point in the city centre for the ground fighting in Berlin. The map position is the centre of Alt-Treptow, the district in which the source places these events.",
+ "rating": "moderate",
+ "why": "One district museum source with exact days and named streets.",
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "75 Jahre Kriegsende und Befreiung vom Nationalsozialismus in Treptow-Köpenick",
+   "publisher": "Museen Treptow-Köpenick, Bezirksamt",
+   "origin": "Museen Treptow-Köpenick",
+   "url": "https://www.berlin.de/museum-treptow-koepenick/aktuelles/artikel.920338.php",
+   "supports": "heavy fighting, named places, days",
+   "quote": "Noch am 25. April wurde am Schmollerplatz gekämpft",
+   "claims": {
+    "date": "1945-04-25",
+    "place": "Treptower Park, Schmollerplatz, Lohmühlenstraße",
+    "force": "Red Army, Wehrmacht, Waffen-SS"
+   }
+  }
+ ],
+ "researched": "2026-12-25",
+ "confidence": 75,
+ "plusMinusM": 1500
+}

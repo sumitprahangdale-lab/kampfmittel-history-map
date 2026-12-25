@@ -1,0 +1,54 @@
+{
+ "missionClass": "ground",
+ "force": "Red Army",
+ "disagreements": [],
+ "searched": [
+  "Schlacht um Berlin April 1945 Bezirk Chronologie Artilleriebeschuss Stadtzentrum Teltowkanal Tempelhof Museum Bezirksamt",
+  "Kriegsende 1945 Berlin Bezirksmuseum Spandau Reinickendorf Tempelhof Neukölln Steglitz April 1945 Brücke gesprengt Teltowkanal Kämpfe"
+ ],
+ "date": "1945-04-20",
+ "place": "Berlin, government quarter",
+ "lat": 52.5167,
+ "lon": 13.3668,
+ "locPrecision": "area",
+ "targetType": "city area",
+ "summary": "Soviet artillery began to fire on Berlin; in the evening the first shells fell near the government quarter.",
+ "short": "On 20 April 1945 Soviet artillery began to fire on Berlin. In the evening the first shells fell near the government quarter. KAMI's records for this day name only air attacks.",
+ "long": "The Bundesarchiv's account of the battle dates the start of Soviet artillery fire on Berlin to 20 April 1945, one day before Soviet troops reached the outer districts at Marzahn [1]. A newspaper article on the same day says that in the evening the first Soviet shells came down near the government quarter [2].\n\nNeither source names a street, a calibre or a number of shells, and neither gives losses. The article cites no source for this detail. The map position is only the present district Mitte, which includes the government quarter; it is not a point of impact.",
+ "rating": "moderate",
+ "why": "The Bundesarchiv confirms the shelling and the day; only a newspaper names the area.",
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Lagekarte zur Schlacht um Berlin",
+   "publisher": "Bundesarchiv",
+   "origin": "Bundesarchiv",
+   "url": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/dokumente-zur-zeitgeschichte/lagekarte-zur-schlacht-um-berlin/",
+   "supports": "Soviet artillery began to fire on Berlin on 20 April 1945",
+   "claims": {
+    "date": "1945-04-20",
+    "place": "Berlin",
+    "force": "Red Army"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "publisher": "Berliner Zeitung (Michael Brettin)",
+   "title": "75 Jahre Ende des Zweiten Weltkriegs: Zum Führergeburtstag schickt Stalin Granaten",
+   "origin": "Berliner Zeitung",
+   "url": "https://www.berliner-zeitung.de/article/zum-fuehrergeburtstag-schickt-stalin-granaten-79618",
+   "supports": "first shells near the government quarter in the evening",
+   "quote": "die ersten Granaten sowjetischer Artillerie in der Nähe des Regierungsviertels",
+   "claims": {
+    "date": "1945-04-20",
+    "place": "government quarter",
+    "force": "Soviet artillery"
+   }
+  }
+ ],
+ "researched": "2026-12-25",
+ "confidence": 60,
+ "plusMinusM": 2500
+}

@@ -1,0 +1,40 @@
+{
+ "missionClass": "ground",
+ "force": "Red Army",
+ "disagreements": [],
+ "searched": [
+  "Schlacht um Berlin April 1945 Bezirk Chronologie Artilleriebeschuss Stadtzentrum Teltowkanal Tempelhof Museum Bezirksamt",
+  "Kriegsende 1945 Berlin Bezirksmuseum Spandau Reinickendorf Tempelhof Neukölln Steglitz April 1945 Brücke gesprengt Teltowkanal Kämpfe"
+ ],
+ "date": "1945-04-23",
+ "place": "Berlin-Köpenick, Dammbrücke and Lange Brücke",
+ "lat": 52.4426,
+ "lon": 13.5824,
+ "locPrecision": "town",
+ "targetType": "town and bridges",
+ "summary": "Soviet troops entered Köpenick from two sides; an arch of the Dammbrücke had been blown out.",
+ "short": "Soviet troops reached Köpenick from two sides on 23 April 1945. A witness saw the Dammbrücke with one arch blown out, while troops from Müggelheim crossed the Lange Brücke, which had a bomb hit from an earlier air raid.",
+ "long": "The museums of Treptow-Köpenick describe how Soviet troops reached Köpenick on 23 April 1945 from two sides: from the east by way of Hirschgarten and from the north from Mahlsdorf-Süd [1]. They quote a witness, recorded in 1988: the Dammbrücke was broken, with one arch blown out. Other troops came from Müggelheim over the Lange Brücke. This bridge was still usable but had a bomb hit from an earlier air raid, whose date is not given [1].\n\nThe page does not say who blew up the Dammbrücke, or at what hour; the blast may have been shortly before the 23rd. It names no Soviet unit and no losses. The map position is the centre of Köpenick and not one of the bridges.",
+ "rating": "moderate",
+ "why": "One district museum source; the bridge details rest on a witness recorded in 1988.",
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "75 Jahre Kriegsende und Befreiung vom Nationalsozialismus in Treptow-Köpenick",
+   "publisher": "Museen Treptow-Köpenick, Bezirksamt",
+   "origin": "Museen Treptow-Köpenick",
+   "url": "https://www.berlin.de/museum-treptow-koepenick/aktuelles/artikel.920338.php",
+   "supports": "advance on Köpenick from two sides on 23 April; state of the Dammbrücke and the Lange Brücke",
+   "quote": "die Brücke hatte einen Bombentreffer von einem früheren Luftangriff",
+   "claims": {
+    "date": "1945-04-23",
+    "place": "Köpenick, Dammbrücke and Lange Brücke",
+    "force": "Red Army"
+   }
+  }
+ ],
+ "researched": "2026-12-25",
+ "confidence": 75,
+ "plusMinusM": 1000
+}

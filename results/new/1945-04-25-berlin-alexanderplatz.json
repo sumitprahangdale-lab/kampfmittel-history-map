@@ -1,0 +1,40 @@
+{
+ "missionClass": "ground",
+ "force": "Red Army",
+ "disagreements": [],
+ "searched": [
+  "Schlacht um Berlin April 1945 Bezirk Chronologie Artilleriebeschuss Stadtzentrum Teltowkanal Tempelhof Museum Bezirksamt",
+  "Kriegsende 1945 Berlin Bezirksmuseum Spandau Reinickendorf Tempelhof Neukölln Steglitz April 1945 Brücke gesprengt Teltowkanal Kämpfe"
+ ],
+ "date": "1945-04-25",
+ "place": "Berlin, Alexanderplatz",
+ "lat": 52.52243,
+ "lon": 13.41473,
+ "locPrecision": "site",
+ "targetType": "inner defence ring",
+ "summary": "Soviet troops reached the innermost German defence ring at Alexanderplatz.",
+ "short": "Soviet troops reached the innermost defence ring of Berlin at Alexanderplatz on 25 April 1945, the day on which the city was encircled.",
+ "long": "The Bundesarchiv, which publishes a German situation map of the battle, writes that on 25 April 1945 the Soviet forces met south-west of the city and closed the ring around Berlin. On the same day they reached the innermost defence ring at Alexanderplatz [1].\n\nThe text names no unit, no weapons, no damage and no losses. It says only that the ring was reached, not how long the fighting at the square lasted or when it was taken. The map position is Alexanderplatz itself.",
+ "rating": "moderate",
+ "why": "One Bundesarchiv source with an exact day and place.",
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Lagekarte zur Schlacht um Berlin",
+   "publisher": "Bundesarchiv",
+   "origin": "Bundesarchiv",
+   "url": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/dokumente-zur-zeitgeschichte/lagekarte-zur-schlacht-um-berlin/",
+   "supports": "innermost defence ring reached at Alexanderplatz on the day of the encirclement",
+   "quote": "erreichten sie am Alexanderplatz den innersten Verteidigungsring",
+   "claims": {
+    "date": "1945-04-25",
+    "place": "Alexanderplatz",
+    "force": "Red Army"
+   }
+  }
+ ],
+ "researched": "2026-12-25",
+ "confidence": 75,
+ "plusMinusM": 300
+}

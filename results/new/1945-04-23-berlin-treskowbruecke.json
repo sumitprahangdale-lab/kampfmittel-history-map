@@ -1,0 +1,41 @@
+{
+ "missionClass": "ground",
+ "force": "German troops",
+ "disagreements": [],
+ "searched": [
+  "Schlacht um Berlin April 1945 Bezirk Chronologie Artilleriebeschuss Stadtzentrum Teltowkanal Tempelhof Museum Bezirksamt",
+  "Kriegsende 1945 Berlin Bezirksmuseum Spandau Reinickendorf Tempelhof Neukölln Steglitz April 1945 Brücke gesprengt Teltowkanal Kämpfe"
+ ],
+ "date": "1945-04-23",
+ "place": "Berlin, Treskowbrücke between Niederschöneweide and Oberschöneweide",
+ "lat": 52.4608,
+ "lon": 13.5211,
+ "locPrecision": "town",
+ "targetType": "bridge",
+ "summary": "German troops blew up the Treskowbrücke over the Spree between Niederschöneweide and Oberschöneweide.",
+ "short": "German troops blew up the Treskowbrücke between Niederschöneweide and Oberschöneweide on 23 April 1945. Soviet troops reached Oberschöneweide on the following day. KAMI had no bridge demolition here.",
+ "long": "The museums of Treptow-Köpenick state that German troops blew up the Treskowbrücke, the bridge between Niederschöneweide and Oberschöneweide, on 23 April 1945 [1]. A timber footbridge made a crossing possible again from July 1945. Soviet troops, coming from Köpenick, reached Oberschöneweide on 24 April; on 24 April they also completed the capture of Altglienicke, Plänterwald and Johannisthal [1].\n\nThe page gives neither the hour nor the unit, nor the kind and amount of explosive. It does not say whether all charges went off. The map position is the centre of Oberschöneweide and not the bridge itself, because no opened page gave the coordinates of the bridge.",
+ "rating": "moderate",
+ "why": "One district museum source with an exact day and a named bridge.",
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "75 Jahre Kriegsende und Befreiung vom Nationalsozialismus in Treptow-Köpenick",
+   "publisher": "Museen Treptow-Köpenick, Bezirksamt",
+   "origin": "Museen Treptow-Köpenick",
+   "url": "https://www.berlin.de/museum-treptow-koepenick/aktuelles/artikel.920338.php",
+   "supports": "demolition by German troops on 23 April 1945, footbridge from July 1945",
+   "quote": "wurde am 23. April 1945 durch deutsche Truppen gesprengt",
+   "claims": {
+    "date": "1945-04-23",
+    "place": "Treskowbrücke, between Niederschöneweide and Oberschöneweide",
+    "force": "German troops",
+    "target": "bridge"
+   }
+  }
+ ],
+ "researched": "2026-12-25",
+ "confidence": 75,
+ "plusMinusM": 1500
+}

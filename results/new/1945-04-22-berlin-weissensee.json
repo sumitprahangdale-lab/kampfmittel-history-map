@@ -1,0 +1,69 @@
+{
+ "missionClass": "ground",
+ "force": "Red Army",
+ "disagreements": [
+  "Northern parts of Pankow were taken on 21 April according to [3]."
+ ],
+ "searched": [
+  "Schlacht um Berlin April 1945 Bezirk Chronologie Artilleriebeschuss Stadtzentrum Teltowkanal Tempelhof Museum Bezirksamt",
+  "Kriegsende 1945 Berlin Bezirksmuseum Spandau Reinickendorf Tempelhof Neukölln Steglitz April 1945 Brücke gesprengt Teltowkanal Kämpfe"
+ ],
+ "date": "1945-04-22",
+ "place": "Berlin-Weißensee and Pankow",
+ "lat": 52.5501,
+ "lon": 13.4664,
+ "locPrecision": "area",
+ "targetType": "city edge",
+ "summary": "Soviet troops reached the city outskirts at Weißensee and Pankow from the east.",
+ "short": "A US Army study by former German officers has Soviet troops reaching the outskirts at Weißensee and Pankow on 22 April 1945. The Bundesarchiv confirms the advance on Weißensee after the entry at Marzahn on 21 April.",
+ "long": "The study on the German defence of Berlin, written for the US Army in 1953, has a day-by-day chronology. For 22 April 1945 it notes that the Soviets reached the edge of the city at Weißensee and Pankow from the east, the Teltow Canal near Kleinmachnow from the south, and crossed the Havel north of Spandau [1]. The Bundesarchiv names Weißensee as one of the districts towards which the troops moved after reaching Marzahn on 21 April, without a day of its own [2].\n\nThe sources name no units, streets, weapons or losses for these two districts. The museums of Treptow-Köpenick have places in the north of Pankow, such as Buch and Karow, taken already on 21 April [3]. The map position is the centre of Weißensee and stands for a wider area.",
+ "rating": "moderate",
+ "why": "One official study gives the day; the Bundesarchiv confirms the direction but not the date.",
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "The German Defense of Berlin, MS P-136 (Wilhelm Willemar, 1953)",
+   "publisher": "US Army Europe, Historical Division; online at Naval History and Heritage Command",
+   "origin": "US Army Historical Division study by German officers",
+   "url": "https://history.navy.mil/research/library/online-reading-room/title-list-alphabetically/g/german-defense-berlin.html",
+   "supports": "outskirts reached at Weißensee and Pankow on 22 April",
+   "quote": "the outskirts of the city at Weissensee and Pankow from the east",
+   "claims": {
+    "date": "1945-04-22",
+    "place": "Weissensee and Pankow",
+    "force": "Russians"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Lagekarte zur Schlacht um Berlin",
+   "publisher": "Bundesarchiv",
+   "origin": "Bundesarchiv",
+   "url": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/dokumente-zur-zeitgeschichte/lagekarte-zur-schlacht-um-berlin/",
+   "supports": "advance on Weißensee after Marzahn, no separate day",
+   "claims": {
+    "place": "Weißensee",
+    "force": "Red Army"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "75 Jahre Kriegsende und Befreiung vom Nationalsozialismus in Treptow-Köpenick",
+   "publisher": "Museen Treptow-Köpenick, Bezirksamt",
+   "origin": "Museen Treptow-Köpenick",
+   "url": "https://www.berlin.de/museum-treptow-koepenick/aktuelles/artikel.920338.php",
+   "supports": "Buch, Karow and Blankenburg taken on 21 April",
+   "claims": {
+    "date": "1945-04-21",
+    "place": "Buch, Karow, Blankenburg",
+    "force": "Red Army"
+   }
+  }
+ ],
+ "researched": "2026-12-25",
+ "confidence": 65,
+ "plusMinusM": 4000
+}

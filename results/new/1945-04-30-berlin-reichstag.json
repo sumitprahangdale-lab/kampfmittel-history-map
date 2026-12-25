@@ -1,0 +1,68 @@
+{
+ "missionClass": "ground",
+ "force": "Red Army",
+ "disagreements": [],
+ "searched": [
+  "Schlacht um Berlin April 1945 Bezirk Chronologie Artilleriebeschuss Stadtzentrum Teltowkanal Tempelhof Museum Bezirksamt",
+  "Kriegsende 1945 Berlin Bezirksmuseum Spandau Reinickendorf Tempelhof Neukölln Steglitz April 1945 Brücke gesprengt Teltowkanal Kämpfe"
+ ],
+ "date": "1945-04-30",
+ "place": "Berlin, Reichstag",
+ "lat": 52.5167,
+ "lon": 13.3668,
+ "locPrecision": "area",
+ "targetType": "government building",
+ "summary": "Soviet troops attacked the Reichstag several times and raised a flag on it in the evening.",
+ "short": "The assault on the Reichstag began on 30 April 1945. Attacks in the early morning, at 09:30 and at 13:00 were beaten off, the last with support from the flak tower at the Zoo. In the evening a Soviet flag was raised.",
+ "long": "The Bundesarchiv dates the start of the attack on the Reichstag to 30 April 1945; the defenders included Wehrmacht, Waffen-SS, paratroopers and naval infantry [1]. The Deutsches Historisches Museum has Soviet soldiers raising the flag on the building on the same day and names French volunteers of the Waffen-SS among the defenders [2].\n\nA newspaper reconstruction gives the course of the day: attacks at 04:30, 09:30 and 13:00 were repelled, the last one with support from the flak tower at the Zoo; the flag was raised at 22:40. It also mentions Soviet troops in the Ministry of the Interior nearby at 04:00 [3].\n\nThe sources give no amounts of ammunition and no losses. The support from the flak tower means that heavy shells were fired across the Tiergarten towards the area around the Reichstag, according to [3] alone. The map position is the present district Mitte near the Tiergarten and not the building, because no opened page gave its coordinates.",
+ "rating": "strong",
+ "why": "Bundesarchiv and Deutsches Historisches Museum agree on day and place.",
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Lagekarte zur Schlacht um Berlin",
+   "publisher": "Bundesarchiv",
+   "origin": "Bundesarchiv",
+   "url": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/dokumente-zur-zeitgeschichte/lagekarte-zur-schlacht-um-berlin/",
+   "supports": "start of the attack on 30 April 1945, defenders",
+   "quote": "startete sie ihren Angriff auf den Reichstag",
+   "claims": {
+    "date": "1945-04-30",
+    "place": "Reichstag",
+    "force": "Red Army"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Die Schlacht um Berlin 1945 (Arnulf Scriba)",
+   "publisher": "Deutsches Historisches Museum, LeMO",
+   "origin": "Deutsches Historisches Museum",
+   "url": "https://www.dhm.de/lemo/kapitel/der-zweite-weltkrieg/kriegsverlauf/schlacht-um-berlin-1945",
+   "supports": "flag raised on 30 April, French Waffen-SS volunteers as defenders",
+   "claims": {
+    "date": "1945-04-30",
+    "place": "Reichstag",
+    "force": "Red Army"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "publisher": "Berliner Zeitung (Michael Brettin)",
+   "title": "Die letzten drei Tage der Reichshauptstadt",
+   "origin": "Berliner Zeitung, after Beevor and others",
+   "url": "https://www.berliner-zeitung.de/article/die-letzten-drei-tage-der-reichshauptstadt-81815",
+   "supports": "hours of the attacks, support from the flak tower, flag at 22:40",
+   "claims": {
+    "date": "1945-04-30",
+    "place": "Reichstag",
+    "force": "Soviet troops"
+   }
+  }
+ ],
+ "researched": "2026-12-25",
+ "confidence": 80,
+ "plusMinusM": 2000
+}
