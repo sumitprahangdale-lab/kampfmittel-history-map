@@ -1,0 +1,85 @@
+{
+ "date": "1945-04-26",
+ "place": "Vahrendorf, south-west of Harburg",
+ "lat": 53.4325,
+ "lon": 9.9049,
+ "locPrecision": "town",
+ "missionClass": "ground",
+ "targetType": "village",
+ "force": "SS training battalion against British 7th Armoured Division",
+ "summary": "German night counter-attack on British-held Vahrendorf, beaten back after heavy fighting in the village.",
+ "short": "In the night of 25 to 26 April 1945 about 120 German soldiers, many of them teenagers, attacked the British in Vahrendorf south-west of Harburg. Three assault guns supported them. The attack failed on 26 April. The war cemetery there holds 46 German soldiers.",
+ "long": "British troops had taken Vahrendorf on 20 April 1945 almost without resistance. In the night of 25 to 26 April a German battle group attacked them there. The Volksbund confirms the night and the place; 46 young German soldiers from the navy, air force, Volkssturm and Waffen-SS lie in the cemetery, the youngest 15 years old [1]. A local article based on two local studies describes about 120 men of a training battalion of the 12th SS Panzer Division, supported by three assault guns of a parachute unit. The British counter-attack forced them out on 26 April. It gives about 90 British losses and 21 prisoners, and says that about half of the Germans did not return [2]. A regional newspaper has the same course and names the 7th Armoured Division as the defender [3].\n\nA private military history site adds a start at 02:30 and the use of tanks and two self-propelled 75 mm guns [4]. No opened source gives the kind or amount of ammunition. The map position is the village; exact fighting positions are not given.",
+ "disagreements": [
+  "German dead: 46 buried in [1], about 60 dead in [3] and [4]; [2] has 36 of the buried fallen in this fight.",
+  "Guns: three assault guns in [2], two self-propelled 75 mm guns in [4]."
+ ],
+ "rating": "moderate",
+ "why": "The Volksbund and the local press, with sources of their own, agree on night and village; no military record was opened.",
+ "searched": [
+  "Hamburg Harburg April 1945 Artilleriebeschuss britische Truppen Kämpfe Vahrendorf Ehestorf 26. April 1945",
+  "Vahrendorf April 1945 Gefecht SS Hitlerjugend Gefallene Friedhof Kriegsende Rosengarten",
+  "131st Infantry Brigade 7th Armoured Division Vahrendorf 26 April 1945 counter-attack"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "C",
+   "title": "Rosengarten-Vahrendorf, Kriegsgräberstätte",
+   "publisher": "Volksbund Deutsche Kriegsgräberfürsorge",
+   "origin": "Volksbund grave records",
+   "url": "https://kriegsgraeberstaetten.volksbund.de/en/military-cemetery/rosengarten-vahrendorf-kriegsgraeberstaette",
+   "supports": "night, village, 46 German soldiers buried",
+   "quote": "fell there in the night of April 25-26, 1945",
+   "claims": {
+    "date": "1945-04-26",
+    "place": "Vahrendorf"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Vor genau 70 Jahren wurde vor Harburg gekämpft",
+   "publisher": "harburg-aktuell.de, 2015",
+   "origin": "local studies by Pabst and Steinbauer",
+   "url": "https://harburg-aktuell.de/news/stadtgeschichte/vor-genau-70-jahren-wurde-vor-harburg-gek%C3%A4mpft.html",
+   "supports": "units, assault guns, course, losses",
+   "claims": {
+    "date": "1945-04-26",
+    "place": "Vahrendorf",
+    "force": "training battalion of the 12th SS Panzer Division"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "April 1945: Junge Soldaten sterben in Vahrendorf",
+   "publisher": "Kreiszeitung Wochenblatt, 2020",
+   "origin": "account of Klaus Möller",
+   "url": "https://www.kreiszeitung-wochenblatt.de/rosengarten/c-panorama/april-1945-junge-soldaten-sterben-in-vahrendorf-bei-sinnlosem-angriff-auf-die-britische-armee_a166037",
+   "supports": "night attack, withdrawal on 26 April, defender",
+   "claims": {
+    "date": "1945-04-26",
+    "place": "Vahrendorf",
+    "force": "Kampfgruppe Panzerteufel against 7th Armoured Division"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "The Drive on Hamburg 1945",
+   "publisher": "warhistory.org",
+   "origin": "not stated on the page",
+   "url": "https://warhistory.org/@msw/article/the-drive-on-hamburg-1945",
+   "supports": "start at 02:30, tanks and self-propelled guns, 60 dead and 70 prisoners",
+   "claims": {
+    "date": "1945-04-26",
+    "place": "Vahrendorf",
+    "force": "12th SS Reinforcement Regiment"
+   }
+  }
+ ],
+ "researched": "2026-12-25",
+ "confidence": 78,
+ "plusMinusM": 1000
+}

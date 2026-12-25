@@ -1,0 +1,93 @@
+{
+ "date": "1940-05-18",
+ "place": "Hamburg-Harburg, harbour and industrial area",
+ "lat": 53.4592,
+ "lon": 9.9806,
+ "locPrecision": "area",
+ "missionClass": "medium",
+ "targetType": "oil works and shipyard",
+ "force": "RAF Bomber Command",
+ "aircraft": "Hampden",
+ "summary": "First large air raid on Hamburg: RAF Hampdens aimed at the oil works and the harbour; most reported hits fell in Harburg.",
+ "short": "In the night of 17 to 18 May 1940 RAF Hampdens made the first large raid on Hamburg. The bombs fell mainly around the harbour of Harburg. A Hamburg dissertation gives 80 high-explosive bombs, 400 incendiaries and 34 dead. KAMI's first bombing record for Hamburg is dated July 1940.",
+ "long": "A dissertation at the University of Hamburg, which follows a Hamburg chronicle, describes the night of 17 to 18 May 1940 as the first large RAF raid on a German city: 80 high-explosive bombs and 400 incendiaries, 36 fires, 34 dead and 72 injured. It says that the aim was the Blohm & Voss shipyard, but that the bombs fell in fog around the harbour of Harburg [1]. A British magazine of 31 May 1940 reports from the Air Ministry's side that Hampdens bombed oil depots in Hamburg that night, with fires visible from Cuxhaven [2]. A Harburg news site, using older papers, calls it the first raid on Harburg, without warning, with about 500 bombs and 27 dead [3]. A private day-by-day list gives 48 Hampdens against Hamburg, 36 fires and the same 34 dead, but its page shows no date [4].\n\nThe three dated sources agree on the night. They differ on the target and on the dead; 27 may be the figure for Harburg alone. The 500 bombs in [3] roughly match the high-explosive bombs and incendiaries of [1] together. No weights or fuzes are given. The map position is the centre of Harburg, not a point of impact.",
+ "disagreements": [
+  "Target: Blohm & Voss shipyard in [1], oil depots in [2].",
+  "Dead: 34 in [1] and [4], 27 in [3].",
+  "Bombs: 80 high-explosive and 400 incendiary in [1], about 500 in [3]."
+ ],
+ "rating": "moderate",
+ "why": "German and British sources of independent origin agree on the night; none is an official record.",
+ "searched": [
+  "Hamburg erster Luftangriff 18. Mai 1940 Bomben Tote Altona Harburg Reeperbahn britische Bomber",
+  "RAF Bomber Command 17/18 May 1940 Hamburg oil Hampdens Whitleys",
+  "18. Mai 1940 Hamburg erster Bombenangriff 34 Tote Harburg Luftkrieg Chronik"
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "C",
+   "title": "Dissertation of Christin Raddatz, section Historischer Hintergrund",
+   "publisher": "Universität Hamburg, 2017",
+   "origin": "Hamburg chronicle (Bracker and others, 1993)",
+   "url": "https://ediss.sub.uni-hamburg.de/bitstream/ediss/7369/1/Dissertation.pdf",
+   "supports": "night, bombs, fires, dead, Harburg harbour hit instead of the shipyard",
+   "claims": {
+    "date": "1940-05-18",
+    "place": "harbour area of Harburg",
+    "force": "RAF",
+    "target": "Blohm & Voss shipyard"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Day by Day: Come Stories of Matchless Courage, 31 May 1940",
+   "publisher": "The War Illustrated, on TracesOfWar",
+   "origin": "Air Ministry communiqués",
+   "url": "https://www.tracesofwar.nl/thewarillustrated/39/day-by-day-come-stories-of-matchless-courage.asp",
+   "page": "574-576",
+   "supports": "Hampdens bombed oil depots at Hamburg in the night of 17 to 18 May",
+   "quote": "That same night Hampden aircraft bombed oil depots at Hamburg",
+   "claims": {
+    "date": "1940-05-18",
+    "place": "Hamburg",
+    "force": "RAF",
+    "aircraft": "Hampden",
+    "target": "oil depots"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Hintergrund: Harburg wurde im Zweiten Weltkrieg schwer bombardiert",
+   "publisher": "harburg-aktuell.de, 2019",
+   "origin": "older local papers used by harburg-aktuell",
+   "url": "https://harburg-aktuell.de/news/stadtgeschichte/hintergrund-harburg-wurde-im-zweiten-weltkrieg-schwer-bombardiert.html",
+   "supports": "first raid on Harburg, about 500 bombs, 27 dead",
+   "claims": {
+    "date": "1940-05-18",
+    "place": "Harburg"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Hamburg, Bremen, Cologne, Belgium",
+   "publisher": "fredvogels.com",
+   "origin": "not stated on the page",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/248984-bombercommand0082.html",
+   "supports": "48 Hampdens, 36 fires, 34 dead; no date on the page",
+   "claims": {
+    "place": "Hamburg",
+    "force": "RAF Bomber Command",
+    "aircraft": "Hampden",
+    "aircraftCount": 48,
+    "target": "oil refineries"
+   }
+  }
+ ],
+ "researched": "2026-12-25",
+ "confidence": 75,
+ "plusMinusM": 3000
+}
