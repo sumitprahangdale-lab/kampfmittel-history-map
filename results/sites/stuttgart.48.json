@@ -1,0 +1,67 @@
+{
+ "name": "Mahle KG, Werk Fellbach",
+ "what": "Large pressure die-casting plant for magnesium, aluminium and zinc alloys, built during the war according to the 1944 guide.",
+ "today": "Mahle still has a works in Fellbach; it is not proven to be the same site.",
+ "short": "Mahle's die-casting plant at Fellbach. Allied experts who examined German foundries in August 1945 called it the most important of its kind in Germany and noted that it was practically free of air-raid damage.",
+ "long": "The British guide of 1944 says that the Fellbach factory was built after the outbreak of war. It counts it among three Mahle plants with about 3,000 workers together, which made pistons, wheels and undercarriages for aircraft, and bomb and fuze bodies [1].\n\nAn Allied team reported on the plant in August 1945. It describes a pressure die-casting works for magnesium, aluminium and zinc alloys and rates it as the most important of its kind in Germany. The team found the factory almost free of air-raid damage. It also names a shadow plant, F. Eichert, at Eislingen [2]. The worker numbers are missing in the copy that was read.\n\nMahle still works in Fellbach today, at Schaflandstraße 10/1, where it makes pistons for racing and high-performance cars [3]. The company statement does not say when that site began, so it is not proven that it is the wartime plant. Forced labour at Fellbach is not mentioned in the pages read.",
+ "attacks": [],
+ "position": {
+  "lat": 48.8091,
+  "lon": 9.277,
+  "plusMinusM": 1500,
+  "confidence": "medium",
+  "confidencePct": 60,
+  "basis": "district",
+  "why": "Guide and inspection report place the plant in Fellbach. The point is the place in the KAMI gazetteer, not the works. The present Mahle address, Schaflandstraße 10/1, has no coordinates on the page and may be a newer site, so the plus/minus is wide.",
+  "sources": [
+   1,
+   2
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 666",
+   "supports": "Building date, products, size of the three plants",
+   "page": "666"
+  },
+  {
+   "n": 2,
+   "tier": "A",
+   "title": "Light Alloy Foundries in Germany (BIOS 1861)",
+   "publisher": "British Intelligence Objectives Sub-Committee",
+   "origin": "BIOS/CIOS trip 951, August 1945",
+   "url": "https://cdvandtext2.org/bios-1861.htm",
+   "supports": "Type of plant, alloys, importance, no serious air-raid damage",
+   "claims": {
+    "place": "Stuttgart-Fellbach",
+    "target": "Mahle pressure die-casting plant"
+   },
+   "quote": "The factory was quite free from air-raid damage"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Umwelterklärung 2025, Standort Fellbach",
+   "publisher": "MAHLE GmbH",
+   "origin": "MAHLE",
+   "url": "https://www.mahle.com/media/global/environment-statements/2025/mahle-uer-2025_fellbach_mc.pdf",
+   "supports": "Present Mahle site and address in Fellbach",
+   "claims": {
+    "place": "Fellbach"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The 1944 guide and an Allied inspection report of 1945 independently confirm the plant; the inspection settles the question of damage.",
+ "searched": [
+  "Mahle Werk Fellbach Waiblingen Elektron Kriegsjahre Geschichte Standort",
+  "Mahle Werk Fellbach Druckguss 1938 1945 Stadtgeschichte Standort"
+ ],
+ "researched": "2026-12-25"
+}

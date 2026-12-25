@@ -1,0 +1,38 @@
+{
+ "name": "Wagner & Eisenmann, Obertürkheim",
+ "what": "Boiler maker. The 1944 guide reports plate for armoured vehicles, made together with Daimler-Benz.",
+ "short": "Boiler maker known only from the British guide of 1944. It places the factory in Obertürkheim and reports plate for armoured vehicles. One search found nothing else.",
+ "long": "The British target guide of 1944 says that the factory of this firm stood in Obertürkheim and made boilers for steam engines and locomotives before the war. It adds a report that the firm was concentrating on plate for armoured vehicles and worked together with Daimler-Benz [1]. The heading of the entry names Esslinger Straße, which may have been an office address. This is what British planners believed in 1944.\n\nOne search for the firm found no other source. Damage, forced labour and the later history of the site remain open.",
+ "attacks": [],
+ "position": {
+  "lat": 48.7646,
+  "lon": 9.2683,
+  "plusMinusM": 1000,
+  "confidence": "low",
+  "confidencePct": 35,
+  "basis": "district",
+  "why": "The guide says that the factory is in Obertürkheim. The point is the place in the KAMI gazetteer, not the works. Esslinger Straße in the heading was not used, because it does not fit the text.",
+  "sources": [
+   1
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 666",
+   "supports": "District, products and reported war work",
+   "page": "666"
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the 1944 guide describes the firm.",
+ "searched": [
+  "Wagner & Eisenmann Kesselfabrik Obertürkheim Dampfkessel Stuttgart Geschichte"
+ ],
+ "researched": "2026-12-25"
+}

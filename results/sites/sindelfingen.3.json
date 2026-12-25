@@ -1,0 +1,116 @@
+{
+ "name": "Daimler-Benz AG, Werk Sindelfingen (reported engine test beds)",
+ "what": "Car body works that made aircraft parts. The 1944 guide reports test beds for aero-engines from Untertürkheim.",
+ "short": "The British guide lists engine test beds at the Daimler-Benz works in Sindelfingen. Local history confirms wings, fuselage parts and V-2 tail sections, but not the test beds. The works was about 80 percent destroyed on 13 September 1944.",
+ "long": "The British guide of 1944 says that the body works at Sindelfingen was reported to have a series of test beds, to which engines from the main works at Untertürkheim were brought [1]. The town archivist's history of the works does not mention test beds. It says that engine production was planned there only towards the end of the war. The proven products are wings, engine and fuselage parts for bombers and, late in the war, tail sections of the V-2. About 2,500 foreign workers were used during the war [5].\n\nThe first bombs, in autumn 1943, did little damage to the works [5]. The first US raid aimed at it followed on 9 August 1944, and on 14 August it was again not hit decisively. On 13 September 1944 it was about 80 percent destroyed, while the press shop stayed largely intact [6]. By the end of the war 85 percent of the buildings were destroyed [5]. This entry concerns the same works as the main Daimler-Benz sign at Sindelfingen.",
+ "attacks": [
+  {
+   "date": "1944-08-09",
+   "text": "First US raid aimed at the works. Slight damage, three workers killed.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "date": "1944-08-14",
+   "text": "48 B-17s are recorded with 120 t of high explosive. The works was not hit decisively.",
+   "sources": [
+    2,
+    6
+   ]
+  },
+  {
+   "date": "1944-09-10",
+   "text": "THOR names the works as target. The local account says that the bombs hit the town.",
+   "sources": [
+    3,
+    6
+   ]
+  },
+  {
+   "date": "1944-09-13",
+   "text": "The works was about 80 percent destroyed.",
+   "sources": [
+    4,
+    6
+   ]
+  }
+ ],
+ "positionNote": "The local history names Gottlieb-Daimler-Straße and Calwer Straße as limits of the site, without coordinates. The location page of Mercedes-Benz could not be opened.",
+ "disagreements": [
+  "The guide reports engine test beds, which the local history does not mention.",
+  "THOR lists the works as target on 10 September 1944, while the local account describes a raid on the town."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 628",
+   "supports": "Report of aero-engine test beds",
+   "page": "628"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-08-14-7045",
+   "supports": "48 B-17s, Daimler-Benz works, 14 August 1944"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-10-7283",
+   "supports": "B-17s, Daimler-Benz works, 10 September 1944"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-13-7396",
+   "supports": "B-17s, Daimler-Benz works, 13 September 1944"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Aus der Geschichte des Daimler-Werkes Sindelfingen",
+   "publisher": "Stadtarchiv Sindelfingen / Zeitreise-BB",
+   "origin": "Horst Zecha",
+   "url": "https://old.zeitreise-bb.de/pdf/daimler.pdf",
+   "supports": "History, products, foreign workers, underground sites and damage",
+   "claims": {
+    "place": "Sindelfingen",
+    "target": "Daimler-Benz works"
+   }
+  },
+  {
+   "n": 6,
+   "tier": "C",
+   "title": "Bombenhagel auf Sindelfingen",
+   "publisher": "Stuttgarter Zeitung",
+   "origin": "Horst Zecha",
+   "url": "https://www.stuttgarter-zeitung.de/lokales/boeblingen/bombenhagel-auf-sindelfingen-vor-80-jahren-ist-das-daimlerwerk-in-asche-gelegt-worden-78951794.html",
+   "supports": "The 1944 raids on the works",
+   "claims": {
+    "date": "1944-09-13",
+    "place": "Sindelfingen",
+    "target": "Daimler-Benz works"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the local history agree on the raids and the target; the test beds themselves are reported by the guide alone.",
+ "searched": [
+  "Mercedes-Benz Werk Sindelfingen Geschichte 1944 Bombenangriffe Zerstörung Flugzeugbau Zwangsarbeiter"
+ ],
+ "researched": "2026-12-25"
+}

@@ -1,0 +1,70 @@
+{
+ "name": "Kraftwerke der I.G. Farbenindustrie, Ludwigshafen-Oppau",
+ "what": "Power stations inside the I.G. Farben chemical works, with an estimated 200 MW in 1943.",
+ "short": "Two power stations inside the great chemical works on the left bank of the Rhine. THOR names a power plant at Ludwigshafen as the target of a heavy US raid on 7 January 1944. The USAAF chronology names the chemical works itself.",
+ "long": "The British guide of 1944 describes an old station between Ludwigshafen and Oppau and a new one nearer the Rhine, still being built in 1943, both inside the I.G. Farben works. It estimates 200 MW together. A large transformer station was also being built half a mile north-west of the works [1].\n\nTHOR lists a power plant at Ludwigshafen as the target on 7 January 1944, with 1,088 tons of high explosive and 1,147 tons of incendiaries [3]. The USAAF chronology says that 420 heavy bombers hit the I.G. Farben plant on that day [4]. Both probably describe the same raid on the works as a whole, so the record does not prove that the power station itself was hit.\n\nAllied inspectors who came on 25 March 1945 found about 75 percent of the buildings and equipment of the works demolished [2]. The text read does not mention the power stations separately. BASF uses the works site today, but nothing was found on the fate of the two stations.",
+ "attacks": [
+  {
+   "date": "1944-01-07",
+   "text": "Heavy US raid. THOR names a power plant, the USAAF chronology the I.G. Farben works.",
+   "sources": [
+    3,
+    4
+   ]
+  }
+ ],
+ "positionNote": "The guide places both stations inside the I.G. Farben works on the left bank of the Rhine, without coordinates. No opened page places them, so the sign at the centre of Mannheim is on the wrong side of the river.",
+ "disagreements": [
+  "For 7 January 1944 THOR names a power plant at Ludwigshafen, the USAAF chronology the I.G. Farben works."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 465",
+   "supports": "Two stations, capacity, transformer station",
+   "page": "465"
+  },
+  {
+   "n": 2,
+   "tier": "A",
+   "title": "Chemical Plants Ludwigshafen (CIOS Item 24, File XIX-3)",
+   "publisher": "Combined Intelligence Objectives Sub-Committee / National Library of Medicine",
+   "origin": "CIOS visit, 25 March 1945",
+   "url": "https://collections.nlm.nih.gov/ocr/nlm:nlmuid-101709114-bk",
+   "supports": "Damage and workforce seen in March 1945",
+   "claims": {
+    "place": "Ludwigshafen-Oppau",
+    "target": "I.G. Farbenindustrie works"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-01-07-5647",
+   "supports": "US raid on a power plant at Ludwigshafen, 7 January 1944"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "USAAF Combat Chronology",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "cart-1944-01-07-1072-1",
+   "supports": "420 heavy bombers, I.G. Farben plant, 7 January 1944"
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide describes the stations and an Allied report the damage to the works, but no source describes the stations' own damage.",
+ "searched": [
+  "USSBS Ludwigshafen Oppau I.G. Farbenindustrie works bombing raids tons power plant damage report",
+  "I.G. Farben Werk Ludwigshafen Oppau Luftangriffe Kraftwerk Zerstörung"
+ ],
+ "researched": "2026-12-25"
+}

@@ -1,0 +1,127 @@
+{
+ "name": "Daimler-Benz AG, Werk Mannheim (Waldhof-Luzenberg)",
+ "what": "Truck and engine works. From 1944 it used concentration camp prisoners to build trucks.",
+ "nameToday": "Mercedes-Benz Werk Mannheim (Daimler Truck)",
+ "today": "Daimler Truck plant with more than 4,800 employees.",
+ "period": "from 1908",
+ "short": "Truck works on the Luzenberg at Waldhof, opened by Benz in 1908. From September 1944 more than 1,000 Polish prisoners of the Sandhofen camp worked here. A club magazine says that much of it still worked in March 1945. It is still a Daimler Truck plant.",
+ "long": "The works on the Luzenberg at Waldhof was founded in 1908 [4]. The British guide of 1944 believed that it made light army cars, armoured vehicles and diesel engines, with nearly 10,000 workers in 1938 [1].\n\nOn 27 September 1944 a satellite camp of Natzweiler opened in the school at Sandhofen, with 1,060 men brought from Dachau. Most of them worked at the Daimler-Benz factory on the Luzenberg, about five kilometres away, on crankshafts and trucks. Shifts lasted eleven hours, and one prisoner was hanged in January 1945 after an accusation of sabotage at the works [3]. The prisoners were Poles who had been taken after the Warsaw Uprising [5].\n\nAn aerial photo study published by the city names Daimler-Benz among the places hit on 18 November 1943, 25 July 1944 and 9 September 1944 [2]. The raid dates come from an automatic summary of a long city report and should be checked in the report itself. A club magazine writes that much of the plant was still running when US troops crossed the Rhine in March 1945, and that production began again in 1946 [6].\n\nThe site is now the Mercedes-Benz plant of Daimler Truck at Hanns-Martin-Schleyer-Straße 21-57 [4].",
+ "attacks": [
+  {
+   "date": "1943-11-18",
+   "text": "Named among the places hit, with heavier damage. To be checked in the report.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "date": "1944-07-25",
+   "text": "Named among the places hit, with light damage. To be checked in the report.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "date": "1944-09-09",
+   "text": "Named among the places hit, with fires. To be checked in the report.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "position": {
+  "lat": 49.5192,
+  "lon": 8.475,
+  "plusMinusM": 1500,
+  "confidence": "medium",
+  "confidencePct": 70,
+  "basis": "district",
+  "why": "The company gives Hanns-Martin-Schleyer-Straße 21-57 and places the plant of 1908 on the Luzenberg at Waldhof, without coordinates. The point is Waldhof in the KAMI gazetteer. The works lies nearer the Luzenberg and is large, so the plus/minus is wide.",
+  "sources": [
+   3,
+   4
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 467",
+   "supports": "Products and workers as seen in 1944",
+   "page": "467"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Luftbildauswertung Kampfmittelvorerkundung Spinelli-Barracks (Anlage A09)",
+   "publisher": "Stadt Mannheim",
+   "origin": "Luftbilddatenbank Dr. Carls, 2013",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "Raids that hit Daimler-Benz. Its raid table was read through an automatic summary, so check the page itself.",
+   "claims": {
+    "place": "Mannheim",
+    "target": "Daimler-Benz"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Mannheim-Sandhofen (Encyclopedia of Camps and Ghettos, vol. I)",
+   "publisher": "United States Holocaust Memorial Museum / Project MUSE",
+   "origin": "USHMM, Jean-Marc Dreyfus",
+   "url": "https://muse.jhu.edu/document/2009",
+   "supports": "Camp prisoners at the Luzenberg works",
+   "claims": {
+    "place": "Mannheim-Luzenberg",
+    "target": "Daimler-Benz factory"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Mercedes-Benz plant Mannheim",
+   "publisher": "Daimler Truck",
+   "origin": "Daimler Truck",
+   "url": "https://locations.daimlertruck.com/en/career/locations/detail/mannheim-mercedes-benz-werk",
+   "supports": "Address, founding in 1908 on the Luzenberg",
+   "claims": {
+    "place": "Mannheim-Waldhof"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "KZ-Gedenkstätte Sandhofen",
+   "publisher": "Bundeszentrale für politische Bildung",
+   "origin": "bpb",
+   "url": "https://www.bpb.de/themen/holocaust/erinnerungsorte/503037/kz-gedenkstaette-sandhofen/",
+   "supports": "Origin of the prisoners, truck production",
+   "claims": {
+    "place": "Mannheim-Sandhofen"
+   }
+  },
+  {
+   "n": 6,
+   "tier": "D",
+   "title": "Where Benzes are Built, Part IV: Mannheim",
+   "publisher": "The Star (Mercedes-Benz Club of America)",
+   "origin": "Graham Robson",
+   "url": "https://starmagazine.mbca.org/node/7344600",
+   "supports": "Still working in March 1945, restart in 1946",
+   "claims": {
+    "place": "Mannheim"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The guide, the USHMM encyclopedia, a federal agency and the company agree on works, place and war production; the raid dates still need checking.",
+ "searched": [
+  "Daimler-Benz Werk Mannheim Waldhof Geschichte Zweiter Weltkrieg KZ Sandhofen Luftangriff",
+  "Daimler-Benz Werk Mannheim Hanns-Martin-Schleyer-Straße Adresse Geschichte 1944 Zerstörung Luzenberg"
+ ],
+ "researched": "2026-12-25"
+}

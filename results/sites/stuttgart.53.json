@@ -1,0 +1,51 @@
+{
+ "name": "Mercedes Schuhfabriken AG, Bad Cannstatt",
+ "what": "Large shoe factory. The 1944 guide reports 1,500 pairs of army boots a day in 1942.",
+ "short": "One of the leading German shoe factories, in Bad Cannstatt. The British guide reports 1,500 pairs of army boots a day in 1942. Other useful pages could not be opened.",
+ "long": "The British guide of 1944 describes the works as one of the leading German boot and shoe makers. It gives about 2,000 workers before the war and a reported output in 1942 of 1,500 pairs of army boots and 1,100 pairs of civilian shoes a day. In 1943 it was said to be working at full capacity and to use much synthetic material [1].\n\nThe Cannstatt town museum shows a prospectus for Mercedes shoes by the firm Haueisen from about 1935, which links the brand to that company [2].\n\nThe guide gives the street as Friedrich-Ettwein-Straße, and its present name was not confirmed. A page on the air-raid shelters of the factory exists but could not be opened, so damage, shelters and the later history remain open.",
+ "attacks": [],
+ "position": {
+  "lat": 48.8056,
+  "lon": 9.2141,
+  "plusMinusM": 1000,
+  "confidence": "low",
+  "confidencePct": 50,
+  "basis": "district",
+  "why": "The guide places the works in Bad Cannstatt. The point is the place in the KAMI gazetteer, not the works. The street of 1944 could not be matched with a present one.",
+  "sources": [
+   1
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 666",
+   "supports": "Street, workers, output of army boots",
+   "page": "666"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Cannstatter Industriegeschichten (Flyer)",
+   "publisher": "Stadtmuseum Bad Cannstatt",
+   "origin": "Stadtmuseum Bad Cannstatt",
+   "url": "https://www.stadtpalais-stuttgart.de/wp-content/uploads/2023/03/Flyer-Cannstatter-Industriegeschichten-BC-2023_web.pdf",
+   "supports": "Mercedes shoes by the firm Haueisen, about 1935",
+   "claims": {
+    "place": "Bad Cannstatt"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "War production rests on the guide alone; the museum confirms only the brand and the firm.",
+ "searched": [
+  "Mercedes Schuhfabrik Bad Cannstatt Geschichte Gebäude Straße heute Luftangriff",
+  "Mercedes-Schuhfabrik AG Haueisen Schuhfabrik Ettweinstraße Fabrik Geschichte"
+ ],
+ "researched": "2026-12-25"
+}

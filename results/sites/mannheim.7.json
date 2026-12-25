@@ -1,0 +1,134 @@
+{
+ "name": "Großkraftwerk Mannheim AG (GKM), Neckarau",
+ "what": "Large coal power station on the Rhine, with an underground bunker power station built during the war.",
+ "nameToday": "Grosskraftwerk Mannheim (GKM)",
+ "today": "Coal power station, still in operation.",
+ "period": "from 1923",
+ "short": "Coal power station at Neckarau, working since 1923. During the war the bunkered 'Werk Fritz' was built underground here with French forced labour. RAF aircraft were sent against Mannheim's power station in 1940. The station is still in use.",
+ "long": "The city of Mannheim and three power companies founded the firm in 1921. The station at Neckarau began work in 1923 with 37.5 MW, and its high-pressure plant of 1928 is described as the first in Europe [6]. The British guide of 1944 gives 162 MW and mentions one generator housed underground [1].\n\nThis fits the 'Werk Fritz', an underground bunker power station that was built during the war to withstand air raids. More than 150 forced labourers, mainly French, worked on it and were housed at Plinaustraße 12. After the war the plant was dismantled and rebuilt in France [6].\n\nTHOR records small RAF attacks on an electric power station at Mannheim on 6, 10 and 28 November and on 10 and 11 December 1940, with at most six tons of high explosive [2][3][4][5]. It does not name Neckarau, so the link to this station is likely but not certain. The archive panel does not mention damage.\n\nNew units were added from 1954, and the station still supplies Mannheim [6][7].",
+ "attacks": [
+  {
+   "date": "1940-11-06",
+   "text": "4 Hampdens are recorded against a power station at Mannheim, not named.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "date": "1940-11-10",
+   "text": "3 Hampdens with 3 t of high explosive, power station not named.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "date": "1940-12-10",
+   "text": "2 Whitleys with 2 t of high explosive, power station not named.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "date": "1940-12-11",
+   "text": "5 Whitleys with 6 t of high explosive and 1 t of incendiaries, power station not named.",
+   "sources": [
+    5
+   ]
+  }
+ ],
+ "position": {
+  "lat": 49.44569,
+  "lon": 8.49044,
+  "plusMinusM": 600,
+  "confidence": "medium",
+  "confidencePct": 80,
+  "basis": "coordinates",
+  "why": "Global Energy Monitor prints these coordinates as exact for the present station, and the city archive places the station of 1923 at Neckarau under the same company. The plus/minus covers the large site and the distance between old and new units.",
+  "sources": [
+   6,
+   7
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 464",
+   "supports": "Capacity, underground generator, position on the Rhine",
+   "page": "464"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-11-06-1487",
+   "supports": "4 Hampdens, power station, 6 November 1940"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-11-10-1541",
+   "supports": "3 Hampdens, power station, 10 November 1940"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-12-10-1835",
+   "supports": "2 Whitleys, power station, 10 December 1940"
+  },
+  {
+   "n": 5,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-12-11-1841",
+   "supports": "5 Whitleys, power station, 11 December 1940"
+  },
+  {
+   "n": 6,
+   "tier": "B",
+   "title": "Neckarau, Grosskraftwerk Mannheim AG (Tafel)",
+   "publisher": "MARCHIVUM Mannheim",
+   "origin": "MARCHIVUM",
+   "url": "https://zeitzeugen.marchivum.de/sites/default/files/2018-04/gkm.pdf",
+   "supports": "Founding, bunker power station, forced labour, later units",
+   "claims": {
+    "place": "Mannheim-Neckarau",
+    "target": "Grosskraftwerk Mannheim"
+   }
+  },
+  {
+   "n": 7,
+   "tier": "C",
+   "title": "GKM (Mannheim) power station",
+   "publisher": "Global Energy Monitor",
+   "origin": "Global Energy Monitor",
+   "url": "https://www.gem.wiki/GKM_(Mannheim)_power_station",
+   "supports": "Exact coordinates of the present station",
+   "claims": {
+    "place": "Mannheim",
+    "lat": 49.445694,
+    "lon": 8.490444
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The guide and the city archive independently describe the station and its underground part; the 1940 attacks are recorded for Mannheim without naming Neckarau.",
+ "searched": [
+  "Großkraftwerk Mannheim Neckarau Geschichte Zweiter Weltkrieg unterirdisches Bunkerkraftwerk Luftangriffe"
+ ],
+ "researched": "2026-12-25"
+}

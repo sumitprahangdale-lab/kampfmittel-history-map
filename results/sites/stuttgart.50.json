@@ -1,0 +1,39 @@
+{
+ "name": "Index-Werke KG Hahn & Tessky, Betrieb Stuttgart",
+ "what": "Small assembly works and offices in central Stuttgart of the Esslingen machine tool maker Index.",
+ "short": "City branch of the Esslingen machine tool maker Index. The British guide gives 500 to 600 workers and places it next to the firm's offices in central Stuttgart. No address was found.",
+ "long": "Hermann Hahn founded the firm at Esslingen in 1914, and its main works are still there [2]. The British guide of 1944 ranks it among the leading German makers of machine tools, above all of capstan lathes. Its automatic screw machines were used for parts of aircraft, tanks, bomb fuzes, guns and radio sets [1].\n\nFor Stuttgart itself the guide mentions only a small branch assembly works in the city centre, next to the administrative offices, with an estimated 500 to 600 workers. The Esslingen plant is given with about 2,000 workers before the war and more than 3,000 by the middle of 1943 [1].\n\nThe company page does not mention a Stuttgart branch or the war years. No source was found for its address, for damage or for forced labour.",
+ "attacks": [],
+ "positionNote": "The guide says only 'centre of Stuttgart'. One search gave no street for the branch works.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 666",
+   "supports": "Branch works in the centre, workers, products",
+   "page": "666"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "110 years INDEX",
+   "publisher": "INDEX-Werke",
+   "origin": "INDEX",
+   "url": "https://www.index-group.com/en_us/company/about-us/100-years-index",
+   "supports": "Founding of the firm at Esslingen in 1914",
+   "claims": {
+    "place": "Esslingen"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "The firm is well known, but the Stuttgart branch rests on the 1944 guide alone.",
+ "searched": [
+  "Hahn & Tessky Index-Werke Stuttgart Werk Innenstadt Zweiter Weltkrieg Geschichte Straße"
+ ],
+ "researched": "2026-12-25"
+}

@@ -1,0 +1,65 @@
+{
+ "name": "M. Streicher, Dampfkesselfabrik, Eisengießerei und Fahrzeugbau",
+ "what": "Iron foundry, boiler and vehicle maker in Bad Cannstatt, known for road sweepers and refuse vehicles.",
+ "short": "Cannstatt foundry, boiler works and maker of municipal vehicles such as road sweepers. In the 1950s its address was Krefelder Straße 10-12. War work and damage are not documented.",
+ "long": "The British guide of 1944 lists the firm in Lindenstraße in Bad Cannstatt as a maker of road-sweeping, washing and sprinkling machines and refuse vehicles. It reports no war work [1].\n\nA vehicle history archive gives the full name as steam boiler factory, iron foundry and vehicle works, with the address Krefelder Straße 10-12 in Bad Cannstatt for the years from 1953. In that year the firm looked back on 20 years of building municipal vehicles. Its sweeper and drain-cleaning lines went to a Faun company in 1974 [2]. The town museum also shows a manhole cover catalogue of the foundry from about 1930 [3].\n\nIt is not known whether Lindenstraße and Krefelder Straße were the same site. No page read covers the war years, air raids or forced labour.",
+ "attacks": [],
+ "position": {
+  "lat": 48.8056,
+  "lon": 9.2141,
+  "plusMinusM": 1000,
+  "confidence": "medium",
+  "confidencePct": 60,
+  "basis": "district",
+  "why": "The guide and the vehicle archive both place the firm in Bad Cannstatt. The point is the place in the KAMI gazetteer, not the works. Krefelder Straße 10-12 is the address after 1953; no opened page gives its coordinates.",
+  "sources": [
+   1,
+   2
+  ]
+ },
+ "disagreements": [
+  "Lindenstraße in the 1944 guide, Krefelder Straße 10-12 from 1953. A renaming or a move is possible but was not proven."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 666",
+   "supports": "Street and products",
+   "page": "666"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "M. Streicher",
+   "publisher": "Archiv Axel Oskar Mathieu",
+   "origin": "Archiv Mathieu",
+   "url": "https://www.archiv-axel-oskar-mathieu.de/pdfs/Streicher.pdf",
+   "supports": "Full name, address after 1953, later history",
+   "claims": {
+    "place": "Stuttgart-Bad Cannstatt"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Cannstatter Industriegeschichten (Flyer)",
+   "publisher": "Stadtmuseum Bad Cannstatt",
+   "origin": "Stadtmuseum Bad Cannstatt",
+   "url": "https://www.stadtpalais-stuttgart.de/wp-content/uploads/2023/03/Flyer-Cannstatter-Industriegeschichten-BC-2023_web.pdf",
+   "supports": "Foundry catalogue from about 1930",
+   "claims": {
+    "place": "Bad Cannstatt"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide, a vehicle archive and the town museum agree on firm, trade and district; the war years are not covered.",
+ "searched": [
+  "M. Streicher Fahrzeugfabrik Cannstatt Kehrmaschinen Müllwagen Geschichte Werk Straße"
+ ],
+ "researched": "2026-12-25"
+}

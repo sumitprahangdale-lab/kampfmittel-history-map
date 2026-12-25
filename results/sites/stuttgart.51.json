@@ -1,0 +1,27 @@
+{
+ "name": "Robert Schenk Wagenfabrik, Stuttgart",
+ "what": "Smaller maker of trailers, known only from the 1944 guide, which spells it Schenck.",
+ "short": "Stuttgart maker of trailers. The British guide calls it one of the smaller German firms of this kind. No other source was found.",
+ "long": "The British target guide of 1944 mentions the Robert Schenck Wagenfabrik in Stuttgart as a maker of trailer vehicles and calls it one of the smaller firms in Germany for this type of vehicle [1]. It gives no address, no number of workers and no special arms work.\n\nOne search, made with the spelling Schenk, found no page about the firm. Its position, war production, damage and later history remain open.",
+ "attacks": [],
+ "positionNote": "The guide names only Stuttgart, and the search found no address.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 666",
+   "supports": "Firm and products",
+   "page": "666"
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the 1944 guide describes the firm.",
+ "searched": [
+  "Robert Schenk Fahrzeugfabrik Stuttgart Feuerbach Anhänger Wagenfabrik Geschichte"
+ ],
+ "researched": "2026-12-25"
+}

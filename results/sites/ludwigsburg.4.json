@@ -1,0 +1,40 @@
+{
+ "name": "A. Ziemann AG, Ludwigsburg",
+ "what": "Maker of brewery and chemical plant, aluminium tanks and cooling equipment.",
+ "nameToday": "Ziemann Holvrieka GmbH",
+ "short": "Brewery equipment maker that moved from Stuttgart to Ludwigsburg, in 1936 according to the British guide. It made aluminium tanks and cooling plant with about 250 workers. The firm still exists.",
+ "long": "August Ziemann founded a coppersmith's workshop in 1852, and the firm later moved from Stuttgart to Ludwigsburg [2]. The British guide of 1944 dates this move to 1936. It says that the new works made machinery for breweries and the chemical industry, aluminium tanks and cooling equipment, and gives about 250 workers before the war [1].\n\nThe company history does not say anything about the war years, so arms work, damage and forced labour remain open. The firm is now called Ziemann Holvrieka and builds brewery and beverage plants [2]. Whether it still uses the site of 1936 was not confirmed.",
+ "attacks": [],
+ "positionNote": "The guide gives no street. The company history names only the town, and a page with the firm's address could not be opened.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 450",
+   "supports": "Move in 1936, products, workers",
+   "page": "450"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Our History",
+   "publisher": "Ziemann Holvrieka",
+   "origin": "Ziemann Holvrieka",
+   "url": "https://www.ziemann-holvrieka.com/en/?p=938",
+   "supports": "Founding in 1852, move from Stuttgart to Ludwigsburg",
+   "claims": {
+    "place": "Ludwigsburg"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide and the company history agree on the firm and its move; the war years are not covered.",
+ "searched": [
+  "Ziemann Ludwigsburg Brauereimaschinen Geschichte 1936 Umzug Schwieberdinger Straße Zweiter Weltkrieg Werk"
+ ],
+ "researched": "2026-12-25"
+}

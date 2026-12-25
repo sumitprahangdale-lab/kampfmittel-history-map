@@ -1,0 +1,76 @@
+{
+ "name": "Brown, Boveri & Cie AG (BBC), Werk Käfertal",
+ "what": "Main German BBC works: generators, turbines and transformers, and electric motors for submarines according to the 1944 guide.",
+ "period": "from 1900",
+ "short": "Main German works of BBC, opened in 1900 at Käfertal. The British guide names electric motors for submarines and power station equipment. A city report lists it among places hit in the raids of 1943 and 1944. BBC became ABB in 1987.",
+ "long": "The Käfertal works opened on 15 June 1900 with 400 employees. The city had required BBC to build a factory in Mannheim in return for the contract for its power station. Käfertal became one of the main German sites for generators and electrical equipment [3]. The British guide of 1944 says that it made electric motors and other equipment for submarines, as well as transformers and turbines, and reported about 2,000 workers in 1942 [1].\n\nAn aerial photo study published by the city lists the raids on Mannheim. It names Brown Boveri among the places hit on 18 November 1943, 25 July 1944 and 9 September 1944, with light damage on the first two dates [2]. The raid dates come from an automatic summary of a long city report and should be checked in the report itself.\n\nBBC merged with the Swedish firm ASEA in 1987 to form ABB [3]. The pages read do not cover forced labour or the present use of the factory grounds.",
+ "attacks": [
+  {
+   "date": "1943-11-18",
+   "text": "Named among the places hit, with light damage. To be checked in the report.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "date": "1944-07-25",
+   "text": "Named among the places hit, with light damage. To be checked in the report.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "date": "1944-09-09",
+   "text": "Named among the places hit. To be checked in the report.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "positionNote": "Guide and company name only the district Käfertal. The KAMI gazetteer gives Käfertal the same coordinates as Lindenhof, another district, so that point is not reliable and was not used.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 467",
+   "supports": "Products, workers in 1942",
+   "page": "467"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Luftbildauswertung Kampfmittelvorerkundung Spinelli-Barracks (Anlage A09)",
+   "publisher": "Stadt Mannheim",
+   "origin": "Luftbilddatenbank Dr. Carls, 2013",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "Raids that hit Brown Boveri. Its raid table was read through an automatic summary, so check the page itself.",
+   "claims": {
+    "place": "Mannheim",
+    "target": "Brown Boveri & Cie"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "125 Jahre ABB in Deutschland",
+   "publisher": "ABB",
+   "origin": "ABB",
+   "url": "https://new.abb.com/news/de/detail/126930/125-jahre-abb-in-deutschland-eine-erfolgsgeschichte-der-elektrifizierung",
+   "supports": "Opening in 1900, role of the works, merger in 1987",
+   "claims": {
+    "place": "Mannheim-Käfertal"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide and the company agree on works, place and products; the raid dates come from one city report read through a summary.",
+ "searched": [
+  "Brown Boveri Mannheim-Käfertal Werk Geschichte U-Boot Motoren Bombenangriff Zwangsarbeiter",
+  "BBC Mannheim Käfertal Werk Boveristraße ABB Werksgelände Geschichte Kriegszerstörung"
+ ],
+ "researched": "2026-12-25"
+}

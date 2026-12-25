@@ -1,0 +1,40 @@
+{
+ "name": "Hirth-Motoren (Heinkel), reported works at Sindelfingen",
+ "what": "Supposed underground aero-engine works south of the airfield. Only the 1944 guide reports it.",
+ "short": "The British guide reports a large underground Heinkel-Hirth engine works south of the Sindelfingen airfield. No source that was read confirms that it existed.",
+ "long": "The British target guide of 1944 says that Hirth-Motoren, together with Heinkel, was reported to have built a large aero-engine works directly south of the Sindelfingen airfield. It was said to lie underground, to be almost invisible from the air, and to finish and assemble engines from parts supplied by Stuttgart firms, above all Mahle and Bosch [1].\n\nThe town archivist's history of the nearby Daimler-Benz works does not mention such a plant. It does say that departments of the Daimler works were moved in 1944 and 1945 to other buildings and to underground sites, and that aero-engine production there was only planned towards the end of the war [2]. The British report may therefore be mistaken or may mix up different sites. Until a German source is found, the works should be treated as unconfirmed.",
+ "attacks": [],
+ "positionNote": "The guide gives only 'immediately to the South of the Sindelfingen aerodrome'. The search found no page that confirms a site.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 628",
+   "supports": "Report of an underground engine works",
+   "page": "628"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Aus der Geschichte des Daimler-Werkes Sindelfingen",
+   "publisher": "Stadtarchiv Sindelfingen / Zeitreise-BB",
+   "origin": "Horst Zecha",
+   "url": "https://old.zeitreise-bb.de/pdf/daimler.pdf",
+   "supports": "History, products, foreign workers, underground sites and damage",
+   "claims": {
+    "place": "Sindelfingen",
+    "target": "Daimler-Benz works"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the 1944 guide reports the works, and the local history does not mention it.",
+ "searched": [
+  "Hirth Motoren Heinkel Böblingen Sindelfingen Flugplatz unterirdisches Flugmotorenwerk 1943 1944"
+ ],
+ "researched": "2026-12-25"
+}

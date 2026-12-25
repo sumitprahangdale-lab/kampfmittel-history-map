@@ -1,0 +1,107 @@
+{
+ "name": "Hafen Mannheim (Mühlauhafen und Industriehafen)",
+ "what": "Largest transhipment port on the upper Rhine, with quays, warehouses, oil stores, mills and factories.",
+ "nameToday": "Rhein-Neckar-Hafen Mannheim",
+ "today": "Port in use. The Handelshafen basins were filled in between 1969 and 1974.",
+ "short": "Rhine and Neckar port on both sides of the Neckar mouth. RAF aircraft were sent against it from 1940. Air raids caused very heavy damage, and the Handelshafen was almost completely destroyed. The port was rebuilt after 1946 and is in use today.",
+ "long": "The Mühlauhafen was built between 1870 and 1875 between Rhine and Neckar, and the Industriehafen north of the Neckar between 1896 and 1907 [6]. The British guide of 1944 calls the port the main transhipment centre on the upper Rhine and lists engineering firms, oil stores and grain silos in the Industriehafen [1].\n\nTHOR records RAF attacks with the inland port as target on several nights in 1940, among them 8 August, 6 November, 10 November and 11 December [2][3][4][5]. The recorded loads were small, up to six tons.\n\nThe port company writes that air raids caused the severest damage. The Handelshafen was almost completely destroyed, while the port at Rheinau was practically spared. A state office rebuilt the port from 1946. The basins of the old Handelshafen were filled in between 1969 and 1974 [6]. That matters for desk studies, because the filled basins lay in the most heavily damaged part. No source read names bomb types or duds there.",
+ "attacks": [
+  {
+   "date": "1940-08-08",
+   "text": "Hampdens are recorded against the inland port.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "date": "1940-11-06",
+   "text": "6 Hampdens with 6 t of high explosive.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "date": "1940-11-10",
+   "text": "4 Hampdens with 4 t of high explosive.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "date": "1940-12-11",
+   "text": "2 Wellingtons with 2 t of high explosive and 1 t of incendiaries.",
+   "sources": [
+    5
+   ]
+  }
+ ],
+ "positionNote": "No opened page gives coordinates of the basins. The port covers two large areas on both sides of the Neckar, so one point would be misleading without a map.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 463",
+   "supports": "Extent and use of the port in 1944",
+   "page": "463"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-08-08-303",
+   "supports": "Hampdens, inland port, 8 August 1940"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-11-06-1486",
+   "supports": "6 Hampdens, inland port, 6 November 1940"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-11-10-1540",
+   "supports": "4 Hampdens, inland port, 10 November 1940"
+  },
+  {
+   "n": 5,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-12-11-1840",
+   "supports": "2 Wellingtons, inland port, 11 December 1940"
+  },
+  {
+   "n": 6,
+   "tier": "C",
+   "title": "Rhein-Neckar-Hafen Mannheim: Einblick in die Entwicklung eines Binnenhafens",
+   "publisher": "Staatliche Rhein-Neckar-Hafengesellschaft Mannheim",
+   "origin": "Hafengesellschaft Mannheim, 1999",
+   "url": "https://www.hafen-mannheim.de/staging/wp-content/uploads/2020/10/Entwicklung_HMA.pdf",
+   "supports": "History of the basins, war damage, rebuilding",
+   "claims": {
+    "place": "Mannheim",
+    "target": "port"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The guide, THOR and the port company agree on the port as a target; the damage is described by the port company.",
+ "searched": [
+  "Mannheimer Hafen Mühlauhafen Industriehafen Zweiter Weltkrieg Zerstörung Luftangriffe Geschichte"
+ ],
+ "researched": "2026-12-25"
+}

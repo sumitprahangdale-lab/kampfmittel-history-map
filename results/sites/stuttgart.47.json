@@ -1,0 +1,40 @@
+{
+ "name": "Mahle KG, Werk Waiblingen",
+ "what": "Mahle factory at Waiblingen. According to the 1944 guide it was still being built in July 1943.",
+ "short": "Wartime Mahle plant at Waiblingen, begun after 1939 and unfinished in July 1943 according to the British guide. No other source for it was found.",
+ "long": "The British target guide of 1944 lists a Mahle works at Waiblingen as one of three, beside Bad Cannstatt and Fellbach. It says that it was built after the outbreak of war and was still under construction in July 1943. For the three plants together it gives about 3,000 workers and names pistons, wheels, brakes and undercarriages for aircraft, together with bomb and fuze bodies [1]. Which of these were meant for Waiblingen is not said.\n\nThe search for the plant found no other source. The Allied foundry report of August 1945 describes the Mahle plant at Fellbach, but the partial copy that was read does not mention Waiblingen [2]. Whether the works was finished, hit from the air or used after the war remains open.",
+ "attacks": [],
+ "positionNote": "The guide names only the town of Waiblingen. The search found no address.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 666",
+   "supports": "Three plants, building state in July 1943, products",
+   "page": "666"
+  },
+  {
+   "n": 2,
+   "tier": "A",
+   "title": "Light Alloy Foundries in Germany (BIOS 1861)",
+   "publisher": "British Intelligence Objectives Sub-Committee",
+   "origin": "BIOS/CIOS trip 951, August 1945",
+   "url": "https://cdvandtext2.org/bios-1861.htm",
+   "supports": "Describes Fellbach; no mention of Waiblingen in the partial copy",
+   "claims": {
+    "place": "Stuttgart-Fellbach",
+    "target": "Mahle pressure die-casting plant"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the 1944 guide mentions this plant.",
+ "searched": [
+  "Mahle Werk Fellbach Waiblingen Elektron Kriegsjahre Zwangsarbeiter 1943 Geschichte Standort"
+ ],
+ "researched": "2026-12-25"
+}

@@ -1,0 +1,156 @@
+{
+ "name": "Heinrich Lanz AG, Werk Lindenhof",
+ "what": "Maker of farm machines and Bulldog tractors. In the war it also made tank parts according to the 1944 guide.",
+ "nameToday": "John Deere Werk Mannheim",
+ "today": "John Deere's Mannheim factory.",
+ "period": "from 1867",
+ "short": "Mannheim's great tractor and farm machine works on the Lindenhof. US bombers were sent against it as an armoured vehicle plant on 19 October 1944 and 21 January 1945. It has belonged to John Deere since 1956.",
+ "long": "Lanz began to build machines in Mannheim in 1867, and by 1891 it had a site on the Lindenhof beside its older one in the Schwetzinger Vorstadt [6]. A panel of the city archive describes the Lanz works along the railway on the Lindenhof and shows its ruined water tower in September 1946. More than 80 percent of the buildings of the district were lost [5]. The British guide of 1944 gives about 8,000 workers and names tractors, armoured vehicles and tank parts [1].\n\nTHOR names Lanz as the target on two days. On 21 January 1945 it records 80 B-17s with 108 tons of high explosive and 104 tons of incendiaries [3]. For 19 October 1944 it gives the impossible number of 2,008 B-17s, so only day, target and force can be used [2]. The city's aerial photo study also names Lanz among the places hit on 18 November 1943 and 9 September 1944 [4]. The raid dates come from an automatic summary of a long city report and should be checked in the report itself.\n\nLanz merged with Deere & Company in 1956, and the works is now John Deere's Mannheim factory [8]. The pages read do not cover forced labour.",
+ "attacks": [
+  {
+   "date": "1943-11-18",
+   "text": "Named among the places hit. To be checked in the report.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "date": "1944-09-09",
+   "text": "Named among the places hit. To be checked in the report.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "date": "1944-10-19",
+   "text": "US B-17s attacked with Lanz as target. The recorded number of aircraft is wrong.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "date": "1945-01-21",
+   "text": "80 B-17s with 108 t of high explosive and 104 t of incendiaries.",
+   "sources": [
+    3
+   ]
+  }
+ ],
+ "position": {
+  "lat": 49.47086,
+  "lon": 8.47144,
+  "plusMinusM": 500,
+  "confidence": "medium",
+  "confidencePct": 78,
+  "basis": "coordinates",
+  "why": "An aerial photo archive prints these coordinates for the former Lanz factory on the Lindenhof. The city archive confirms the Lindenhof and the railway, but no point. The plus/minus allows for the size of the works.",
+  "sources": [
+   5,
+   7
+  ]
+ },
+ "disagreements": [
+  "THOR gives 2,008 B-17s for 19 October 1944, which is not possible."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 467",
+   "supports": "Products, workers",
+   "page": "467"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-10-19-7823",
+   "supports": "B-17s, Lanz armoured vehicle plant, 19 October 1944"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-21-9263",
+   "supports": "80 B-17s, Lanz armoured vehicle plant, 21 January 1945"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "Luftbildauswertung Kampfmittelvorerkundung Spinelli-Barracks (Anlage A09)",
+   "publisher": "Stadt Mannheim",
+   "origin": "Luftbilddatenbank Dr. Carls, 2013",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "Raids that hit Lanz. Its raid table was read through an automatic summary, so check the page itself.",
+   "claims": {
+    "place": "Mannheim",
+    "target": "Heinrich Lanz AG"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "B",
+   "title": "Lindenhof: Geschichte und Gegenwart (Tafel 136)",
+   "publisher": "MARCHIVUM Mannheim",
+   "origin": "MARCHIVUM",
+   "url": "https://zeitzeugen.marchivum.de/sites/default/files/2018-04/lindenhof_gug.pdf",
+   "supports": "Works along the railway on the Lindenhof, destruction of the district",
+   "claims": {
+    "place": "Mannheim-Lindenhof",
+    "target": "Heinrich Lanz works"
+   }
+  },
+  {
+   "n": 6,
+   "tier": "C",
+   "title": "Heinrich Lanz als Mannheimer Unternehmer",
+   "publisher": "Universität Hohenheim",
+   "origin": "Oliver Neumann, Deere & Company, 2005",
+   "url": "https://440ejournals.uni-hohenheim.de/index.php/dgp/article/download/9175/9091/35102",
+   "supports": "Start in 1867, two sites by 1891",
+   "claims": {
+    "place": "Mannheim"
+   }
+  },
+  {
+   "n": 7,
+   "tier": "C",
+   "title": "Werksgelände des ehemaligen Lanz-Werks, John Deere, Lindenhof",
+   "publisher": "euroluftbild.de / aerialphotosearch.com",
+   "origin": "euroluftbild.de",
+   "url": "https://aerialphotosearch.com/info/aerial-photos/plant-site-former-factory-lanz-john-deere-district-lindenhof-mannheim-state-baden-wuerttemberg-germany-353003.html",
+   "supports": "Coordinates of the former Lanz factory",
+   "claims": {
+    "place": "Mannheim-Lindenhof",
+    "lat": 49.470863,
+    "lon": 8.471437
+   }
+  },
+  {
+   "n": 8,
+   "tier": "D",
+   "title": "Heinrich Lanz AG",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Heinrich_Lanz_AG",
+   "supports": "Merger with Deere & Company in 1956",
+   "claims": {
+    "place": "Mannheim"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, the guide and the city archive independently agree on the works, its place and its role as a target.",
+ "searched": [
+  "Heinrich Lanz AG Mannheim Lindenhof Werk Zweiter Weltkrieg Zerstörung Luftangriff",
+  "Mannheim Luftangriff September 1943 Lanz Werk Lindenhof Zerstörungsgrad John Deere Adresse"
+ ],
+ "researched": "2026-12-25"
+}

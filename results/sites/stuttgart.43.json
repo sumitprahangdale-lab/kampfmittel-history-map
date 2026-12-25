@@ -1,0 +1,55 @@
+{
+ "name": "Fr. Hesser, Maschinenfabrik AG, Cannstatt",
+ "what": "Maker of automatic packing machines. The 1944 guide reports parts for submarine and tank engines.",
+ "period": "from 1861",
+ "short": "Packing machine maker in Bad Cannstatt, founded in 1861. The British guide reports wartime parts for submarine and tank engines, which no other page read confirms. Bosch later took over the firm.",
+ "long": "The firm began in 1861 as a workshop and moved in 1868 to Bad Cannstatt, to the area of today's Cannstatter Carré. It made packing machines from the 1880s and became a stock company in 1911. In 1934 it bought the works of Carl Drohmann in Stuttgart-Münster [2].\n\nThe British guide of 1944 also places the works in Bad Cannstatt, although its heading names Olgastraße, a street in central Stuttgart. It gives about 800 workers before the war and says that the factory was reported to make parts for submarine and tank engines [1]. That is an unconfirmed report. The company article is silent on the war years, on air raids and on forced labour.\n\nBosch took over the firm completely in 1974, and the packing machine business moved to Waiblingen in 1982 [2].",
+ "attacks": [],
+ "position": {
+  "lat": 48.8056,
+  "lon": 9.2141,
+  "plusMinusM": 1000,
+  "confidence": "low",
+  "confidencePct": 45,
+  "basis": "district",
+  "why": "Both sources place the works in Bad Cannstatt. The point is the place in the KAMI gazetteer, not the works. Olgastraße in the guide's heading does not fit its own text and was not used.",
+  "sources": [
+   1,
+   2
+  ]
+ },
+ "disagreements": [
+  "The guide's heading names Olgastraße in central Stuttgart, but its text puts the works in Bad Cannstatt."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 666",
+   "supports": "District, workforce, reported war work",
+   "page": "666"
+  },
+  {
+   "n": 2,
+   "tier": "D",
+   "title": "Friedrich Hesser, Maschinenfabrik",
+   "publisher": "Wikipedia (German)",
+   "origin": "Wikipedia",
+   "url": "https://de.wikipedia.org/wiki/Friedrich_Hesser,_Maschinenfabrik",
+   "supports": "Company history, move to Bad Cannstatt, Bosch takeover",
+   "claims": {
+    "place": "Bad Cannstatt"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "The guide and an encyclopedia article agree on firm and district, but the war work rests on the guide alone.",
+ "searched": [
+  "Fr. Hesser Maschinenfabrik Cannstatt Geschichte Werk Standort",
+  "Maschinenfabrik Fr. Hesser AG Verpackungsmaschinen Werk Straße Gelände heute"
+ ],
+ "researched": "2026-12-25"
+}

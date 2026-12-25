@@ -1,0 +1,89 @@
+{
+ "name": "Gaswerk Stuttgart-Gaisburg",
+ "what": "Municipal gas works that supplied Stuttgart and many places around it.",
+ "period": "from 1875",
+ "today": "The gasholder of 1949 still stands in Talstraße as a listed monument, out of use since 2021.",
+ "short": "Stuttgart's municipal gas works at Gaisburg, founded in 1875. Its large gasholder was completely destroyed in an air raid in February 1944 and replaced in 1949. The new holder, over 100 metres high, is a listed monument and has been out of use since 2021.",
+ "long": "The gas works at Gaisburg was founded in 1875 [2]. According to the British guide of 1944 the municipal works made 3,100 million cubic feet of gas in 1936 and supplied many places around the city [1]. The guide does not name Gaisburg, so the identification rests on the later sources.\n\nThe great gasholder was completely destroyed in an air raid in February 1944, although it had been painted for camouflage. A new disc-type holder, 102.5 metres high, was built in 1949 [3]. The source gives no exact day. Damage to the other parts of the works is not described in the pages read.\n\nThe holder in Talstraße was taken out of use in August 2021 and is a listed monument [2].",
+ "attacks": [
+  {
+   "date": "1944-02",
+   "text": "The great gasholder was completely destroyed in an air raid. The source gives no day.",
+   "sources": [
+    3
+   ]
+  }
+ ],
+ "position": {
+  "lat": 48.78342,
+  "lon": 9.20507,
+  "plusMinusM": 1000,
+  "confidence": "low",
+  "confidencePct": 50,
+  "basis": "street",
+  "why": "A street directory prints this coordinate as a street-view point for the access road called Gaswerk. It is not the measured centre of the works, and the holder stands in Talstraße, so the plus/minus is wide.",
+  "sources": [
+   2,
+   4
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 659",
+   "supports": "Output in 1936 and supply area",
+   "page": "659"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "8 faszinierende Lost Places in Stuttgart",
+   "publisher": "Stuttgarter Zeitung",
+   "origin": "Uli Nagel, Stuttgarter Zeitung 2026",
+   "url": "https://www.stuttgarter-zeitung.de/lokales/stuttgart/laengst-vergessene-gebaeude-geschichten-voller-raetsel-8-faszinierende-lost-places-in-stuttgart-78917789.html",
+   "supports": "Gas works Gaisburg founded in 1875, holder in Talstraße, closed in 2021",
+   "claims": {
+    "place": "Stuttgart, Talstraße"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "In der Bäderstadt steht auch ein Technikdenkmal",
+   "publisher": "WG-Gesucht.de",
+   "origin": "WG-Gesucht.de",
+   "url": "https://www.wg-gesucht.de/artikel/stuttgart-ost-in-der-baederstadt-steht-auch-ein-technikdenkmal",
+   "supports": "Gasholder destroyed in February 1944, rebuilt in 1949",
+   "claims": {
+    "place": "Stuttgart-Gaisburg",
+    "target": "gasholder"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Gaswerk, 70188 Stuttgart",
+   "publisher": "onlinestreet.de",
+   "origin": "OpenStreetMap",
+   "url": "https://onlinestreet.de/strassen/Gaswerk.Stuttgart.550893.html",
+   "supports": "Access road called Gaswerk, with a viewpoint coordinate",
+   "claims": {
+    "place": "Stuttgart",
+    "lat": 48.78342,
+    "lon": 9.20507
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide and the press confirm the works; the loss of the holder in February 1944 rests on a private page and needs a better source.",
+ "searched": [
+  "Gaswerk Stuttgart-Gaisburg Geschichte Zweiter Weltkrieg Zerstörung Luftangriff Gaskessel 1944",
+  "Gaskessel Stuttgart Gaisburg Wikipedia Gaswerk 1944 zerstört Wiederaufbau Koordinaten"
+ ],
+ "researched": "2026-12-25"
+}

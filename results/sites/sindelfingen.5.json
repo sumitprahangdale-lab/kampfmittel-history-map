@@ -1,0 +1,53 @@
+{
+ "name": "Vereinigte Trikotfabriken (R. Vollmoeller) AG, Vaihingen",
+ "what": "Knitwear and underwear factory in Stuttgart-Vaihingen. No arms production is reported.",
+ "period": "1881 to 1971",
+ "short": "Knitwear works in Stuttgart-Vaihingen, founded in 1881, with a branch at Herrenberg. It was damaged in the war and rebuilt, and closed in 1971.",
+ "long": "Robert Vollmoeller and his brother-in-law Carl Behr founded the business in Vaihingen in 1881, in the buildings of a bankrupt knitwear factory. It added branches in Untertürkheim, Plieningen and, in 1899, Herrenberg. In 1901 it became the Vereinigte Trikotfabriken (R. Vollmoeller) AG. In the 1930s it also made swimwear under an American licence [2].\n\nThe British guide of 1944 lists it under Sindelfingen as a maker of hosiery and knitted goods, with about 700 workers before the war and a second factory at Herrenberg [1]. The Vaihingen meant here is today a district of Stuttgart, not Vaihingen an der Enz.\n\nThe national biography says that the firm suffered destruction in the war and rebuilt, but gives no date and does not say which works was hit. Production ended in 1971 during the crisis of the German textile industry [2]. Forced labour is not mentioned.",
+ "attacks": [],
+ "position": {
+  "lat": 48.7301,
+  "lon": 9.1097,
+  "plusMinusM": 1000,
+  "confidence": "medium",
+  "confidencePct": 70,
+  "basis": "district",
+  "why": "The national biography and the guide place the works in Vaihingen, now a district of Stuttgart. The point is the place in the KAMI gazetteer, not the works. No opened page gives the street.",
+  "sources": [
+   1,
+   2
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 628",
+   "supports": "Products, workers, branch at Herrenberg",
+   "page": "628"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Vollmoeller, Robert (NDB 27, 2020, p. 102-103)",
+   "publisher": "Deutsche Biographie, Bayerische Akademie der Wissenschaften",
+   "origin": "Neue Deutsche Biographie",
+   "url": "https://www.deutsche-biographie.de/pnd122017560.html",
+   "supports": "Founding, branches, war destruction, end in 1971",
+   "claims": {
+    "place": "Stuttgart-Vaihingen"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The guide and the national biography independently agree on firm, place and products; the war damage has no date.",
+ "searched": [
+  "Vollmoeller Trikotfabrik Vaihingen Stuttgart Geschichte Standort",
+  "Vollmoeller-Areal Stuttgart-Vaihingen ehemalige Trikotfabrik Gelände Lage Straße heute"
+ ],
+ "researched": "2026-12-25"
+}

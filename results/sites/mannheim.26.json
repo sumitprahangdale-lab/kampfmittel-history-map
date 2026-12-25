@@ -1,0 +1,134 @@
+{
+ "name": "I.G. Farbenindustrie AG, Werke Ludwigshafen und Oppau",
+ "what": "Largest German chemical works: ammonia, nitrogen, acids, dyes and, from 1943, synthetic rubber.",
+ "nameToday": "BASF SE, Ludwigshafen",
+ "today": "BASF works.",
+ "short": "The former BASF, one of the largest chemical works in the world and a repeated target from 1941 to 1945. Allied inspectors found about 75 percent of it demolished in March 1945. More than 30,000 people were forced to work here. The works belongs to BASF today.",
+ "long": "The works stretched along the left bank of the Rhine from the north end of Ludwigshafen station to Oppau. The British guide of 1944 counts it as probably the most important German chemical works and names ammonia, acids, dyes and explosives materials among its products [1]. It had nearly 25,000 employees in April 1938, and its Buna plant for synthetic rubber started in 1943. From 1940 more than 30,000 people were made to work here by force [7]. In April 1943 there were 13,727 forced labourers, over a third of the workforce [8].\n\nKAMI's records contain many attacks on it. THOR gives 120 RAF aircraft against the works on 9 May 1941 [3]. On 8 September 1944 US B-17s and B-24s attacked industry at Ludwigshafen [4]. THOR also names the works as target of the RAF on 15 December 1944 and 2 January 1945 [5][6]. Its aircraft and tonnage figures for the December raid do not fit together and should not be used as exact numbers.\n\nAn Allied team that visited on 25 March 1945 judged about 75 percent of buildings and equipment demolished and thought that production was impossible [2].",
+ "attacks": [
+  {
+   "date": "1941-05-09",
+   "text": "120 RAF aircraft are recorded against the works, with 116 t of high explosive and 32 t of incendiaries.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "date": "1944-09-08",
+   "text": "US B-17s and B-24s attacked industry at Ludwigshafen. THOR does not name the works.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "date": "1944-12-15",
+   "text": "RAF attack with the works named as target. The recorded numbers are not reliable.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "date": "1945-01-02",
+   "text": "RAF attack with the works named as target.",
+   "sources": [
+    6
+   ]
+  }
+ ],
+ "positionNote": "No opened page gives coordinates. The guide describes a strip about three miles long on the left bank of the Rhine from Ludwigshafen station to Oppau, so the sign at the centre of Mannheim is on the wrong side of the river.",
+ "disagreements": [
+  "THOR gives 38 Lancasters with more than 3,300 t for 15 December 1944, which is impossible for that number of aircraft."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 468",
+   "supports": "Extent, products and output as seen in 1944",
+   "page": "468"
+  },
+  {
+   "n": 2,
+   "tier": "A",
+   "title": "Chemical Plants Ludwigshafen (CIOS Item 24, File XIX-3)",
+   "publisher": "Combined Intelligence Objectives Sub-Committee / National Library of Medicine",
+   "origin": "CIOS visit, 25 March 1945",
+   "url": "https://collections.nlm.nih.gov/ocr/nlm:nlmuid-101709114-bk",
+   "supports": "Damage and workforce seen in March 1945",
+   "claims": {
+    "place": "Ludwigshafen-Oppau",
+    "target": "I.G. Farbenindustrie works"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1941-05-09-2520",
+   "supports": "120 aircraft against the I.G. Farben works, 9 May 1941"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-08-7250",
+   "supports": "B-17s and B-24s against industry at Ludwigshafen, 8 September 1944"
+  },
+  {
+   "n": 5,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-15-8490",
+   "supports": "RAF attack on the I.G. Farben works, 15 December 1944"
+  },
+  {
+   "n": 6,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-02-8903",
+   "supports": "RAF attack on the I.G. Farben works, 2 January 1945"
+  },
+  {
+   "n": 7,
+   "tier": "C",
+   "title": "1933-1945 (Unternehmensgeschichte)",
+   "publisher": "BASF",
+   "origin": "BASF",
+   "url": "https://www.basf.com/global/de/who-we-are/history/chronology/1925-1944/1933-1945/",
+   "supports": "Workforce in 1938, forced labour, Buna plant in 1943",
+   "claims": {
+    "place": "Ludwigshafen/Oppau"
+   }
+  },
+  {
+   "n": 8,
+   "tier": "C",
+   "title": "Forced Labor in Ludwigshafen and Oppau",
+   "publisher": "BASF",
+   "origin": "BASF",
+   "url": "https://www.basf.com/rs/sr/who-we-are/History/chronology/1925-1944/1939-1945/zwangsarbeit-in-ludwigshafen",
+   "supports": "13,727 forced labourers in April 1943",
+   "claims": {
+    "place": "Ludwigshafen/Oppau"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "An Allied inspection report, THOR, the guide and the company history agree on the works, the attacks and the heavy damage.",
+ "searched": [
+  "USSBS Ludwigshafen Oppau I.G. Farbenindustrie works bombing raids damage report",
+  "I.G. Farben Werk Ludwigshafen Oppau Luftangriffe 1943 1944 BASF Geschichte Zwangsarbeiter"
+ ],
+ "researched": "2026-12-25"
+}

@@ -1,0 +1,50 @@
+{
+ "name": "Rohtex AG für Textilrohstoffe, Untertürkheim",
+ "what": "Store of textile raw materials in Untertürkheim, according to the 1944 guide.",
+ "short": "Textile raw materials firm in Untertürkheim. The British guide reports a large stock there. No other page that could be read names the firm.",
+ "long": "The British guide of 1944 says only that a large stock of textile raw materials was reported at this firm in Untertürkheim [1].\n\nA search for the firm led to a newspaper article on the Jewish family firm W. Wolf & Söhne, which built a large factory in Mercedesstraße in Untertürkheim at the start of the 20th century and was taken from its owners under the Nazi regime. Only the opening of that article could be read, and it does not name Rohtex [2]. A connection between the two is therefore only a lead and is not proven.\n\nNothing read covers air raids, damage or the later use of the site.",
+ "attacks": [],
+ "position": {
+  "lat": 48.7802,
+  "lon": 9.2509,
+  "plusMinusM": 1000,
+  "confidence": "low",
+  "confidencePct": 40,
+  "basis": "district",
+  "why": "The guide places the firm in Untertürkheim. The point is the place in the KAMI gazetteer, not the works.",
+  "sources": [
+   1
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 666",
+   "supports": "District and reported stock",
+   "page": "666"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Arisierte Firma W. Wolf & Söhne: Kaiserliches Schnäppchen",
+   "publisher": "Stuttgarter Zeitung",
+   "origin": "Armin Käfer, Stuttgarter Zeitung 2020",
+   "url": "https://www.stuttgarter-zeitung.de/lokales/stuttgart/arisierte-firma-w-wolf-soehne-kaiserliches-schnaeppchen-79003609.html",
+   "supports": "Textile factory of Wolf & Söhne in Mercedesstraße; only the opening was readable and it does not name Rohtex",
+   "claims": {
+    "place": "Stuttgart-Untertürkheim"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the 1944 guide names the firm; the possible predecessor is not proven.",
+ "searched": [
+  "Rohtex AG für Textilrohstoffe Untertürkheim Geschichte"
+ ],
+ "researched": "2026-12-25"
+}

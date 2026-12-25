@@ -1,0 +1,67 @@
+{
+ "name": "J. Hauff & Co., later Hauff AG, Werk Feuerbach",
+ "what": "Chemical works that made photographic plates, films and chemicals in Feuerbach.",
+ "period": "1870 to 1950",
+ "today": "A supermarket stands on the site at Stuttgarter Straße 42-54.",
+ "short": "Photographic and chemical works at Stuttgarter Straße 42-54 in Feuerbach. In the First World War it also made picric acid for explosives. The bombing nights of 1944/45 destroyed the Feuerbach works. A supermarket stands there now.",
+ "long": "The firm was founded in Feuerbach in 1870. The local history page gives today's address as Stuttgarter Straße 42-54, east of Leobener Straße, which was called Sedanstraße until 1938. After a permit of 1902 for the production of picric acid, dangerous work moved to a separate powder works in the Mähderklinge. In the First World War the firm supplied picric acid for explosives and photographic plates for aviation. It merged into Hauff-Leonar AG in 1929 and was renamed Hauff AG in 1932 [2]. A museum in Wolfen keeps glass plates that the firm made in 1915 [3].\n\nThe British guide of 1944 gives the street under its name of that time, Adolf-Hitler-Straße, and about 1,300 workers in 1939. It names films, chemicals and dyestuffs, but no arms work [1].\n\nThe Feuerbach works was destroyed in the bombing nights of 1944/45. In 1950 the damaged part was closed and production moved to Vaihingen an der Enz. A supermarket now stands on the site [2]. The page gives no exact raid date and does not mention forced labour.",
+ "attacks": [],
+ "position": {
+  "lat": 48.8113,
+  "lon": 9.1588,
+  "plusMinusM": 1000,
+  "confidence": "medium",
+  "confidencePct": 75,
+  "basis": "district",
+  "why": "The local history page gives the exact address, Stuttgarter Straße 42-54 in Feuerbach, but no coordinates. The point is the place in the KAMI gazetteer, not the works. The address can be placed exactly later.",
+  "sources": [
+   1,
+   2
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 666",
+   "supports": "Street name of 1944, products, workers in 1939",
+   "page": "666"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Chemische Fabrik Hauff (Begehbares Feuerbacher Gedächtnis)",
+   "publisher": "feuerbach.de",
+   "origin": "Begehbares Feuerbacher Gedächtnis",
+   "url": "https://www.feuerbach.de/historie/begehbares-feuerbacher-gedaechtnis/hauff",
+   "supports": "Address, history, destruction, present use",
+   "claims": {
+    "place": "Stuttgart-Feuerbach",
+    "target": "Chemische Fabrik Hauff"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Flavin Platte Hauff",
+   "publisher": "museum-digital / Industrie- und Filmmuseum Wolfen",
+   "origin": "Industrie- und Filmmuseum Wolfen",
+   "url": "https://st.museum-digital.de/pdf/object/10170.pdf?lang=de",
+   "supports": "Photographic plates made at Feuerbach in 1915",
+   "claims": {
+    "place": "Feuerbach (Stuttgart)"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide and a detailed local history page agree on firm, place and products; the destruction is stated by the local page only.",
+ "searched": [
+  "J. Hauff & Co. Feuerbach Fotochemie Fabrik Geschichte Standort",
+  "Hauff AG Stuttgart-Feuerbach Chemische Fabrik Gelände Luftangriff 1944 zerstört"
+ ],
+ "researched": "2026-12-25"
+}

@@ -1,0 +1,51 @@
+{
+ "name": "Getrag, Getriebe- und Zahnradfabrik Hermann Hagenmeyer",
+ "what": "Maker of gearboxes and gear wheels for motor vehicles.",
+ "period": "from 1935",
+ "short": "Gearbox maker founded in Ludwigsburg in 1935 by Hermann Hagenmeyer. The British guide gives about 200 workers and the street Solitudeallee. Nothing on the war years was found.",
+ "long": "Hermann Hagenmeyer founded the firm in Ludwigsburg on 1 May 1935 as a gearbox and gear wheel factory [2]. The British guide of 1944 places it in Solitudeallee and says that it made gearboxes, gear wheels and other car parts with about 200 workers before the war [1].\n\nThe company article does not mention the war, air raids or forced labour. The firm later had its seat in Untergruppenbach and was bought by Magna in 2015 [2]. What became of the site in Solitudeallee was not found.",
+ "attacks": [],
+ "position": {
+  "lat": 48.88579,
+  "lon": 9.18499,
+  "plusMinusM": 500,
+  "confidence": "low",
+  "confidencePct": 50,
+  "basis": "street",
+  "why": "The guide names Solitudeallee. The point is the middle of that street in the KAMI street table (OpenStreetMap). No second source confirms it, and the house number is not known.",
+  "sources": [
+   1
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 450",
+   "supports": "Street, products, workers",
+   "page": "450"
+  },
+  {
+   "n": 2,
+   "tier": "D",
+   "title": "Getrag",
+   "publisher": "Wikiwand (Wikipedia)",
+   "origin": "Wikipedia",
+   "url": "https://wikiwand.com/en/Getrag",
+   "supports": "Founding in Ludwigsburg in 1935, later owner",
+   "claims": {
+    "place": "Ludwigsburg"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Firm and town are certain, but only the guide gives the street and nothing covers the war years.",
+ "searched": [
+  "Getrag Ludwigsburg Getriebe- und Zahnradfabrik Hermann Hagenmeyer Solitudeallee Geschichte Werk Krieg"
+ ],
+ "researched": "2026-12-25"
+}
