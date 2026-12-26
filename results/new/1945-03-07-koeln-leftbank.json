@@ -1,0 +1,67 @@
+{
+ "date": "1945-03-07",
+ "place": "Köln, left bank",
+ "lat": 50.9333,
+ "lon": 6.95,
+ "locPrecision": "town",
+ "missionClass": "ground",
+ "targetType": "city area",
+ "force": "US 3rd Armored, 104th and 8th Divisions",
+ "summary": "US troops cleared almost all of Cologne on the left bank by noon.",
+ "short": "By noon on 7 March 1945 US troops had cleared almost all of Cologne west of the Rhine. A battalion of the 8th Division reached the river south of the city. No Rhine crossing was left.",
+ "long": "The US Army's official history says that almost all of Cologne was cleared by noon on 7 March 1945 and that no road or railway crossing over the Rhine remained. A battalion of the 28th Infantry, 8th Division, reached the river south of the city [1]. A page on the 104th Infantry Division also gives 7 March as the end of the fighting, after three days in the streets [3].\n\nNeither source names streets, shells or losses for that day. The right bank stayed in German hands; the documentation centre of the city dates the occupation of Deutz, Kalk and Mülheim, without resistance, to 14 April 1945 [2]. The point is the city centre and stands for the whole left bank.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "The Last Offensive, Chapter X: Operation LUMBERJACK",
+   "publisher": "US Army Center of Military History (HyperWar)",
+   "origin": "US Army official history",
+   "url": "https://ibiblio.org/hyperwar/USA/USA-E-Last/USA-E-Last-10.html",
+   "supports": "city cleared by noon, 28th Infantry on the Rhine",
+   "claims": {
+    "date": "1945-03-07",
+    "place": "Cologne",
+    "force": "3d Armored, 104th and 8th Divisions"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Kriegsenden in Köln: Im Rechtsrheinischen",
+   "publisher": "NS-Dokumentationszentrum der Stadt Köln",
+   "origin": "NS documentation centre",
+   "url": "https://kriegsenden.nsdok.de/05.html",
+   "supports": "occupation of the right bank on 14 April 1945",
+   "claims": {
+    "place": "Deutz, Kalk, Mülheim, Humboldt, Buchheim"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "104th Infantry Division: Fall of the big town",
+   "publisher": "Back to Normandy",
+   "origin": "Back to Normandy, no source named",
+   "url": "https://www.backtonormandy.org/the-history/divisions-infantry/104-infantry-division-usa/2831-104th-infantry-division-usa-fall-of-the-big-town.html",
+   "supports": "end of the fighting by 7 March",
+   "claims": {
+    "date": "1945-03-07",
+    "place": "Cologne",
+    "force": "104th Infantry Division"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One official history gives the day; the second page with this day names no source.",
+ "searched": [
+  "Köln Kriegsende März 1945 Chronologie Artilleriebeschuss Hohenzollernbrücke gesprengt 6. März rechtsrheinisch April 1945",
+  "3rd Armored Division Cologne March 5 1945 Ossendorf Butzweilerhof airfield 104th Infantry Division Hohenzollern bridge",
+  "Köln erster Luftangriff Mai 1940 Bomben Stadtteil Chronik",
+  "Zündorf St. Martin Kirche 20. März 1945 Artillerietreffer"
+ ],
+ "confidence": 76,
+ "plusMinusM": 6000,
+ "researched": "2026-12-26"
+}

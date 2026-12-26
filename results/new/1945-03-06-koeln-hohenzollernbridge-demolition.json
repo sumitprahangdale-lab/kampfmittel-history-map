@@ -1,0 +1,99 @@
+{
+ "date": "1945-03-06",
+ "place": "Köln, Hohenzollernbrücke",
+ "lat": 50.94139,
+ "lon": 6.96556,
+ "locPrecision": "site",
+ "missionClass": "ground",
+ "targetType": "bridge",
+ "force": "German army engineers",
+ "summary": "German engineers blew up the Hohenzollern bridge at about noon.",
+ "short": "Wehrmacht engineers blew up the Hohenzollern bridge at about 12:00 on 6 March 1945, as US tanks drove through the city centre. The Americans found a gap of about 1,200 feet. It was the last Rhine bridge in Cologne.",
+ "long": "The NS documentation centre gives about 12:00 on 6 March 1945 for the demolition. Wehrmacht engineers blew the piers, while the arches next to the banks were only slightly damaged. A Volkssturm man wrote about the explosion and falling splinters in his diary on the same day [1]. The US official history says that the 3rd Armored Division reached the bridge on that day and found a gap of 1,200 feet; it does not give the hour of the explosion [2]. The city of Cologne dates the demolition by the Wehrmacht to March 1945 without a day [3], and a local chronicle also gives 6 March [4]. The coordinates come from an encyclopedia page [5].\n\nNo source gives the amount or type of explosive or says whether charges failed.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Kriegsenden in Köln: Brückengeschichten",
+   "publisher": "NS-Dokumentationszentrum der Stadt Köln",
+   "origin": "NS documentation centre, with diary of Otto Greve, 6 March 1945",
+   "url": "https://kriegsenden.nsdok.de/04.html",
+   "supports": "day, hour and extent of the demolition",
+   "quote": "die Hohenzollernbrücke ist hochgegangen",
+   "claims": {
+    "date": "1945-03-06",
+    "place": "Hohenzollernbrücke",
+    "force": "Wehrmacht engineers",
+    "target": "bridge piers"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "The Last Offensive, Chapter X: Operation LUMBERJACK",
+   "publisher": "US Army Center of Military History (HyperWar)",
+   "origin": "US Army official history",
+   "url": "https://ibiblio.org/hyperwar/USA/USA-E-Last/USA-E-Last-10.html",
+   "supports": "bridge found broken when US troops arrived",
+   "quote": "only to find a 1200-foot gap blown in it",
+   "claims": {
+    "date": "1945-03-06",
+    "place": "Hohenzollern bridge"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Die Geschichte der Kölner Rheinbrücken",
+   "publisher": "Stadt Köln",
+   "origin": "City of Cologne",
+   "url": "https://www.stadt-koeln.de/leben-in-koeln/verkehr/bruecken/die-geschichte-der-koelner-rheinbruecken",
+   "supports": "demolition by the Wehrmacht in March 1945, no day",
+   "claims": {
+    "place": "Hohenzollernbrücke",
+    "force": "Wehrmacht"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Ereignisse zum Thema: Kriege und Aufstände",
+   "publisher": "Stadtimpressionen Köln",
+   "origin": "Stadtimpressionen Köln, no source named",
+   "url": "https://stadtimpressionen-koeln.de/tagsdatum/kriege-und-aufstaende",
+   "supports": "same day for the demolition",
+   "claims": {
+    "date": "1945-03-06",
+    "place": "Hohenzollernbrücke",
+    "force": "German engineers"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Hohenzollern Bridge",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hohenzollern_Bridge",
+   "supports": "printed coordinates of the bridge; also gives 6 March 1945 for the demolition",
+   "claims": {
+    "date": "1945-03-06",
+    "place": "Hohenzollern Bridge, Cologne",
+    "lat": 50.94139,
+    "lon": 6.96556
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The documentation centre gives day and hour with a diary of the day; the US official history confirms the bridge was broken when troops arrived that day.",
+ "searched": [
+  "Köln Kriegsende März 1945 Chronologie Artilleriebeschuss Hohenzollernbrücke gesprengt 6. März rechtsrheinisch April 1945",
+  "3rd Armored Division Cologne March 5 1945 Ossendorf Butzweilerhof airfield 104th Infantry Division Hohenzollern bridge",
+  "Köln erster Luftangriff Mai 1940 Bomben Stadtteil Chronik",
+  "Zündorf St. Martin Kirche 20. März 1945 Artillerietreffer"
+ ],
+ "confidence": 80,
+ "plusMinusM": 300,
+ "researched": "2026-12-26"
+}

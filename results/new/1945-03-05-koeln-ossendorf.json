@@ -1,0 +1,56 @@
+{
+ "date": "1945-03-05",
+ "place": "Köln, Ossendorf",
+ "lat": 50.9833,
+ "lon": 6.9,
+ "locPrecision": "area",
+ "missionClass": "ground",
+ "targetType": "city area",
+ "force": "US 3rd Armored Division",
+ "summary": "US armour entered Cologne from the north-west; heavy artillery fire around Ossendorf in the morning.",
+ "short": "On 5 March 1945 the 3rd Armored and 104th Infantry Divisions broke into Cologne. A diary reports heavy artillery and the front at the edge of Ossendorf at noon. The hardest fight was at an airfield defended by sixteen 88 mm guns.",
+ "long": "The US Army's official history describes how the 3rd Armored Division and, two hours later from the west, the 104th Division broke into Cologne after daylight. The hardest fight was at an airfield, not named, where the defenders used sixteen fixed 88 mm anti-aircraft guns against the tanks [1]. The day follows from the order of the text there.\n\nA diary published by the NS documentation centre is dated 5 March 1945. It reports heavy artillery in the morning, some injured people in the neighbourhood, the front at the edge of Ossendorf at 12:00 and the first American tanks in Iltisstraße at 15:20, without a shot [2].\n\nThe sources give no shell counts. The point is the district Ossendorf; the position of the airfield fight is not stated.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "The Last Offensive, Chapter X: Operation LUMBERJACK",
+   "publisher": "US Army Center of Military History (HyperWar)",
+   "origin": "US Army official history",
+   "url": "https://ibiblio.org/hyperwar/USA/USA-E-Last/USA-E-Last-10.html",
+   "supports": "break into Cologne, fight at an airfield",
+   "quote": "sixteen stationary 88-mm. antiaircraft guns",
+   "claims": {
+    "date": "1945-03-05",
+    "place": "Cologne, an airfield",
+    "force": "3d Armored Division, 104th Division"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Kriegsenden in Köln: Kriegsende – Neuanfang?",
+   "publisher": "NS-Dokumentationszentrum der Stadt Köln",
+   "origin": "Diary of J.K., 5 March 1945",
+   "url": "https://kriegsenden.nsdok.de/03.html",
+   "supports": "artillery fire, front at Ossendorf at noon, tanks in the afternoon",
+   "claims": {
+    "date": "1945-03-05",
+    "place": "Köln-Ossendorf, Iltisstraße",
+    "force": "American tanks"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The official US history and a contemporary diary agree on the day and the entry into the city; only the diary names Ossendorf.",
+ "searched": [
+  "Köln Kriegsende März 1945 Chronologie Artilleriebeschuss Hohenzollernbrücke gesprengt 6. März rechtsrheinisch April 1945",
+  "3rd Armored Division Cologne March 5 1945 Ossendorf Butzweilerhof airfield 104th Infantry Division Hohenzollern bridge",
+  "Köln erster Luftangriff Mai 1940 Bomben Stadtteil Chronik",
+  "Zündorf St. Martin Kirche 20. März 1945 Artillerietreffer"
+ ],
+ "confidence": 78,
+ "plusMinusM": 2500,
+ "researched": "2026-12-26"
+}

@@ -1,0 +1,112 @@
+{
+ "date": "1940-06-04",
+ "place": "München, Riem, near the airport",
+ "lat": 48.13778,
+ "lon": 11.69028,
+ "locPrecision": "area",
+ "missionClass": "medium",
+ "targetType": "airfield",
+ "force": "French Air Force, according to one report",
+ "summary": "First damaging air raid on Munich: high-explosive bombs at Riem near the airport.",
+ "short": "In the night of 4 June 1940 high-explosive bombs fell at Riem. The city archive has photographs of the inn Isarland there. A house at Kaiserstraße 19 in Schwabing was destroyed in the same raid.",
+ "long": "A folder in the Munich city archive is titled air raid of 4 June 1940. It contains photographs of damage: the inn Isarland in Riem, high-explosive bombs in Riem and a destroyed house at Kaiserstraße 19 in Schwabing [1]. A second folder on the first raids, dated 5 June, names a hit near Englschalking [2]. The Abendzeitung reports damage at the Riem airport on 4 June [3]. A local wiki counts seven hits near the airport [6].\n\nThe aircraft are not certain. A survey report about Allach names French LeO 45 bombers for this night [4]; the wiki calls them English [6]. No bomb weights and no duds are given for Riem.\n\nThe point is the former airport, whose coordinates are printed on [5]. The inn and the bombs were in Riem, but no source gives their exact position.",
+ "disagreements": [
+  "A survey report names French LeO 45 bombers of GB I/12; München Wiki calls the aircraft English.",
+  "One archive folder on the first raids is dated 5 June 1940; the other sources say 4 June."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Luftangriff vom 4. Juni 1940 (DE-1992-FS-V-001-14)",
+   "publisher": "Stadtarchiv München",
+   "origin": "Stadtarchiv München, photograph collection",
+   "url": "https://stadtarchiv.muenchen.de/scopeQuery/detail.aspx?ID=598238",
+   "supports": "photographs of damage in Riem and at Kaiserstraße 19",
+   "claims": {
+    "date": "1940-06-04",
+    "place": "Riem; Schwabing, Kaiserstraße 19"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Erste Luftangriffe auf München 1940, 05.06.1940 (DE-1992-FS-WKII-STB-06-2 M)",
+   "publisher": "Stadtarchiv München",
+   "origin": "Stadtarchiv München, photograph collection",
+   "url": "https://stadtarchiv.muenchen.de/scopeQuery/detail.aspx?ID=415615",
+   "supports": "photographs of BMW Allach and of a hit near Englschalking, dated 5 June",
+   "claims": {
+    "date": "1940-06-05",
+    "place": "BMW Allach; Englschalking; Schwabing"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Vor 80 Jahren: Bomben und Viren in München",
+   "publisher": "Abendzeitung München (Karl Stankiewitz)",
+   "origin": "Abendzeitung, naming Richard Bauer, Fliegeralarm",
+   "url": "https://www.abendzeitung-muenchen.de/muenchen/vor-80-jahren-bomben-und-viren-in-muenchen-art-490190",
+   "supports": "damage at the airport",
+   "claims": {
+    "date": "1940-06-04",
+    "place": "Riem airport"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Luftbildauswertung, Eversbuschstraße, Bericht Nr. 001 (29 January 2021)",
+   "publisher": "Besel-KMB, on the website of the city of Munich",
+   "origin": "Besel-KMB, after Willbold and Richardi",
+   "url": "https://stadt.muenchen.de/dam/jcr:38c068cb-05da-4068-83a6-f4534c0e4a2b/BP2164_Luftbildauswertung.pdf",
+   "supports": "French aircraft, hour, BMW works at Allach, crater, duds",
+   "claims": {
+    "date": "1940-06-04",
+    "place": "Allach, BMW works",
+    "force": "French Air Force, GB I/12",
+    "aircraft": "LeO 45",
+    "target": "BMW engine works"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Munich-Riem Airport",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Munich-Riem_Airport",
+   "supports": "printed coordinates of the airport only",
+   "claims": {
+    "place": "Munich-Riem Airport",
+    "lat": 48.13778,
+    "lon": 11.69028
+   }
+  },
+  {
+   "n": 6,
+   "tier": "D",
+   "title": "1940",
+   "publisher": "München Wiki",
+   "origin": "München Wiki, no source named",
+   "url": "https://www.muenchenwiki.de/wiki/1940",
+   "supports": "seven hits near the airport, BMW Allach, aircraft called English",
+   "claims": {
+    "date": "1940-06-04",
+    "place": "Riem, Allach",
+    "force": "English aircraft"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "A city archive folder and a newspaper that names a book agree on day and place.",
+ "searched": [
+  "Stadtchronik München 1940 Stadtarchiv 4. Juni 5. Juni 1940 erster Luftangriff Allach",
+  "BMW Allach 4. Juni 1940 Luftangriff München Riem Flughafen Bomben Kaiserstraße Schwabing",
+  "München letzter Luftangriff 26. April 1945 Tiefflieger Panzerwiese 30. April 1945"
+ ],
+ "confidence": 80,
+ "plusMinusM": 2000,
+ "researched": "2026-12-26"
+}

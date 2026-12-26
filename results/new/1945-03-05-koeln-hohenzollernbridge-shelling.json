@@ -1,0 +1,58 @@
+{
+ "date": "1945-03-05",
+ "place": "Köln, Hohenzollernbrücke",
+ "lat": 50.94139,
+ "lon": 6.96556,
+ "locPrecision": "site",
+ "missionClass": "ground",
+ "targetType": "bridge",
+ "force": "US artillery",
+ "summary": "American artillery kept the Hohenzollern bridge under constant fire in the morning.",
+ "short": "A report by a member of a Hitler Youth anti-tank squad says that the Hohenzollern bridge was already under constant American artillery fire on the morning of 5 March 1945, the day before it was blown up.",
+ "long": "The NS documentation centre of the city of Cologne prints an account by E.H., a member of an anti-tank squad of the Cologne Hitler Youth. It says that the Hohenzollern bridge was under constant fire from American artillery on the morning of Monday, 5 March 1945 [1]. The account was written after the war and has no date of its own, so it is weaker than a diary.\n\nThe bridge was then the last one standing in the city; German engineers blew it up at about noon on the following day [1]. No calibres or shell counts are given. The coordinates come from an encyclopedia page, which does not mention this shelling [2]. Shells that missed may have fallen on both banks, but no opened source says so.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Kriegsenden in Köln: Brückengeschichten",
+   "publisher": "NS-Dokumentationszentrum der Stadt Köln",
+   "origin": "Post-war account of E.H., Hitler Youth anti-tank squad",
+   "url": "https://kriegsenden.nsdok.de/04.html",
+   "supports": "constant artillery fire on the bridge on 5 March",
+   "quote": "bereits unter Dauerbeschuss der amerikanischen Artillerie",
+   "claims": {
+    "date": "1945-03-05",
+    "place": "Hohenzollernbrücke",
+    "force": "American artillery",
+    "target": "bridge"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "D",
+   "title": "Hohenzollern Bridge",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hohenzollern_Bridge",
+   "supports": "printed coordinates of the bridge; also gives 6 March 1945 for the demolition",
+   "claims": {
+    "date": "1945-03-06",
+    "place": "Hohenzollern Bridge, Cologne",
+    "lat": 50.94139,
+    "lon": 6.96556
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One post-war eyewitness account published by the city's documentation centre.",
+ "searched": [
+  "Köln Kriegsende März 1945 Chronologie Artilleriebeschuss Hohenzollernbrücke gesprengt 6. März rechtsrheinisch April 1945",
+  "3rd Armored Division Cologne March 5 1945 Ossendorf Butzweilerhof airfield 104th Infantry Division Hohenzollern bridge",
+  "Köln erster Luftangriff Mai 1940 Bomben Stadtteil Chronik",
+  "Zündorf St. Martin Kirche 20. März 1945 Artillerietreffer"
+ ],
+ "confidence": 62,
+ "plusMinusM": 500,
+ "researched": "2026-12-26"
+}

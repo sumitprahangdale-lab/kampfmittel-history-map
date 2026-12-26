@@ -1,0 +1,55 @@
+{
+ "date": "1945-03-06",
+ "place": "Köln, city centre",
+ "lat": 50.9333,
+ "lon": 6.95,
+ "locPrecision": "area",
+ "missionClass": "ground",
+ "targetType": "city area",
+ "force": "US 3rd Armored Division",
+ "summary": "US tanks drove through the city centre to the cathedral and the Hohenzollern bridge.",
+ "short": "The 3rd Armored Division drove through Cologne to the Rhine at the Hohenzollern bridge on 6 March 1945 and found the bridge destroyed. The left bank of the city was then largely in American hands.",
+ "long": "According to the US Army's official history the 3rd Armored Division drove through Cologne on 6 March 1945 and reached the Hohenzollern bridge, which had already been blown. The cathedral was damaged but stood [1]. A local chronicle gives the same day for the taking of the left bank by the 3rd Armored Division [2].\n\nThe sources opened name no streets for the fighting on that day and give no numbers of shells or losses. The official history adds that most of the city on the left bank was only cleared by noon on 7 March [1]. The point is the city centre as a whole and not a place of a particular fight.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "The Last Offensive, Chapter X: Operation LUMBERJACK",
+   "publisher": "US Army Center of Military History (HyperWar)",
+   "origin": "US Army official history",
+   "url": "https://ibiblio.org/hyperwar/USA/USA-E-Last/USA-E-Last-10.html",
+   "supports": "drive through the city to the bridge",
+   "claims": {
+    "date": "1945-03-06",
+    "place": "Cologne, Hohenzollern bridge",
+    "force": "3d Armored Division"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Ereignisse zum Thema: Kriege und Aufstände",
+   "publisher": "Stadtimpressionen Köln",
+   "origin": "Stadtimpressionen Köln, no source named",
+   "url": "https://stadtimpressionen-koeln.de/tagsdatum/kriege-und-aufstaende",
+   "supports": "taking of the left bank on 6 March",
+   "claims": {
+    "date": "1945-03-06",
+    "place": "Cologne, left bank",
+    "force": "3rd US Armored Division"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The US official history and a local chronicle agree on day, unit and city.",
+ "searched": [
+  "Köln Kriegsende März 1945 Chronologie Artilleriebeschuss Hohenzollernbrücke gesprengt 6. März rechtsrheinisch April 1945",
+  "3rd Armored Division Cologne March 5 1945 Ossendorf Butzweilerhof airfield 104th Infantry Division Hohenzollern bridge",
+  "Köln erster Luftangriff Mai 1940 Bomben Stadtteil Chronik",
+  "Zündorf St. Martin Kirche 20. März 1945 Artillerietreffer"
+ ],
+ "confidence": 80,
+ "plusMinusM": 2000,
+ "researched": "2026-12-26"
+}

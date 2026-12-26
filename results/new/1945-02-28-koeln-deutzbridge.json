@@ -1,0 +1,60 @@
+{
+ "date": "1945-02-28",
+ "place": "Köln, Deutzer Hängebrücke (Hindenburgbrücke)",
+ "lat": 50.93647,
+ "lon": 6.96597,
+ "locPrecision": "site",
+ "missionClass": "ground",
+ "targetType": "bridge",
+ "force": "US artillery",
+ "summary": "US shells hit the ramp of the suspension bridge at Deutz shortly after the bridge had collapsed.",
+ "short": "The damaged suspension bridge at Deutz collapsed under traffic during repair work on 28 February 1945. While the ramp was being inspected afterwards, American shells landed on it, according to a diary published by the city's documentation centre.",
+ "long": "The NS documentation centre of the city of Cologne prints the diary of Heinz Pettenberg for 28 February 1945. It says that American shells struck the bridge ramp without warning when people came to look at it after the collapse [1]. The bridge itself did not fall through an attack on that day: it gave way under heavy traffic during the repair of earlier bomb damage, and the number of dead was never established [1]. The regional heritage database of the LVR gives the same day for the collapse and the coordinates of the bridge; it does not mention the shells [2].\n\nThe diary does not say which side of the Rhine the ramp was on, how many shells fell or what calibre they were. The point is the bridge as a whole.",
+ "disagreements": [
+  "One other diary printed on the same page puts the collapse on 1 March 1945; most accounts there say 28 February."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Kriegsenden in Köln: Brückengeschichten",
+   "publisher": "NS-Dokumentationszentrum der Stadt Köln",
+   "origin": "Diary of Heinz Pettenberg, 28 February 1945",
+   "url": "https://kriegsenden.nsdok.de/04.html",
+   "supports": "shells on the bridge ramp, collapse of the bridge",
+   "quote": "schlugen unvermutet amerikanische Granaten an der Brückenrampe ein",
+   "claims": {
+    "date": "1945-02-28",
+    "place": "Deutzer Hängebrücke, bridge ramp",
+    "force": "American artillery",
+    "target": "bridge ramp"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Deutzer Hängebrücke",
+   "publisher": "LVR, KuLaDig",
+   "origin": "LVR KuLaDig, partly after NS documentation centre",
+   "url": "https://www.kuladig.de/Objektansicht/Drucken/KLD-354012",
+   "supports": "day of the collapse and coordinates of the bridge, not the shells",
+   "claims": {
+    "date": "1945-02-28",
+    "place": "Deutzer Hängebrücke",
+    "lat": 50.93647,
+    "lon": 6.96597
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One contemporary diary published by the city's documentation centre reports the shells; the second source confirms only the collapse and the place.",
+ "searched": [
+  "Köln Kriegsende März 1945 Chronologie Artilleriebeschuss Hohenzollernbrücke gesprengt 6. März rechtsrheinisch April 1945",
+  "3rd Armored Division Cologne March 5 1945 Ossendorf Butzweilerhof airfield 104th Infantry Division Hohenzollern bridge",
+  "Köln erster Luftangriff Mai 1940 Bomben Stadtteil Chronik",
+  "Zündorf St. Martin Kirche 20. März 1945 Artillerietreffer"
+ ],
+ "confidence": 65,
+ "plusMinusM": 500,
+ "researched": "2026-12-26"
+}

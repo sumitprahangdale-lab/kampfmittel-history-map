@@ -1,0 +1,56 @@
+{
+ "date": "1945-03-05",
+ "place": "Köln, Lindenthal, Dürener Straße and Stadtwald",
+ "lat": 50.9292,
+ "lon": 6.9096,
+ "locPrecision": "area",
+ "missionClass": "ground",
+ "targetType": "city area",
+ "force": "US ground forces",
+ "summary": "Tank and artillery fire around Dürener Straße and the Stadtwald; a building was hit twice.",
+ "short": "Diaries of 5 March 1945 describe tanks firing on Dürener Straße in the early morning, shells landing nearby, heavy fighting in the Stadtwald and, at about 17:00, two artillery hits on the front of the Caritashaus.",
+ "long": "The NS documentation centre prints the diary of Heinz Pettenberg for 5 March 1945. Early in the morning two tanks on Dürener Straße, taken to be American, fired at targets nearby and shells landed close by, while German infantry went back along Decksteiner Straße. At about 17:00 there was a fight for a tank barrier. Artillery hit the front of the Caritashaus twice, and heavy fighting was heard from the Stadtwald [1].\n\nThe official US history confirms in general that the 104th Division entered Cologne from the west on that day [2]; it names none of these streets.\n\nNo casualties, calibres or shell counts are given. The point is the district Lindenthal and not one of the streets.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Kriegsenden in Köln: Kriegsende – Neuanfang?",
+   "publisher": "NS-Dokumentationszentrum der Stadt Köln",
+   "origin": "Diary of Heinz Pettenberg, 5 March 1945",
+   "url": "https://kriegsenden.nsdok.de/03.html",
+   "supports": "fire on Dürener Straße, hits on the Caritashaus, fighting in the Stadtwald",
+   "quote": "traf zweimal die Stirnfront des Caritashauses",
+   "claims": {
+    "date": "1945-03-05",
+    "place": "Dürener Straße, Decksteiner Straße, Stadtwald",
+    "force": "tanks taken to be American"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "The Last Offensive, Chapter X: Operation LUMBERJACK",
+   "publisher": "US Army Center of Military History (HyperWar)",
+   "origin": "US Army official history",
+   "url": "https://ibiblio.org/hyperwar/USA/USA-E-Last/USA-E-Last-10.html",
+   "supports": "entry of the 104th Division from the west",
+   "claims": {
+    "date": "1945-03-05",
+    "place": "Cologne",
+    "force": "104th Division"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "A contemporary diary names the streets; the official history confirms only the entry into the city from the west.",
+ "searched": [
+  "Köln Kriegsende März 1945 Chronologie Artilleriebeschuss Hohenzollernbrücke gesprengt 6. März rechtsrheinisch April 1945",
+  "3rd Armored Division Cologne March 5 1945 Ossendorf Butzweilerhof airfield 104th Infantry Division Hohenzollern bridge",
+  "Köln erster Luftangriff Mai 1940 Bomben Stadtteil Chronik",
+  "Zündorf St. Martin Kirche 20. März 1945 Artillerietreffer"
+ ],
+ "confidence": 76,
+ "plusMinusM": 2000,
+ "researched": "2026-12-26"
+}
