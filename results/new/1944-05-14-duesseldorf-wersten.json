@@ -1,0 +1,39 @@
+{
+ "date": "1944-05-14",
+ "place": "Düsseldorf, Wersten",
+ "lat": 51.1833,
+ "lon": 6.8167,
+ "locPrecision": "area",
+ "missionClass": "other",
+ "targetType": "city area",
+ "force": "Allied aircraft, not named in the source",
+ "summary": "Air raid on Wersten: 1 high-explosive bomb; at least 3 injured.",
+ "short": "The city archive's raid table lists an attack from 23:55 to 0:18 on Wersten with 1 high-explosive bomb. Casualties: at least 3 injured.",
+ "long": "The table of air raids on Düsseldorf published by the city archive, which is based on police reports, lists this attack for 23:55 to 0:18 [1]. Districts and places named: Wersten. It counts 1 high-explosive bomb. Casualties: at least 3 injured. The table names neither the air force nor the aircraft, and no bomb weights or fuzes. The point is one of the districts named, and the margin covers the others known to KAMI.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Bombenangriffe 1944 (table)",
+   "publisher": "Stadtarchiv Düsseldorf",
+   "origin": "Düsseldorf police president, air raid reports (city archive 0-1-23-574 to 579)",
+   "url": "https://www.duesseldorf.de/stadtarchiv/stadtgeschichte/aufsaetze/bombenkrieg/kriegsschaeden/angriffe-1944/",
+   "supports": "date, time, districts, bombs and casualties",
+   "claims": {
+    "date": "1944-05-14",
+    "place": "Düsseldorf: Wersten"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One official table of the city archive based on police reports; no second independent source was found.",
+ "searched": [
+  "Düsseldorf Luftangriffe Chronik Stadtarchiv 1940 bis 1945 Artilleriebeschuss",
+  "Stadtarchiv Düsseldorf Bombenkrieg Tabelle Luftangriffe Polizeipräsident Berichte",
+  "Düsseldorf 3. März 1945 Sprengung Rheinbrücken"
+ ],
+ "confidence": 74,
+ "plusMinusM": 2500,
+ "researched": "2026-12-26"
+}

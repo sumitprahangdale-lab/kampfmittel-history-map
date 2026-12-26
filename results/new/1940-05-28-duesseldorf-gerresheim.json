@@ -1,0 +1,58 @@
+{
+ "date": "1940-05-28",
+ "place": "Düsseldorf, Gerresheim, city centre, Oberbilk, Hamm and other districts",
+ "lat": 51.2232,
+ "lon": 6.7793,
+ "locPrecision": "town",
+ "missionClass": "medium",
+ "targetType": "city area",
+ "force": "RAF Bomber Command",
+ "summary": "Air raid on Gerresheim, city centre, Oberbilk, Hamm and other districts: 21 high-explosive bombs; 1 dead and 3 injured.",
+ "short": "The city archive's raid table lists an attack from 0:01 to 2:15 on Gerresheim, city centre, Oberbilk, Hamm and other districts with 21 high-explosive bombs. Casualties: 1 dead and 3 injured.",
+ "long": "The table of air raids on Düsseldorf published by the city archive, which is based on police reports, lists this attack for 0:01 to 2:15 [1]. Districts and places named: Gerresheim, city centre, Oberbilk, Hamm, Benrath, Bilk. It counts 21 high-explosive bombs. Casualties: 1 dead and 3 injured. The RAF narrative reports Whitley bombers against marshalling yards, Düsseldorf among them, on the night of 27 May, and says the yards there were reported hit [2]. The table names neither the air force nor the aircraft, and no bomb weights or fuzes. RAF records date night raids by the evening before, so they would list it one day earlier. The point is the city centre, because the districts named are spread out or have no position in KAMI.",
+ "disagreements": [
+  "The RAF dates the raid by the evening, 27 May; the city table by the hours after midnight, 28 May."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Bombenangriffe 1940 (table)",
+   "publisher": "Stadtarchiv Düsseldorf",
+   "origin": "Düsseldorf police president, air raid reports (city archive 0-1-23-574 to 579)",
+   "url": "https://www.duesseldorf.de/stadtarchiv/stadtgeschichte/aufsaetze/bombenkrieg/kriegsschaeden/angriffe-1940/",
+   "supports": "date, time, districts, bombs and casualties",
+   "claims": {
+    "date": "1940-05-28",
+    "place": "Düsseldorf: Gerresheim, Stadtmitte, Oberbilk, Hamm, Benrath, Bilk"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "The RAF in the Bombing Offensive against Germany, vol. II",
+   "publisher": "RAF Air Historical Branch",
+   "origin": "RAF Bomber Command records",
+   "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-the-bombing-offensive-against-germany-vol-ii-restricted-bombing-september-1939-may-1941/",
+   "supports": "marshalling yards at Düsseldorf attacked on the night of 27 May",
+   "claims": {
+    "date": "1940-05-27",
+    "place": "Düsseldorf",
+    "force": "RAF Bomber Command",
+    "aircraft": "Whitley",
+    "target": "marshalling yards"
+   },
+   "page": "109"
+  }
+ ],
+ "rating": "strong",
+ "why": "The city archive table and the RAF narrative agree on the same night and city and are independent.",
+ "searched": [
+  "Düsseldorf Luftangriffe Chronik Stadtarchiv 1940 bis 1945 Artilleriebeschuss",
+  "Stadtarchiv Düsseldorf Bombenkrieg Tabelle Luftangriffe Polizeipräsident Berichte",
+  "Düsseldorf 3. März 1945 Sprengung Rheinbrücken"
+ ],
+ "confidence": 85,
+ "plusMinusM": 10500,
+ "researched": "2026-12-26"
+}

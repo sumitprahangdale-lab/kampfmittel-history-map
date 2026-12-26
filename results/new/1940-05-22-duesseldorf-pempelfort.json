@@ -1,0 +1,39 @@
+{
+ "date": "1940-05-22",
+ "place": "Düsseldorf, Pempelfort, Friedrichstadt",
+ "lat": 51.2381,
+ "lon": 6.7868,
+ "locPrecision": "area",
+ "missionClass": "other",
+ "targetType": "city area",
+ "force": "Allied aircraft, not named in the source",
+ "summary": "Air raid on Pempelfort, Friedrichstadt; 1 dead and 3 injured.",
+ "short": "The city archive's raid table lists an attack from 0:19 to 2:30 on Pempelfort, Friedrichstadt. Casualties: 1 dead and 3 injured.",
+ "long": "The table of air raids on Düsseldorf published by the city archive, which is based on police reports, lists this attack for 0:19 to 2:30 [1]. Districts and places named: Pempelfort, Friedrichstadt. It gives no numbers of bombs. Casualties: 1 dead and 3 injured. The table names neither the air force nor the aircraft, and no bomb weights or fuzes. RAF records date night raids by the evening before, so they would list it one day earlier. The point is one of the districts named, and the margin covers the others known to KAMI.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Bombenangriffe 1940 (table)",
+   "publisher": "Stadtarchiv Düsseldorf",
+   "origin": "Düsseldorf police president, air raid reports (city archive 0-1-23-574 to 579)",
+   "url": "https://www.duesseldorf.de/stadtarchiv/stadtgeschichte/aufsaetze/bombenkrieg/kriegsschaeden/angriffe-1940/",
+   "supports": "date, time, districts, bombs and casualties",
+   "claims": {
+    "date": "1940-05-22",
+    "place": "Düsseldorf: Pempelfort, Friedrichstadt"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One official table of the city archive based on police reports; no second independent source was found.",
+ "searched": [
+  "Düsseldorf Luftangriffe Chronik Stadtarchiv 1940 bis 1945 Artilleriebeschuss",
+  "Stadtarchiv Düsseldorf Bombenkrieg Tabelle Luftangriffe Polizeipräsident Berichte",
+  "Düsseldorf 3. März 1945 Sprengung Rheinbrücken"
+ ],
+ "confidence": 74,
+ "plusMinusM": 7000,
+ "researched": "2026-12-26"
+}

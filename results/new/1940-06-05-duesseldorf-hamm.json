@@ -1,0 +1,57 @@
+{
+ "date": "1940-06-05",
+ "place": "Düsseldorf, Hamm, Reisholz, port, Himmelgeist and other districts",
+ "lat": 51.2232,
+ "lon": 6.7793,
+ "locPrecision": "town",
+ "missionClass": "other",
+ "targetType": "city area",
+ "force": "RAF Bomber Command",
+ "summary": "Air raid on Hamm, Reisholz, port, Himmelgeist and other districts: 11 high-explosive bombs, 17 stick incendiaries; 8 injured.",
+ "short": "The city archive's raid table lists an attack from 0:53 to 2:54 on Hamm, Reisholz, port, Himmelgeist and other districts with 11 high-explosive bombs, 17 stick incendiaries. Casualties: 8 injured.",
+ "long": "The table of air raids on Düsseldorf published by the city archive, which is based on police reports, lists this attack for 0:53 to 2:54 [1]. Districts and places named: Hamm, Reisholz, port, Himmelgeist, Kaiserswerth. It counts 11 high-explosive bombs, 17 stick incendiaries. Casualties: 8 injured. The RAF narrative reports claimed attacks on Reisholz on the night of 4 June [2]. The table names neither the air force nor the aircraft, and no bomb weights or fuzes. RAF records date night raids by the evening before, so they would list it one day earlier. The point is the city centre, because the districts named are spread out or have no position in KAMI.",
+ "disagreements": [
+  "The RAF dates the raid by the evening, 4 June; the city table by the hours after midnight, 5 June."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Bombenangriffe 1940 (table)",
+   "publisher": "Stadtarchiv Düsseldorf",
+   "origin": "Düsseldorf police president, air raid reports (city archive 0-1-23-574 to 579)",
+   "url": "https://www.duesseldorf.de/stadtarchiv/stadtgeschichte/aufsaetze/bombenkrieg/kriegsschaeden/angriffe-1940/",
+   "supports": "date, time, districts, bombs and casualties",
+   "claims": {
+    "date": "1940-06-05",
+    "place": "Düsseldorf: Hamm, Reisholz, Hafen, Himmelgeist, Kaiserswerth"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "The RAF in the Bombing Offensive against Germany, vol. II",
+   "publisher": "RAF Air Historical Branch",
+   "origin": "RAF Bomber Command records",
+   "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-the-bombing-offensive-against-germany-vol-ii-restricted-bombing-september-1939-may-1941/",
+   "supports": "claimed attacks on Reisholz on the night of 4 June",
+   "claims": {
+    "date": "1940-06-04",
+    "place": "Reisholz",
+    "force": "RAF Bomber Command",
+    "target": "oil"
+   },
+   "page": "107"
+  }
+ ],
+ "rating": "strong",
+ "why": "The city archive table and the RAF narrative agree on the same night and on Reisholz and are independent.",
+ "searched": [
+  "Düsseldorf Luftangriffe Chronik Stadtarchiv 1940 bis 1945 Artilleriebeschuss",
+  "Stadtarchiv Düsseldorf Bombenkrieg Tabelle Luftangriffe Polizeipräsident Berichte",
+  "Düsseldorf 3. März 1945 Sprengung Rheinbrücken"
+ ],
+ "confidence": 85,
+ "plusMinusM": 11000,
+ "researched": "2026-12-26"
+}

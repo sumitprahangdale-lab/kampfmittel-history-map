@@ -1,0 +1,47 @@
+{
+ "date": "1945-03-22",
+ "place": "Ratingen, town centre",
+ "lat": 51.2972,
+ "lon": 6.8493,
+ "locPrecision": "area",
+ "missionClass": "heavy",
+ "targetType": "city area",
+ "force": "US Army Air Forces, bomb groups from Mendlesham and Great Ashfield",
+ "summary": "Up to 75 B-17s dropped about 800 high-explosive and 47,000 incendiary bombs on Ratingen; at least 118 dead.",
+ "short": "Heaviest raid on Ratingen, on the north-eastern edge of Düsseldorf. Around 12:15 up to 75 B-17s dropped about 800 high-explosive and 47,000 incendiary bombs in three waves on the town centre and the north. At least 118 people died and 213 were injured.",
+ "long": "On 22 March 1945 up to 75 B-17 bombers from Mendlesham and Great Ashfield attacked Ratingen at about 12:15 [1]. In a quarter of an hour, in three waves from about 7,000 m, they dropped about 800 high-explosive bombs and 47,000 incendiaries on the town centre and the area to the north around the moated castle Haus zum Haus [1]. At least 118 people were killed and 213 injured; 101 buildings were destroyed and 75 badly damaged, and nine factories were hit [1]. The article mentions earlier smaller raids and artillery fire without dates [1]. It gives no bomb weights or fuzes and does not mention duds.",
+ "disagreements": [
+  "KAMI's THOR data have no raid on Ratingen on this day."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Ratingen 1945 (Erik Kleine Vennekate), Ratinger Beiträge, Heft 2, 2015",
+   "publisher": "Stadtarchiv Ratingen",
+   "origin": "Ratingen city archive, research on the raid of 22 March 1945",
+   "url": "https://www.stadt-ratingen.de/fileadmin/user_upload/Bilder/41/Stadtarchiv/1945_Seiten_aus_RB_Heft_2_2015.pdf",
+   "supports": "date, time, aircraft, bombs, area, casualties",
+   "claims": {
+    "date": "1945-03-22",
+    "place": "Ratingen, town centre and north",
+    "aircraft": "B-17",
+    "aircraftCount": 75,
+    "force": "US Eighth Air Force groups from Mendlesham and Great Ashfield"
+   },
+   "page": "29-36",
+   "quote": "Der Luftangriff dauerte lediglich eine Viertelstunde"
+  }
+ ],
+ "rating": "moderate",
+ "why": "A detailed study published by the city archive; no second independent source could be opened.",
+ "searched": [
+  "Düsseldorf Luftangriffe Chronik Stadtarchiv 1940 bis 1945 Artilleriebeschuss",
+  "Stadtarchiv Düsseldorf Bombenkrieg Tabelle Luftangriffe Polizeipräsident Berichte",
+  "Düsseldorf 3. März 1945 Sprengung Rheinbrücken",
+  "Ratingen 22 March 1945 B-17 Eighth Air Force target Ratingen 34th Bomb Group 385th Bomb Group"
+ ],
+ "confidence": 80,
+ "plusMinusM": 1500,
+ "researched": "2026-12-26"
+}

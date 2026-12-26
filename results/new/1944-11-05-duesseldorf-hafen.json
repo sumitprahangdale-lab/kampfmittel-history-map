@@ -1,0 +1,39 @@
+{
+ "date": "1944-11-05",
+ "place": "Düsseldorf, port, Neuss, Bilk, city centre",
+ "lat": 51.2232,
+ "lon": 6.7793,
+ "locPrecision": "town",
+ "missionClass": "other",
+ "targetType": "city area",
+ "force": "Allied aircraft, not named in the source",
+ "summary": "Air raid on port, Neuss, Bilk, city centre: 11 high-explosive bombs; 1 dead and 6 injured.",
+ "short": "The city archive's raid table lists an attack from 11:52 on port, Neuss, Bilk, city centre with 11 high-explosive bombs. Casualties: 1 dead and 6 injured.",
+ "long": "The table of air raids on Düsseldorf published by the city archive, which is based on police reports, lists this attack for 11:52 [1]. Districts and places named: port, Neuss, Bilk, city centre. It counts 11 high-explosive bombs. Casualties: 1 dead and 6 injured. The table names neither the air force nor the aircraft, and no bomb weights or fuzes. The point is the city centre, because the districts named are spread out or have no position in KAMI.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Bombenangriffe 1944 (table)",
+   "publisher": "Stadtarchiv Düsseldorf",
+   "origin": "Düsseldorf police president, air raid reports (city archive 0-1-23-574 to 579)",
+   "url": "https://www.duesseldorf.de/stadtarchiv/stadtgeschichte/aufsaetze/bombenkrieg/kriegsschaeden/angriffe-1944/",
+   "supports": "date, time, districts, bombs and casualties",
+   "claims": {
+    "date": "1944-11-05",
+    "place": "Düsseldorf: Hafen, Neuss, Bilk, Stadtmitte"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One official table of the city archive based on police reports; no second independent source was found.",
+ "searched": [
+  "Düsseldorf Luftangriffe Chronik Stadtarchiv 1940 bis 1945 Artilleriebeschuss",
+  "Stadtarchiv Düsseldorf Bombenkrieg Tabelle Luftangriffe Polizeipräsident Berichte",
+  "Düsseldorf 3. März 1945 Sprengung Rheinbrücken"
+ ],
+ "confidence": 74,
+ "plusMinusM": 9000,
+ "researched": "2026-12-26"
+}

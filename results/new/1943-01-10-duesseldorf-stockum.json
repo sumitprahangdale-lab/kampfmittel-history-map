@@ -1,0 +1,39 @@
+{
+ "date": "1943-01-10",
+ "place": "Düsseldorf, Stockum, Aaperwald, Oberkassel, southern districts and other districts",
+ "lat": 51.2585,
+ "lon": 6.7449,
+ "locPrecision": "area",
+ "missionClass": "other",
+ "targetType": "city area",
+ "force": "Allied aircraft, not named in the source",
+ "summary": "Air raid on Stockum, Aaperwald, Oberkassel, southern districts and other districts: 1 mine, 6 high-explosive bombs, 15 stick incendiaries; 9 dead and 12 injured.",
+ "short": "The city archive's raid table lists an attack from 18:53 to 20:09 on Stockum, Aaperwald, Oberkassel, southern districts and other districts with 1 mine, 6 high-explosive bombs, 15 stick incendiaries. Casualties: 9 dead and 12 injured.",
+ "long": "The table of air raids on Düsseldorf published by the city archive, which is based on police reports, lists this attack for 18:53 to 20:09 [1]. Districts and places named: Stockum, Aaperwald, Oberkassel, southern districts, Neuss. It counts 1 mine, 6 high-explosive bombs, 15 stick incendiaries. Casualties: 9 dead and 12 injured. The table names neither the air force nor the aircraft, and no bomb weights or fuzes. The point is one of the districts named, and the margin covers the others known to KAMI.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Bombenangriffe 1943 (table)",
+   "publisher": "Stadtarchiv Düsseldorf",
+   "origin": "Düsseldorf police president, air raid reports (city archive 0-1-23-574 to 579)",
+   "url": "https://www.duesseldorf.de/stadtarchiv/stadtgeschichte/aufsaetze/bombenkrieg/kriegsschaeden/angriffe-1943/",
+   "supports": "date, time, districts, bombs and casualties",
+   "claims": {
+    "date": "1943-01-10",
+    "place": "Düsseldorf: Stockum, Aaperwald, Oberkassel, südliche Stadtteile, Neuss"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One official table of the city archive based on police reports; no second independent source was found.",
+ "searched": [
+  "Düsseldorf Luftangriffe Chronik Stadtarchiv 1940 bis 1945 Artilleriebeschuss",
+  "Stadtarchiv Düsseldorf Bombenkrieg Tabelle Luftangriffe Polizeipräsident Berichte",
+  "Düsseldorf 3. März 1945 Sprengung Rheinbrücken"
+ ],
+ "confidence": 74,
+ "plusMinusM": 9500,
+ "researched": "2026-12-26"
+}

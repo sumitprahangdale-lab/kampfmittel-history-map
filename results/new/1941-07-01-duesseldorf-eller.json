@@ -1,0 +1,39 @@
+{
+ "date": "1941-07-01",
+ "place": "Düsseldorf, Eller, Hassels, Üdesheim",
+ "lat": 51.1717,
+ "lon": 6.8796,
+ "locPrecision": "area",
+ "missionClass": "other",
+ "targetType": "city area",
+ "force": "Allied aircraft, not named in the source",
+ "summary": "Air raid on Eller, Hassels, Üdesheim: 7 high-explosive bombs, 120 stick incendiaries.",
+ "short": "The city archive's raid table lists an attack from 0:32 to 2:55 on Eller, Hassels, Üdesheim with 7 high-explosive bombs, 120 stick incendiaries.",
+ "long": "The table of air raids on Düsseldorf published by the city archive, which is based on police reports, lists this attack for 0:32 to 2:55 [1]. Districts and places named: Eller, Hassels, Üdesheim. It counts 7 high-explosive bombs, 120 stick incendiaries. No casualties are entered. The table names neither the air force nor the aircraft, and no bomb weights or fuzes. RAF records date night raids by the evening before, so they would list it one day earlier. The point is one of the districts named, and the margin covers the others known to KAMI.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Bombenangriffe 1941 (table)",
+   "publisher": "Stadtarchiv Düsseldorf",
+   "origin": "Düsseldorf police president, air raid reports (city archive 0-1-23-574 to 579)",
+   "url": "https://www.duesseldorf.de/stadtarchiv/stadtgeschichte/aufsaetze/bombenkrieg/kriegsschaeden/angriffe-1941/",
+   "supports": "date, time, districts, bombs and casualties",
+   "claims": {
+    "date": "1941-07-01",
+    "place": "Düsseldorf: Eller, Hassels, Üdesheim"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One official table of the city archive based on police reports; no second independent source was found.",
+ "searched": [
+  "Düsseldorf Luftangriffe Chronik Stadtarchiv 1940 bis 1945 Artilleriebeschuss",
+  "Stadtarchiv Düsseldorf Bombenkrieg Tabelle Luftangriffe Polizeipräsident Berichte",
+  "Düsseldorf 3. März 1945 Sprengung Rheinbrücken"
+ ],
+ "confidence": 74,
+ "plusMinusM": 7500,
+ "researched": "2026-12-26"
+}

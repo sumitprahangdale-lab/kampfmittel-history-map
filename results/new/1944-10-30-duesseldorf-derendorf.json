@@ -1,0 +1,39 @@
+{
+ "date": "1944-10-30",
+ "place": "Düsseldorf, Derendorf, Düsseltal",
+ "lat": 51.2489,
+ "lon": 6.787,
+ "locPrecision": "area",
+ "missionClass": "other",
+ "targetType": "city area",
+ "force": "Allied aircraft, not named in the source",
+ "summary": "Air raid on Derendorf, Düsseltal: 6 high-explosive bombs; 7 dead and 10 injured.",
+ "short": "The city archive's raid table lists an attack from 20:01 to 22:07 on Derendorf, Düsseltal with 6 high-explosive bombs. Casualties: 7 dead and 10 injured.",
+ "long": "The table of air raids on Düsseldorf published by the city archive, which is based on police reports, lists this attack for 20:01 to 22:07 [1]. Districts and places named: Derendorf, Düsseltal. It counts 6 high-explosive bombs. Casualties: 7 dead and 10 injured. The table names neither the air force nor the aircraft, and no bomb weights or fuzes. The point is one of the districts named, and the margin covers the others known to KAMI.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Bombenangriffe 1944 (table)",
+   "publisher": "Stadtarchiv Düsseldorf",
+   "origin": "Düsseldorf police president, air raid reports (city archive 0-1-23-574 to 579)",
+   "url": "https://www.duesseldorf.de/stadtarchiv/stadtgeschichte/aufsaetze/bombenkrieg/kriegsschaeden/angriffe-1944/",
+   "supports": "date, time, districts, bombs and casualties",
+   "claims": {
+    "date": "1944-10-30",
+    "place": "Düsseldorf: Derendorf, Düsseltal"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One official table of the city archive based on police reports; no second independent source was found.",
+ "searched": [
+  "Düsseldorf Luftangriffe Chronik Stadtarchiv 1940 bis 1945 Artilleriebeschuss",
+  "Stadtarchiv Düsseldorf Bombenkrieg Tabelle Luftangriffe Polizeipräsident Berichte",
+  "Düsseldorf 3. März 1945 Sprengung Rheinbrücken"
+ ],
+ "confidence": 74,
+ "plusMinusM": 7000,
+ "researched": "2026-12-26"
+}

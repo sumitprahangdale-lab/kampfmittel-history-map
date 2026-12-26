@@ -1,0 +1,53 @@
+{
+ "date": "1940-05-15",
+ "place": "Düsseldorf, Flingern, Oberbilk",
+ "lat": 51.2232,
+ "lon": 6.7793,
+ "locPrecision": "town",
+ "missionClass": "other",
+ "targetType": "city area",
+ "force": "Allied aircraft, not named in the source",
+ "summary": "Air raid on Flingern, Oberbilk: 6 high-explosive bombs; 1 dead and 7 injured.",
+ "short": "The city archive's raid table lists an attack from 2:04 to 3:41 on Flingern, Oberbilk with 6 high-explosive bombs. Casualties: 1 dead and 7 injured.",
+ "long": "The table of air raids on Düsseldorf published by the city archive, which is based on police reports, lists this attack for 2:04 to 3:41 [1]. Districts and places named: Flingern, Oberbilk. It counts 6 high-explosive bombs. Casualties: 1 dead and 7 injured. The city archive calls these the first bombs on Düsseldorf [2]. The table names neither the air force nor the aircraft, and no bomb weights or fuzes. RAF records date night raids by the evening before, so they would list it one day earlier. The point is the city centre, because the districts named are spread out or have no position in KAMI.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Bombenangriffe 1940 (table)",
+   "publisher": "Stadtarchiv Düsseldorf",
+   "origin": "Düsseldorf police president, air raid reports (city archive 0-1-23-574 to 579)",
+   "url": "https://www.duesseldorf.de/stadtarchiv/stadtgeschichte/aufsaetze/bombenkrieg/kriegsschaeden/angriffe-1940/",
+   "supports": "date, time, districts, bombs and casualties",
+   "claims": {
+    "date": "1940-05-15",
+    "place": "Düsseldorf: Flingern, Oberbilk"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Düsseldorf im Bombenkrieg",
+   "publisher": "Stadtarchiv Düsseldorf",
+   "origin": "Düsseldorf police president, air raid reports (city archive 0-1-23-574 to 579)",
+   "url": "https://www.duesseldorf.de/stadtarchiv/stadtgeschichte/bombenkrieg.html",
+   "supports": "first bombs on the city, districts, casualties",
+   "claims": {
+    "date": "1940-05-15",
+    "place": "Flingern and Oberbilk"
+   },
+   "quote": "Sechs Sprengbomben forderten sieben Verletzte und einen Toten"
+  }
+ ],
+ "rating": "moderate",
+ "why": "Two pages of the city archive agree, but they go back to the same police reports.",
+ "searched": [
+  "Düsseldorf Luftangriffe Chronik Stadtarchiv 1940 bis 1945 Artilleriebeschuss",
+  "Stadtarchiv Düsseldorf Bombenkrieg Tabelle Luftangriffe Polizeipräsident Berichte",
+  "Düsseldorf 3. März 1945 Sprengung Rheinbrücken"
+ ],
+ "confidence": 78,
+ "plusMinusM": 8000,
+ "researched": "2026-12-26"
+}

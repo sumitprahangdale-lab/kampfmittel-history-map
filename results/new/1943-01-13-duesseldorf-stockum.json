@@ -1,0 +1,39 @@
+{
+ "date": "1943-01-13",
+ "place": "Düsseldorf, Stockum, airport, Aaperwald, Benrath",
+ "lat": 51.2232,
+ "lon": 6.7793,
+ "locPrecision": "town",
+ "missionClass": "other",
+ "targetType": "city area",
+ "force": "Allied aircraft, not named in the source",
+ "summary": "Air raid on Stockum, airport, Aaperwald, Benrath: 210 stick incendiaries.",
+ "short": "The city archive's raid table lists an attack from 5:40 to 7:06 on Stockum, airport, Aaperwald, Benrath with 210 stick incendiaries.",
+ "long": "The table of air raids on Düsseldorf published by the city archive, which is based on police reports, lists this attack for 5:40 to 7:06 [1]. Districts and places named: Stockum, airport, Aaperwald, Benrath. It counts 210 stick incendiaries. No casualties are entered. The table names neither the air force nor the aircraft, and no bomb weights or fuzes. RAF records date night raids by the evening before, so they would list it one day earlier. The point is the city centre, because the districts named are spread out or have no position in KAMI.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Bombenangriffe 1943 (table)",
+   "publisher": "Stadtarchiv Düsseldorf",
+   "origin": "Düsseldorf police president, air raid reports (city archive 0-1-23-574 to 579)",
+   "url": "https://www.duesseldorf.de/stadtarchiv/stadtgeschichte/aufsaetze/bombenkrieg/kriegsschaeden/angriffe-1943/",
+   "supports": "date, time, districts, bombs and casualties",
+   "claims": {
+    "date": "1943-01-13",
+    "place": "Düsseldorf: Stockum, Flughafen, Aaperwald, Benrath"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One official table of the city archive based on police reports; no second independent source was found.",
+ "searched": [
+  "Düsseldorf Luftangriffe Chronik Stadtarchiv 1940 bis 1945 Artilleriebeschuss",
+  "Stadtarchiv Düsseldorf Bombenkrieg Tabelle Luftangriffe Polizeipräsident Berichte",
+  "Düsseldorf 3. März 1945 Sprengung Rheinbrücken"
+ ],
+ "confidence": 74,
+ "plusMinusM": 10500,
+ "researched": "2026-12-26"
+}

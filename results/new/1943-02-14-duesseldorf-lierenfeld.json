@@ -1,0 +1,39 @@
+{
+ "date": "1943-02-14",
+ "place": "Düsseldorf, Lierenfeld, Friedrichstadt",
+ "lat": 51.2103,
+ "lon": 6.8293,
+ "locPrecision": "area",
+ "missionClass": "other",
+ "targetType": "city area",
+ "force": "Allied aircraft, not named in the source",
+ "summary": "Air raid on Lierenfeld, Friedrichstadt: 2 high-explosive bombs, 1 stick incendiary.",
+ "short": "The city archive's raid table lists an attack from 19:42 to 21:10 on Lierenfeld, Friedrichstadt with 2 high-explosive bombs, 1 stick incendiary.",
+ "long": "The table of air raids on Düsseldorf published by the city archive, which is based on police reports, lists this attack for 19:42 to 21:10 [1]. Districts and places named: Lierenfeld, Friedrichstadt. It counts 2 high-explosive bombs, 1 stick incendiary. No casualties are entered. The table names neither the air force nor the aircraft, and no bomb weights or fuzes. The point is one of the districts named, and the margin covers the others known to KAMI.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Bombenangriffe 1943 (table)",
+   "publisher": "Stadtarchiv Düsseldorf",
+   "origin": "Düsseldorf police president, air raid reports (city archive 0-1-23-574 to 579)",
+   "url": "https://www.duesseldorf.de/stadtarchiv/stadtgeschichte/aufsaetze/bombenkrieg/kriegsschaeden/angriffe-1943/",
+   "supports": "date, time, districts, bombs and casualties",
+   "claims": {
+    "date": "1943-02-14",
+    "place": "Düsseldorf: Lierenfeld, Friedrichstadt"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One official table of the city archive based on police reports; no second independent source was found.",
+ "searched": [
+  "Düsseldorf Luftangriffe Chronik Stadtarchiv 1940 bis 1945 Artilleriebeschuss",
+  "Stadtarchiv Düsseldorf Bombenkrieg Tabelle Luftangriffe Polizeipräsident Berichte",
+  "Düsseldorf 3. März 1945 Sprengung Rheinbrücken"
+ ],
+ "confidence": 74,
+ "plusMinusM": 7000,
+ "researched": "2026-12-26"
+}
