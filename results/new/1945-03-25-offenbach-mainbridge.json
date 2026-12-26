@@ -1,0 +1,53 @@
+{
+ "date": "1945-03-25",
+ "place": "Offenbach am Main, bridge to Fechenheim",
+ "lat": 50.1006,
+ "lon": 8.7665,
+ "locPrecision": "area",
+ "missionClass": "other",
+ "targetType": "bridge demolition",
+ "force": "German Wehrmacht",
+ "summary": "Retreating German troops blew up the Main bridge between Offenbach and Fechenheim.",
+ "short": "Retreating German engineers blew up the Main bridge between Offenbach and Fechenheim, which had been intact until then. US troops entered Offenbach the next day without a fight.",
+ "long": "The city of Offenbach writes that retreating German troops blew up the Main bridge, intact until then, on 25 March 1945 [1]. A second page of the city says Wehrmacht engineers had blown the bridge to Fechenheim the day before the US entry of 26 March, which gives the same day [2]. On 26 March US troops came in along Sprendlinger Landstraße without a fight, and a few shells were exchanged across the river [2]. The pages do not mention the size of the charges or parts left in the river.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Offenbach im Zweiten Weltkrieg",
+   "publisher": "Stadt Offenbach, Haus der Stadtgeschichte",
+   "origin": "Offenbach city history, Haus der Stadtgeschichte",
+   "url": "https://www.offenbach.de/microsite/haus_der_stadtgeschichte/stadtgeschichte/20-und-21-jahrhundert/ns-zeit/offenbach-im-zweiten-weltkrieg.php?loc=en",
+   "supports": "date, bridge",
+   "claims": {
+    "date": "1945-03-25",
+    "place": "Main bridge, Offenbach"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Kriegsende in Offenbach",
+   "publisher": "Stadt Offenbach",
+   "origin": "Offenbach city history, Haus der Stadtgeschichte",
+   "url": "https://www.offenbach.de/gaeste/stadtgeschichte/geschichte-offenbach/1933-1945/kriegsende-in-offenbach.php?loc=en",
+   "supports": "bridge to Fechenheim, blown the day before 26 March",
+   "claims": {
+    "date": "1945-03-25",
+    "place": "bridge to Fechenheim"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "Two pages of the city of Offenbach agree, but they probably go back to the same city history.",
+ "searched": [
+  "Frankfurt am Main Luftangriffe Chronik Stadtteile Institut für Stadtgeschichte",
+  "Frankfurt 1933-1945 Institut für Stadtgeschichte Luftkrieg erste Bomben Juni 1940",
+  "Frankfurt Kriegsende März 1945 Sprengung Mainbrücken Artilleriebeschuss",
+  "Offenbach am Main Luftangriffe Stadtarchiv Kriegsende Artillerie"
+ ],
+ "confidence": 80,
+ "plusMinusM": 3000,
+ "researched": "2026-12-26"
+}

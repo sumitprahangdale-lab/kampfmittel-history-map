@@ -1,0 +1,76 @@
+{
+ "date": "1940-06-04",
+ "place": "Frankfurt am Main, Gallus and Nied",
+ "lat": 50.1004,
+ "lon": 8.6295,
+ "locPrecision": "area",
+ "missionClass": "medium",
+ "targetType": "oil",
+ "force": "RAF Bomber Command",
+ "summary": "First raid on Frankfurt: RAF bombs on Schloßborner Straße, Rebstöcker Straße and Nied; five dead.",
+ "short": "First air raid on Frankfurt. RAF bombers aiming at the oil tanks in the Osthafen hit the Gallus district (Schloßborner and Rebstöcker Straße) and Nied by mistake. Five people died. At least one 250 lb bomb did not explode.",
+ "long": "On this night RAF bombers made the first raid on Frankfurt. A city history article says two Hampdens aimed at oil tanks in the Osthafen but dropped their bombs on the Gallus district, at Schloßborner Straße 61 and 64 to 66 and Rebstöcker Straße 125, and in Nied, where incendiaries set a roof in Schmidtbornstraße on fire; five people died [2]. The police list of 1945 names the same streets and gives 3 to 5 aircraft and 40 high-explosive bombs [1]. The RAF narrative confirms attacks on oil stocks at Frankfurt on the night of 3/4 June and ten claimed attacks on the night of 4 June [3]. An unexploded 250 lb bomb stayed in the railway embankment behind Schloßborner Straße 66 and exploded on 7 June [2].",
+ "disagreements": [
+  "Bombs: the police list gives 40 high-explosive bombs, a damage report quoted in the article speaks of two.",
+  "Aircraft: 3 to 5 in the police list, two Hampdens in the article.",
+  "The city sources do not say whether the night was 3/4 or 4/5 June; the RAF narrative has attacks on Frankfurt on both."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Liste der Luftangriffe auf Frankfurt am Main im Zweiten Weltkrieg",
+   "publisher": "Institut für Stadtgeschichte Frankfurt am Main",
+   "origin": "Frankfurt police president, list of raids of 22 June 1945",
+   "url": "https://www.frankfurt1933-1945.de/beitraege/der-luftkrieg/beitrag/liste-der-luftangriffe-auf-frankfurt-am-main-im-zweiten-weltkrieg",
+   "supports": "date, streets, 40 high-explosive bombs, 3 to 5 aircraft",
+   "claims": {
+    "date": "1940-06-04",
+    "place": "Nied, Schloßbornerstraße, Rebstöckerstraße"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Die Royal Air Force fliegt am 4. Juni 1940 den ersten Angriff auf Frankfurt (Thomas Bauer)",
+   "publisher": "Institut für Stadtgeschichte Frankfurt am Main",
+   "origin": "Frankfurt air-raid protection war diary and city files of 1940",
+   "url": "https://www.frankfurt1933-1945.de/beitraege/der-luftkrieg-1940-1942/beitrag/der-anfang-vom-ende-die-royal-air-force-fliegt-am-4-juni-1940-den-ersten-angriff-auf-frankfurt",
+   "supports": "date, streets, aircraft, casualties, unexploded bomb",
+   "claims": {
+    "date": "1940-06-04",
+    "place": "Gallus (Schloßborner Straße, Rebstöcker Straße) and Nied",
+    "force": "RAF",
+    "aircraft": "Hampden",
+    "aircraftCount": 2,
+    "target": "oil tanks in the Osthafen"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "The RAF in the Bombing Offensive against Germany, vol. II",
+   "publisher": "RAF Air Historical Branch",
+   "origin": "RAF Bomber Command records",
+   "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-the-bombing-offensive-against-germany-vol-ii-restricted-bombing-september-1939-may-1941/",
+   "supports": "RAF attacks on oil stocks at Frankfurt on 3/4 June and on the night of 4 June",
+   "claims": {
+    "date": "1940-06-04",
+    "place": "Frankfurt",
+    "force": "RAF Bomber Command",
+    "target": "oil stocks"
+   },
+   "page": "107"
+  }
+ ],
+ "rating": "strong",
+ "why": "City records of 1940, the police list of 1945 and the RAF narrative agree on day and city; two of them name the same streets.",
+ "searched": [
+  "Frankfurt am Main Luftangriffe Chronik Stadtteile Institut für Stadtgeschichte",
+  "Frankfurt 1933-1945 Institut für Stadtgeschichte Luftkrieg erste Bomben Juni 1940",
+  "Frankfurt Kriegsende März 1945 Sprengung Mainbrücken Artilleriebeschuss"
+ ],
+ "confidence": 85,
+ "plusMinusM": 2000,
+ "researched": "2026-12-26"
+}

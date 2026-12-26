@@ -1,0 +1,42 @@
+{
+ "date": "1940-06-07",
+ "place": "Frankfurt am Main, railway embankment behind Schloßborner Straße 66",
+ "lat": 50.1004,
+ "lon": 8.6295,
+ "locPrecision": "area",
+ "missionClass": "other",
+ "targetType": "explosion of an unexploded bomb",
+ "force": "RAF Bomber Command (bomb dropped on 4 June 1940)",
+ "summary": "Unexploded 250 lb bomb of 4 June, apparently with a long-delay fuze, exploded during recovery; at least seven dead.",
+ "short": "An unexploded 250 lb bomb from the raid of 4 June exploded in the railway embankment behind Schloßborner Straße 66 while it was being dug out. At least seven members of the recovery party and an unknown number of prisoners died. The source says it apparently had a long-delay fuze.",
+ "long": "Three days after the first raid on Frankfurt an unexploded 250 lb high-explosive bomb was being dug out of the railway embankment behind Schloßborner Straße 66 in the Gallus district when it exploded [1]. The dead were the bomb disposal sergeant, five men of the technical emergency service, a railway employee and an unknown number of prisoners [1]. The article says the bomb apparently had a long-delay fuze [1]. This matters for ordnance work: it shows that delay-fuzed bombs were possibly in use against Frankfurt from the very first raid. The bomb itself is gone. The point on the map is the Gallus district, not the exact address.",
+ "disagreements": [
+  "The article's introduction says seven members of the repair service died, the text lists seven men of different services; prisoners are not counted in either."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Die Royal Air Force fliegt am 4. Juni 1940 den ersten Angriff auf Frankfurt (Thomas Bauer)",
+   "publisher": "Institut für Stadtgeschichte Frankfurt am Main",
+   "origin": "Frankfurt air-raid protection war diary and city files of 1940",
+   "url": "https://www.frankfurt1933-1945.de/beitraege/der-luftkrieg-1940-1942/beitrag/der-anfang-vom-ende-die-royal-air-force-fliegt-am-4-juni-1940-den-ersten-angriff-auf-frankfurt",
+   "supports": "date, address, bomb weight, apparent delay fuze, dead",
+   "claims": {
+    "date": "1940-06-07",
+    "place": "railway embankment behind Schloßborner Straße 66"
+   },
+   "quote": "im Bahndamm hinter der Schloßborner Straße 66 steckte"
+  }
+ ],
+ "rating": "moderate",
+ "why": "One article of the city history institute that cites city files of 1940; no second independent source was found.",
+ "searched": [
+  "Frankfurt am Main Luftangriffe Chronik Stadtteile Institut für Stadtgeschichte",
+  "Frankfurt 1933-1945 Institut für Stadtgeschichte Luftkrieg erste Bomben Juni 1940",
+  "Frankfurt Kriegsende März 1945 Sprengung Mainbrücken Artilleriebeschuss"
+ ],
+ "confidence": 78,
+ "plusMinusM": 2000,
+ "researched": "2026-12-26"
+}

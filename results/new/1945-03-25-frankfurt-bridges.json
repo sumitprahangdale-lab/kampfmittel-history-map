@@ -1,0 +1,68 @@
+{
+ "date": "1945-03-25",
+ "place": "Frankfurt am Main, Main bridges",
+ "lat": 50.1177,
+ "lon": 8.6828,
+ "locPrecision": "area",
+ "missionClass": "other",
+ "targetType": "bridge demolition",
+ "force": "German Wehrmacht",
+ "summary": "German engineers blew up the Eiserner Steg, the Obermainbrücke and a railway bridge; the Wilhelmsbrücke was only partly destroyed.",
+ "short": "Before the US entry German troops blew up the Main bridges in Frankfurt: the Eiserner Steg, the Obermainbrücke and the railway bridge. The charge on the Wilhelmsbrücke, today's Friedensbrücke, destroyed it only in part, and US troops crossed there on 26 March.",
+ "long": "On 25 March 1945 General Kniess had the Eiserner Steg, the Obermainbrücke and the railway bridge blown up as ordered [1]. The Wilhelmsbrücke, today's Friedensbrücke, was only partly destroyed, and on the next day US troops pushed across it towards the main station [1]. A second article also gives 25 March for the demolition of the Main bridges by German engineers [2]. The history of the Alte Brücke dates the blowing of that bridge to 26 March [3]. No source gives the amount of explosive or speaks of charges that failed, apart from the incomplete destruction of the Wilhelmsbrücke.",
+ "disagreements": [
+  "The Brückenbauverein dates the demolition of the Alte Brücke to 26 March 1945; the other two sources give 25 March for the Main bridges."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Die Befreiung Frankfurts durch die Amerikaner (Drummer/Zwilling)",
+   "publisher": "Institut für Stadtgeschichte Frankfurt am Main",
+   "origin": "Drummer and Zwilling, city history research",
+   "url": "https://www.frankfurt1933-1945.de/beitraege/kriegsende/beitrag/die-befreiung-frankfurts-durch-die-amerikaner",
+   "supports": "date, names of the bridges, commander, incomplete demolition",
+   "claims": {
+    "date": "1945-03-25",
+    "place": "Eiserner Steg, Obermainbrücke, railway bridge, Wilhelmsbrücke"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Kriegsende in Frankfurt am Main (Sabine Hock)",
+   "publisher": "Sabine Hock; first published by the Frankfurt city press office, 2005",
+   "origin": "Hock, article with works by Lorei and Kirn and an eyewitness interview",
+   "url": "https://www.sabinehock.de/publikationen/tagespresse/archiv/tagespresse_092.html",
+   "supports": "German engineers blew the Main bridges on 25 March",
+   "claims": {
+    "date": "1945-03-25",
+    "place": "Main bridges, Frankfurt"
+   },
+   "quote": "deutsche Pioniere sprengten die Mainbrücken"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Die Brücke im Krieg",
+   "publisher": "Brückenbauverein Frankfurt",
+   "origin": "Brückenbauverein Frankfurt, history of the Alte Brücke",
+   "url": "https://brueckenbauverein-frankfurt.de/die-geschichten-der-alten-bruecke/10-die-brucke-im-kriegca-1100-heute/",
+   "supports": "demolition of the Alte Brücke, dated 26 March",
+   "claims": {
+    "date": "1945-03-26",
+    "place": "Alte Brücke, Frankfurt"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The city history institute and a second article agree on day and bridges; only the Alte Brücke is dated a day later elsewhere.",
+ "searched": [
+  "Frankfurt am Main Luftangriffe Chronik Stadtteile Institut für Stadtgeschichte",
+  "Frankfurt 1933-1945 Institut für Stadtgeschichte Luftkrieg erste Bomben Juni 1940",
+  "Frankfurt Kriegsende März 1945 Sprengung Mainbrücken Artilleriebeschuss"
+ ],
+ "confidence": 84,
+ "plusMinusM": 3000,
+ "researched": "2026-12-26"
+}

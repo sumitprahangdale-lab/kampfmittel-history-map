@@ -1,0 +1,40 @@
+{
+ "date": "1940-11-11",
+ "place": "Frankfurt am Main, Praunheim",
+ "lat": 50.1155,
+ "lon": 8.6842,
+ "locPrecision": "area",
+ "missionClass": "other",
+ "targetType": "open ground",
+ "force": "Allied aircraft, not named in the source",
+ "summary": "Night raid by 20 aircraft: 5 high-explosive bombs at Praunheim.",
+ "short": "The official Frankfurt raid list records a night raid by 20 aircraft with 5 high-explosive bombs. Named places: Praunheim, open ground.",
+ "long": "The list of raids that the Frankfurt police president compiled for the US military government in June 1945, published by the city's Institut für Stadtgeschichte, enters a night raid under this date with 20 aircraft and 5 high-explosive bombs [1]. It names these places: Praunheim, open ground. The list gives no clock time, no casualties and no air force, bomb weights or fuzes. For night raids it does not say whether the date is the evening or the morning. KAMI has no position for this district, so the point is the city centre with a wide margin.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Liste der Luftangriffe auf Frankfurt am Main im Zweiten Weltkrieg",
+   "publisher": "Institut für Stadtgeschichte Frankfurt am Main",
+   "origin": "Frankfurt police president, list of raids of 22 June 1945",
+   "url": "https://www.frankfurt1933-1945.de/beitraege/der-luftkrieg/beitrag/liste-der-luftangriffe-auf-frankfurt-am-main-im-zweiten-weltkrieg",
+   "supports": "date, places, number of aircraft and bombs",
+   "claims": {
+    "date": "1940-11-11",
+    "place": "Frankfurt am Main, Praunheim, open ground",
+    "aircraftCount": 20
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One official list of the city police published by the city's history institute; no second independent source was found.",
+ "searched": [
+  "Frankfurt am Main Luftangriffe Chronik Stadtteile Institut für Stadtgeschichte",
+  "Frankfurt 1933-1945 Institut für Stadtgeschichte Luftkrieg erste Bomben Juni 1940",
+  "Frankfurt Kriegsende März 1945 Sprengung Mainbrücken Artilleriebeschuss"
+ ],
+ "confidence": 70,
+ "plusMinusM": 7500,
+ "researched": "2026-12-26"
+}
