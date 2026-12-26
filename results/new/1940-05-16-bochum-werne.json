@@ -1,0 +1,40 @@
+{
+ "date": "1940-05-16",
+ "place": "Bochum, Werne",
+ "lat": 51.489,
+ "lon": 7.296,
+ "locPrecision": "area",
+ "missionClass": "other",
+ "targetType": "city area",
+ "force": "Allied aircraft, not named in the source",
+ "summary": "First air raid on Bochum with deaths, in the district Werne.",
+ "short": "The city archive names an attack on Bochum-Werne on 16 May 1940 as the first air raid on Bochum in which people died. It gives no number of dead and no details about the bombs.",
+ "long": "In an article about a later raid the Bochum city archive says that the first air raid on the city with fatal casualties hit the district Werne on 16 May 1940 [1]. It gives no hour, number of dead, number or type of bombs, or target. No second source for this day was found in this run.\n\nThe point is the district Werne in eastern Bochum, as placed by KAMI for the works listed there in the 1944 guide. Bombs may have fallen anywhere in the district.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Der Luftangriff auf Dahlhausen",
+   "publisher": "Stadt Bochum, Stadtarchiv",
+   "origin": "Stadtarchiv Bochum, with administrative report 1938-1948",
+   "url": "https://www.bochum.de/Stadtarchiv/Erinnerungstage/Der-Luftangriff-auf-Dahlhausen",
+   "supports": "day and district of the first fatal raid",
+   "quote": "traf am 16. Mai 1940 Bochum-Werne",
+   "claims": {
+    "date": "1940-05-16",
+    "place": "Bochum-Werne"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One statement of the city archive with day and district; no second source.",
+ "searched": [
+  "Bochum Luftangriffe Chronik Stadtarchiv Bochum 1940 bis 1945 Stadtteile",
+  "Bochum Bombenangriff 1940 1941 1942 erster Luftangriff",
+  "Bochum-Werne 16. Mai 1940 Bomben Luftangriff Tote"
+ ],
+ "confidence": 74,
+ "plusMinusM": 2000,
+ "researched": "2026-12-26"
+}

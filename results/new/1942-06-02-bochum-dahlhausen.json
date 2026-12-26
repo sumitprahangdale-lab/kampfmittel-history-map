@@ -1,0 +1,41 @@
+{
+ "date": "1942-06-02",
+ "place": "Bochum, Dahlhausen",
+ "lat": 51.426,
+ "lon": 7.1441,
+ "locPrecision": "area",
+ "missionClass": "other",
+ "targetType": "city area",
+ "force": "British aircraft",
+ "summary": "Night raid on Dahlhausen: 15 high-explosive bombs and about 2,300 incendiaries, 21 injured.",
+ "short": "British aircraft attacked Bochum-Dahlhausen from 01:05 to 02:40 on 2 June 1942. The city archive counts 15 high-explosive bombs, 2,000 stick incendiaries, 300 phosphorus incendiaries and one large incendiary bomb. 21 people were injured.",
+ "long": "The Bochum city archive has an article about this raid. British aircraft attacked Dahlhausen in the night of 2 June 1942 between 01:05 and 02:40. They dropped 15 high-explosive bombs, 2,000 stick incendiaries, 300 phosphorus incendiaries and one incendiary bomb filled with a rubber and petrol mixture. The article counts 21 injured and mentions no dead [1]. It names the administrative report of the city for 1938 to 1948 and two books among its sources.\n\nThe article gives no bomb weights, no duds and no aircraft types. The point is the district Dahlhausen in the south-west of Bochum and not a street.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Der Luftangriff auf Dahlhausen",
+   "publisher": "Stadt Bochum, Stadtarchiv",
+   "origin": "Stadtarchiv Bochum, with administrative report 1938-1948",
+   "url": "https://www.bochum.de/Stadtarchiv/Erinnerungstage/Der-Luftangriff-auf-Dahlhausen",
+   "supports": "hour, bombs, injured",
+   "quote": "15 Sprengbomben, 2000 Stabbrandbomben, 300 Phosphorbrandbomben",
+   "claims": {
+    "date": "1942-06-02",
+    "place": "Bochum-Dahlhausen",
+    "force": "British"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "A detailed article of the city archive based on the administrative report; no second independent source.",
+ "searched": [
+  "Bochum Luftangriffe Chronik Stadtarchiv Bochum 1940 bis 1945 Stadtteile",
+  "Bochum Bombenangriff 1940 1941 1942 erster Luftangriff",
+  "Bochum-Werne 16. Mai 1940 Bomben Luftangriff Tote"
+ ],
+ "confidence": 79,
+ "plusMinusM": 2000,
+ "researched": "2026-12-26"
+}
