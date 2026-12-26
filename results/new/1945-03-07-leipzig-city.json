@@ -1,0 +1,54 @@
+{
+ "date": "1945-03-07",
+ "place": "Leipzig",
+ "lat": 51.3396,
+ "lon": 12.3713,
+ "locPrecision": "town",
+ "missionClass": "other",
+ "targetType": "city area",
+ "force": "British aircraft",
+ "summary": "British air raid in the night of 7 to 8 March 1945 with scattered bombs on the centre, north and south.",
+ "short": "The city archive lists a British air raid on Leipzig for the night of 7 to 8 March 1945. A chronicle by Birgit Horn describes scattered bombs on residential areas in the centre, north and south, with 4 dead and 43 injured.",
+ "long": "An exhibition text of the Leipzig city archive about the end of the war lists a British air raid on Leipzig for 7/8 March 1945, without numbers or districts [1]. A chronicle of the raids on Leipzig attributed to Birgit Horn gives details for the same night: several large formations, scattered bombs on residential areas in the centre, the north and the south, 4 dead, 43 injured and about 700 people without homes [2]. The chronicle was read as a copy on a document platform, and it names no source for single entries.\n\nThe raid is entered here under the first day of the night. No aircraft type, bomb weight or street is given, and no source opened says what the target was. The point is the city centre and stands for the whole city.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Leipzig am Ende des Krieges – Neubeginn in Trümmern 1945/1946",
+   "publisher": "Stadt Leipzig, Stadtarchiv",
+   "origin": "Stadtarchiv Leipzig",
+   "url": "https://static.leipzig.de/fileadmin/mediendatenbank/leipzig-de/Stadt/02.1_Dez1_Allgemeine_Verwaltung/10.9_Stadtarchiv/Ausstellungen/Leipzig_am_Ende_des_Krieges.pdf",
+   "supports": "British air raid in the night 7/8 March 1945",
+   "quote": "Britischer Luftangriff auf Leipzig",
+   "claims": {
+    "date": "1945-03-07",
+    "place": "Leipzig",
+    "force": "British"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Chronik: Bombenabwürfe und Luftangriffe auf Leipzig (Birgit Horn)",
+   "publisher": "historicum.net, copy on yumpu.com",
+   "origin": "Birgit Horn, Angriffsziel Haddock",
+   "url": "https://www.yumpu.com/de/document/view/21578395/chronik-bombenabwurfe-und-luftangriffe-auf-leipzig-historicumnet",
+   "supports": "parts of the city, casualties",
+   "claims": {
+    "date": "1945-03-07",
+    "place": "Leipzig: centre, north, south"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The city archive gives the night; the details come from one chronicle whose author also published with the city archive, so they are not counted as independent.",
+ "searched": [
+  "Leipzig Luftangriffe Chronologie Stadtgeschichtliches Museum 1940 1943 1944 1945",
+  "Leipzig erster Luftangriff 1940 27. März 1943 Gohlis 1. September 1943 Eutritzsch Schönefeld Stadtarchiv",
+  "Markkleeberg Taucha Schkeuditz Böhlitz-Ehrenberg April 1945 Artilleriebeschuss"
+ ],
+ "confidence": 78,
+ "plusMinusM": 6000,
+ "researched": "2026-12-26"
+}
