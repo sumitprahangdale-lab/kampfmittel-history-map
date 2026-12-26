@@ -1,0 +1,102 @@
+{
+ "eventIds": [
+  "thor-1943-12-04-5504"
+ ],
+ "date": "1943-12-04",
+ "place": "Heilbronn",
+ "short": "This entry very probably carries the wrong year. No source opened knows a raid on Heilbronn on 4 December 1943. THOR's load fits the main RAF raid of 4 December 1944, when 282 Lancasters and 10 Mosquitos attacked the city and its marshalling yard.",
+ "long": "THOR alone puts a raid of 55 Lancasters with 786 t of high explosive and 457 t of incendiaries on 4 December 1943 [3]. The history of the Heilbronn city archive describes the great raid of 4 December 1944: 236 Lancasters were assigned to the city and 46 to the marshalling yard. Its loads are 668.3 long tons of high explosive and 422.6 of incendiaries and markers on the city, and 149.1 on the yard [2]. In short tons the city load is about 749 and 473, near the THOR entry. THOR's own record for 4 December 1944 holds only the yard attack, with 169 t [4]. The city attack seems to have been filed one year too early.\n\nAn order book of 44 Squadron confirms the date, with the centre of the town as marking point [1]. Wikipedia lists no raid in 1943 [5]. Only parts of the city archive's book were read, so a small raid in 1943 cannot be fully ruled out.\n\nFor ordnance work the 1944 raid matters: the book lists 5 bombs of 12,000 pounds and 168 of 4,000 pounds, and names long-delay fuzes of half an hour and of six hours on some of the bombs [2].",
+ "disagreements": [
+  "Year: THOR 1943, Stadtarchiv Heilbronn and the 44 Squadron order book 1944.",
+  "Aircraft: THOR 55, Stadtarchiv Heilbronn 236 Lancasters assigned to the city.",
+  "City load: THOR 786 t and 457 t; Stadtarchiv Heilbronn 668.3 and 422.6 long tons (about 749 and 473 short tons)."
+ ],
+ "suggestions": [
+  {
+   "field": "date",
+   "to": "1944-12-04",
+   "why": "No source knows a raid in 1943; the load fits the city attack of 4 December 1944, which THOR lacks under that date.",
+   "sources": [
+    1,
+    2,
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Bomb aimers briefing 4 December 1944 - Heilbronn",
+   "publisher": "IBCC Digital Archive",
+   "origin": "44 Squadron operations order book",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/7366",
+   "supports": "Date 4 December 1944, markers on the centre of town",
+   "claims": {
+    "date": "1944-12-04",
+    "place": "Heilbronn",
+    "force": "RAF Bomber Command",
+    "target": "centre of town"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Heilbronn 1944/45 (Bläsi/Schrenk), Online-Publikationen 20",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "RAF operations records, as evaluated by Bläsi",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/20-blaesi-1944.pdf",
+   "supports": "282 Lancasters and 10 Mosquitos on 4 December 1944, loads, bomb types and delay fuzes",
+   "claims": {
+    "date": "1944-12-04",
+    "place": "Heilbronn",
+    "force": "RAF Bomber Command",
+    "aircraft": "Lancaster, Mosquito",
+    "aircraftCount": 292,
+    "tons": 1240.9,
+    "target": "city and marshalling yard"
+   },
+   "quote": "insgesamt 282 Lancaster und zehn Mosquito",
+   "page": "79-86"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1943-12-04-5504",
+   "supports": "The entry itself, dated 1943"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-04-8365",
+   "supports": "Only the attack on the marshalling yard, 169 t, dated 1944"
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Bombings of Heilbronn in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombings_of_Heilbronn_in_World_War_II",
+   "supports": "No raid listed in 1943; largest raid on 4 December 1944",
+   "claims": {
+    "date": "1944-12-04",
+    "place": "Heilbronn",
+    "force": "RAF Bomber Command",
+    "aircraftCount": 292
+   }
+  }
+ ],
+ "rating": "disputed",
+ "why": "THOR alone gives 1943; the city archive history and an RAF order book put this raid in 1944.",
+ "searched": [
+  "Luftangriff Heilbronn 4. Dezember 1944 vs 4. Dezember 1943 Lancaster Stadtarchiv Heilbronn 282 Lancaster"
+ ],
+ "researched": "2026-12-26"
+}

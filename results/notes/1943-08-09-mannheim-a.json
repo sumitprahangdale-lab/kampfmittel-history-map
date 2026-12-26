@@ -1,0 +1,90 @@
+{
+ "eventIds": [
+  "thor-1943-08-09-5161"
+ ],
+ "date": "1943-08-09",
+ "place": "Mannheim",
+ "short": "RAF night raid of 9/10 August 1943 on Mannheim, with the weight of the attack on Mannheim and Ludwigshafen between 01:18 and 03:10. About 430 to 457 bombers took part, not 32. Cloud covered the target and the marking did not work well.",
+ "long": "The night is certain. A wartime report from London of 10 August names the twin towns of Mannheim and Ludwigshafen as the previous night's target [3]. The regional attack list has 432 aircraft with 1,359 short tons and puts the main attack between 01:18 and 03:10 on Mannheim-Ludwigshafen, so the bombs fell after midnight [2]. THOR's 32 aircraft look like 432 with the first digit lost [1]. A private copy of the Bomber Command diary has 457 sent [4].\n\nThe incendiaries agree at 961 tons in THOR and the list. The high explosive does not: 954 t in THOR, 398 short tons in the list [1][2]. The lower figure should not be taken as settled.\n\nThe diary copy says the target was mostly under cloud and the Pathfinder plan failed in part. It counts 1,316 buildings destroyed or badly damaged, 42 industrial firms with lost production and 269 dead [4]. It names no districts, so the bombing has to be assumed scattered over both towns. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: THOR 32, attack list 432, Bomber Command diary 457 (sent).",
+  "High explosive: THOR 954 t, attack list 398 short tons."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 432,
+   "why": "The attack list has the same incendiary tonnage as THOR but 432 aircraft instead of 32.",
+   "sources": [
+    1,
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1943-08-09-5161",
+   "supports": "Date, city area, incendiary tonnage"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "Mull & Partner for the City of Mannheim",
+   "origin": "Mull & Partner attack list (USSBS data, Stadtarchiv Mannheim, German wartime reports)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "432 aircraft, 398 and 961 short tons, time and centre of the attack",
+   "claims": {
+    "date": "1943-08-09",
+    "place": "Mannheim",
+    "force": "RAF Bomber Command",
+    "aircraftCount": 432,
+    "tons": 1359,
+    "target": "city area"
+   },
+   "page": "annex, attack list"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Air Offensive, Otago Daily Times, 11 August 1943, p. 3",
+   "publisher": "Papers Past, National Library of New Zealand",
+   "origin": "Air Ministry statement",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/ODT19430811.2.53",
+   "supports": "Night of 9/10 August, Mannheim and Ludwigshafen as target",
+   "claims": {
+    "date": "1943-08-09",
+    "place": "Mannheim and Ludwigshafen",
+    "force": "RAF Bomber Command",
+    "target": "industrial centre"
+   },
+   "quote": "huge fires"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bomber Command missions day by day (private copy, page shows no date and no source)",
+   "publisher": "Fred Vogels (private site)",
+   "origin": "RAF Bomber Command campaign diary",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250088-bombercommand1186.html",
+   "supports": "457 aircraft sent, cloud, damage and casualties (matched to this night by its figures)",
+   "claims": {
+    "force": "RAF Bomber Command",
+    "place": "Mannheim",
+    "aircraft": "Lancaster, Halifax",
+    "aircraftCount": 457
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, the regional attack list and a wartime Air Ministry report agree on night and place.",
+ "searched": [
+  "Bomber Command 9/10 August 1943 Mannheim 457 aircraft raid"
+ ],
+ "researched": "2026-12-26"
+}

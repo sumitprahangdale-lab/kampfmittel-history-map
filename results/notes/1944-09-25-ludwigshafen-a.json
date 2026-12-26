@@ -1,0 +1,87 @@
+{
+ "eventIds": [
+  "thor-1944-09-25-7479",
+  "thor-1944-09-25-7480",
+  "cart-1944-09-25-1956-1"
+ ],
+ "date": "1944-09-25",
+ "place": "Ludwigshafen",
+ "short": "On 25 September 1944 B-17s bombed the Oppau oil and chemical works and the Ludwigshafen marshalling yard by radar. About 400 aircraft bombed. Mannheim was hit too, by day and again by RAF Mosquitos. The tonnages in the sources do not agree.",
+ "long": "The day and both targets are certain. The Combat Chronology has 534 B-17s sent to the Ludwigshafen/Oppau oil plant and the Ludwigshafen marshalling yard; 400 bombed there with radar, and 46 hit other targets [1]. The American Air Museum lists 1,133.5 tons on the refinery and 128 tons on the yard [5]. THOR has 608 aircraft with 1,560 t on the works and 63 with 173 t on the yard [2][3], which is more than the chronology allows. The regional attack list has much less, 563 short tons for all three targets together [4]. Which load is right stays open.\n\nBombing by radar through cloud means wide scatter. In Mannheim a German record counts 180 high-explosive and 1,000 stick incendiary bombs from the daytime attack. A second attack on the same date, by 20 to 25 Mosquitos, brought 6 blast mines and 150 high-explosive bombs on the city [4]. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: THOR 608 and 63, Combat Chronology 400 for both targets together.",
+  "Tonnage: THOR 1,733 t, American Air Museum 1,261.5 T, attack list 563 short tons.",
+  "The shorter chronology counts about 100 heavy bombers for all targets of the day; the expanded edition has 1,306 sent."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1585",
+   "supports": "534 B-17s sent, 400 bombed plant and yard, by radar",
+   "page": "1585"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-25-7479",
+   "supports": "Industry target"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-25-7480",
+   "supports": "Marshalling yard target"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "Mull & Partner for the City of Mannheim",
+   "origin": "Mull & Partner attack list (USSBS data, Stadtarchiv Mannheim, German wartime reports)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "563 short tons on refinery, yard and synthetic oil works; bombs on Mannheim",
+   "claims": {
+    "date": "1944-09-25",
+    "place": "Ludwigshafen-Oppau",
+    "force": "Eighth AF",
+    "tons": 563,
+    "target": "oil refinery and marshalling yard"
+   },
+   "quote": "6 Minen und 150 Sprengbomben.",
+   "page": "annex, attack list"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "8th Air Force mission 647",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://americanairmuseum.com/mission/354?page=0",
+   "supports": "1,133.5 T on the refinery and 128 T on the yard",
+   "claims": {
+    "date": "1944-09-25",
+    "force": "Eighth AF",
+    "place": "Ludwigshafen/Oppau",
+    "tons": 1261.5,
+    "target": "oil refinery and marshalling yard"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Combat Chronology, museum mission data and the attack list agree on day and targets; only the load is open.",
+ "searched": [
+  "bomb group mission Ludwigshafen 25 September 1944 OR 27 September 1944 OR 21 September 1944 I.G. Farben B-17 bomb load results"
+ ],
+ "researched": "2026-12-26"
+}

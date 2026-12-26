@@ -1,0 +1,95 @@
+{
+ "eventIds": [
+  "thor-1944-11-05-8033",
+  "carter-1944-11-05-535-44"
+ ],
+ "date": "1944-11-05",
+ "place": "Karlsruhe",
+ "short": "On 5 November 1944, 333 B-24s bombed the Karlsruhe marshalling yard as a secondary target, by radar through complete cloud, with about 1,031 tons of high explosive. One group dropped 86 bombs of 2,000 pounds. Results could not be seen.",
+ "long": "Date and target are certain. In the Combat Chronology 333 of 366 B-24s hit their secondary target, the marshalling yard at Karlsruhe, and 12 others hit Landau [1]. THOR agrees almost exactly, with 332 aircraft and 1,031 t of high explosive [2]. The shorter chronology also names the yard [3]. The Karlsruhe chronicle lists 5 November among the daytime raids on the city, without details [4]. The American Air Museum names the yard as well [6].\n\nThe 458th Bomb Group sent 27 aircraft. They dropped 86 general-purpose bombs of 2,000 pounds by radar, because cloud covered the target completely, and could not see the results [5]. For possible ordnance this means two things: very heavy bombs were used, and with bombing by radar they may lie well away from the yard. No source opened says where they fell, and none names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: Combat Chronology 333, THOR 332."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1343",
+   "supports": "333 of 366 B-24s on the Karlsruhe marshalling yard, secondary target",
+   "page": "1343"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-11-05-8033",
+   "supports": "332 B-24s, 1,031 t of high explosive"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 535",
+   "supports": "Karlsruhe marshalling yard among the targets",
+   "page": "535"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "Karlsruher Stadtchronik, 1940 to 1949",
+   "publisher": "City of Karlsruhe",
+   "origin": "City of Karlsruhe chronicle",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/epoche.php?suchstring=194",
+   "supports": "Daytime raid on 5 November 1944",
+   "claims": {
+    "date": "1944-11-05",
+    "place": "Karlsruhe"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "November 1944, mission narratives",
+   "publisher": "458th Bombardment Group (H)",
+   "origin": "458th Bomb Group records",
+   "url": "https://458bg.com/november-1944",
+   "supports": "27 aircraft, 86 bombs of 2,000 lb by radar, results not seen",
+   "claims": {
+    "date": "1944-11-05",
+    "place": "Karlsruhe",
+    "aircraftCount": 27,
+    "target": "marshalling yard"
+   },
+   "quote": "on the target with unobserved results"
+  },
+  {
+   "n": 6,
+   "tier": "C",
+   "title": "8th Air Force mission 702",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://www.americanairmuseum.com/mission/412?page=0",
+   "supports": "Karlsruhe marshalling yards among the targets",
+   "claims": {
+    "date": "1944-11-05",
+    "force": "Eighth AF",
+    "place": "Karlsruhe",
+    "target": "marshalling yard"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Combat Chronology, THOR, the city chronicle and a unit account agree.",
+ "searched": [
+  "bomb group mission 5 November 1944 Karlsruhe marshalling yard B-24 GH PFF bombs results"
+ ],
+ "researched": "2026-12-26"
+}

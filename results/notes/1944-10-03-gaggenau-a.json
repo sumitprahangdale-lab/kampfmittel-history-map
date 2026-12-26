@@ -1,0 +1,127 @@
+{
+ "eventIds": [
+  "thor-1944-10-03-7603"
+ ],
+ "date": "1944-10-03",
+ "place": "Gaggenau",
+ "short": "On 3 October 1944, 139 B-24s bombed the Daimler-Benz vehicle works at Gaggenau. THOR's 584 aircraft and 1,700 tons are about four times too high. Smoke hid the target, and one squadron's incendiaries fell just short of the works.",
+ "long": "The second heavy attack on Gaggenau is well supported. The Combat Chronology has 338 B-24s sent to Gaggenau and Lachen-Speyerdorf; 139 bombed Gaggenau by sight [1]. The American Air Museum lists 402.5 tons on an industrial complex there [4]. THOR's 584 aircraft and 1,700 t are a little over four times these figures, which points to records counted several times [2]. It also names the First Tactical Air Force, while the other sources give the Eighth.\n\nThe account of the 458th Bomb Group matters for ordnance work. Ten of its aircraft dropped 108 M17s of 500 pounds; heavy smoke hid the aiming point, and they fell just short of the target [3]. The page does not say on which side of the works. The city of Gaggenau says the two raids of 10 September and 3 October destroyed 70 percent of the town [6], and a history of the Rotenfels camp says the Daimler-Benz plant, where its prisoners worked, was destroyed by them [5]. A press report of 4 October also names the works as a target [7]. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: THOR 584, Combat Chronology 139.",
+  "Tonnage: THOR 1,700 t, American Air Museum 402.5 T.",
+  "Force: THOR First Tactical Air Force, all others Eighth Air Force."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 139,
+   "why": "Combat Chronology; THOR is about four times higher in aircraft and tonnage.",
+   "sources": [
+    1,
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1444",
+   "supports": "139 of 338 B-24s hit Gaggenau visually",
+   "page": "1444"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-10-03-7603",
+   "supports": "Date and target"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "October 1944, mission narratives",
+   "publisher": "458th Bombardment Group (H)",
+   "origin": "458th Bomb Group records",
+   "url": "https://458bg.com/october-1944",
+   "supports": "10 aircraft, 108 M17s of 500 lb dropped short of the target",
+   "claims": {
+    "date": "1944-10-03",
+    "place": "Gaggenau",
+    "aircraftCount": 10,
+    "target": "Daimler-Benz factory"
+   },
+   "quote": "were dropped just short of the target"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission 662",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://americanairmuseum.com/mission/371",
+   "supports": "402.5 T on Gaggenau, primary target",
+   "claims": {
+    "date": "1944-10-03",
+    "force": "Eighth AF",
+    "place": "Gaggenau",
+    "tons": 402.5,
+    "target": "industrial complex"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Sicherungslager Rotenfels",
+   "publisher": "Bundeszentrale für politische Bildung",
+   "origin": "Research on the Rotenfels camp",
+   "url": "https://www.bpb.de/themen/holocaust/erinnerungsorte/503373/sicherungslager-rotenfels/",
+   "supports": "Daimler-Benz plant destroyed in September and early October; forced labour",
+   "claims": {
+    "place": "Gaggenau-Rotenfels",
+    "target": "Daimler-Benz plant"
+   }
+  },
+  {
+   "n": 6,
+   "tier": "C",
+   "title": "Station 8, Ehemaliger Rathausplatz",
+   "publisher": "City of Gaggenau",
+   "origin": "City of Gaggenau",
+   "url": "https://www.gaggenau.de/station-8-ehemaliger-rathausplatz.80129.htm",
+   "supports": "Two raids, 70 percent of the town destroyed",
+   "claims": {
+    "date": "1944-10-03",
+    "place": "Gaggenau"
+   },
+   "quote": "zu 70 Prozent zerstörte"
+  },
+  {
+   "n": 7,
+   "tier": "C",
+   "title": "Well Plastered, Evening Post, 4 October 1944, p. 5",
+   "publisher": "Papers Past, National Library of New Zealand",
+   "origin": "Wartime press report from London",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/EP19441004.2.57",
+   "supports": "Daimler-Benz factory at Gaggenau among the targets",
+   "claims": {
+    "date": "1944-10-03",
+    "place": "Gaggenau",
+    "aircraft": "B-17, B-24",
+    "target": "Daimler-Benz factory"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Combat Chronology, a unit account and the city agree on day and place.",
+ "searched": [
+  "Luftangriff Gaggenau 10. September 1944 3. Oktober 1944 Daimler-Benz Werk Zerstörung Stadtarchiv",
+  "bomb group mission 3 October 1944 Gaggenau B-24 Daimler-Benz truck factory bombs dropped results"
+ ],
+ "researched": "2026-12-26"
+}

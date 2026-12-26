@@ -1,0 +1,97 @@
+{
+ "eventIds": [
+  "thor-1944-09-27-7511",
+  "thor-1944-09-27-7512",
+  "thor-1944-09-27-7513",
+  "cart-1944-09-27-1963-2"
+ ],
+ "date": "1944-09-27",
+ "place": "Ludwigshafen",
+ "short": "On 27 September 1944, about 214 B-17s bombed the Oppau oil and chemical works at Ludwigshafen with some 586 tons. THOR's figures for the works are about twice too high. In Mannheim a flak position at Käfertal and three barracks were hit.",
+ "long": "The day and the main target are certain. The Combat Chronology has 415 B-17s sent out, of which 214 bombed the Oppau refinery and 171 Mainz [1]. The American Air Museum lists 585.7 tons on the refinery [6]. The regional attack list books 341 short tons to refinery, marshalling yard and city together [5]. THOR has 420 aircraft and 1,124 t on the works, close to twice the museum figure [2], and separate entries of 107 aircraft and 310 t on the marshalling yard [3] and 2 aircraft on the city [4]. The chronology does not name the yard. Whether these entries repeat the same aircraft stays open.\n\nMannheim was hit in the same attack. A German record counts 12 blast mines and 600 high-explosive bombs on the city and names a flak position at Käfertal and three barracks [5]. The same document says that Käfertal was attacked on this day. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Aircraft on the works: THOR 420, Combat Chronology 214.",
+  "Tonnage: THOR 1,124 t on the works alone, American Air Museum 585.7 T, attack list 341 short tons for all targets.",
+  "Marshalling yard: named by THOR and the attack list, not by the expanded Combat Chronology."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1589",
+   "supports": "214 B-17s on the Ludwigshafen/Oppau refinery",
+   "page": "1589"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-27-7512",
+   "supports": "Industry target"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-27-7513",
+   "supports": "Marshalling yard target"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-27-7511",
+   "supports": "City area"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "Mull & Partner for the City of Mannheim",
+   "origin": "Mull & Partner attack list (USSBS data, Stadtarchiv Mannheim, German wartime reports)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "341 short tons on refinery, yard and city; damage in Mannheim",
+   "claims": {
+    "date": "1944-09-27",
+    "place": "Ludwigshafen-Oppau",
+    "force": "Eighth AF",
+    "tons": 341,
+    "target": "oil refinery, marshalling yard, city area"
+   },
+   "quote": "Flakstellung Käfertal und 3 Kasernen getroffen.",
+   "page": "annex, attack list"
+  },
+  {
+   "n": 6,
+   "tier": "C",
+   "title": "8th Air Force mission 650",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://americanairmuseum.com/mission/357?page=2",
+   "supports": "585.7 T on the Oppau refinery",
+   "claims": {
+    "date": "1944-09-27",
+    "force": "Eighth AF",
+    "place": "Ludwigshafen/Oppau",
+    "tons": 585.7,
+    "target": "oil refinery"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Combat Chronology, museum mission data and the attack list agree on day and target.",
+ "searched": [
+  "bomb group mission Ludwigshafen 25 September 1944 OR 27 September 1944 OR 21 September 1944 I.G. Farben B-17 bomb load results"
+ ],
+ "researched": "2026-12-26"
+}

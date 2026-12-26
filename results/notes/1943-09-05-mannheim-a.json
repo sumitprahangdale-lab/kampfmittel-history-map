@@ -1,0 +1,116 @@
+{
+ "eventIds": [
+  "thor-1943-09-05-5221"
+ ],
+ "date": "1943-09-05",
+ "place": "Mannheim",
+ "short": "RAF night raid of 5/6 September 1943 on Mannheim and Ludwigshafen. About 546 to 605 bombers took part, not 46. Brown-Boveri, Lanz and I.G. Farben were hit; central and southern Ludwigshafen was devastated.",
+ "long": "The night is certain. A US intelligence report of the time records the strong RAF attack on Mannheim on the night of 5/6 September [1]. A press report from London of 6 September gives 1,500 tons of high explosive and incendiaries [4]. The regional attack list has 546 aircraft with 1,764 short tons [3]. THOR has nearly the same load but 46 aircraft, so its first digit is probably missing [2]. A private copy of the Bomber Command diary has 605 sent [6].\n\nThe attack was planned as a double blow. Markers were set on the eastern side of Mannheim. The centre and south of Ludwigshafen were devastated, and 1,993 fires were counted there [6]. In Mannheim the list names Brown-Boveri, Lanz and I.G. Farben among the works hit. A German record counts 150 blast mines, 2,000 high-explosive bombs, 350,000 stick and 5,000 phosphorus bombs [3]. A page on a lost Lancaster gives 604 aircraft and confirms the date [5]. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: THOR 46, attack list 546, Bomber Command diary 605 (sent).",
+  "High explosive: THOR 866 t, attack list 876 short tons.",
+  "Aircraft lost: 34 in the press and the diary copy, 37 on the Aircrew Remembered page."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 546,
+   "why": "The attack list has almost the same tonnage as THOR but 546 aircraft instead of 46.",
+   "sources": [
+    2,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Sec 8 G-2 Reports Enemy Sit Op Cap July-Oct43",
+   "publisher": "US War Department",
+   "origin": "US War Department G-2 report",
+   "kami": "Sec 8 G-2 Reports Enemy Sit Op Cap July-Oct43, page 159",
+   "supports": "Heavy RAF attack on Mannheim on the night of 5/6 September",
+   "page": "159"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1943-09-05-5221",
+   "supports": "Date, city area, tonnages"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "Mull & Partner for the City of Mannheim",
+   "origin": "Mull & Partner attack list (USSBS data, Stadtarchiv Mannheim, German wartime reports)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "546 aircraft, 876 and 888 short tons, works hit, bomb numbers",
+   "claims": {
+    "date": "1943-09-05",
+    "place": "Mannheim",
+    "force": "RAF Bomber Command",
+    "aircraftCount": 546,
+    "tons": 1764,
+    "target": "city area"
+   },
+   "quote": "Mehrere Industriebetriebe getroffen",
+   "page": "annex, attack list"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "At Full Pressure, Wairarapa Times-Age, 7 September 1943, p. 3",
+   "publisher": "Papers Past, National Library of New Zealand",
+   "origin": "British Official Wireless",
+   "url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/WAITA19430907.2.31",
+   "supports": "1,500 tons, 34 bombers lost, clear weather",
+   "claims": {
+    "date": "1943-09-05",
+    "place": "Mannheim and Ludwigshafen",
+    "force": "RAF Bomber Command",
+    "tons": 1500
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "61 Squadron Lancaster DV232, P/O Todd",
+   "publisher": "Aircrew Remembered",
+   "origin": "Bomber Command loss records (Chorley)",
+   "url": "https://aircrewremembered.com/todd-ph.html",
+   "supports": "Date, targets, 604 aircraft",
+   "claims": {
+    "date": "1943-09-05",
+    "place": "Mannheim and Ludwigshafen",
+    "force": "RAF Bomber Command",
+    "aircraftCount": 604
+   }
+  },
+  {
+   "n": 6,
+   "tier": "D",
+   "title": "Bomber Command missions day by day (private copy, page shows no date and no source)",
+   "publisher": "Fred Vogels (private site)",
+   "origin": "RAF Bomber Command campaign diary",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250116-bombercommand1214.html",
+   "supports": "605 aircraft, marking on the eastern side, damage in Ludwigshafen (matched to this night by its figures)",
+   "claims": {
+    "force": "RAF Bomber Command",
+    "place": "Mannheim / Ludwigshafen",
+    "aircraft": "Lancaster, Halifax, Stirling",
+    "aircraftCount": 605
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "A wartime intelligence report, THOR and German records in the attack list agree on night and place.",
+ "searched": [
+  "Bomber Command campaign diary 5/6 September 1943 Mannheim/Ludwigshafen 605 aircraft creepback eastern side of Mannheim"
+ ],
+ "researched": "2026-12-26"
+}

@@ -1,0 +1,113 @@
+{
+ "eventIds": [
+  "thor-1944-12-17-8513"
+ ],
+ "date": "1944-12-17",
+ "place": "Ulm",
+ "short": "RAF raid of 17 December 1944, 19:23 to 19:50, on Ulm by 317 Lancasters and 13 Mosquitos, about 1,449 tons. The bombing began in the centre and crept west over the industrial and railway areas. 707 people died and most of the old town was destroyed.",
+ "long": "Date and place are certain. A US operational summary of December 1944 records the RAF heavy attack on Ulm, Duisburg and Munich in the night of 17 December [1]. A page on 103 Squadron gives 317 Lancasters and 13 Mosquitos of Nos. 1 and 8 Groups and 1,449 tons in 25 minutes [4]; a private copy of the Bomber Command diary has the same figures [6]. THOR has a similar load but only 16 aircraft [2].\n\nThe attack started in the centre and moved back to the west across industry and railways. Named as targets or hit are the lorry works of Magirus-Deutz and Kässbohrer, the Gallwitz barracks and several military hospitals [4]. About one square kilometre burned, and 29 industrial premises were hit [6]. The dead are counted as 606 civilians, 51 soldiers, police and air-raid workers and 50 foreigners, 707 in all [6].\n\nA church newspaper gives 19:23 to 19:50 and 96,646 bombs [5]; we read this number as mostly small incendiaries. The city archive says a blast mine and gunfire damaged the new Danube bridge that December, the only one hit [3]. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: THOR 16, squadron history 317 Lancasters and 13 Mosquitos.",
+  "Dead: 707 in the diary copy, up to 1,000 on the 103 Squadron page.",
+  "Duration: 25 minutes in the RAF sources, 27 in the Sonntagsblatt."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 330,
+   "why": "317 Lancasters and 13 Mosquitos (sent); 16 aircraft could not have carried the load.",
+   "sources": [
+    4,
+    6
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Operational Summary Dec 44",
+   "publisher": "US War Department",
+   "origin": "US War Department operational summary",
+   "kami": "Operational Summary Dec 44, page 170",
+   "supports": "RAF heavy bombers attacked Ulm, Duisburg and Munich that night (scan partly garbled)",
+   "page": "170"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-17-8513",
+   "supports": "Date, city area, tonnages"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Wasser in der Stadt: Brücken",
+   "publisher": "Stadtarchiv Ulm",
+   "origin": "Stadtarchiv Ulm",
+   "url": "https://stadtarchiv.ulm.de:443/-/media/archiv/downloads/ugin/wasser/bruecken.pdf",
+   "supports": "One Danube bridge damaged by a blast mine in December 1944 (day not given)",
+   "claims": {
+    "place": "Ulm",
+    "target": "Danube bridge"
+   },
+   "page": "29"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Operation Ulm, 17/18 December 1944",
+   "publisher": "103 Squadron RAF history site",
+   "origin": "103 Squadron records and Bomber Command War Diaries",
+   "url": "https://northlincsweb.net/103Sqn/html/ulm_17-18_december_1944.html",
+   "supports": "Force, tonnage, course of the attack, works and barracks hit",
+   "claims": {
+    "date": "1944-12-17",
+    "place": "Ulm",
+    "force": "RAF Bomber Command",
+    "aircraft": "Lancaster, Mosquito",
+    "aircraftCount": 330,
+    "tons": 1449
+   },
+   "quote": "Bomber Command's first and only raid on Ulm"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Ulmer Trümmerkrippe erinnert an den Bombenhagel vom 17. Dezember 1944",
+   "publisher": "Sonntagsblatt",
+   "origin": "Local commemoration in Ulm",
+   "url": "https://www.sonntagsblatt.de/artikel/bayern/ulmer-truemmerkrippe-erinnert-den-bombenhagel-vom-17-dezember-1944",
+   "supports": "Time 19:23 to 19:50, 96,646 bombs, over 700 dead",
+   "claims": {
+    "date": "1944-12-17",
+    "place": "Ulm"
+   }
+  },
+  {
+   "n": 6,
+   "tier": "D",
+   "title": "Bomber Command missions day by day (private copy, page shows no date and no source)",
+   "publisher": "Fred Vogels (private site)",
+   "origin": "RAF Bomber Command campaign diary",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250559-bombercommand1657.html",
+   "supports": "317 Lancasters, 13 Mosquitos, 1,449 tons, damage and casualties (matched to this night by its figures)",
+   "claims": {
+    "force": "RAF Bomber Command",
+    "place": "Ulm",
+    "aircraft": "Lancaster, Mosquito",
+    "aircraftCount": 330,
+    "tons": 1449
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "A wartime operational summary, THOR, squadron history and local sources agree.",
+ "searched": [
+  "Bomber Command 17/18 December 1944 Ulm 317 Lancasters 13 Mosquitos Magirus-Deutz Kässbohrer squadron operations record"
+ ],
+ "researched": "2026-12-26"
+}

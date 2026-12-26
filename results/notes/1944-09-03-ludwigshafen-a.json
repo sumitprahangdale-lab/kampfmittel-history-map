@@ -1,0 +1,87 @@
+{
+ "eventIds": [
+  "thor-1944-09-03-7232",
+  "cart-1944-09-03-1874-1"
+ ],
+ "date": "1944-09-03",
+ "place": "Ludwigshafen",
+ "short": "On 3 September 1944, 325 B-17s bombed the oil and chemical works at Ludwigshafen-Oppau with about 970 tons. THOR's aircraft and tonnage are about twice too high. Mannheim, across the Rhine, was hit as well; a flak position in Neuostheim suffered badly.",
+ "long": "Date and target are certain. The Combat Chronology has 345 B-17s sent to the synthetic oil plant at Ludwigshafen/Oppau, of which 325 bombed it [1]. The American Air Museum lists 969 tons on the refinery [4]. The regional attack list gives a total of 970 short tons for the Oppau refinery, 646 of high explosive and 324 of incendiaries [3]. THOR has 650 aircraft and exactly twice the high explosive, so its records seem to be counted twice [2].\n\nIn the attack list the aircraft number stands in the first bomb column; 325 there matches the chronology. This is our reading of the table.\n\nBombs also fell in Mannheim. A German record quoted in the list counts 3 blast mines, 800 high-explosive bombs, 81,000 stick and 200 liquid incendiary bombs there, and names the Neuostheim position as badly hit [3]. The museum page says that 36 aircraft of one group released their bombs at 250-foot intervals [4]. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: THOR 650, Combat Chronology 325.",
+  "Tonnage: THOR 2,000 t; attack list 970 short tons; American Air Museum 969 T."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 325,
+   "why": "For the THOR record: the Combat Chronology has 325 bombing; THOR is exactly double, and its high explosive is double as well.",
+   "sources": [
+    1,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1543",
+   "supports": "345 B-17s sent, 325 bombed Ludwigshafen/Oppau",
+   "page": "1543"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-03-7232",
+   "supports": "Date and target"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "Mull & Partner for the City of Mannheim",
+   "origin": "Mull & Partner attack list (USSBS data, Stadtarchiv Mannheim, German wartime reports)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "970 short tons on the Oppau refinery; bombs and damage in Mannheim",
+   "claims": {
+    "date": "1944-09-03",
+    "place": "Ludwigshafen-Oppau",
+    "force": "Eighth AF",
+    "tons": 970,
+    "target": "oil refinery"
+   },
+   "quote": "Stellung Neuostheim schwer getroffen.",
+   "page": "annex, attack list"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission 602",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://americanairmuseum.com/mission/309",
+   "supports": "969 T on the Oppau oil refinery; bomb interval of one group",
+   "claims": {
+    "date": "1944-09-03",
+    "force": "Eighth AF",
+    "place": "Ludwigshafen/Oppau",
+    "aircraft": "B-17",
+    "tons": 969,
+    "target": "oil refinery"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Combat Chronology, museum mission data and the regional attack list agree on day, target and tonnage.",
+ "searched": [
+  "americanairmuseum mission 3 September 1944 Ludwigshafen Oppau 8th Air Force"
+ ],
+ "researched": "2026-12-26"
+}

@@ -1,0 +1,125 @@
+{
+ "eventIds": [
+  "thor-1944-09-10-7275"
+ ],
+ "date": "1944-09-10",
+ "place": "Gaggenau",
+ "short": "On 10 September 1944, 140 B-17s bombed the Daimler-Benz vehicle works at Gaggenau from 25,000 feet with about 410 tons. THOR's 560 aircraft are exactly four times too many. The old town hall square was destroyed as well.",
+ "long": "The first heavy attack on Gaggenau is well supported. The Combat Chronology has 140 B-17s on the motor vehicle factory [1]. The American Air Museum lists 412 tons on it [4]. THOR has 560 aircraft and 1,640 t, exactly four times 140 and almost exactly four times 412 t; its records seem to be counted four times [2].\n\nThe 457th Bomb Group flew 36 of the aircraft. It bombed by sight from 25,000 feet and called its results fair [3]. The town was hit too: the city says the town hall square was destroyed on this day, and that this raid and the one of 3 October together destroyed 70 percent of the town [5]. A photograph caption of the US Air Force describes extremely heavy damage throughout the plant, but the picture may have been taken as late as November and so shows both raids [6]. Prisoners of the Rotenfels camp worked in the plant [7]. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: THOR 560, Combat Chronology 140.",
+  "Tonnage: THOR 1,640 t, American Air Museum 412 T."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 140,
+   "why": "Combat Chronology; THOR is exactly four times this number, and its tonnage four times the museum figure.",
+   "sources": [
+    1,
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1556",
+   "supports": "140 B-17s on the motor vehicle factory at Gaggenau",
+   "page": "1556"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-10-7275",
+   "supports": "Date and target"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Mission No. 120",
+   "publisher": "457th Bomb Group Association",
+   "origin": "457th Bomb Group records",
+   "url": "https://457thbombgroupassoc.org/mission-no-120/",
+   "supports": "36 aircraft, visual run at 25,000 feet, fair results",
+   "claims": {
+    "date": "1944-09-10",
+    "place": "Gaggenau",
+    "aircraftCount": 36,
+    "target": "motor transport plant"
+   },
+   "quote": "Bombing results were fair."
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission 619",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://americanairmuseum.com/mission/326",
+   "supports": "412 T on the vehicle factory, primary target",
+   "claims": {
+    "date": "1944-09-10",
+    "force": "Eighth AF",
+    "place": "Gaggenau",
+    "tons": 412,
+    "target": "vehicle factory"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Station 8, Ehemaliger Rathausplatz",
+   "publisher": "City of Gaggenau",
+   "origin": "City of Gaggenau",
+   "url": "https://www.gaggenau.de/station-8-ehemaliger-rathausplatz.80129.htm",
+   "supports": "Town hall square destroyed on 10 September; 70 percent of the town after two raids",
+   "claims": {
+    "date": "1944-09-10",
+    "place": "Gaggenau"
+   },
+   "quote": "Am 10. September 1944 zerstört"
+  },
+  {
+   "n": 6,
+   "tier": "C",
+   "title": "The Gaggenau Daimler-Benz works after attack (photo 342-FH-3A20582)",
+   "publisher": "Fold3 / US National Archives",
+   "origin": "US Air Force photo captions",
+   "url": "https://fold3.com/document/37210900",
+   "supports": "All main buildings of the plant hit",
+   "claims": {
+    "place": "Gaggenau",
+    "force": "Eighth AF",
+    "target": "Daimler-Benz plant"
+   },
+   "quote": "Damage is extremely heavy throughout plant."
+  },
+  {
+   "n": 7,
+   "tier": "C",
+   "title": "Sicherungslager Rotenfels",
+   "publisher": "Bundeszentrale für politische Bildung",
+   "origin": "Research on the Rotenfels camp",
+   "url": "https://www.bpb.de/themen/holocaust/erinnerungsorte/503373/sicherungslager-rotenfels/",
+   "supports": "Camp prisoners worked in the plant; plant destroyed by the raids",
+   "claims": {
+    "place": "Gaggenau-Rotenfels",
+    "target": "Daimler-Benz plant"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Combat Chronology, a unit account and the city agree on day, place and target.",
+ "searched": [
+  "Luftangriff Gaggenau 10. September 1944 3. Oktober 1944 Daimler-Benz Werk Zerstörung Stadtarchiv"
+ ],
+ "researched": "2026-12-26"
+}

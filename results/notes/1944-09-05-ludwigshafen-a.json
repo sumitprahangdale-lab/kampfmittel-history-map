@@ -1,0 +1,95 @@
+{
+ "eventIds": [
+  "thor-1944-09-05-7239"
+ ],
+ "date": "1944-09-05",
+ "place": "Ludwigshafen",
+ "short": "On 5 September 1944, 277 B-17s bombed the synthetic oil plant at Ludwigshafen. THOR's 566 aircraft and 1,354 tons are twice too high. Bombs also fell on Mannheim between 11:13 and 11:47, among them 600 high-explosive bombs.",
+ "long": "Date and target are certain. In the Combat Chronology 277 of 303 B-17s hit a synthetic oil plant at Ludwigshafen, one of them a target of opportunity [1]. The regional attack list has 677 short tons, 512 of high explosive and 165 of incendiaries [4]. THOR's 1,024 t and 330 t are exactly twice that, so its records are counted twice [2]. The American Air Museum lists 723.9 tons on the plant [5]. The shorter chronology lists the same three targets (Stuttgart, Ludwigshafen, Karlsruhe) one day earlier, under 4 September [3]; every other source has the 5th.\n\nThe museum page adds that 35 of 36 aircraft of one group attacked Ludwigshafen and dropped their bombs at 200-foot intervals [5].\n\nMannheim was hit as well: a German record gives 11:13 to 11:47 as the time and counts 600 high-explosive, 2,200 incendiary and 2,000 liquid incendiary bombs there [4]. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: THOR 566, Combat Chronology 277.",
+  "Date: the shorter chronology (Carter & Mueller) has this mission under 4 September, all others 5 September.",
+  "Tonnage: THOR 1,354 t, attack list 677 short tons (exactly half), American Air Museum 723.9 T."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 277,
+   "why": "Combat Chronology; THOR is about double, and its tonnage exactly double the attack list.",
+   "sources": [
+    1,
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1546",
+   "supports": "277 of 303 B-17s on a Ludwigshafen synthetic oil plant",
+   "page": "1546"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-05-7239",
+   "supports": "Date and industry target"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 485",
+   "supports": "Ludwigshafen synthetic oil plant among the targets, listed under 4 September",
+   "page": "485"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "Mull & Partner for the City of Mannheim",
+   "origin": "Mull & Partner attack list (USSBS data, Stadtarchiv Mannheim, German wartime reports)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "512 and 165 short tons; time and bombs in Mannheim",
+   "claims": {
+    "date": "1944-09-05",
+    "place": "Ludwigshafen",
+    "force": "Eighth AF",
+    "tons": 677
+   },
+   "quote": "Mannheim 11:13-11:47 Uhr.",
+   "page": "annex, attack list"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "8th Air Force mission 605",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://www.americanairmuseum.com/mission/312",
+   "supports": "723.9 T on the synthetic oil plant; bomb interval of one group",
+   "claims": {
+    "date": "1944-09-05",
+    "force": "Eighth AF",
+    "place": "Ludwigshafen",
+    "tons": 723.9,
+    "target": "synthetic oil plant"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Combat Chronology, museum mission data and the attack list agree on day, place and target.",
+ "searched": [
+  "americanairmuseum mission 3 September 1944 Ludwigshafen Oppau 8th Air Force"
+ ],
+ "researched": "2026-12-26"
+}

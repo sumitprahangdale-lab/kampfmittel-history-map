@@ -1,0 +1,132 @@
+{
+ "eventIds": [
+  "thor-1944-09-26-7490"
+ ],
+ "date": "1944-09-26",
+ "place": "Karlsruhe",
+ "short": "RAF raid of the night of 26/27 September 1944 on Karlsruhe; the bombs fell about 04:00 on the 27th. Some 216 to 226 Lancasters and 11 Mosquitos took part. Nearly half a million incendiaries hit mainly the city centre and the Weststadt; 52 people died.",
+ "long": "The night is certain. The order book of 44 Squadron sets the attack for 04:00 [1], and two target photographs from other squadrons are timed 04:02 and 04:05 [3][4]. The bombs therefore fell on 27 September, the day the Karlsruhe chronicle uses [6].\n\nThe news sheet of No. 5 Group has 216 Lancasters and 11 Mosquitos. Cloud was nearly complete, so blind marking was used; the crews aimed at red markers and released after a set number of seconds, each base along its own line. Later photographs showed gutted buildings over about 1,500 by 500 to 1,000 yards along the main east-west road [2]. A private copy of the Bomber Command diary has 226 Lancasters [7]. THOR's 22 aircraft are probably a cut-off number [5].\n\nThe chronicle says that nearly half a million incendiary bombs fell, mainly on the centre and the Weststadt. Palace, town hall, theatre and art gallery were among the buildings destroyed, and 52 people died [6]. THOR agrees that incendiaries were most of the load, 928 t against 132 t of high explosive [5]. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: THOR 22, No. 5 Group 216 Lancasters and 11 Mosquitos, Bomber Command diary 226 and 11.",
+  "Day: RAF sources use 26/27 September, the city chronicle 27 September, when the bombs fell.",
+  "Dead: 52 in the city chronicle, about 50 in the diary copy."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 227,
+   "why": "The No. 5 Group news sheet of the time has 216 Lancasters and 11 Mosquitos; THOR has 22.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Bomb aimers briefing 26 September 1944 - Karlsruhe",
+   "publisher": "IBCC Digital Archive",
+   "origin": "44 Squadron operations order book",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/omeka/collections/document/7519",
+   "supports": "Attack planned for 04:00, blind marking, bombing heights",
+   "claims": {
+    "date": "1944-09-26",
+    "place": "Karlsruhe",
+    "force": "RAF Bomber Command",
+    "aircraftCount": 200
+   }
+  },
+  {
+   "n": 2,
+   "tier": "A",
+   "title": "V Group News, September 1944",
+   "publisher": "IBCC Digital Archive",
+   "origin": "No. 5 Group RAF news sheet",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/18282",
+   "supports": "216 Lancasters and 11 Mosquitos, marking method, area of damage",
+   "claims": {
+    "date": "1944-09-26",
+    "place": "Karlsruhe",
+    "force": "RAF Bomber Command",
+    "aircraft": "Lancaster, Mosquito",
+    "aircraftCount": 227
+   },
+   "quote": "a great triumph for the blind markers"
+  },
+  {
+   "n": 3,
+   "tier": "A",
+   "title": "Karlsruhe, vertical target photograph, 463 Squadron",
+   "publisher": "IBCC Digital Archive",
+   "origin": "RAF target photograph",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/27077",
+   "supports": "Night and time 04:05",
+   "claims": {
+    "date": "1944-09-26",
+    "place": "Karlsruhe",
+    "force": "RAF Bomber Command"
+   },
+   "quote": "No detail is visible due to cloud."
+  },
+  {
+   "n": 4,
+   "tier": "A",
+   "title": "Karlsruhe, vertical target photograph, 50 Squadron",
+   "publisher": "IBCC Digital Archive",
+   "origin": "RAF target photograph",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/6898",
+   "supports": "Night and time 04:02",
+   "claims": {
+    "date": "1944-09-26",
+    "place": "Karlsruhe",
+    "force": "RAF Bomber Command"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-26-7490",
+   "supports": "Date, city area, tonnages"
+  },
+  {
+   "n": 6,
+   "tier": "B",
+   "title": "Karlsruher Stadtchronik, 1940 to 1949",
+   "publisher": "City of Karlsruhe",
+   "origin": "City of Karlsruhe chronicle",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/epoche.php?suchstring=194",
+   "supports": "Nearly half a million incendiaries, districts and buildings hit, 52 dead",
+   "claims": {
+    "date": "1944-09-27",
+    "place": "Karlsruhe, Innenstadt and Weststadt"
+   },
+   "quote": "Fast eine halbe Million Brandbomben fallen"
+  },
+  {
+   "n": 7,
+   "tier": "D",
+   "title": "Bomber Command missions day by day (private copy, page shows no date and no source)",
+   "publisher": "Fred Vogels (private site)",
+   "origin": "RAF Bomber Command campaign diary",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250479-bombercommand1577.html",
+   "supports": "226 Lancasters and 11 Mosquitos, damage, about 50 dead (matched to this night by its figures)",
+   "claims": {
+    "force": "RAF Bomber Command",
+    "place": "Karlsruhe",
+    "aircraft": "Lancaster, Mosquito",
+    "aircraftCount": 237
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "RAF records of the time and the city chronicle agree on night, place and kind of attack.",
+ "searched": [
+  "Bomber Command 26/27 September 1944 Karlsruhe 226 Lancasters 11 Mosquitos incendiary No. 5 Group",
+  "Karlsruhe Luftangriff 27. September 1944 Brandbomben 5. November 1944 Stadtarchiv Karlsruhe"
+ ],
+ "researched": "2026-12-26"
+}

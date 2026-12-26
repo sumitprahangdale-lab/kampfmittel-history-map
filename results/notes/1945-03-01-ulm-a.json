@@ -1,0 +1,88 @@
+{
+ "eventIds": [
+  "thor-1945-03-01-10179",
+  "1945-03-01-ulm-marshalling-yard"
+ ],
+ "date": "1945-03-01",
+ "place": "Ulm",
+ "short": "On 1 March 1945, 420 B-17s bombed the Ulm marshalling yard, partly by sight; THOR has 411 aircraft and 1,329 tons. The freight yard, a signal box and other buildings in Neu-Ulm across the Danube were destroyed on the same day.",
+ "long": "The attack is well supported. The Combat Chronology has 420 of 449 B-17s hitting the marshalling yard at Ulm, some of them by sight [1]. THOR has 411 aircraft with 927 t of high explosive and 402 t of incendiaries [2], so here its figures are not multiplied. The American Air Museum lists the Ulm marshalling yards among the targets of this mission [3].\n\nDamage reached across the Danube. Wikipedia's article on Neu-Ulm station says the freight facilities, signal box II and several other buildings in Neu-Ulm were destroyed on this day; it puts the loss of the station building itself on 4 March [5]. Another Wikipedia article counts 632 dead for the raids of 1 March and 19 April together, with a note that the source is incomplete, and calls the raiders British and American [4]. Neither the American nor the THOR record knows a British part. A Neu-Ulm town history page on this attack could not be opened. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: Combat Chronology 420, THOR 411.",
+  "Force: Wikipedia speaks of British and American aircraft, the American records only of B-17s."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1079",
+   "supports": "420 of 449 B-17s hit the Ulm marshalling yard, some by sight",
+   "page": "1079"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-01-10179",
+   "supports": "411 B-17s, 927 t and 402 t"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "8th Air Force mission 857",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://www.americanairmuseum.com/mission/571",
+   "supports": "Ulm marshalling yards among the targets",
+   "claims": {
+    "date": "1945-03-01",
+    "force": "Eighth AF",
+    "place": "Ulm",
+    "target": "marshalling yard"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bombing of Ulm in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Ulm_in_World_War_II",
+   "supports": "632 dead for the raids of 1 March and 19 April together",
+   "claims": {
+    "date": "1945-03-01",
+    "place": "Ulm"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Neu-Ulm station",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia, article on Neu-Ulm station",
+   "url": "https://en.wikipedia.org/wiki/Neu-Ulm_station",
+   "supports": "Freight facilities, signal box II and other buildings in Neu-Ulm destroyed",
+   "claims": {
+    "date": "1945-03-01",
+    "place": "Neu-Ulm",
+    "lat": 48.3933,
+    "lon": 10.0054,
+    "target": "railway station"
+   },
+   "quote": "destroyed in an air raid on 1 March 1945"
+  }
+ ],
+ "rating": "strong",
+ "why": "Combat Chronology and THOR, two separate official records, agree on day, target, aircraft type and force.",
+ "searched": [
+  "bomb group mission Ulm marshalling yard 1 March 1945 B-17 bomb load M17 incendiary 500 lb GP results",
+  "Neu-Ulm Stadtgeschichte Die Angriffe am 1. und 4. März 1945 Bahnhof Fliegerangriff"
+ ],
+ "researched": "2026-12-26"
+}

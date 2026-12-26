@@ -1,0 +1,97 @@
+{
+ "eventIds": [
+  "thor-1944-08-14-7042",
+  "thor-1944-08-14-7043",
+  "thor-1944-08-14-7044"
+ ],
+ "date": "1944-08-14",
+ "place": "Mannheim",
+ "short": "On 14 August 1944, 110 B-17s bombed an aircraft works in Mannheim and 72 the Sandhofen airfield. THOR's figures are three times too high. German records put the centre of the attack in Käfertal-Süd and count 2,200 high-explosive bombs.",
+ "long": "The day is certain. The Combat Chronology has 110 B-17s on Mannheim and 72 on the Mannheim-Sandhofen airfield, besides 144 on Ludwigshafen [1]. THOR has 330 on a jet engine works and 216 on the airfield, exactly three times as many [2][3]. The American Air Museum lists 268 tons on an aircraft factory in Mannheim and 187.3 tons on the Sandhofen airfield [6], close to a third of THOR's loads. The regional attack list has 459 short tons for Mannheim [5], which matches the sum. THOR's single B-17 on a bridge [4] is found nowhere else.\n\nA German record speaks of 400 aircraft, escort included, at 6,500 to 8,000 metres and counts 2,200 high-explosive, 20,000 stick and 15 liquid incendiary bombs. It places the centre of the attack in Käfertal-Süd [5]. The same document lists Käfertal among the districts hit that day. The bombs therefore did not only fall at the Sandhofen airfield, where KAMI's record names the target. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Aircraft on the works: THOR 330, Combat Chronology 110.",
+  "Aircraft on Sandhofen airfield: THOR 216, Combat Chronology 72.",
+  "Tonnage: THOR 813 t and 555 t; American Air Museum 268 T and 187.3 T; attack list 459 short tons in all.",
+  "Place: THOR names Sandhofen for the works, German records put the centre of the attack in Käfertal-Süd."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 227",
+   "supports": "110 B-17s on Mannheim, 72 on Sandhofen airfield, 144 on Ludwigshafen",
+   "page": "227"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-08-14-7044",
+   "supports": "Sandhofen jet unit as target"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-08-14-7042",
+   "supports": "Airfield as target"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-08-14-7043",
+   "supports": "One aircraft on a bridge"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "Mull & Partner for the City of Mannheim",
+   "origin": "Mull & Partner attack list (USSBS data, Stadtarchiv Mannheim, German wartime reports)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "459 short tons, bomb numbers, centre in Käfertal-Süd",
+   "claims": {
+    "date": "1944-08-14",
+    "place": "Mannheim",
+    "force": "Eighth AF",
+    "tons": 459,
+    "target": "city area"
+   },
+   "quote": "Schwerpunkt Käfertal-Süd",
+   "page": "annex, attack list"
+  },
+  {
+   "n": 6,
+   "tier": "C",
+   "title": "8th Air Force mission 552",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://americanairmuseum.com/mission/259",
+   "supports": "268 T on an aircraft factory in Mannheim, 187.3 T on Sandhofen airfield",
+   "claims": {
+    "date": "1944-08-14",
+    "force": "Eighth AF",
+    "place": "Mannheim and Sandhofen",
+    "tons": 455.3,
+    "target": "aircraft factory and airfield"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Combat Chronology, museum mission data and German records in the attack list agree on day and place.",
+ "searched": [
+  "bomb group mission 14 August 1944 Mannheim Sandhofen airfield jet engine plant B-17 bombs results"
+ ],
+ "researched": "2026-12-26"
+}

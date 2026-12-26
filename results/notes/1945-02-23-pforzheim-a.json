@@ -1,0 +1,115 @@
+{
+ "eventIds": [
+  "thor-1945-02-23-9980"
+ ],
+ "date": "1945-02-23",
+ "place": "Pforzheim",
+ "short": "RAF night raid of 23 February 1945 on Pforzheim by 367 Lancasters and 13 Mosquitos. In 22 minutes 1,825 tons fell from about 8,000 feet. A fire area of 3 by 1.5 km destroyed 83 percent of the built-up area; some 17,600 people died.",
+ "long": "Date, place and force are certain. Two RAF target photographs carry the date, the name Pforzheim and times of 20:00 and 20:09 [1][2]. Their captions seem to note one 4,000-pound high-capacity bomb and incendiaries for each of the two aircraft. A film still from the same night shows the target indicators [3].\n\nA Canadian squadron site quotes the Bomber Command War Diaries: 367 Lancasters and 13 Mosquitos of Nos. 1, 6 and 8 Groups and a film Lancaster dropped 1,825 tons in 22 minutes from only 8,000 feet. Fire took an area of 3 km by 1.5 km, and about 83 percent of the built-up area was destroyed [5]. Wikipedia puts the bombing between 19:50 and 20:12 and gives 17,600 dead [6]. THOR has 1,717 t but only 88 aircraft, which fits no other source [4].\n\nFor ordnance work the captions point to blast bombs of 4,000 pounds together with incendiaries. No source opened gives fuze types, duds or an aiming point.",
+ "disagreements": [
+  "Aircraft: THOR 88, Bomber Command War Diaries 367 Lancasters and 13 Mosquitos, Wikipedia 379 in all.",
+  "Tonnage: THOR 1,717 t, War Diaries 1,825 tons."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 380,
+   "why": "War Diaries figure (367 Lancasters and 13 Mosquitos, sent); 88 aircraft could not have carried the load.",
+   "sources": [
+    5
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Pforzheim, vertical target photograph (F/L Carter)",
+   "publisher": "IBCC Digital Archive",
+   "origin": "RAF target photograph",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/53372",
+   "supports": "Date, time 20:09, height 9,000, bomb load note",
+   "claims": {
+    "date": "1945-02-23",
+    "place": "Pforzheim",
+    "force": "RAF Bomber Command"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "A",
+   "title": "Pforzheim, vertical target photograph (F/L Dale)",
+   "publisher": "IBCC Digital Archive",
+   "origin": "RAF target photograph",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/47071",
+   "supports": "Date, time 20:00, bomb load note",
+   "claims": {
+    "date": "1945-02-23",
+    "place": "Pforzheim",
+    "force": "RAF Bomber Command"
+   },
+   "quote": "No ground detail is visible."
+  },
+  {
+   "n": 3,
+   "tier": "A",
+   "title": "Royal Air Force bombers over Pforzheim",
+   "publisher": "IBCC Digital Archive",
+   "origin": "RAF Film Production Unit",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/2405",
+   "supports": "Film still of the attack with target indicators",
+   "claims": {
+    "date": "1945-02-23",
+    "place": "Pforzheim",
+    "force": "RAF Bomber Command"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-23-9980",
+   "supports": "Date, city area, tonnages"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Bomber Command summary of the raid to Pforzheim, 23/24 February 1945",
+   "publisher": "429 Squadron RCAF history site",
+   "origin": "Bomber Command War Diaries",
+   "url": "https://429sqn.ca/bcmi23feb45pforzheim.htm",
+   "supports": "Force, tonnage, height, fire area, dead",
+   "claims": {
+    "date": "1945-02-23",
+    "place": "Pforzheim",
+    "force": "RAF Bomber Command",
+    "aircraft": "Lancaster, Mosquito",
+    "aircraftCount": 380,
+    "tons": 1825
+   }
+  },
+  {
+   "n": 6,
+   "tier": "D",
+   "title": "Bombing of Pforzheim in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia (citing Groh and the RAF campaign diary)",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Pforzheim_in_World_War_II",
+   "supports": "Times 19:50 to 20:12, 17,600 dead",
+   "claims": {
+    "date": "1945-02-23",
+    "place": "Pforzheim",
+    "force": "RAF Bomber Command",
+    "aircraftCount": 379
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Dated RAF target photographs, THOR and the Bomber Command War Diaries agree.",
+ "searched": [
+  "Pforzheim 23. Februar 1945 Luftangriff Lancaster 1.825 Tonnen Bomben Stadtarchiv Pforzheim Zielmarkierung"
+ ],
+ "researched": "2026-12-26"
+}

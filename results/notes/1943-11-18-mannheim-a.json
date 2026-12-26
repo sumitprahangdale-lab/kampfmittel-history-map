@@ -1,0 +1,91 @@
+{
+ "eventIds": [
+  "thor-1943-11-18-5440"
+ ],
+ "date": "1943-11-18",
+ "place": "Mannheim",
+ "short": "RAF night raid of 18/19 November 1943 on Mannheim, flown as a diversion. About 324 to 395 bombers took part, not 25. Cloud scattered the bombs, mostly over the north: Waldhof, Sandhofen with its airfield, Daimler-Benz and four barracks.",
+ "long": "The night is certain. The regional attack list has 324 aircraft with 849 short tons [2]. THOR has the same incendiary load, 527 t, but 25 aircraft, so its first digit is probably missing [1]. A Canadian squadron page, which names the Bomber Command War Diaries as its source, has 395 sent: 248 Halifaxes, 114 Stirlings and 33 Lancasters [3]. A private diary copy says the same [4].\n\nThe target was under cloud and much of the bombing was scattered, most of it over the north of the city. The Daimler-Benz works lost 90 percent of its production for a time; four army barracks and Sandhofen airfield were hit [3]. German records also put the centre of the attack in Waldhof and Sandhofen. One counts 30 blast mines, 500 high-explosive bombs, 8,000 stick and 600 phosphorus bombs, and speaks of 200 aircraft; another has 100 to 120 [2].\n\nThe high explosive is open: 421 t in THOR, 322 short tons in the list [1][2]. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: THOR 25, attack list 324, War Diaries 395 (sent), German wartime records 100 to 200.",
+  "High explosive: THOR 421 t, attack list 322 short tons."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 324,
+   "why": "The attack list has the same incendiary tonnage as THOR but 324 aircraft instead of 25.",
+   "sources": [
+    1,
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1943-11-18-5440",
+   "supports": "Date, city area, incendiary tonnage"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "Mull & Partner for the City of Mannheim",
+   "origin": "Mull & Partner attack list (USSBS data, Stadtarchiv Mannheim, German wartime reports)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "324 aircraft, 322 and 527 short tons, districts, bomb numbers",
+   "claims": {
+    "date": "1943-11-18",
+    "place": "Mannheim, Waldhof and Sandhofen",
+    "force": "RAF Bomber Command",
+    "aircraftCount": 324,
+    "tons": 849,
+    "target": "city area"
+   },
+   "quote": "200 Feindflugzeuge werfen 30 Minen",
+   "page": "annex, attack list"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Halifax LW239, 419 Squadron, Mannheim, 18 November 1943",
+   "publisher": "Canadian Warplane Heritage Museum (CASPIR)",
+   "origin": "Bomber Command War Diaries",
+   "url": "https://caspir.warplane.com/eventdetail/eventid/3001212081943-11-18",
+   "supports": "395 aircraft, damage in the north, Daimler-Benz, barracks, Sandhofen airfield",
+   "claims": {
+    "date": "1943-11-18",
+    "place": "Mannheim",
+    "force": "RAF Bomber Command",
+    "aircraft": "Halifax, Stirling, Lancaster",
+    "aircraftCount": 395
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bomber Command missions day by day (private copy, page shows no date and no source)",
+   "publisher": "Fred Vogels (private site)",
+   "origin": "RAF Bomber Command campaign diary",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250179-bombercommand1277.html",
+   "supports": "395 aircraft, the same damage, 21 dead (matched to this night by its figures)",
+   "claims": {
+    "force": "RAF Bomber Command",
+    "place": "Mannheim / Ludwigshafen",
+    "aircraft": "Halifax, Stirling, Lancaster",
+    "aircraftCount": 395
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, German records in the attack list and the Bomber Command War Diaries agree on night and place.",
+ "searched": [
+  "Bomber Command 18/19 November 1943 Mannheim Ludwigshafen 395 aircraft diversion raid Halifax Stirling Daimler-Benz"
+ ],
+ "researched": "2026-12-26"
+}

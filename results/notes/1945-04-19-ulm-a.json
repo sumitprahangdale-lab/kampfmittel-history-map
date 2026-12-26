@@ -1,0 +1,75 @@
+{
+ "eventIds": [
+  "thor-1945-04-19-11447",
+  "1945-04-19-ulm-marshalling-yard",
+  "carter-1945-04-19-682-83"
+ ],
+ "date": "1945-04-19",
+ "place": "Ulm",
+ "short": "On the afternoon of 19 April 1945 medium bombers of the US 9th Bombardment Division attacked the marshalling yards of Ulm and Neu-Ulm. One group sent 38 A-26s to the Neu-Ulm yard at 16:38 to 16:41 and reported it unusable afterwards.",
+ "long": "Day and targets are certain. The Combat Chronology names the marshalling yards at Ulm, Neu-Ulm and Günzburg as the primary targets of the 9th Bombardment Division; weather kept more than 70 of the 450 aircraft or more that were sent from bombing [1]. THOR has 1,014 t of high explosive and 94 t of incendiaries on the yard at Ulm, without a number of aircraft [2].\n\nThe 416th Bomb Group gives the best detail. Its 38 A-26s flew at about 12,200 to 13,500 feet, bombed between 16:38 and 16:41, and met no flak. The page is headed Ulm, but the group histories it quotes call the target the Neu-Ulm yard, and its aiming coordinates lie south of the Danube. They count 150 to 160 wagons destroyed, 40 hits on the tracks and 22 buildings destroyed or damaged [3]. The page gives a load of four 100-pound bombs for each aircraft. So bombs fell on both sides of the river; THOR's load under Ulm may include the Neu-Ulm share.\n\nWikipedia counts 632 dead for this raid and that of 1 March together, without a complete source [4]. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Place: THOR books the load to Ulm; the 416th Bomb Group attacked the yard at Neu-Ulm, south of the Danube."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 131",
+   "supports": "Yards at Ulm, Neu-Ulm and Günzburg as primary targets",
+   "page": "131"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-19-11447",
+   "supports": "1,014 t and 94 t on the Ulm yard"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "416th Bomb Group Mission 277, 19 April 1945",
+   "publisher": "416th Bombardment Group (L) archive",
+   "origin": "416th Bomb Group records",
+   "url": "https://416th.com/missions/mission277.html",
+   "supports": "38 A-26s, time over target, aiming coordinates, results at the Neu-Ulm yard",
+   "claims": {
+    "date": "1945-04-19",
+    "place": "Neu-Ulm",
+    "lat": 48.39567,
+    "lon": 10.00761,
+    "force": "Ninth AF",
+    "aircraft": "A-26",
+    "aircraftCount": 38,
+    "target": "marshalling yard"
+   },
+   "quote": "Four Superior, two Excellent."
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bombing of Ulm in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Ulm_in_World_War_II",
+   "supports": "632 dead for the raids of 1 March and 19 April together",
+   "claims": {
+    "date": "1945-04-19",
+    "place": "Ulm"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Combat Chronology, THOR and a unit record agree on day, place and target.",
+ "searched": [
+  "Ulm marshalling yard 19 April 1945 B-26 bomb group mission 9th Bombardment Division Neu Ulm A-26"
+ ],
+ "researched": "2026-12-26"
+}

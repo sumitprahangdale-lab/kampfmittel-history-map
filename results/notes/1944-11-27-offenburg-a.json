@@ -1,0 +1,119 @@
+{
+ "eventIds": [
+  "thor-1944-11-27-8266",
+  "carter-1944-11-27-555-47"
+ ],
+ "date": "1944-11-27",
+ "place": "Offenburg",
+ "short": "On 27 November 1944, 181 B-17s and 144 B-24s bombed the Offenburg marshalling yard with about 890 tons. Two crew diaries give ten 500-pound high-explosive and two 500-pound incendiary bombs for each of their aircraft, and little flak.",
+ "long": "Date and target are certain. The Combat Chronology has 181 of 186 B-17s and 144 of 154 B-24s on the Offenburg marshalling yard [3]. The sum of 325 is exactly THOR's number, with 731 t of high explosive and 158 t of incendiaries [4]. Two US operational summaries of that month name the Offenburg rail yards and give 1,372 tons for Offenburg and Bingen together [1][2]. The American Air Museum lists the yard too [7].\n\nTwo diaries of the 398th Bomb Group describe the load of their own aircraft: ten general-purpose bombs of 500 pounds and two incendiaries of 500 pounds. There was little flak. A navigator reports about two tenths of cloud and says he could see the bombs burst; he describes the town as one big fire [5][6]. This suggests that the town was hit besides the yard, but it is one airman's view from the air.\n\nNo local account of this day was found. A history of Offenburg only mentions massive air raids from 1944 on [8]. Which streets were hit and how many people died stays open. No source opened names fuzes or duds.",
+ "disagreements": [],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Operational Summary Nov 44",
+   "publisher": "US War Department",
+   "origin": "US War Department operational summary",
+   "kami": "Operational Summary Nov 44, page 32",
+   "supports": "Rail targets at Offenburg and Bingen, 1,372 tons together",
+   "page": "32"
+  },
+  {
+   "n": 2,
+   "tier": "A",
+   "title": "Operational Summary Nov 44",
+   "publisher": "US War Department",
+   "origin": "US War Department operational summary",
+   "kami": "Operational Summary Nov 44, page 43",
+   "supports": "Rail yards at Offenburg attacked on 27 November",
+   "page": "43"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1381",
+   "supports": "181 B-17s and 144 B-24s on the Offenburg marshalling yard",
+   "page": "1381"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-11-27-8266",
+   "supports": "325 aircraft, 731 t and 158 t"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Lt. Robert J. Beckley's diary, 27 November 1944",
+   "publisher": "398th Bomb Group Memorial Association",
+   "origin": "398th Bomb Group diaries",
+   "url": "https://398th.org/History/Diaries/Beckley/Beckley_441127.html",
+   "supports": "Bomb load, weather, view of the burning town",
+   "claims": {
+    "date": "1944-11-27",
+    "place": "Offenburg",
+    "target": "marshalling yard"
+   },
+   "quote": "We left the town one big bonfire."
+  },
+  {
+   "n": 6,
+   "tier": "C",
+   "title": "T/Sgt. George W. Forsyth's diary, 27 November 1944",
+   "publisher": "398th Bomb Group",
+   "origin": "398th Bomb Group diaries",
+   "url": "https://davejordan.powweb.com/History/Diaries/Forsyth/Forsyth_441127.html",
+   "supports": "Bomb load, little flak",
+   "claims": {
+    "date": "1944-11-27",
+    "place": "Offenburg",
+    "target": "marshalling yard"
+   }
+  },
+  {
+   "n": 7,
+   "tier": "C",
+   "title": "8th Air Force mission 727",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://americanairmuseum.com/mission/437",
+   "supports": "Offenburg marshalling yards among the targets",
+   "claims": {
+    "date": "1944-11-27",
+    "force": "Eighth AF",
+    "place": "Offenburg",
+    "target": "marshalling yard"
+   }
+  },
+  {
+   "n": 8,
+   "tier": "C",
+   "title": "Offenburg zwischen Demokratie und Diktatur (Joachim Scholtyseck), Badische Heimat 2/2004",
+   "publisher": "Badische Landesbibliothek",
+   "origin": "Scholtyseck, history of Offenburg",
+   "url": "https://regionalia.blb-karlsruhe.de/files/20533/BLB_Scholtyseck_Offenburg_Geschichte.pdf",
+   "supports": "Massive air raids from 1944 on, no single day named",
+   "claims": {
+    "place": "Offenburg"
+   },
+   "quote": "erlebte sie ab 1944 massive Luftangriffe",
+   "page": "206"
+  }
+ ],
+ "rating": "strong",
+ "why": "Wartime summaries, Combat Chronology, THOR and two crew diaries agree on day, place and target.",
+ "searched": [
+  "Luftangriff Offenburg 27. November 1944 Rangierbahnhof Bomben Opfer Stadtarchiv",
+  "bomb group mission 27 November 1944 Offenburg marshalling yards B-24 B-17 results bomb load",
+  "Offenburg Zweiter Weltkrieg Bombenangriff 27. November 1944 Bahnhof Rangierbahnhof Oststadt Hildboltsweier Tote zerstört Stadtgeschichte"
+ ],
+ "researched": "2026-12-26"
+}

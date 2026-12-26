@@ -1,0 +1,87 @@
+{
+ "eventIds": [
+  "thor-1944-09-21-7451",
+  "cart-1944-09-21-1940-1"
+ ],
+ "date": "1944-09-21",
+ "place": "Ludwigshafen",
+ "short": "On 21 September 1944, 147 B-17s bombed the Oppau oil and chemical works at Ludwigshafen by radar with about 410 tons. THOR's 572 aircraft and 1,628 tons are about four times too high. Mannheim's main station, Neckarau and Almenhof were damaged.",
+ "long": "Date and target are certain. The Combat Chronology has 154 B-17s sent to the synthetic oil plant at Ludwigshafen/Oppau, of which 147 bombed, using radar [1]. The American Air Museum lists 412.3 tons on the refinery [4]. The regional attack list gives 307 short tons on the city area of Ludwigshafen and 100 on the Oppau refinery, 407 in all [3]. THOR's 1,628 t is exactly four times that, so its records seem to be counted four times [2].\n\nThe split in the attack list matters: three quarters of the load is booked to the city, only a quarter to the works. That fits bombing by radar through cloud.\n\nMannheim was hit as well. A German record counts 1 blast mine, 550 high-explosive and 30,300 stick incendiary bombs, with damage at the main station, in Neckarau and in Almenhof [3]. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: THOR 572, Combat Chronology 147.",
+  "Tonnage: THOR 1,628 t, attack list 407 short tons, American Air Museum 412.3 T.",
+  "Target: the museum books the whole load to the refinery, the attack list three quarters to the city."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 147,
+   "why": "For the THOR record: Combat Chronology; THOR is about four times higher, and its tonnage exactly four times the attack list.",
+   "sources": [
+    1,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1578",
+   "supports": "154 B-17s sent, 147 bombed Ludwigshafen/Oppau, by radar",
+   "page": "1578"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-21-7451",
+   "supports": "Date and industry target"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "Mull & Partner for the City of Mannheim",
+   "origin": "Mull & Partner attack list (USSBS data, Stadtarchiv Mannheim, German wartime reports)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "307 short tons on the city, 100 on the refinery; damage in Mannheim",
+   "claims": {
+    "date": "1944-09-21",
+    "place": "Ludwigshafen",
+    "force": "Eighth AF",
+    "tons": 407,
+    "target": "city area and oil refinery"
+   },
+   "quote": "Neckarau, Almenhof",
+   "page": "annex, attack list"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission 644",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://americanairmuseum.com/mission/351",
+   "supports": "412.3 T on the Oppau refinery",
+   "claims": {
+    "date": "1944-09-21",
+    "force": "Eighth AF",
+    "place": "Ludwigshafen/Oppau",
+    "tons": 412.3,
+    "target": "oil refinery"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Combat Chronology, museum mission data and the attack list agree on day, place and load.",
+ "searched": [
+  "bomb group mission Ludwigshafen 25 September 1944 OR 27 September 1944 OR 21 September 1944 I.G. Farben B-17 bomb load results"
+ ],
+ "researched": "2026-12-26"
+}
