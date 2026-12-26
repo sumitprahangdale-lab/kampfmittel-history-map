@@ -1,0 +1,101 @@
+{
+ "name": "Rheinische Gummi- und Celluloid-Fabrik, Mannheim-Neckarau (Schildkröt)",
+ "what": "Large celluloid works, known for Schildkröt dolls, owned by explosives companies of the I.G. Farben group.",
+ "today": "Business park; the water tower of 1905 survives.",
+ "period": "1873 to about 1989",
+ "short": "The maker of the Schildkröt dolls and once the most important celluloid works in the world. Fires broke out here after RAF raids in December 1940, and the works was badly damaged by the end of the war. A business park replaced it.",
+ "long": "The firm was founded in 1873 and turned to celluloid from 1880. By 1914 its grounds in Neckarau covered about 56 hectares. It became known for its dolls with the turtle mark and later passed to the I.G. Farben group [3]. The British guide names two explosives companies as owners. It did not know what was made in the war [1], and no source opened for this note says so either.\n\nThe city's list of raids is more precise about damage. On 11 December 1940 the boiler house of the works was set on fire, and on 17 December the office building. It names the works again on 5 August 1941, beside Lanz [2]. The city archive says that air raids badly damaged the works, without dates [3].\n\nThe company became Schildkröt AG in the 1960s and stopped making dolls in 1975. The buildings were sold in 1989, and a business park took their place from 1992 [3][4]. The water tower of 1905 survives [3].",
+ "attacks": [
+  {
+   "date": "1940-12-11",
+   "text": "RAF raid: the boiler house was set on fire.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "date": "1940-12-17",
+   "text": "RAF raid: the office building was set on fire.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "date": "1941-08-05",
+   "text": "RAF raid: the works is named beside Lanz among the places hit.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "position": {
+  "lat": 49.45,
+  "lon": 8.4911,
+  "plusMinusM": 1500,
+  "confidence": "medium",
+  "confidencePct": 72,
+  "basis": "district",
+  "why": "The city archive places the works in Neckarau, north of the Rhine valley railway at its founding, without a street. The point is Neckarau in the KAMI gazetteer, and the works covered 56 hectares.",
+  "sources": [
+   1,
+   3
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 469",
+   "supports": "Owners and pre-war products",
+   "page": "469"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Luftbildauswertung Kampfmittelvorerkundung Spinelli-Barracks (Anlage A09), list of raids",
+   "publisher": "Stadt Mannheim",
+   "origin": "Luftbilddatenbank Dr. Carls, 2013",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "Fires on 11 and 17 December 1940; named on 5 August 1941",
+   "claims": {
+    "place": "Mannheim",
+    "target": "Rheinische Gummi- und Celluloid-Fabrik"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Neckarau, Rheinische Gummi- und Celluloid-Fabrik (Schildkröt AG)",
+   "publisher": "MARCHIVUM (Stadtarchiv Mannheim)",
+   "origin": "MARCHIVUM",
+   "url": "https://zeitzeugen.marchivum.de/sites/default/files/2018-04/Schildkroet.pdf",
+   "supports": "History, size, war damage, later use",
+   "claims": {
+    "place": "Mannheim-Neckarau"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "Neckarau, Geschichte und Gegenwart",
+   "publisher": "MARCHIVUM (Stadtarchiv Mannheim)",
+   "origin": "MARCHIVUM",
+   "url": "https://zeitzeugen.marchivum.de/sites/default/files/2018-03/Neckarau.pdf",
+   "supports": "Business park from 1992",
+   "claims": {
+    "place": "Mannheim-Neckarau"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "City raid list and city archive agree that air raids damaged the works.",
+ "searched": [
+  "Rheinische Gummi- und Celluloidfabrik Schildkröt Mannheim-Neckarau Werk Zweiter Weltkrieg Luftangriff zerstört Fabrikstraße Gelände heute",
+  "Rheinische Gummi- und Celluloid-Fabrik Mannheim-Neckarau Wikipedia Koordinaten Gewerbepark Wasserturm"
+ ],
+ "researched": "2026-12-26"
+}

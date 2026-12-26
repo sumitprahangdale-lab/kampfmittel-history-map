@@ -1,0 +1,69 @@
+{
+ "name": "Umspannanlage Rheinau (RWE) und Umspannwerk Rheinau (Badenwerk)",
+ "what": "Two neighbouring substations joining the RWE 220 kV grid with the Baden grid and the Mannheim power station.",
+ "period": "since 1926",
+ "today": "Substation site; the Badenwerk building of 1927-28 stands empty and is protected.",
+ "short": "Two large substations about 400 metres apart in the woods south-east of Rheinau, one of RWE and one of Badenwerk. They tied the Ruhr grid to south-west Germany. No raid on them was found. The Badenwerk building is a protected monument and empty.",
+ "long": "RWE built its station from 1926 to 1929 as part of its southern line. It ran at 110 kV from November 1926 and at 220 kV from October 1929 and was one of three main nodes of the grid in the south-west [2]. The Badenwerk station beside it was built in 1927 and 1928 by Brown, Boveri & Cie to a design by Karl Wilhelm Ochs. It passed power from the Mannheim main station to Scheibenhardt near Karlsruhe and to the Pfalzwerke in Ludwigshafen [3]. The British guide of 1944 describes the same pair, a quarter of a mile apart in the wood between Rheinau and Friedrichsfeld, RWE in the north and Badenwerk in the south [1].\n\nNone of these sources records an attack or damage. After the war a test site for very high voltage was set up west of the RWE station in 1966 [2]. The Badenwerk building is out of use and protected; it belongs to EnBW [3].",
+ "attacks": [],
+ "position": {
+  "lat": 49.43566,
+  "lon": 8.54372,
+  "plusMinusM": 500,
+  "confidence": "high",
+  "confidencePct": 86,
+  "basis": "coordinates",
+  "why": "The industrial heritage society prints these coordinates for the Badenwerk station, Hallenweg 83-89. VDE gives Hallenweg for the RWE station as well, and the guide puts it a quarter of a mile to the north, so the plus/minus covers both.",
+  "sources": [
+   1,
+   2,
+   3
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 465",
+   "supports": "Place, owners and lines of both stations",
+   "page": "465"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Umspannanlage Rheinau (RWE)",
+   "publisher": "VDE, Geschichte der Elektrotechnik",
+   "origin": "VDE",
+   "url": "https://www.vde.com/de/geschichte/karte/baden-wuerttemberg/umspannanlage-rheinau",
+   "supports": "History and address of the RWE station",
+   "claims": {
+    "place": "Mannheim, Hallenweg"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Umspannwerk Rheinau in Mannheim (Barbara Ritter)",
+   "publisher": "Rhein-Neckar-Industriekultur e.V.",
+   "origin": "Rhein-Neckar-Industriekultur",
+   "url": "https://www.rhein-neckar-industriekultur.de/objekte/umspannwerk-rheinau-in-mannheim",
+   "supports": "History, address and coordinates of the Badenwerk station",
+   "claims": {
+    "place": "Mannheim, Hallenweg 83-89",
+    "lat": 49.43566,
+    "lon": 8.54372
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Guide, VDE and the local history society describe the same two stations.",
+ "searched": [
+  "Rhein-Neckar-Industriekultur Stahlwerk Mannheim Rheinau Geschichte Rhenaniastraße",
+  "Umspannwerk Mundenheim Pfalzwerke Ludwigshafen Geschichte 110 kV Rheinau"
+ ],
+ "researched": "2026-12-26"
+}

@@ -1,0 +1,115 @@
+{
+ "name": "Schiffs- und Maschinenbau AG Mannheim (Schimag)",
+ "what": "Inland shipyard that built boats for army engineers and tenders for the navy.",
+ "today": "Popakademie, a primary school, a student residence and businesses.",
+ "period": "1889 to 1980",
+ "short": "Once the largest inland shipyard in Germany, on the Verbindungskanal in the Jungbusch. It built boats for the army and navy tenders. Half of the site was destroyed from the air. Shipbuilding ended in 1962, and the Popakademie and a school stand there now.",
+ "long": "The yard became a stock company in 1889 and lay on the eastern bank of the Verbindungskanal [4]. In the war it built boats and boat parts for army engineers and got an order for four navy tenders, three of which were delivered by 1943 [4]. The British guide of 1944 concluded from air photographs that it mainly built tank landing craft [1]. The detailed history of the yard does not mention landing craft before the 1950s [4].\n\nThe city's list of raids records a direct hit on the turning shop at Werftstraße 6-8 on 16 December 1940. It calls a shipyard destroyed on 4 October 1943. On 31 July 1944 five high-explosive bombs fell on the works, two of which did not explode. The list does not say whether they were removed. Production stopped for a time after the RAF raid of 15 December 1944 [2]. In all, half of the yard was destroyed [4].\n\nThe Halberger Hütte bought the yard in 1962 and ended shipbuilding. The buildings were cleared from 1980. A school, a student residence and the Popakademie now stand there [3][4].",
+ "attacks": [
+  {
+   "date": "1940-12-16",
+   "text": "RAF raid: direct hit on the turning shop, Werftstraße 6-8.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "date": "1943-10-04",
+   "text": "The raid list calls the Schiffswerft A.G. destroyed. Probably this yard.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "date": "1944-07-31",
+   "text": "US Eighth Air Force raid: five high-explosive bombs on the works, two of which did not explode.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "date": "1944-12-15",
+   "text": "RAF raid: production stopped for a time.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "position": {
+  "lat": 49.494209,
+  "lon": 8.469318,
+  "plusMinusM": 1200,
+  "confidence": "medium",
+  "confidencePct": 70,
+  "basis": "district",
+  "why": "The yard lay at Werftstraße 6-8 on the Verbindungskanal in the Jungbusch. The point is a history marker at Luisenring on the edge of that district, not the yard itself, so the plus/minus is wide.",
+  "sources": [
+   2,
+   3,
+   4
+  ]
+ },
+ "disagreements": [
+  "The guide reports tank landing craft; the history of the yard names army boats and navy tenders and no landing craft in the war.",
+  "The raid list calls the shipyard destroyed in October 1943; the history says half of the site was destroyed in the whole war.",
+  "The marker dates the founding to 1883, the history to 1889."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 466",
+   "supports": "Landing craft seen on reconnaissance photographs",
+   "page": "466"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Luftbildauswertung Kampfmittelvorerkundung Spinelli-Barracks (Anlage A09), list of raids",
+   "publisher": "Stadt Mannheim",
+   "origin": "Luftbilddatenbank Dr. Carls, 2013",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "Hits in 1940, 1943 and 1944",
+   "claims": {
+    "place": "Mannheim",
+    "target": "Schiffs- und Maschinenbau AG"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Schiffs- und Maschinenbau AG Mannheim - Schimag (marker)",
+   "publisher": "Historical Marker Database",
+   "origin": "Local history marker, Mannheim",
+   "url": "https://www.hmdb.org/m.asp?m=311473",
+   "supports": "Yard on the Verbindungskanal in the Jungbusch; coordinates of the marker",
+   "claims": {
+    "place": "Mannheim-Jungbusch",
+    "lat": 49.494209,
+    "lon": 8.469318
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Die Schiffs- und Maschinenbau AG Mannheim (Sebastian Parzer), Badische Heimat 2/2009, pp. 179-185",
+   "publisher": "Badische Landesbibliothek",
+   "origin": "Parzer 2009",
+   "url": "https://regionalia.blb-karlsruhe.de/files/318/BLB_Parzer_Schiffs-und-Maschinenbau-AG.pdf",
+   "supports": "History, war production, damage, end of the yard",
+   "claims": {
+    "place": "Mannheim, Verbindungskanal"
+   },
+   "page": "179-184"
+  }
+ ],
+ "rating": "strong",
+ "why": "City raid list and a detailed history agree on heavy damage to the yard.",
+ "searched": [
+  "Schiffs- und Maschinenbau AG Mannheim Werft Neckarspitze Verbindungskanal Geschichte Marinefährprahm Schütte-Lanz Standort"
+ ],
+ "researched": "2026-12-26"
+}

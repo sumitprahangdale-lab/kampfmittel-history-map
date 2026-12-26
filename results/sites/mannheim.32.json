@@ -1,0 +1,54 @@
+{
+ "name": "Carl Platz GmbH, Maschinenfabrik, Ludwigshafen",
+ "what": "Engineering firm known for vineyard and crop sprayers and pumps; the guide lists machine tools.",
+ "short": "A maker of pumps and crop sprayers. The guide of 1944 lists it under Mannheim, but a museum record says that the firm moved to Ludwigshafen in 1899. Nothing on its war production or bomb damage was found.",
+ "long": "Adam Carl Platz developed a vineyard sprayer at Deidesheim in 1887. The firm moved to Ludwigshafen in 1899 and had about 100 workers around 1910. A museum in Germersheim keeps a high-pressure pump that it made in 1920 [2]. The British guide of 1944 says that it had some 400 workers in 1939 and made machine tools [1]. The museum record speaks of sprayers and pumps and not of machine tools.\n\nThe guide's heading gives Schanzstraße and groups the firm with the Mannheim works. Since the guide treats Mannheim and Ludwigshafen as one target area, the works was probably on the Ludwigshafen side. No opened page gives the wartime address, damage or present use of the site.",
+ "attacks": [],
+ "position": {
+  "lat": 49.4811,
+  "lon": 8.4353,
+  "plusMinusM": 2500,
+  "confidence": "medium",
+  "confidencePct": 55,
+  "basis": "district",
+  "why": "The museum record places the firm in Ludwigshafen from 1899. Schanzstraße could not be placed. The point is Ludwigshafen in the KAMI gazetteer, not the works; it replaces the centre of Mannheim on the wrong side of the Rhine.",
+  "sources": [
+   1,
+   2
+  ]
+ },
+ "disagreements": [
+  "The guide lists the firm under Mannheim; the museum record says Ludwigshafen.",
+  "The guide names machine tools; the museum record names sprayers and pumps."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 469",
+   "supports": "Street, workforce and products as seen in 1944",
+   "page": "469"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Hochdruckpumpe Typ Patria (Deutsches Straßenmuseum Germersheim)",
+   "publisher": "museum-digital Rheinland-Pfalz",
+   "origin": "Deutsches Straßenmuseum",
+   "url": "https://rlp.museum-digital.de/pdf/object/17436.pdf?lang=de",
+   "supports": "Move to Ludwigshafen in 1899, products, workforce about 1910",
+   "claims": {
+    "place": "Ludwigshafen"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "A museum record confirms the firm in Ludwigshafen; the war years rest on the guide alone.",
+ "searched": [
+  "Carl Platz GmbH Ludwigshafen Schanzstraße Maschinenfabrik Pflanzenschutzspritzen Geschichte"
+ ],
+ "researched": "2026-12-26"
+}

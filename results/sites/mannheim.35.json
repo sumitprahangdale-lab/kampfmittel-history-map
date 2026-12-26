@@ -1,0 +1,69 @@
+{
+ "name": "Knoll AG, Chemische Fabriken, Ludwigshafen",
+ "what": "Pharmaceutical works making Cardiazol, morphine and codeine preparations and other medicines.",
+ "period": "since 1886",
+ "nameToday": "AbbVie, Ludwigshafen",
+ "short": "A medicine maker founded in Ludwigshafen in 1886 and known for Cardiazol. The guide counted 800 staff. It later belonged to BASF, then Abbott, and AbbVie now runs the site. No record of bomb hits on the works was found.",
+ "long": "Albert Knoll founded the firm in Ludwigshafen in 1886, and it became known for turning morphine into codeine [2]. The British guide of 1944 names Cardiazol as its best-known product, besides opiates, barbiturates and other medicines, all made from bought intermediates. It counts 800 staff and thinks that more than half of the output was exported [1]. The guide's detailed account reads as a description of a pharmaceutical firm, not of an arms works.\n\nNo page opened for this note records a bomb hit on Knoll, and the city of Mannheim's raid list does not name the firm in the parts read. As Ludwigshafen was raided very often, damage is possible but not documented here.\n\nBASF later took a majority of the shares, and Abbott took over the business [2]. A business directory lists Abbott at Knollstraße 50 [3].",
+ "attacks": [],
+ "position": {
+  "lat": 49.4811,
+  "lon": 8.4353,
+  "plusMinusM": 3000,
+  "confidence": "medium",
+  "confidencePct": 60,
+  "basis": "district",
+  "why": "The later owner's address is Knollstraße 50, 67061 Ludwigshafen, without coordinates. The point is Ludwigshafen in the KAMI gazetteer, not the works; it replaces the centre of Mannheim on the wrong side of the Rhine.",
+  "sources": [
+   1,
+   2,
+   3
+  ]
+ },
+ "disagreements": [
+  "The guide lists the works under Mannheim; it stood in Ludwigshafen."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 470",
+   "supports": "Products, workforce and exports",
+   "page": "470"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "AbbVie Wandtafel Zeitleiste",
+   "publisher": "AbbVie Deutschland",
+   "origin": "AbbVie company history",
+   "url": "https://www.abbvie.de/content/dam/abbvie-dotcom/de/documents/news/weiterfuehrende-dokumente/abbvie-wandtafel-zeitleiste.pdf",
+   "supports": "Founding, codeine, later owners",
+   "claims": {
+    "place": "Ludwigshafen"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Abbott GmbH & Co. KG",
+   "publisher": "onlinestreet.de",
+   "origin": "onlinestreet.de",
+   "url": "https://onlinestreet.de/48426-abbott-gmbh-und-co-kg",
+   "supports": "Address Knollstraße 50",
+   "claims": {
+    "place": "Ludwigshafen, Knollstraße 50"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "Guide and company history agree on the firm; the war years are not documented locally.",
+ "searched": [
+  "Knoll AG Ludwigshafen Knollstraße Geschichte 1945 Luftangriff zerstört CIOS report Cardiazol factory bomb damage",
+  "Knoll AG Ludwigshafen AbbVie Werk Knollstraße 50 Geschichte Gründung 1886 Krieg zerstört Wiederaufbau"
+ ],
+ "researched": "2026-12-26"
+}

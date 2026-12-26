@@ -1,0 +1,80 @@
+{
+ "name": "Umspannwerk Mundenheim, Ludwigshafen",
+ "what": "Substation on the 100 kV grid that linked the Mannheim power station with the Palatinate and the Homburg power station.",
+ "short": "A grid substation at Mundenheim, on the Ludwigshafen side of the Rhine. The guide of 1944 shows it as the link between Mannheim, the Palatinate and Homburg. No attack on the substation itself was found. Mundenheim as a district was badly hit in December 1944.",
+ "long": "The British guide calls Mundenheim a substation west of Mannheim. Lines of 100 to 150 kV ran to the Mannheim main power station and, on a northern and a southern route, to the power station at Homburg. A connection to the I.G. Farben works was only assumed [1]. A local study of the sister substation at Rheinau says that it passed power from the Mannheim station on to the Pfalzwerke in Ludwigshafen, which fits this picture [3].\n\nNo source found names a hit on the substation. A list of raids made for the city of Mannheim says that Mundenheim, with other Ludwigshafen districts, was badly hit on 16 December 1944 [2]. That is a statement about the district only. What stands on the site today was not found.",
+ "attacks": [],
+ "position": {
+  "lat": 49.461694,
+  "lon": 8.421167,
+  "plusMinusM": 1500,
+  "confidence": "medium",
+  "confidencePct": 60,
+  "basis": "district",
+  "why": "The guide names Mundenheim only. The point is Mundenheim station, with coordinates from Wikipedia, and stands for the district. The substation itself was not placed.",
+  "sources": [
+   1,
+   4
+  ]
+ },
+ "disagreements": [
+  "The guide lists the substation under Mannheim, but Mundenheim is a district of Ludwigshafen on the other bank of the Rhine."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 466",
+   "supports": "Function and lines of the substation",
+   "page": "466"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Luftbildauswertung Kampfmittelvorerkundung Spinelli-Barracks (Anlage A09), list of raids",
+   "publisher": "Stadt Mannheim",
+   "origin": "Luftbilddatenbank Dr. Carls, 2013",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "Mundenheim among the districts badly hit, 16 December 1944",
+   "claims": {
+    "place": "Mannheim",
+    "target": "Ludwigshafen districts"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Umspannwerk Rheinau in Mannheim",
+   "publisher": "Rhein-Neckar-Industriekultur e.V.",
+   "origin": "Rhein-Neckar-Industriekultur",
+   "url": "https://www.rhein-neckar-industriekultur.de/objekte/umspannwerk-rheinau-in-mannheim",
+   "supports": "Power sent on to the Pfalzwerke in Ludwigshafen",
+   "claims": {
+    "place": "Mannheim-Rheinau"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Ludwigshafen-Mundenheim station",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ludwigshafen-Mundenheim_station",
+   "supports": "Coordinates of Mundenheim station",
+   "claims": {
+    "place": "Ludwigshafen-Mundenheim",
+    "lat": 49.461694,
+    "lon": 8.421167
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide describes the substation; nothing else names this site.",
+ "searched": [
+  "Umspannwerk Mundenheim Pfalzwerke Ludwigshafen Geschichte 110 kV 100-kV-Leitung Homburg Rheinau"
+ ],
+ "researched": "2026-12-26"
+}

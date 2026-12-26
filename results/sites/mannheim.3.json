@@ -1,0 +1,87 @@
+{
+ "name": "Rheinauhafen, Mannheim-Rheinau",
+ "what": "Rhine harbour with large coal depots south of Mannheim, built from 1896.",
+ "period": "since 1896",
+ "short": "A coal and industrial harbour south of Mannheim, begun in 1896 in an old arm of the Rhine. US Ninth Air Force aircraft bombed it on 23 February 1945, and attacks at Rheinau followed on 1 and 2 March. It is a separate harbour from the Mannheim docks.",
+ "long": "The Rheinau company began the harbour in 1896 in a former arm of the Rhine. It had three basins at first, and a fourth was finished in 1913. Coal depots, a soap works, a match factory and a steelworks settled there [3]. The British guide of 1944 gives nearly eight miles of docks and calls it the second coal transhipment port on the Upper Rhine after Karlsruhe [1].\n\nThe city's list of raids says that the US Ninth Air Force bombed the marshalling yard and the Rheinau harbour on 23 February 1945. Attacks on 1 and 2 March 1945 have Mannheim-Rheinau as target, one of them a fuel dump [2]. Earlier entries concern Rheinau in general: four high-explosive bombs on 22 August 1941, splinters at the railway station on 27 August 1941, and heavy bombing of several districts including Rheinau on 20 December 1943 [2]. The same list names plants in the harbour area as damaged on 30 December 1944.\n\nDamage to the quays themselves is not described.",
+ "attacks": [
+  {
+   "date": "1945-02-23",
+   "text": "US Ninth Air Force bombed the marshalling yard and the Rheinau harbour.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "date": "1945-03-01",
+   "text": "Attack with Mannheim-Rheinau as target; the harbour itself is not named.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "date": "1945-03-02",
+   "text": "Attack on a target at Mannheim-Rheinau, probably a fuel dump; the harbour itself is not named.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "position": {
+  "lat": 49.4253,
+  "lon": 8.53,
+  "plusMinusM": 2500,
+  "confidence": "medium",
+  "confidencePct": 65,
+  "basis": "district",
+  "why": "No opened page prints coordinates of the harbour. The point is Rheinau in the KAMI gazetteer, not the works. The basins stretch along the Rhine to the side of it, so the plus/minus is wide.",
+  "sources": [
+   1,
+   3
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 464",
+   "supports": "Length of docks and coal trade",
+   "page": "464"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Luftbildauswertung Kampfmittelvorerkundung Spinelli-Barracks (Anlage A09), list of raids",
+   "publisher": "Stadt Mannheim",
+   "origin": "Luftbilddatenbank Dr. Carls, 2013",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "Attacks on the harbour and on Rheinau",
+   "claims": {
+    "place": "Mannheim",
+    "target": "Rheinauhafen"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Rheinau, Geschichte und Gegenwart",
+   "publisher": "MARCHIVUM (Stadtarchiv Mannheim)",
+   "origin": "MARCHIVUM",
+   "url": "https://zeitzeugen.marchivum.de/sites/default/files/2018-04/Rheinau.pdf",
+   "supports": "Building of the harbour and firms",
+   "claims": {
+    "place": "Mannheim-Rheinau"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "City raid list, city archive and guide agree on the harbour and its attacks.",
+ "searched": [
+  "Rheinauhafen Mannheim Hafen Wikipedia Koordinaten Becken Kohle Zweiter Weltkrieg Luftangriff"
+ ],
+ "researched": "2026-12-26"
+}

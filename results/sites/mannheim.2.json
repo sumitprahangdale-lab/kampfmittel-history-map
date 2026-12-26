@@ -1,0 +1,129 @@
+{
+ "name": "Hafen Ludwigshafen am Rhein",
+ "what": "River port on the left bank of the Rhine for coal, chemicals, oil and grain.",
+ "today": "Working river port.",
+ "nameToday": "Hafen Ludwigshafen am Rhein",
+ "short": "The port of Ludwigshafen handled coal and the goods of the chemical works on the left bank of the Rhine. RAF aircraft were sent against its docks and oil stocks in 1940. It is still a port. Later damage to the docks could not be documented.",
+ "long": "The harbour goes back to about 1820. The state bought it in 1843, and railway and chemical works made it grow. A lock was built from 1894 to 1897 [6]. The British guide of 1944 describes a strip of about three miles between the southern end of the I.G. Farben works and the Raschig plant, with warehouses, oil tanks, grain silos and many sidings [1].\n\nTHOR lists small RAF attacks in 1940 with the port as target: two Hampdens on 6 November and two on 28 November [3][4]. Oil stocks at Ludwigshafen were the target of four Hampdens on 2 September [2]. These entries give the intended target. They do not prove hits in the docks.\n\nA local overview counts 124 raids on Ludwigshafen, but names no harbour damage [7]. The Mannheim raid list does not describe any in the parts read either [5]. The port was close to frequent targets, so this gap in the sources does not mean that it was spared.",
+ "attacks": [
+  {
+   "date": "1940-09-02",
+   "text": "Four RAF Hampdens sent against oil stocks at Ludwigshafen, 3 t of bombs. Hits are not recorded.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "date": "1940-11-06",
+   "text": "Two RAF Hampdens sent against the inland port, 2 t of bombs. Hits are not recorded.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "date": "1940-11-28",
+   "text": "Two RAF Hampdens sent against the inland port, 2 t of bombs. Hits are not recorded.",
+   "sources": [
+    4
+   ]
+  }
+ ],
+ "position": {
+  "lat": 49.46063,
+  "lon": 8.44038,
+  "plusMinusM": 2500,
+  "confidence": "medium",
+  "confidencePct": 75,
+  "basis": "coordinates",
+  "why": "KuLaDig prints this point for the harbour as a whole. The guide gives a length of three miles, so the plus/minus is about half of that.",
+  "sources": [
+   1,
+   6
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 463",
+   "supports": "Extent and use of the port",
+   "page": "463"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-09-02-629",
+   "supports": "4 Hampdens against oil stocks, 2 September 1940"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-11-06-1482",
+   "supports": "2 Hampdens against the inland port, 6 November 1940"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-11-28-1768",
+   "supports": "2 Hampdens against the inland port, 28 November 1940"
+  },
+  {
+   "n": 5,
+   "tier": "B",
+   "title": "Luftbildauswertung Kampfmittelvorerkundung Spinelli-Barracks (Anlage A09), list of raids",
+   "publisher": "Stadt Mannheim",
+   "origin": "Luftbilddatenbank Dr. Carls, 2013",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "No Ludwigshafen harbour damage in the parts read",
+   "claims": {
+    "place": "Mannheim",
+    "target": "Mannheim and Ludwigshafen"
+   }
+  },
+  {
+   "n": 6,
+   "tier": "B",
+   "title": "Hafen Ludwigshafen am Rhein (KLD-360508)",
+   "publisher": "KuLaDig / SGD Süd",
+   "origin": "KuLaDig, Christine Brehm",
+   "url": "https://www.kuladig.de/Objektansicht/Drucken/KLD-360508",
+   "supports": "History of the harbour and coordinates",
+   "claims": {
+    "place": "Ludwigshafen am Rhein",
+    "lat": 49.46063,
+    "lon": 8.44038
+   }
+  },
+  {
+   "n": 7,
+   "tier": "D",
+   "title": "Der Luftkrieg über Ludwigshafen im Zweiten Weltkrieg",
+   "publisher": "klaus-j-becker.de",
+   "origin": "Bunkermuseum text, author not named",
+   "url": "https://klaus-j-becker.de/docs/Bunkermuseum/LuftkriegLudwigshafen.pdf",
+   "supports": "Total number of raids on the town",
+   "claims": {
+    "place": "Ludwigshafen"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Guide, THOR and the state heritage record agree on the port; its war damage is not documented.",
+ "searched": [
+  "Hafen Ludwigshafen am Rhein Geschichte Luitpoldhafen Kaiserwörthhafen Mundenheimer Altrhein Zweiter Weltkrieg Zerstörung Hafenbetriebe Rheinland-Pfalz"
+ ],
+ "researched": "2026-12-26"
+}

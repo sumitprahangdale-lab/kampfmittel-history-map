@@ -1,0 +1,77 @@
+{
+ "name": "Motoren-Werke Mannheim AG vorm. Benz (MWM)",
+ "what": "Maker of diesel engines; the guide says it built only submarine engines in the war.",
+ "today": "Engine factory of Caterpillar Energy Solutions (MWM).",
+ "nameToday": "Caterpillar Energy Solutions GmbH",
+ "short": "The former stationary engine department of Benz, independent since 1922. The guide says it built submarine diesels. The company states that up to 70 percent of its factories were destroyed between 1943 and 1945. It still makes engines at Carl-Benz-Straße as part of Caterpillar.",
+ "long": "The firm goes back to the workshop of Carl Benz of 1871. In 1886 it moved to a new site in the Neckarstadt. The stationary engine department became a separate company in 1922, the Motoren-Werke Mannheim [4]. The British guide of 1944 reports that it worked only on diesel engines for submarines and had some 1,500 workers in 1941 [1].\n\nA list of raids compiled for the city records fires in the engine works after the RAF raid of 6 August 1941, which were soon put out [2]. The firm's own timeline says that up to 70 percent of the factories were destroyed from 1943 to 1945 and that production moved to other places [4]. It gives no dates of single raids.\n\nPeace-time production began again in 1946 with a new engine design and small tractor diesels. The company went to KHD, then Deutz, and has belonged to Caterpillar since the years 2011 to 2013. It still builds gas engines in Mannheim [4].",
+ "attacks": [
+  {
+   "date": "1941-08-06",
+   "text": "RAF raid: fires in the engine works, soon put out.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "positionNote": "The address is certain: Carl-Benz-Straße 5 (post-war directory), today number 1, in the Neckarstadt and not in Waldhof as the guide says. No opened page printed coordinates, and the street is not in KAMI's street table.",
+ "disagreements": [
+  "The guide places the works in Waldhof; the company history places it in the Neckarstadt, at Carl-Benz-Straße."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 467",
+   "supports": "Products and workforce as seen in 1944",
+   "page": "467"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Luftbildauswertung Kampfmittelvorerkundung Spinelli-Barracks (Anlage A09), list of raids",
+   "publisher": "Stadt Mannheim",
+   "origin": "Luftbilddatenbank Dr. Carls, 2013",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "Fires in the engine works, 6 August 1941",
+   "claims": {
+    "place": "Mannheim",
+    "target": "Motorenwerke Mannheim"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Alte Mannheimer Firmen (directory of old firms, post-war)",
+   "publisher": "MARCHIVUM, Druckschriften digital",
+   "origin": "Alte Mannheimer Firmen",
+   "url": "https://druckschriften-digital.marchivum.de/download/pdf/841234.pdf",
+   "supports": "Address Carl-Benz-Straße 5",
+   "claims": {
+    "place": "Mannheim, Carl-Benz-Straße 5",
+    "target": "Motoren-Werke Mannheim AG"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "MWM History",
+   "publisher": "MWM / Caterpillar Energy Solutions",
+   "origin": "MWM company history",
+   "url": "https://www.mwm.net/en/mwm-history/",
+   "supports": "Company history, destruction 1943 to 1945, present address",
+   "claims": {
+    "place": "Mannheim-Neckarstadt"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Guide, city raid list and company history agree on the works and its damage.",
+ "searched": [
+  "Motorenwerke Mannheim AG vorm. Benz MWM Carl-Benz-Straße Geschichte U-Boot-Dieselmotoren Zweiter Weltkrieg Zerstörung Luftangriff Zwangsarbeiter"
+ ],
+ "researched": "2026-12-26"
+}

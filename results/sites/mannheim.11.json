@@ -1,0 +1,110 @@
+{
+ "name": "Gaswerk Luzenberg, Mannheim",
+ "what": "Municipal gasworks that supplied Mannheim and seven other towns, among them Heidelberg, Viernheim and Weinheim.",
+ "period": "1900 to 1968",
+ "short": "The city gasworks on the Luzenberg worked from 1900 to 1968. It was hit again and again in 1943 and 1944, heavily on 23 September 1943 and in September 1944. The housing built for its workers at Waldhofstraße still stands.",
+ "long": "The gasworks began in 1900, replaced an older one on the Lindenhof and was closed in 1968. Its workers lived from 1921 in an estate at Waldhofstraße 216-232. A rail siding to the works passed between two of the houses [3]. The British guide puts the works directly east of the Industriehafen and gives an output of 1,230 million cubic feet for 1936 [1].\n\nThe city's list of raids names the gasworks often. It was heavily hit by the RAF on 23 September 1943 and is named again with stronger damage on 18 November 1943. RAF raids of 22 May and 3 June 1944 also list it. On 8 and 9 September 1944 the US Eighth Air Force caused considerable damage [2]. House 226 of the estate was completely destroyed in the war and rebuilt in 1952 [3].\n\nWhat stands on the works site today was not found.",
+ "attacks": [
+  {
+   "date": "1943-09-23",
+   "text": "RAF raid: the gasworks was heavily hit.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "date": "1943-11-18",
+   "text": "RAF raid: the gasworks is named among the places with stronger damage.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "date": "1944-05-22",
+   "text": "RAF raid: the gasworks is named among the places hit.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "date": "1944-06-03",
+   "text": "RAF raid: the gasworks is named among the places hit.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "date": "1944-09-08",
+   "text": "US Eighth Air Force raid: considerable damage.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "date": "1944-09-09",
+   "text": "US Eighth Air Force raid: considerable damage.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "position": {
+  "lat": 49.511961,
+  "lon": 8.471852,
+  "plusMinusM": 600,
+  "confidence": "medium",
+  "confidencePct": 78,
+  "basis": "coordinates",
+  "why": "The point is the workers' estate at Waldhofstraße 216-232, with printed coordinates. The siding to the works passed between its houses, so the works lay close by, east of the Industriehafen as the guide says. Its own centre is not given.",
+  "sources": [
+   1,
+   3
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 466",
+   "supports": "Place, output and towns supplied",
+   "page": "466"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Luftbildauswertung Kampfmittelvorerkundung Spinelli-Barracks (Anlage A09), list of raids",
+   "publisher": "Stadt Mannheim",
+   "origin": "Luftbilddatenbank Dr. Carls, 2013",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "Hits in 1943 and 1944",
+   "claims": {
+    "place": "Mannheim",
+    "target": "Gaswerk"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Gaswerksiedlung Mannheim-Luzenberg (Monika Ryll)",
+   "publisher": "Rhein-Neckar-Industriekultur e.V.",
+   "origin": "Rhein-Neckar-Industriekultur",
+   "url": "https://www.rhein-neckar-industriekultur.de/objekte/gaswerksiedlung-mannheim-luzenberg",
+   "supports": "Dates of the gasworks, siding, address and coordinates of the estate",
+   "claims": {
+    "place": "Mannheim, Waldhofstraße 216-232",
+    "lat": 49.511961,
+    "lon": 8.471852
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "City raid list, guide and local history society agree on the works and its repeated damage.",
+ "searched": [
+  "Gaswerk Luzenberg Mannheim Geschichte Industriedenkmal Wasserturm Luftangriff zerstört Standort"
+ ],
+ "researched": "2026-12-26"
+}

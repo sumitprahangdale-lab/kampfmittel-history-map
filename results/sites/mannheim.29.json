@@ -1,0 +1,130 @@
+{
+ "name": "Strebelwerk GmbH, Mannheim",
+ "what": "Maker of cast-iron boilers and radiators; the guide believed it made grenades and mines in the war.",
+ "period": "1906 to 1974",
+ "short": "A foundry firm for heating boilers with its address at Hansastraße by the Industriehafen. The city's raid list names it four times in 1944 and mentions munitions. The company was almost destroyed in the war, recovered, and went bankrupt in 1974.",
+ "long": "The Strebelwerk was founded in 1906 and made cast-iron boilers for central heating. It had branches in several countries and thousands of workers [4]. The British guide of 1944 thought that it had turned to hand grenades and mines. It names four works in Mannheim: Hansastraße, Franzosenstraße, a street spelt Hombusch and Diffenéstraße [1]. A post-war directory gives Hansastraße 62 at the Industriehafen [3].\n\nThe city's list of raids confirms munitions beside boilers as its products. Works II was hit on 14 August 1944. More damage followed on 26 August, several direct hits on 8 September, and heavy damage to the tool shop on 9 September. The RAF raid of 15 December 1944 also hit works I [2]. The state's biography of its director Otto Krebs says that the war nearly destroyed the firm. It filed for bankruptcy in 1974 and more than 2,000 people lost their jobs [4].\n\nThe sources do not say which address was works I and which was works II.",
+ "attacks": [
+  {
+   "date": "1944-08-14",
+   "text": "US Eighth Air Force raid: works II hit.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "date": "1944-08-26",
+   "text": "US Eighth Air Force raid: damage in the works.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "date": "1944-09-08",
+   "text": "US Eighth Air Force raid: several direct hits.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "date": "1944-09-09",
+   "text": "US Eighth Air Force raid: tool shop heavily damaged.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "date": "1944-12-15",
+   "text": "RAF raid: works I hit.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "position": {
+  "lat": 49.511426,
+  "lon": 8.46698,
+  "plusMinusM": 800,
+  "confidence": "medium",
+  "confidencePct": 70,
+  "basis": "street",
+  "why": "The guide and a post-war directory name Hansastraße, number 62. The point is another factory in the same street, Hutchinson, with printed coordinates. The house number was not placed, and three further works stood in other streets.",
+  "sources": [
+   1,
+   3,
+   5
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 469",
+   "supports": "Products and four streets",
+   "page": "469"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Luftbildauswertung Kampfmittelvorerkundung Spinelli-Barracks (Anlage A09), list of raids",
+   "publisher": "Stadt Mannheim",
+   "origin": "Luftbilddatenbank Dr. Carls, 2013",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "Hits from August to December 1944",
+   "claims": {
+    "place": "Mannheim",
+    "target": "Strebelwerk"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Alte Mannheimer Firmen (directory of old firms, post-war)",
+   "publisher": "MARCHIVUM, Druckschriften digital",
+   "origin": "Alte Mannheimer Firmen",
+   "url": "https://druckschriften-digital.marchivum.de/download/pdf/841234.pdf",
+   "supports": "Address Hansastraße 62, Industriehafen",
+   "claims": {
+    "place": "Mannheim, Hansastraße 62",
+    "target": "Strebelwerk GmbH"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Krebs, Otto Joseph Karl Paul (Horst Ferdinand), Badische Biographien NF 5",
+   "publisher": "LEO-BW",
+   "origin": "Badische Biographien",
+   "url": "https://www.leo-bw.de/web/guest/detail/-/Detail/details/PERSON/kgl_biographien/133536386/https&",
+   "supports": "History of the firm, near destruction, end in 1974 (read partly through a summary)",
+   "claims": {
+    "place": "Mannheim"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Industriehafen Mannheim, Rundweg",
+   "publisher": "Rhein-Neckar-Industriekultur e.V.",
+   "origin": "Rhein-Neckar-Industriekultur",
+   "url": "https://www.rhein-neckar-industriekultur.de/objekte/industriehafen-rundweg?page=1",
+   "supports": "Coordinates of the Hutchinson factory in Hansastraße",
+   "claims": {
+    "place": "Mannheim, Hansastraße",
+    "lat": 49.511426,
+    "lon": 8.46698
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "City raid list, guide and state biography agree on the firm, its munitions and heavy damage.",
+ "searched": [
+  "Rhein-Neckar-Industriekultur Mannheim Strebelwerk Hansastraße Geschichte Zweiter Weltkrieg",
+  "\"Strebelwerk\" Mannheim Hansastraße Heizkessel Radiatoren Werk Geschichte Industriehafen Joseph Strebel"
+ ],
+ "researched": "2026-12-26"
+}

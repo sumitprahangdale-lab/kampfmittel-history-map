@@ -1,0 +1,77 @@
+{
+ "name": "Friedrich August Neidig Söhne, Maschinenfabrik, Mannheim",
+ "what": "Factory for gear pumps, oil coolers and filters; the guide says pumps for submarines and naval craft.",
+ "today": "Gear pump factory (ZPM).",
+ "nameToday": "ZPM Zahnradpumpenfabrik Mannheim GmbH",
+ "period": "since 1903",
+ "short": "A maker of gear pumps at Friesenheimer Straße near the Industriehafen, founded in 1903. Forced labourers worked here. The war destroyed most of the works, but not the foundry. Gear pumps are still made on the site.",
+ "long": "Friedrich August Neidig founded the firm in 1903. It built gear pumps in many types and, from 1928, oil coolers and filters. It had navy and submarine orders already in the First World War [3]. The British guide of 1944 says that it made pumps for submarines and other naval craft and had some 400 workers in 1937 [1]. The local history society counts 800 staff around 1939, among them forced labourers [3].\n\nThe war destroyed most of the works and the owners' houses at Friesenheimer Straße 3-5, but not the foundry [3]. The society gives no dates. The city's list of raids has one entry: on 26 August 1944 parts of a crashed aircraft damaged the works during a US raid [2]. When the main destruction happened remains open.\n\nBy 1948 the firm had 200 staff in Mannheim again. It went bankrupt in 1979, but a successor still makes gear pumps there [3].",
+ "attacks": [
+  {
+   "date": "1944-08-26",
+   "text": "Wreckage of an aircraft damaged the works during a US Eighth Air Force raid.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "position": {
+  "lat": 49.510836,
+  "lon": 8.45143,
+  "plusMinusM": 200,
+  "confidence": "medium",
+  "confidencePct": 80,
+  "basis": "coordinates",
+  "why": "The industrial heritage society prints these coordinates and Friesenheimer Straße 5-7, and the works never moved. The guide also places it at the Industriehafen. No second source gives the street.",
+  "sources": [
+   1,
+   3
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 468",
+   "supports": "Naval pumps and workforce",
+   "page": "468"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Luftbildauswertung Kampfmittelvorerkundung Spinelli-Barracks (Anlage A09), list of raids",
+   "publisher": "Stadt Mannheim",
+   "origin": "Luftbilddatenbank Dr. Carls, 2013",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "Damage by aircraft wreckage, 26 August 1944",
+   "claims": {
+    "place": "Mannheim",
+    "target": "Neidig"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Zahnradpumpenfabrik Mannheim, ehem. Neidig (Barbara Ritter)",
+   "publisher": "Rhein-Neckar-Industriekultur e.V.",
+   "origin": "Rhein-Neckar-Industriekultur",
+   "url": "https://www.rhein-neckar-industriekultur.de/objekte/zahnradpumpenfabrik-mannheim-ehem-neidig",
+   "supports": "History, forced labour, destruction, address and coordinates",
+   "claims": {
+    "place": "Mannheim, Friesenheimer Straße 5-7",
+    "lat": 49.510835596468,
+    "lon": 8.4514297175827
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Guide, city raid list and local history society agree on the works.",
+ "searched": [
+  "Mannheim Industriehafen Neidig Pumpenfabrik Strebelwerk Süddeutsche Kabelwerke Waldhofstraße Objekte Industriehafen"
+ ],
+ "researched": "2026-12-26"
+}

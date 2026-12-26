@@ -1,0 +1,27 @@
+{
+ "name": "Waffenmontagewerk Ludwigsburg (name not known)",
+ "what": "A reported assembly plant for small arms in the north-west of Ludwigsburg, close to four barracks.",
+ "short": "The British guide of 1944 had a report of a large small-arms assembly plant in the north-west of Ludwigsburg, near four barracks. No other source found in this search confirms it. Its name and exact place are unknown.",
+ "long": "The only evidence is one sentence in the British guide of 1944. It passes on a report that a large factory for assembling small arms had been set up in the north-west of the town, near a group of four barracks [1]. The guide gives no firm, no street and no size, and does not say that the report was checked. A search for arms makers and workshops in wartime Ludwigsburg found nothing that names such a plant. It should be treated as unconfirmed.",
+ "attacks": [],
+ "positionNote": "The guide says north-west of the town, near four barracks. One search found no street, firm or barracks that fits, so no point is given.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 450",
+   "supports": "Report of a small-arms assembly plant north-west of the town",
+   "page": "450"
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the guide mentions it, and only as a report.",
+ "searched": [
+  "Ludwigsburg Rüstungsbetrieb Zweiter Weltkrieg Mauserwerke Handfeuerwaffen Montage Kaserne Zwangsarbeiter Weststadt Fabrik"
+ ],
+ "researched": "2026-12-26"
+}

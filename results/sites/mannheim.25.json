@@ -1,0 +1,68 @@
+{
+ "name": "Stotz-Kontakt GmbH, Mannheim-Neckarau",
+ "what": "Brown Boveri subsidiary for switches and fuses; in the war it made switch cabinets for the V2 rocket.",
+ "today": "Office building of the Wisag group with parts of the building of 1913.",
+ "period": "1913 to 2007",
+ "short": "An electrical factory of 1913 at Ohmweg in Neckarau, owned by Brown Boveri. It made switch cabinets for the V2, partly with prisoners at Buchenwald. The works was heavily destroyed and rebuilt. The changed office building of 1913 still stands.",
+ "long": "Hugo Stotz had this factory for electrical devices built in 1913. It became part of Brown, Boveri & Cie and was known for an automatic circuit breaker. In 1930 it became Stotz-Kontakt GmbH [2][3]. The British guide of 1944 reports equipment for aircraft and submarines [1].\n\nIn May 1942 the firm got a large order from the army test centre at Peenemünde for switch cabinets of the V2. From autumn 1943 it also produced them inside the Buchenwald concentration camp, where about 600 prisoners worked for it. Forced labourers and prisoners of war were used in all parts of the firm. A camp for 80 French prisoners stood on the works site at Voltastraße 3 [3].\n\nBecause of the bombing, production moved to Heidelberg-Pfaffengrund in 1943. The Neckarau works was heavily destroyed [3], and VDE also reports strong war damage [2]. Neither gives a date, and the city's raid list does not name the firm in the parts read.\n\nThe works was rebuilt in simpler form for BBC and later ABB. In 2007 it went to the Wisag group, and most post-war workshops were cleared in 2010 [2][3].",
+ "attacks": [],
+ "position": {
+  "lat": 49.461793,
+  "lon": 8.492475,
+  "plusMinusM": 250,
+  "confidence": "high",
+  "confidencePct": 90,
+  "basis": "coordinates",
+  "why": "The industrial heritage society prints these coordinates and Ohmweg 11-15, and VDE gives the same address. The building of 1913 still stands. The works reached to Voltastraße, so the plus/minus is wider than one building.",
+  "sources": [
+   2,
+   3
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 468",
+   "supports": "Owner and products as seen in 1944",
+   "page": "468"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Stotz & Cie. - Fabrik elektrischer Spezialapparate",
+   "publisher": "VDE, Geschichte der Elektrotechnik",
+   "origin": "VDE",
+   "url": "https://www.vde.com/de/geschichte/karte/baden-wuerttemberg/stotz",
+   "supports": "History, V2 order, damage and address",
+   "claims": {
+    "place": "Mannheim, Ohmweg 11-15"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Ehemaliges Stotz-Werk in Mannheim, heute WISAG (Barbara Ritter)",
+   "publisher": "Rhein-Neckar-Industriekultur e.V.",
+   "origin": "Rhein-Neckar-Industriekultur",
+   "url": "https://www.rhein-neckar-industriekultur.de/objekte/ehemaliges-stotz-werk-mannheim-heute-wisag",
+   "supports": "History, forced labour, destruction, address and coordinates",
+   "claims": {
+    "place": "Mannheim, Ohmweg 11-15",
+    "lat": 49.461793,
+    "lon": 8.492475
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Guide, VDE and the local history society agree on the works, its war production and heavy damage.",
+ "searched": [
+  "Rheinische Gummi- und Celluloidfabrik Schildkröt Mannheim-Neckarau Werk Zweiter Weltkrieg",
+  "Hommelwerke Mannheim Käfertal Geschichte Präzisionswerkzeuge"
+ ],
+ "researched": "2026-12-26"
+}

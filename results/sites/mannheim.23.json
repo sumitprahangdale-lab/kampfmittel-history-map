@@ -1,0 +1,76 @@
+{
+ "name": "Hommelwerke GmbH, Fabrik für Präzisionswerkzeuge, Mannheim-Käfertal",
+ "what": "Factory for precision tools and measuring instruments next to the Brown Boveri works.",
+ "short": "A maker of precision tools at Turbinenstraße in Käfertal, beside Brown Boveri. US bombers hit it on 14 August 1944. In the RAF raid of 18 November 1943 an aircraft crashed close by. The fate of the site after the war was not found.",
+ "long": "The British guide of 1944 places the Hommelwerke next to the Brown Boveri works and says that it made many kinds of precision tools and instruments, with more than 1,000 workers before the war [1]. A post-war directory gives the address Turbinenstraße 1-5 [3], and the state archive also files the firm under Käfertal, with papers up to 1962 [4]. So the works was not in Waldhof, as the guide's heading says.\n\nThe city's list of raids names the Hommelwerke among the plants hit by the US Eighth Air Force on 14 August 1944, together with Brown Boveri [2]. In the night of the RAF raid of 18 November 1943 a lead aircraft crashed near the works and seven people died [2]. That is a possible crash site near the plant, not a bombing of it. Neither the extent of damage nor present use was found.",
+ "attacks": [
+  {
+   "date": "1944-08-14",
+   "text": "US Eighth Air Force raid: the works is named among the plants hit.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "positionNote": "The address Turbinenstraße 1-5 in Käfertal is known from a post-war directory. No opened page printed coordinates, the street is not in KAMI's street table, and Käfertal in the KAMI gazetteer is only the centre of Mannheim.",
+ "disagreements": [
+  "The guide's heading says Waldhof; the directory and the state archive say Käfertal."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 468",
+   "supports": "Products, workforce and place beside Brown Boveri",
+   "page": "468"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Luftbildauswertung Kampfmittelvorerkundung Spinelli-Barracks (Anlage A09), list of raids",
+   "publisher": "Stadt Mannheim",
+   "origin": "Luftbilddatenbank Dr. Carls, 2013",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "Works hit 14 August 1944; aircraft crash nearby 18 November 1943",
+   "claims": {
+    "place": "Mannheim",
+    "target": "Hommelwerke"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Alte Mannheimer Firmen (directory of old firms, post-war)",
+   "publisher": "MARCHIVUM, Druckschriften digital",
+   "origin": "Alte Mannheimer Firmen",
+   "url": "https://druckschriften-digital.marchivum.de/download/pdf/841234.pdf",
+   "supports": "Address Turbinenstraße 1-5",
+   "claims": {
+    "place": "Mannheim, Turbinenstraße 1-5",
+    "target": "Hommelwerke GmbH"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "Hommelwerke GmbH, Fabrik für Präzisionswerkzeuge, Mannheim-Käfertal (466 Zugang 1981-75 Nr. 1148)",
+   "publisher": "Landesarchiv Baden-Württemberg, Generallandesarchiv Karlsruhe",
+   "origin": "Regierungspräsidium Karlsruhe",
+   "url": "https://www.deutsche-digitale-bibliothek.de/item/POT7BNE7C3SEQFBHOB3WM3PLFUJ2YQ75",
+   "supports": "Name and district; file of 1949 to 1962",
+   "claims": {
+    "place": "Mannheim-Käfertal"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Guide, city raid list and archive record agree on the works and its place beside Brown Boveri.",
+ "searched": [
+  "Hommelwerke Mannheim Käfertal Geschichte Präzisionswerkzeuge Hommel Fabrik Straße Zweiter Weltkrieg Rüstung",
+  "\"Hommelwerke\" Mannheim-Käfertal Werk Adresse Straße 1940 Messwerkzeuge Hermann Hommel Zwangsarbeiter Lager"
+ ],
+ "researched": "2026-12-26"
+}

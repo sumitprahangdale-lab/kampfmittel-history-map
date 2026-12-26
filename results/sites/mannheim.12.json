@@ -1,0 +1,98 @@
+{
+ "name": "Stahlwerk Mannheim AG, Mannheim-Rheinau",
+ "what": "Steelworks in the Rheinau harbour area making castings, pressings and forgings.",
+ "short": "A steelworks at Rhenaniastraße by the Rheinau harbour, in place since about 1900. The guide counted some 600 workers in 1938. It is probably among the plants hit in the US raid of 30 December 1944. Its later history was not found.",
+ "long": "Stahlwerk Mannheim AG was one of the first firms to settle at the new Rheinau harbour around 1900 [3]. The British guide of 1944 describes a steel plant with two open-hearth furnaces and a converter, making pressings and forgings, with some 600 workers in 1938 [1]. The Bundesarchiv keeps a bank file on the company covering 1901 to 1941 [5]. A post-war directory lists it at Rhenaniastraße 92-102 [4].\n\nThe city's list of raids names a steelworks together with other Rheinau firms, among them a match factory and the Sunlicht soap works, as damaged by the US Eighth Air Force on 30 December 1944 [2]. The firm's full name is not printed there, and the source note in the list does not match the row, so the link is likely but not certain. What stands on the site today was not found.",
+ "attacks": [
+  {
+   "date": "1944-12-30",
+   "text": "US Eighth Air Force raid: a steelworks is named with other Rheinau firms as damaged. Probably this works.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "position": {
+  "lat": 49.4253,
+  "lon": 8.53,
+  "plusMinusM": 2000,
+  "confidence": "medium",
+  "confidencePct": 65,
+  "basis": "district",
+  "why": "The address is Rhenaniastraße 92-102, but no page prints coordinates. The point is Rheinau in the KAMI gazetteer, not the works. The harbour lies to the side of it, so the plus/minus is wide.",
+  "sources": [
+   1,
+   4
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 466",
+   "supports": "Plant, products and workforce",
+   "page": "466"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Luftbildauswertung Kampfmittelvorerkundung Spinelli-Barracks (Anlage A09), list of raids",
+   "publisher": "Stadt Mannheim",
+   "origin": "Luftbilddatenbank Dr. Carls, 2013",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "Steelworks among Rheinau firms damaged on 30 December 1944",
+   "claims": {
+    "place": "Mannheim",
+    "target": "Stahlwerk"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Rheinau, Geschichte und Gegenwart",
+   "publisher": "MARCHIVUM (Stadtarchiv Mannheim)",
+   "origin": "MARCHIVUM",
+   "url": "https://zeitzeugen.marchivum.de/sites/default/files/2018-04/Rheinau.pdf",
+   "supports": "Stahlwerk among the first firms at the harbour",
+   "claims": {
+    "place": "Mannheim-Rheinau"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "Alte Mannheimer Firmen (directory of old firms, post-war)",
+   "publisher": "MARCHIVUM, Druckschriften digital",
+   "origin": "Alte Mannheimer Firmen",
+   "url": "https://druckschriften-digital.marchivum.de/download/pdf/841234.pdf",
+   "supports": "Address Rhenaniastraße 92-102",
+   "claims": {
+    "place": "Mannheim, Rhenaniastraße 92-102",
+    "target": "Stahlwerk Mannheim AG"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "B",
+   "title": "Stahlwerk Mannheim AG, Mannheim-Rheinau (BArch R 8127/8312)",
+   "publisher": "Bundesarchiv",
+   "origin": "Berliner Handelsgesellschaft",
+   "url": "https://www.deutsche-digitale-bibliothek.de/item/KN7TLJJ7F6I36KIPO5TI4YZMK5EF5KVQ",
+   "supports": "Company name and place; file of 1901 to 1941",
+   "claims": {
+    "place": "Mannheim-Rheinau"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Guide, city archive and Bundesarchiv agree on the works; the raid is likely but not certain.",
+ "searched": [
+  "Rhein-Neckar-Industriekultur Stahlwerk Mannheim Rheinau Geschichte Rhenaniastraße Gussstahl",
+  "\"Stahlwerk Mannheim\" AG Rheinau Rhenaniastraße Stahlguss Schmiedestücke Geschichte Zwangsarbeiter Konkurs"
+ ],
+ "researched": "2026-12-26"
+}

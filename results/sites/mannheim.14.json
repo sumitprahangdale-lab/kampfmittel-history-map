@@ -1,0 +1,67 @@
+{
+ "name": "Schütte-Lanz Holzwerke AG, Brühl (Baden)",
+ "what": "Plywood, veneer and saw mill, reported to make frames and parts for training aircraft.",
+ "period": "1922 as a wood firm; airship yard from 1909",
+ "short": "A plywood works at Brühl near Rheinau, successor of the Schütte-Lanz airship yard. The guide of 1944 had reports that it made parts for training aircraft. No source for its war years, damage or present state could be opened.",
+ "long": "The company grew out of the airship builder Schütte-Lanz, founded in 1909, whose hall stood between Brühl and Rheinau [2]. It became a separate wood firm in 1922. A stock company handbook of 1933 describes a factory for plywood with a veneer and saw mill on 18 hectares, with its seat at Brühl and its post address at Mannheim-Rheinau [3].\n\nThe British guide of 1944 places the plywood factory at Schwetzingen and passes on a report that it made frames and components for training aircraft [1]. The handbook shows that the seat was Brühl, a separate village. One board member lived in Schwetzingen, which may explain the mix-up, but that is only a guess.\n\nNo page opened for this note reports an attack, damage or forced labour, or says what stands there now.",
+ "attacks": [],
+ "position": {
+  "lat": 49.3972,
+  "lon": 8.5336,
+  "plusMinusM": 2500,
+  "confidence": "medium",
+  "confidencePct": 70,
+  "basis": "district",
+  "why": "The handbook gives Brühl (Baden) as the seat and Rheinau as the post office. The point is Brühl in the KAMI gazetteer. The works lay towards Rheinau, so the plus/minus is wide.",
+  "sources": [
+   2,
+   3
+  ]
+ },
+ "disagreements": [
+  "The guide says Schwetzingen; the handbook of 1933 says Brühl, with post through Mannheim-Rheinau."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 466",
+   "supports": "Reported aircraft parts and place",
+   "page": "466"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "100 Jahre Schütte-Lanz-Luftschiffe (Volker Kronemayer), Badische Heimat 4/2011",
+   "publisher": "Badische Landesbibliothek",
+   "origin": "Kronemayer 2011",
+   "url": "https://regionalia.blb-karlsruhe.de/files/16456/BLB_Kronemayer_Luftschiffe.pdf",
+   "supports": "Airship yard at Brühl/Rheinau",
+   "claims": {
+    "place": "Brühl/Rheinau"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Handbuch der deutschen Aktiengesellschaften 1933, p. 3852",
+   "publisher": "Universitätsbibliothek Mannheim",
+   "origin": "Handbuch der deutschen Aktiengesellschaften",
+   "url": "https://digi.bib.uni-mannheim.de/~jkamlah/Handbuch_dt_AG_old/Auflage_25-45/1006345701_193300383/pdf/1006345701_1176.pdf",
+   "supports": "Seat, products and size of the site",
+   "claims": {
+    "place": "Brühl, Baden"
+   },
+   "page": "3852"
+  }
+ ],
+ "rating": "moderate",
+ "why": "Handbook and guide agree on the plywood works; the aircraft parts rest on the guide alone.",
+ "searched": [
+  "Schütte-Lanz Holzwerke Brühl Rheinau Sperrholz Werk Zweiter Weltkrieg Flugzeugbau Geschichte Mannheimer Landstraße Gelände heute"
+ ],
+ "researched": "2026-12-26"
+}

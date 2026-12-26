@@ -1,0 +1,85 @@
+{
+ "name": "Th. Goldschmidt AG, Werk Mannheim-Rheinau",
+ "what": "Chemical works making sulphuric acid, zinc chloride and barium products beside the Rheinau harbour.",
+ "period": "1873 to 2008",
+ "short": "A chemical works of 1873 beside the Rheinau harbour, owned by Th. Goldschmidt of Essen from 1912. The RAF aimed at it as an explosives plant in September 1940. The company history says that it was hardly damaged. It was sold in 2008.",
+ "long": "The Chemische Fabrik Rheinau was founded in 1873 to make soda and potash. The Rhenania company took it over in 1887, and Th. Goldschmidt AG of Essen in 1912. A sulphuric acid plant, zinc chloride and barium products followed. Early trials to turn coal into petrol took place here from 1916 [4].\n\nThe British guide of 1944 calls it Chemische Fabrik Buckau, a Goldschmidt subsidiary with 700 workers, and lists explosives and 20,000 tons of sulphuric acid a year [1]. The company history does not use the name Buckau and does not say what was made in the war [4]. Explosives are therefore not confirmed.\n\nTHOR records one RAF Hampden with a ton of bombs against the Buckau explosives plant on 2 September 1940 [2]. The company history says that the plant was hardly damaged in the war and soon worked again after 1945. It was sold in 2008 [4]. A post-war directory gives Mülheimer Straße 16-22 [3].",
+ "attacks": [
+  {
+   "date": "1940-09-02",
+   "text": "One RAF Hampden sent against the Buckau explosives plant with 1 t of bombs. Hits are not recorded.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "position": {
+  "lat": 49.4253,
+  "lon": 8.53,
+  "plusMinusM": 2000,
+  "confidence": "medium",
+  "confidencePct": 65,
+  "basis": "district",
+  "why": "The address is Mülheimer Straße 16-22, but no page prints coordinates. The point is Rheinau in the KAMI gazetteer, not the works. The works stood by the harbour, so the plus/minus is wide.",
+  "sources": [
+   1,
+   3,
+   4
+  ]
+ },
+ "disagreements": [
+  "The guide names explosives and Chemische Fabrik Buckau; the company history mentions neither."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 469",
+   "supports": "Name, owner and products as seen in 1944",
+   "page": "469"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-09-02-631",
+   "supports": "1 Hampden against the Buckau explosives plant, 2 September 1940"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Alte Mannheimer Firmen (directory of old firms, post-war)",
+   "publisher": "MARCHIVUM, Druckschriften digital",
+   "origin": "Alte Mannheimer Firmen",
+   "url": "https://druckschriften-digital.marchivum.de/download/pdf/841234.pdf",
+   "supports": "Address Mülheimer Straße 16-22",
+   "claims": {
+    "place": "Mannheim, Mülheimer Straße 16-22",
+    "target": "Th. Goldschmidt AG"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Mannheim-Rheinau (former sites)",
+   "publisher": "Evonik, history portal",
+   "origin": "Evonik company history",
+   "url": "https://history.evonik.com/en/locations/former-sites/mannheim-rheinau",
+   "supports": "History of the works, little war damage, sale in 2008",
+   "claims": {
+    "place": "Mannheim-Rheinau"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Guide and company history agree on the Goldschmidt works at Rheinau; the products in the war differ.",
+ "searched": [
+  "Rhein-Neckar-Industriekultur Stahlwerk Mannheim Rheinau Geschichte Rhenaniastraße Gussstahl"
+ ],
+ "researched": "2026-12-26"
+}
