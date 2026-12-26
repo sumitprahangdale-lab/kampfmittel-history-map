@@ -1,0 +1,44 @@
+{
+ "date": "1940-05-27",
+ "place": "Dortmund, marshalling yards",
+ "lat": 51.5149,
+ "lon": 7.466,
+ "locPrecision": "town",
+ "missionClass": "medium",
+ "targetType": "marshalling yard",
+ "force": "RAF Bomber Command",
+ "summary": "RAF Whitleys attacked marshalling yards; the one at Dortmund was reported as hit.",
+ "short": "In the night of 27 May 1940 38 Whitleys were sent against marshalling yards east of the Rhine at Düsseldorf, Cologne, Duisburg, Essen and Dortmund. All except Duisburg were reported as hit.",
+ "long": "On the night of 27 May 1940 RAF Bomber Command sent 38 Whitleys against marshalling yards east of the Rhine. Düsseldorf, Cologne, Duisburg, Essen and Dortmund were the targets, and all except Duisburg were reported as hit [1]. The number of 38 is for all five cities together. The narrative does not say which of the Dortmund yards was meant and gives no bomb numbers. The report rests on what the crews claimed; no local source for Dortmund was found. The bombs may have fallen after midnight, on 28 May.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "The RAF in the Bombing Offensive against Germany, vol. II",
+   "publisher": "RAF Air Historical Branch",
+   "origin": "RAF Bomber Command records",
+   "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-the-bombing-offensive-against-germany-vol-ii-restricted-bombing-september-1939-may-1941/",
+   "supports": "night, target, reported as hit",
+   "claims": {
+    "date": "1940-05-27",
+    "place": "Dortmund",
+    "force": "RAF Bomber Command",
+    "aircraft": "Whitley",
+    "target": "marshalling yards"
+   },
+   "page": "109",
+   "quote": "all except Duisburg were reported as hit"
+  }
+ ],
+ "rating": "moderate",
+ "why": "The official RAF narrative reports the yard as hit; no local source was found.",
+ "searched": [
+  "Dortmund Luftangriffe Chronik Liste Stadtteile Stadtarchiv",
+  "Dortmund erster Luftangriff Mai 1940",
+  "Dortmund Stadtteil Geschichte Bombenangriff Huckarde Mengede Derne Chronik"
+ ],
+ "confidence": 65,
+ "plusMinusM": 8000,
+ "researched": "2026-12-26"
+}

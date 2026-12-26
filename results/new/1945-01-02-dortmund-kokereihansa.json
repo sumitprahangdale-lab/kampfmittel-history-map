@@ -1,0 +1,41 @@
+{
+ "date": "1945-01-02",
+ "place": "Dortmund-Huckarde, Hansa coking plant",
+ "lat": 51.5298,
+ "lon": 7.3968,
+ "locPrecision": "area",
+ "missionClass": "fighter",
+ "targetType": "coking plant",
+ "force": "Allied aircraft, not named in the source",
+ "summary": "Low-level air attack on the Hansa coking plant in Huckarde.",
+ "short": "The Huckarde chronicle of the city of Dortmund records a low-level air attack on the Hansa coking plant, one day after a bombing raid on the Hansa colliery and one day before the major raid that destroyed both.",
+ "long": "The district chronicle published by the city of Dortmund enters a low-level attack (Tiefflieger-Angriff) on the Hansa coking plant in Huckarde for 2 January 1945 [1]. It stands between a bombing raid on the Hansa colliery on 1 January and the major raid of 3 January, after which colliery and coking plant are described as completely destroyed [1]. The chronicle does not say which aircraft came, how many there were, or whether they dropped bombs or only fired. The chronicle does not name its own source. The point is the district of Huckarde.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Geschichte des Stadtbezirks Huckarde",
+   "publisher": "Stadt Dortmund",
+   "origin": "Huckarde district chronicle",
+   "url": "https://www.dortmund.de/themen/stadtbezirke/huckarde/geschichte/",
+   "supports": "date, type of attack and target",
+   "claims": {
+    "date": "1945-01-02",
+    "place": "Hansa coking plant, Huckarde",
+    "target": "Hansa coking plant"
+   },
+   "quote": "Tiefflieger-Angriff auf die Kokerei Hansa"
+  }
+ ],
+ "rating": "moderate",
+ "why": "An official city chronicle names day and works; no second source was found.",
+ "searched": [
+  "Dortmund Luftangriffe Chronik Liste Stadtteile Stadtarchiv",
+  "Dortmund erster Luftangriff Mai 1940",
+  "Dortmund Stadtteil Geschichte Bombenangriff Huckarde Mengede Derne Chronik"
+ ],
+ "confidence": 72,
+ "plusMinusM": 2500,
+ "researched": "2026-12-26"
+}

@@ -1,0 +1,54 @@
+{
+ "date": "1940-05-15",
+ "place": "Dortmund",
+ "lat": 51.5149,
+ "lon": 7.466,
+ "locPrecision": "town",
+ "missionClass": "medium",
+ "targetType": "oil",
+ "force": "RAF Bomber Command",
+ "summary": "First RAF night raid on Ruhr oil targets: four crews claimed the synthetic oil plant at Dortmund.",
+ "short": "In the first RAF raid on industry east of the Rhine, in the night of 15 to 16 May 1940, four crews claimed to have attacked the Dortmund target. A German source confirms that raids on Dortmund began in mid-May 1940.",
+ "long": "In the night of 15 to 16 May 1940 RAF Bomber Command sent 78 sorties against oil targets in Germany. Four crews claimed to have attacked the one at Dortmund [1]. The narrative itself says that the claims could not be confirmed [1]. The German war graves commission writes that the raids on Dortmund began in mid-May 1940, without naming the day [2]. No street, damage or bomb numbers are given, so it is open where in or around Dortmund the bombs fell.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "The RAF in the Bombing Offensive against Germany, vol. II",
+   "publisher": "RAF Air Historical Branch",
+   "origin": "RAF Bomber Command records",
+   "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-the-bombing-offensive-against-germany-vol-ii-restricted-bombing-september-1939-may-1941/",
+   "supports": "night, target group, four claimed attacks",
+   "claims": {
+    "date": "1940-05-15",
+    "place": "Dortmund",
+    "force": "RAF Bomber Command",
+    "target": "oil target"
+   },
+   "page": "106"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Kriegsgräberstätten in Dortmund",
+   "publisher": "Volksbund Deutsche Kriegsgräberfürsorge, NRW",
+   "origin": "Volksbund, Dortmund war graves",
+   "url": "https://nrw.volksbund.de/aktuell/projekte/artikel/kriegsgraeberstaetten-in-dortmund-1",
+   "supports": "raids on Dortmund from mid-May 1940",
+   "claims": {
+    "place": "Dortmund"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The official RAF narrative reports claims for this night; local confirmation gives only mid-May.",
+ "searched": [
+  "Dortmund Luftangriffe Chronik Liste Stadtteile Stadtarchiv",
+  "Dortmund erster Luftangriff Mai 1940",
+  "Dortmund Stadtteil Geschichte Bombenangriff Huckarde Mengede Derne Chronik"
+ ],
+ "confidence": 65,
+ "plusMinusM": 8000,
+ "researched": "2026-12-26"
+}

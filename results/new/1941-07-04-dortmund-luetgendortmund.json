@@ -1,0 +1,42 @@
+{
+ "date": "1941-07-04",
+ "place": "Dortmund-Lütgendortmund, centre",
+ "lat": 51.4989,
+ "lon": 7.3481,
+ "locPrecision": "area",
+ "missionClass": "other",
+ "targetType": "city area",
+ "force": "Allied aircraft, not named in the source",
+ "summary": "Night raid of 3/4 July 1941 with heavy destruction in the centre of Lütgendortmund.",
+ "short": "The city of Dortmund's chronicle of Lütgendortmund records an air raid in the night of 3 to 4 July 1941 that caused heavy destruction in the centre of the district.",
+ "long": "The district history published by the city of Dortmund enters an air raid on Lütgendortmund for 3/4 July 1941, with heavy destruction in the centre of the district [1]. It names no streets, bomb numbers, casualties or aircraft. KAMI has no RAF record for Dortmund on this night; the nearest is a raid by 35 Wellington and Whitley bombers on 6 July. The chronicle does not say on which source it rests, so an error in the date cannot be excluded.",
+ "disagreements": [
+  "The source gives the night of 3/4 July; the event is filed under 4 July."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Geschichte des Stadtbezirks Lütgendortmund",
+   "publisher": "Stadt Dortmund",
+   "origin": "Lütgendortmund district chronicle",
+   "url": "https://www.dortmund.de/themen/stadtbezirke/luetgendortmund/geschichte/",
+   "supports": "night, district, heavy destruction in the centre",
+   "claims": {
+    "date": "1941-07-04",
+    "place": "Lütgendortmund, centre"
+   },
+   "quote": "mit starken Zerstörungen im Lütgendortmunder Zentrum"
+  }
+ ],
+ "rating": "moderate",
+ "why": "An official city chronicle names night and district; no second source was found.",
+ "searched": [
+  "Dortmund Luftangriffe Chronik Liste Stadtteile Stadtarchiv",
+  "Dortmund erster Luftangriff Mai 1940",
+  "Dortmund Stadtteil Geschichte Bombenangriff Huckarde Mengede Derne Chronik"
+ ],
+ "confidence": 72,
+ "plusMinusM": 2000,
+ "researched": "2026-12-26"
+}

@@ -1,0 +1,41 @@
+{
+ "date": "1945-01-26",
+ "place": "Dortmund-Huckarde, Hansa works",
+ "lat": 51.5298,
+ "lon": 7.3968,
+ "locPrecision": "area",
+ "missionClass": "other",
+ "targetType": "colliery and coking plant",
+ "force": "Allied aircraft, not named in the source",
+ "summary": "About 60 bombs dropped on the Hansa works in Huckarde.",
+ "short": "The Huckarde chronicle of the city of Dortmund records about 60 bombs dropped on Hansa, the colliery and coking plant that a major raid had already wrecked on 3 January 1945.",
+ "long": "The district chronicle published by the city of Dortmund enters the dropping of about 60 bombs on Hansa in Huckarde for 26 January 1945 [1]. Hansa is the colliery with its coking plant; the same chronicle describes both as completely destroyed since the major raid of 3 January [1]. It gives no bomb types, aircraft, time of day or casualties. The chronicle does not name its own source. KAMI has no other record for this day in Dortmund. The point is the district of Huckarde, because no source opened in this run gives the position of the works.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Geschichte des Stadtbezirks Huckarde",
+   "publisher": "Stadt Dortmund",
+   "origin": "Huckarde district chronicle",
+   "url": "https://www.dortmund.de/themen/stadtbezirke/huckarde/geschichte/",
+   "supports": "date, target and number of bombs",
+   "claims": {
+    "date": "1945-01-26",
+    "place": "Hansa, Huckarde",
+    "target": "Hansa colliery and coking plant"
+   },
+   "quote": "Abwurf von ca. 60 Bomben auf Hansa"
+  }
+ ],
+ "rating": "moderate",
+ "why": "An official city chronicle names day, works and number of bombs; no second source was found.",
+ "searched": [
+  "Dortmund Luftangriffe Chronik Liste Stadtteile Stadtarchiv",
+  "Dortmund erster Luftangriff Mai 1940",
+  "Dortmund Stadtteil Geschichte Bombenangriff Huckarde Mengede Derne Chronik"
+ ],
+ "confidence": 74,
+ "plusMinusM": 2500,
+ "researched": "2026-12-26"
+}
