@@ -1,0 +1,43 @@
+{
+ "date": "1940-06-04",
+ "place": "Homberg, synthetic oil plant",
+ "lat": 51.4508,
+ "lon": 6.7097,
+ "locPrecision": "area",
+ "missionClass": "medium",
+ "targetType": "oil",
+ "force": "RAF Bomber Command",
+ "summary": "RAF night raid with claimed attacks on Homberg.",
+ "short": "In the night of 4 June 1940 57 RAF aircraft were out against oil targets. Homberg is one of the places where crews claimed attacks; the number for Homberg is not given.",
+ "long": "In the night of 4 June 1940 RAF Bomber Command continued its raids on oil targets with 57 aircraft. Homberg, on the Rhine opposite Duisburg, is named with Gelsenkirchen and Reisholz among the places where crews claimed attacks [1]. The number of aircraft that attacked Homberg is not stated; 57 is the figure for all targets of the night. The point is the district of Homberg, because the narrative gives no position. No bomb numbers or types are given, and no local source for this night was found.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "The RAF in the Bombing Offensive against Germany, vol. II",
+   "publisher": "RAF Air Historical Branch",
+   "origin": "RAF Bomber Command records",
+   "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-the-bombing-offensive-against-germany-vol-ii-restricted-bombing-september-1939-may-1941/",
+   "supports": "night, claimed attacks on Homberg",
+   "claims": {
+    "date": "1940-06-04",
+    "place": "Homberg",
+    "force": "RAF Bomber Command",
+    "target": "synthetic oil plant"
+   },
+   "page": "107"
+  }
+ ],
+ "rating": "moderate",
+ "why": "The official RAF narrative reports the attack from crew claims; no local source was found.",
+ "searched": [
+  "Duisburg Luftangriffe Chronik Liste aller Luftangriffe Stadtarchiv",
+  "Duisburg erster Bombenangriff Mai 1940",
+  "Rheinbrücken gesprengt 4. März 1945 Duisburg Homberg",
+  "Rheinhausen Homberg Moers März 1945 Artilleriebeschuss"
+ ],
+ "confidence": 62,
+ "plusMinusM": 5000,
+ "researched": "2026-12-26"
+}

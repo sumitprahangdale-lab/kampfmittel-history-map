@@ -1,0 +1,43 @@
+{
+ "date": "1940-06-17",
+ "place": "Homberg, synthetic oil plant",
+ "lat": 51.4508,
+ "lon": 6.7097,
+ "locPrecision": "area",
+ "missionClass": "medium",
+ "targetType": "oil",
+ "force": "RAF Bomber Command",
+ "summary": "RAF night raid: seventeen attacks claimed at Homberg.",
+ "short": "In the night of 17 June 1940 102 RAF aircraft were sent against oil targets. Seventeen attacks were claimed at Homberg.",
+ "long": "In the night of 17 June 1940 RAF Bomber Command sent 102 aircraft against oil targets. Seventeen of the claimed attacks were at Homberg, on the Rhine opposite Duisburg [1]. For the period from 15 May to 18 June 1940 the narrative counts 43 attacks on the synthetic plant at Homberg in all, more than on most other targets [1]. The point is the district of Homberg, because the narrative gives no position. No bomb numbers or types are given, and no local source for this night was found.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "The RAF in the Bombing Offensive against Germany, vol. II",
+   "publisher": "RAF Air Historical Branch",
+   "origin": "RAF Bomber Command records",
+   "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-the-bombing-offensive-against-germany-vol-ii-restricted-bombing-september-1939-may-1941/",
+   "supports": "night, seventeen claimed attacks",
+   "claims": {
+    "date": "1940-06-17",
+    "place": "Homberg",
+    "force": "RAF Bomber Command",
+    "target": "synthetic oil plant"
+   },
+   "page": "108"
+  }
+ ],
+ "rating": "moderate",
+ "why": "The official RAF narrative reports the attack from crew claims; no local source was found.",
+ "searched": [
+  "Duisburg Luftangriffe Chronik Liste aller Luftangriffe Stadtarchiv",
+  "Duisburg erster Bombenangriff Mai 1940",
+  "Rheinbrücken gesprengt 4. März 1945 Duisburg Homberg",
+  "Rheinhausen Homberg Moers März 1945 Artilleriebeschuss"
+ ],
+ "confidence": 68,
+ "plusMinusM": 5000,
+ "researched": "2026-12-26"
+}

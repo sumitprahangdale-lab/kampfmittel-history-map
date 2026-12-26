@@ -1,0 +1,58 @@
+{
+ "date": "1940-05-15",
+ "place": "Duisburg, Hochfeld",
+ "lat": 51.4194,
+ "lon": 6.7546,
+ "locPrecision": "area",
+ "missionClass": "medium",
+ "targetType": "oil",
+ "force": "RAF Bomber Command",
+ "summary": "First larger RAF raid on Duisburg, night of 15/16 May 1940; three dead in Bachstraße, Hochfeld.",
+ "short": "First larger RAF raid on Duisburg, in the night of 15 to 16 May 1940. Five crews claimed to have hit their target there. The first three air-raid deaths of the city are dated 16 May, in Bachstraße in the Hochfeld district.",
+ "long": "In the night of 15 to 16 May 1940 RAF Bomber Command sent 78 sorties against oil targets in Germany; five crews claimed to have hit Duisburg [1]. A Duisburg article on the book of the local eyewitness group calls it the first larger British raid on a German city and dates the first three air-raid deaths of Duisburg to 16 May, in Bachstraße in Hochfeld [2]. The same article mentions a first few bombs on 12/13 May without a place [2]. Bomb numbers and types are not given.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "The RAF in the Bombing Offensive against Germany, vol. II",
+   "publisher": "RAF Air Historical Branch",
+   "origin": "RAF Bomber Command records",
+   "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-the-bombing-offensive-against-germany-vol-ii-restricted-bombing-september-1939-may-1941/",
+   "supports": "night, five claimed hits",
+   "claims": {
+    "date": "1940-05-15",
+    "place": "Duisburg",
+    "force": "RAF Bomber Command",
+    "target": "oil target"
+   },
+   "page": "106",
+   "quote": "five claimed to have hit Duisburg"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Buch der Zeitzeugenbörse: Duisburg im Bombenhagel",
+   "publisher": "Duisburg am Rhein, Betrachtungen (Petra Grünendahl)",
+   "origin": "Zeitzeugenbörse Duisburg, book edited by Harald Molder",
+   "url": "https://duisburgamrhein-betrachtungen.de/2014/09/11/buch-der-zeitzeugenborse-duisburg-im-bombenhagel/",
+   "supports": "night, first three deaths on 16 May in Bachstraße, Hochfeld",
+   "claims": {
+    "date": "1940-05-15",
+    "place": "Duisburg; Bachstraße, Hochfeld"
+   },
+   "quote": "Die ersten drei Luftkriegstoten in Duisburg gab es am 16. Mai"
+  }
+ ],
+ "rating": "strong",
+ "why": "The official RAF narrative and a local history article agree independently on night and city.",
+ "searched": [
+  "Duisburg Luftangriffe Chronik Liste aller Luftangriffe Stadtarchiv",
+  "Duisburg erster Bombenangriff Mai 1940",
+  "Rheinbrücken gesprengt 4. März 1945 Duisburg Homberg",
+  "Rheinhausen Homberg Moers März 1945 Artilleriebeschuss"
+ ],
+ "confidence": 80,
+ "plusMinusM": 3000,
+ "researched": "2026-12-26"
+}

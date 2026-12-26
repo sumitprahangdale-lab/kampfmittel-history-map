@@ -1,0 +1,58 @@
+{
+ "date": "1945-03-04",
+ "place": "Homberg, Admiral-Scheer-Brücke",
+ "lat": 51.45613,
+ "lon": 6.72582,
+ "locPrecision": "site",
+ "missionClass": "other",
+ "targetType": "bridge demolition",
+ "force": "German Wehrmacht",
+ "summary": "Retreating German troops blew up the Rhine road bridge between Homberg and Ruhrort.",
+ "short": "In the night of 4 to 5 March 1945 retreating German troops blew up the Admiral-Scheer-Brücke, the Rhine road bridge between Homberg and Ruhrort, as the US Ninth Army approached.",
+ "long": "In the night of 4 to 5 March 1945 German troops retreating before the US Ninth Army blew up the Admiral-Scheer-Brücke, the road bridge over the Rhine between Homberg and Ruhrort [1]. The local history site of Homberg gives the same night [2]. The heritage database of the Rhineland regional council cites that site, so the two are not independent. Neither gives the hour, the amount of explosive, or whether charges failed or were left in the river. The position is the one printed in the heritage database.",
+ "disagreements": [
+  "The sources give the night of 4/5 March; the event is filed under 4 March."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Admiral-Scheer-Brücke zwischen Homberg und Ruhrort",
+   "publisher": "KuLaDig, Landschaftsverband Rheinland",
+   "origin": "Homberg local history (historisches-homberg.de)",
+   "url": "https://www.kuladig.de/Objektansicht/KLD-345825",
+   "supports": "night, bridge, coordinates",
+   "claims": {
+    "date": "1945-03-04",
+    "place": "Admiral-Scheer-Brücke, Homberg and Ruhrort",
+    "lat": 51.45613,
+    "lon": 6.72582
+   },
+   "quote": "in der Nacht vom 4. auf den 5. März 1945"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Admiral-Scheer-Brücke",
+   "publisher": "Historisches Homberg",
+   "origin": "Homberg local history (historisches-homberg.de)",
+   "url": "https://www.historisches-homberg.de/admiral-scheer-bruecke/",
+   "supports": "same night",
+   "claims": {
+    "date": "1945-03-04",
+    "place": "Admiral-Scheer-Brücke, Homberg"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "An official heritage database gives night and position, but rests partly on the local history site.",
+ "searched": [
+  "Duisburg Luftangriffe Chronik Liste aller Luftangriffe Stadtarchiv",
+  "Duisburg erster Bombenangriff Mai 1940",
+  "Rheinbrücken gesprengt 4. März 1945 Duisburg Homberg",
+  "Rheinhausen Homberg Moers März 1945 Artilleriebeschuss"
+ ],
+ "confidence": 78,
+ "plusMinusM": 400,
+ "researched": "2026-12-26"
+}

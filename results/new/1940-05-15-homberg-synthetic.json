@@ -1,0 +1,43 @@
+{
+ "date": "1940-05-15",
+ "place": "Homberg, synthetic oil plant",
+ "lat": 51.4508,
+ "lon": 6.7097,
+ "locPrecision": "area",
+ "missionClass": "medium",
+ "targetType": "oil",
+ "force": "RAF Bomber Command",
+ "summary": "RAF night raid: crews claimed that the synthetic oil plant at Homberg blew up.",
+ "short": "In the RAF raid on oil targets of the night of 15 to 16 May 1940 the Fischer-Tropsch plant at Homberg was claimed to have blown up violently. The narrative says such claims could not be confirmed.",
+ "long": "In the night of 15 to 16 May 1940 RAF Bomber Command sent 78 sorties against oil targets in Germany. Crews claimed that the Fischer-Tropsch plant at Homberg, on the Rhine opposite Duisburg, blew up violently [1]. The narrative adds that the claims of this night could not be confirmed [1]. The point is the district of Homberg, because the narrative gives no position. No bomb numbers or types are given, and no local source for this night was found.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "The RAF in the Bombing Offensive against Germany, vol. II",
+   "publisher": "RAF Air Historical Branch",
+   "origin": "RAF Bomber Command records",
+   "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-the-bombing-offensive-against-germany-vol-ii-restricted-bombing-september-1939-may-1941/",
+   "supports": "night, target, claimed explosion",
+   "claims": {
+    "date": "1940-05-15",
+    "place": "Homberg",
+    "force": "RAF Bomber Command",
+    "target": "synthetic oil plant"
+   },
+   "page": "106"
+  }
+ ],
+ "rating": "moderate",
+ "why": "The official RAF narrative reports the attack from crew claims; no local source was found.",
+ "searched": [
+  "Duisburg Luftangriffe Chronik Liste aller Luftangriffe Stadtarchiv",
+  "Duisburg erster Bombenangriff Mai 1940",
+  "Rheinbrücken gesprengt 4. März 1945 Duisburg Homberg",
+  "Rheinhausen Homberg Moers März 1945 Artilleriebeschuss"
+ ],
+ "confidence": 65,
+ "plusMinusM": 5000,
+ "researched": "2026-12-26"
+}

@@ -1,0 +1,43 @@
+{
+ "date": "1940-05-19",
+ "place": "Duisburg",
+ "lat": 51.4325,
+ "lon": 6.7652,
+ "locPrecision": "town",
+ "missionClass": "medium",
+ "targetType": "oil",
+ "force": "RAF Bomber Command",
+ "summary": "RAF crews claimed to have hit an oil plant at Duisburg as a secondary target.",
+ "short": "In the night of 19 May 1940 RAF aircraft sent against oil plants further east claimed to have hit the plant at Duisburg as a secondary target.",
+ "long": "The official RAF narrative reports that on the night of 19 May 1940, when bombers were out against oil plants at Gelsenkirchen and Salzbergen, the plant at Duisburg was claimed as hit; it was a secondary target [1]. The scan of the page is hard to read at this point, and it is not clear how many aircraft were involved. The narrative names neither the plant nor any damage on the ground, and no local source for this night was found. The bombs may have fallen after midnight.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "The RAF in the Bombing Offensive against Germany, vol. II",
+   "publisher": "RAF Air Historical Branch",
+   "origin": "RAF Bomber Command records",
+   "url": "https://www.raf.mod.uk/what-we-do/our-history/air-historical-branch/second-world-war-campaign-narratives/raf-in-the-bombing-offensive-against-germany-vol-ii-restricted-bombing-september-1939-may-1941/",
+   "supports": "night, claimed hit on the plant at Duisburg",
+   "claims": {
+    "date": "1940-05-19",
+    "place": "Duisburg",
+    "force": "RAF Bomber Command",
+    "target": "oil plant"
+   },
+   "page": "106"
+  }
+ ],
+ "rating": "moderate",
+ "why": "The official RAF narrative reports a claim; no local source was found.",
+ "searched": [
+  "Duisburg Luftangriffe Chronik Liste aller Luftangriffe Stadtarchiv",
+  "Duisburg erster Bombenangriff Mai 1940",
+  "Rheinbrücken gesprengt 4. März 1945 Duisburg Homberg",
+  "Rheinhausen Homberg Moers März 1945 Artilleriebeschuss"
+ ],
+ "confidence": 58,
+ "plusMinusM": 7000,
+ "researched": "2026-12-26"
+}
