@@ -1,0 +1,93 @@
+{
+ "eventIds": [
+  "thor-1945-03-22-10885"
+ ],
+ "date": "1945-03-22",
+ "place": "Schwäbisch Hall-Hessental airfield",
+ "short": "THOR's 'Schwabisch' is the jet airfield Schwäbisch Hall-Hessental. On 22 March 1945, 82 B-24s bombed it by sight. THOR's 246 aircraft are exactly three times too many. One group dropped 1,366 bombs of 100 pounds, 93 percent within 2,000 feet of its aiming point.",
+ "long": "Day and target are certain. The Combat Chronology has 342 B-24s sent to the airfields Kitzingen, Giebelstadt and Schwäbisch Hall; 82 hit the last [1]. The American Air Museum lists the airfield without numbers [3].\n\nTHOR has 246 B-24s with 561 t of high explosive [2]. That is exactly three times 82 aircraft, so the true load was probably near 187 t. This is a calculation, not a figure from a source.\n\nThe 392nd Bomb Group gives the best detail. It calls the target a jet airfield on the high ground east of Schwäbisch Hall, and says that good weather allowed bombing by sight. It counts 1,366 bombs of 100 pounds, with 93 percent within 2,000 feet (about 600 m) of the aiming point [4]. For possible ordnance this means very many small bombs on and close around the airfield, and about one in fourteen of them further away.\n\nKAMI holds this attack twice: this THOR record, about 14 km too far east, and a record from the chronology placed at Hessental. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: THOR 246, Combat Chronology 82 (exactly one third).",
+  "Position: KAMI's THOR point is about 14 km east of the airfield."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 49.118,
+   "lon": 9.783,
+   "precision": "site",
+   "why": "All sources mean the airfield Schwäbisch Hall-Hessental. The coordinates are those KAMI already uses for this airfield in its other record of the same attack.",
+   "sources": [
+    1,
+    3,
+    4
+   ]
+  },
+  {
+   "field": "aircraftCount",
+   "to": 82,
+   "why": "Combat Chronology; THOR is exactly three times this number.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1123",
+   "supports": "82 B-24s on the Schwäbisch Hall airfield",
+   "page": "1123"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-22-10885",
+   "supports": "Day, B-24s, airfield, high explosive only"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "8th Air Force mission 906",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://americanairmuseum.com/mission/1025?page=5",
+   "supports": "Airfield at Schwäbisch Hall among the targets",
+   "claims": {
+    "date": "1945-03-22",
+    "place": "Schwäbisch Hall",
+    "force": "Eighth AF",
+    "target": "airfield"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "392nd Bomb Group, mission 266",
+   "publisher": "392nd Bomb Group Memorial Association",
+   "origin": "392nd Bomb Group records",
+   "url": "https://www.b24.net/MM032245.htm",
+   "supports": "Jet airfield east of the town, 1,366 bombs of 100 lb, visual, accuracy",
+   "claims": {
+    "date": "1945-03-22",
+    "place": "Schwäbisch Hall",
+    "aircraft": "B-24",
+    "target": "airfield"
+   },
+   "quote": "(93) percent hit within 2000 feet of the MPI."
+  }
+ ],
+ "rating": "strong",
+ "why": "Combat Chronology, THOR and a unit record agree on day, place and target.",
+ "searched": [
+  "22 March 1945 Schwäbisch Hall airfield B-24 bomb group mission 2nd Air Division Hessental bombs runway"
+ ],
+ "researched": "2026-12-26"
+}

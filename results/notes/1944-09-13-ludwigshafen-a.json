@@ -1,0 +1,87 @@
+{
+ "eventIds": [
+  "thor-1944-09-13-7382"
+ ],
+ "date": "1944-09-13",
+ "place": "Ludwigshafen",
+ "short": "On 13 September 1944 about 74 B-17s bombed the oil refinery at Ludwigshafen by sight, with 178 to 212 tons. THOR's 248 aircraft and 712 tons are four times too high. A few bombs also fell in Mannheim, into rubble and the Rhine.",
+ "long": "Day and place are certain. The Combat Chronology has 376 B-17s sent to oil targets at Sindelfingen and Ludwigshafen; 74 hit Ludwigshafen, by sight [1]. The American Air Museum lists 211.5 tons on the oil refinery there [4]. The regional attack list has 62 aircraft and 178 short tons of high explosive on an unidentified target in Ludwigshafen [3].\n\nTHOR has 248 aircraft and 712 t [2]. Both are exactly four times the figures of the attack list. The records were most likely counted four times.\n\nMannheim was touched as well. A German report in the attack list speaks of 100 to 120 aircraft at 7,500 metres, coming from the south-west in good sight, which dropped 25 high-explosive bombs into rubble and into the Rhine. The same entry mentions a small nuisance raid with one mine and six high-explosive bombs, without a time [3].\n\nFor possible ordnance the note about the Rhine is useful: some of the bombs of this day went into the river. No source opened names the part of the works that was hit. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: THOR 248, Combat Chronology 74, attack list 62 (exactly a quarter of THOR).",
+  "Tonnage: THOR 712 t, attack list 178 short tons, American Air Museum 211.5 T.",
+  "Target: oil refinery in the chronology and at the museum, 'unidentified target' in the attack list."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 74,
+   "why": "Combat Chronology; THOR is exactly four times the attack list in aircraft and tonnage.",
+   "sources": [
+    1,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1563",
+   "supports": "74 B-17s on the Ludwigshafen oil refinery, visual",
+   "page": "1563"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-13-7382",
+   "supports": "Day, B-17s, industry, high explosive only"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "Mull & Partner for the City of Mannheim",
+   "origin": "Mull & Partner attack list (USSBS data, Stadtarchiv Mannheim, German wartime reports)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "62 aircraft, 178 short tons; bombs in Mannheim and the Rhine",
+   "claims": {
+    "date": "1944-09-13",
+    "place": "Ludwigshafen",
+    "force": "Eighth AF",
+    "aircraftCount": 62,
+    "tons": 178,
+    "target": "unidentified target"
+   },
+   "quote": "25 Sprengbomben in Trümmer und Rhein.",
+   "page": "annex, attack list"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission 628",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://www.americanairmuseum.com/mission/335?page=4",
+   "supports": "211.5 T on the Ludwigshafen oil refinery",
+   "claims": {
+    "date": "1944-09-13",
+    "place": "Ludwigshafen",
+    "force": "Eighth AF",
+    "tons": 211.5,
+    "target": "oil refinery"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Combat Chronology, THOR, the attack list and the museum agree on day and place.",
+ "searched": [
+  "13 September 1944 Ludwigshafen Oppau I.G. Farben bomb group mission B-17 8th Air Force oil target 628"
+ ],
+ "researched": "2026-12-26"
+}

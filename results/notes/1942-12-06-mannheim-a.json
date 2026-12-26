@@ -1,0 +1,77 @@
+{
+ "eventIds": [
+  "thor-1942-12-06-4643"
+ ],
+ "date": "1942-12-06",
+ "place": "Mannheim",
+ "short": "In the night of 6 to 7 December 1942, 272 RAF bombers set out for Mannheim, but cloud covered the city. Only about 500 incendiary bombs were counted there, in Neuostheim and Feudenheim. Most of the 550 to 650 tons fell elsewhere.",
+ "long": "The raid is certain, but it largely missed Mannheim. The regional attack list has 229 aircraft with 264 short tons of high explosive and 387 of incendiaries on the city area. The German reports it quotes sound quite different: a light attack, 500 incendiary bombs, damage in Neuostheim and Feudenheim. It adds that 272 aircraft had been sent against a Mannheim hidden by cloud, and that ten were lost [2].\n\nA memorial page for a Lancaster crew lost that night agrees: 272 aircraft, the target under cloud, only 500 incendiaries and some leaflets, no casualties in Mannheim. It counts 12 aircraft lost and three more crashed in England [3].\n\nTHOR has 129 aircraft with 171 t of high explosive and 387 t of incendiaries [1]. The incendiaries are the same as in the attack list, while aircraft and high explosive are lower.\n\nFor possible ordnance the difference is important. The tonnage in KAMI describes what the aircraft carried or released, not what fell on the city. The greater part of the bombs must have come down in the country around, and no source opened says where. KAMI's point in the city centre should not be read as the place of these bombs. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: THOR 129, attack list 229 in its table and 272 sent in its remark, memorial page 272.",
+  "High explosive: THOR 171 t, attack list 264 short tons.",
+  "Effect: THOR books the full load to the city; German reports count only 500 incendiary bombs there.",
+  "Losses: 10 aircraft in the attack list, 12 and three crashes on the memorial page."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 229,
+   "why": "The attack list has the same incendiary tonnage as THOR but 229 aircraft over the target; 272 were sent.",
+   "sources": [
+    2,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1942-12-06-4643",
+   "supports": "Night raid on the city area, load"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "Mull & Partner for the City of Mannheim",
+   "origin": "Mull & Partner attack list (USSBS data, Stadtarchiv Mannheim, German wartime reports)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "229 aircraft, 651 short tons; 500 incendiaries, damage in Neuostheim and Feudenheim",
+   "claims": {
+    "date": "1942-12-06",
+    "place": "Mannheim",
+    "force": "RAF Bomber Command",
+    "aircraftCount": 229,
+    "tons": 651,
+    "target": "city area"
+   },
+   "quote": "Schäden in Neuostheim und Feudenheim.",
+   "page": "annex, attack list"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "P/O Howard Earl Dabbs, 101 Squadron",
+   "publisher": "Aircrew Remembered",
+   "origin": "Aircrew Remembered research on Lancaster ED322",
+   "url": "https://aircrewremembered.com/dabbs-howard.html",
+   "supports": "272 aircraft, cloud, 500 incendiaries, no casualties in Mannheim",
+   "claims": {
+    "date": "1942-12-06",
+    "place": "Mannheim",
+    "force": "RAF Bomber Command",
+    "aircraftCount": 272
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, the attack list with German reports and a researched crew page agree on night, place and force.",
+ "searched": [
+  "Bomber Command 6/7 December 1942 Mannheim 272 aircraft cloud Lancaster Halifax Wellington raid"
+ ],
+ "researched": "2026-12-26"
+}

@@ -1,0 +1,122 @@
+{
+ "eventIds": [
+  "thor-1945-04-09-11278"
+ ],
+ "date": "1945-04-09",
+ "place": "Memmingen airfield",
+ "short": "THOR's 'Menningen' is Memmingen. On 9 April 1945, 96 B-24s bombed the airfield there. THOR's 288 aircraft are exactly three times too many. KAMI's point near Meßkirch is about 80 km too far west. Parts of the town are said to have been hit as well.",
+ "long": "Day and target are certain. The Combat Chronology has 96 B-24s on the Memmingen airfield, one of ten jet airfields attacked that day [1][3]. The American Air Museum lists the airfield too [4]. THOR has an airdrome 'Menningen' with 288 B-24s, 525 t of high explosive and 81 t of incendiaries [2]. That is exactly three times 96, which confirms that the same attack is meant. The true load was then near 175 t of high explosive and 27 t of incendiaries; this is a calculation, not a figure from a source.\n\nKAMI's point at 48.02, 9.17 is a village of the name Menningen, about 80 km west of Memmingen. The airfield is today's Memmingen airport, for which a wiki page gives 47.98882, 10.23948 [6]. The same page also has 96 B-24s and says that the airfield and parts of the town were destroyed and that many civilians died, without a number [6]. The airport's own history only speaks of several heavy raids in 1944 and 1945 [5].\n\nThe damage in the town rests on the wiki page alone and should be checked in the city archive. No source opened names bomb sizes. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Place: THOR 'Menningen'; Combat Chronology and American Air Museum Memmingen.",
+  "Position: KAMI's point is about 80 km west of the airfield.",
+  "Aircraft: THOR 288, Combat Chronology 96 (exactly one third)."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 47.9888,
+   "lon": 10.2395,
+   "precision": "site",
+   "why": "All other sources name the Memmingen airfield, today the airport; the coordinates are those of the airport.",
+   "sources": [
+    1,
+    4,
+    6
+   ]
+  },
+  {
+   "field": "aircraftCount",
+   "to": 96,
+   "why": "Combat Chronology; THOR is exactly three times this number.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 108",
+   "supports": "96 B-24s on the Memmingen airfield",
+   "page": "108"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-09-11278",
+   "supports": "Day, B-24s, airfield, kinds of bombs"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 671",
+   "supports": "Ten jet airfields bombed",
+   "page": "671"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission 935",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://americanairmuseum.com/mission/1055?page=1",
+   "supports": "Memmingen airfield among the targets",
+   "claims": {
+    "date": "1945-04-09",
+    "place": "Memmingen",
+    "force": "Eighth AF",
+    "target": "airfield"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "History of the airport",
+   "publisher": "Memmingen Airport",
+   "origin": "Memmingen Airport",
+   "url": "https://www.memmingen-airport.com/the-airport/history/",
+   "supports": "Several heavy raids destroyed the airfield in 1944 and 1945",
+   "claims": {
+    "place": "Memmingen",
+    "target": "airfield"
+   },
+   "quote": "Several heavy bombing raids in the last two years"
+  },
+  {
+   "n": 6,
+   "tier": "D",
+   "title": "Flughafen Memmingen",
+   "publisher": "DeWiki",
+   "origin": "German Wikipedia",
+   "url": "https://dewiki.de/Lexikon/EDJA",
+   "supports": "96 B-24s, parts of the town destroyed; coordinates of the airport",
+   "claims": {
+    "date": "1945-04-09",
+    "place": "Memmingen",
+    "lat": 47.988822,
+    "lon": 10.239483,
+    "aircraft": "B-24",
+    "aircraftCount": 96,
+    "target": "airfield"
+   },
+   "quote": "ein schwerer Angriff mit 96 B-24-Bombern"
+  }
+ ],
+ "rating": "strong",
+ "why": "Combat Chronology, THOR and the museum agree on day and target; the name in THOR is a misspelling.",
+ "searched": [
+  "Fliegerhorst Memmingen Memmingerberg Luftangriff 9. April 1945 Bomben B-24",
+  "Memmingen Fliegerhorst Bombenangriffe 1944 1945 \"9. April 1945\" Memmingerberg Geschichte Flughafen Stadtarchiv"
+ ],
+ "researched": "2026-12-26"
+}

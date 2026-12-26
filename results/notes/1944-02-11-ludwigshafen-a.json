@@ -1,0 +1,89 @@
+{
+ "eventIds": [
+  "thor-1944-02-11-5820",
+  "thor-1944-02-11-5821",
+  "cart-1944-02-11-1171-2"
+ ],
+ "date": "1944-02-11",
+ "place": "Ludwigshafen",
+ "short": "On 11 February 1944 Ludwigshafen was hit as a target of opportunity by B-17s sent to Frankfurt. The sources give 32 aircraft with 98 tons, or 68 with 184 short tons. THOR's 526 tons in two records are far too high.",
+ "long": "Day, place and force are certain. The Combat Chronology has 223 B-17s sent to the Frankfurt marshalling yard, of which 32 hit Ludwigshafen instead [1]. The American Air Museum confirms 32 aircraft and appears to give them 98 tons [5]. The shorter chronology explains the change: blind-bombing equipment failed, and 130 bombers attacked Ludwigshafen and other targets of opportunity [3].\n\nThe regional attack list has more: 68 aircraft with 170 short tons of high explosive and 14 of incendiaries on the city area [4]. THOR has two records, 346 t on the city area and 180 t on a manufacturing plant [2]. No other source comes near 526 t, and no source names the plant. The larger numbers may include aircraft that other lists put under Frankfurt or elsewhere, but no source says so.\n\nIn Mannheim a German report for that day only notes flak fire and three liquid incendiary bombs in the industrial area [4].\n\nBecause the bombs were released as a fallback, with radar equipment failing, their fall is unclear. No source opened names a district. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: Combat Chronology and American Air Museum 32, attack list 68; Carter & Mueller 130 for Ludwigshafen and other targets together.",
+  "Tonnage: THOR 526 t in two records, attack list 184 short tons, American Air Museum 98 T.",
+  "Target: THOR has a manufacturing plant besides the city area; the others name no works."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 551",
+   "supports": "32 of 223 B-17s hit Ludwigshafen instead of Frankfurt",
+   "page": "551"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-02-11-5820, thor-1944-02-11-5821",
+   "supports": "Day, B-17s, city area and a plant"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 307",
+   "supports": "130 bombers on Ludwigshafen and other targets after equipment failed",
+   "page": "307"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "Mull & Partner for the City of Mannheim",
+   "origin": "Mull & Partner attack list (USSBS data, Stadtarchiv Mannheim, German wartime reports)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "68 aircraft, 184 short tons; three liquid incendiaries in Mannheim",
+   "claims": {
+    "date": "1944-02-11",
+    "place": "Ludwigshafen",
+    "force": "Eighth AF",
+    "aircraftCount": 68,
+    "tons": 184,
+    "target": "city area"
+   },
+   "quote": "3 Flüssigkeitsbrandbomben in Industriegebiet.",
+   "page": "annex, attack list"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "8th Air Force mission 218",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://americanairmuseum.com/mission/1624?page=2",
+   "supports": "Ludwigshafen as target of opportunity, 32 aircraft",
+   "claims": {
+    "date": "1944-02-11",
+    "place": "Ludwigshafen",
+    "force": "Eighth AF",
+    "aircraftCount": 32,
+    "tons": 98
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Combat Chronology, THOR, the attack list and the museum agree on day, place and force; the numbers stay open.",
+ "searched": [
+  "11 February 1944 Ludwigshafen Frankfurt B-17 bomb group mission target of opportunity 8th Air Force mission 218"
+ ],
+ "researched": "2026-12-26"
+}

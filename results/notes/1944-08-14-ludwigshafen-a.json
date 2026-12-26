@@ -1,0 +1,96 @@
+{
+ "eventIds": [
+  "thor-1944-08-14-7041"
+ ],
+ "date": "1944-08-14",
+ "place": "Ludwigshafen",
+ "short": "On 14 August 1944, 144 B-17s bombed the I.G. Farben works and refinery at Ludwigshafen with about 310 short tons of high explosive. THOR's 286 aircraft and 616 tons are twice as high. Mannheim was attacked on the same mission.",
+ "long": "Day and place are certain. The Combat Chronology has 349 B-17s sent out, of which 144 hit Ludwigshafen, 110 Mannheim and 72 the Sandhofen airfield [1]. The regional attack list has the same 144 aircraft, with 310 short tons of high explosive, on the I.G. Farben works and the refinery [4]. The American Air Museum gives 307.8 tons, but calls the target an aircraft factory [5]. That label is probably an error, because the shorter chronology lists an oil plant among the day's targets [3].\n\nTHOR has 286 aircraft and 616 t [2]. This is twice 143 aircraft and twice 308 t, so its records were counted twice.\n\nNo incendiaries are reported for Ludwigshafen on this day, neither in THOR nor in the attack list. Across the river in Mannheim the same mission began at 12:16, according to a report in the attack list [4]. No source opened says which parts of the works at Ludwigshafen were hit. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: THOR 286, Combat Chronology and attack list 144.",
+  "Tonnage: THOR 616 t, attack list 310 short tons, American Air Museum 307.8 T.",
+  "Target: American Air Museum aircraft factory; attack list I.G. Farben works and refinery."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 144,
+   "why": "Combat Chronology and attack list agree; THOR is double in aircraft and tonnage.",
+   "sources": [
+    1,
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 227",
+   "supports": "144 B-17s on Ludwigshafen",
+   "page": "227"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-08-14-7041",
+   "supports": "Day, B-17s, industry, high explosive only"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 467",
+   "supports": "An oil plant among the targets",
+   "page": "467"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "Mull & Partner for the City of Mannheim",
+   "origin": "Mull & Partner attack list (USSBS data, Stadtarchiv Mannheim, German wartime reports)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "144 aircraft, 310 short tons on I.G. Farben and refinery",
+   "claims": {
+    "date": "1944-08-14",
+    "place": "Ludwigshafen",
+    "force": "Eighth AF",
+    "aircraftCount": 144,
+    "tons": 310,
+    "target": "I.G. Farben works and refinery"
+   },
+   "page": "annex, attack list"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "8th Air Force mission of 14 August 1944",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://americanairmuseum.com/mission/259",
+   "supports": "307.8 T on Ludwigshafen, primary target",
+   "claims": {
+    "date": "1944-08-14",
+    "place": "Ludwigshafen",
+    "force": "Eighth AF",
+    "tons": 307.8,
+    "target": "aircraft factory"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Combat Chronology, THOR, the attack list and the museum agree on day and place.",
+ "searched": [
+  "14 August 1944 Ludwigshafen Oppau chemical oil B-17 bomb group mission 3rd OR 1st Bomb Division results"
+ ],
+ "researched": "2026-12-26"
+}

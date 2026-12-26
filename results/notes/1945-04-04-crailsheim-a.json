@@ -1,0 +1,87 @@
+{
+ "eventIds": [
+  "thor-1945-04-04-11166",
+  "thor-1945-04-04-11167",
+  "1945-04-04-crailsheim-marshalling-yard",
+  "carter-1945-04-04-667-74"
+ ],
+ "date": "1945-04-04",
+ "place": "Crailsheim",
+ "short": "On 4 April 1945 medium bombers of the 9th Bombardment Division attacked the marshalling yard and barracks at Crailsheim. At 11:26, 39 A-26s dropped 58 tons of incendiaries through cloud on the barracks, which were later found almost entirely burnt out.",
+ "long": "Day and targets are certain. Both chronologies name the marshalling yard and barracks area at Crailsheim among the targets of more than 330 medium and light bombers that day [1][3]. That number covers all targets, such as Ebrach, Ellwangen and Backnang, not Crailsheim alone.\n\nThe 416th Bomb Group attacked the barracks. Thirty-nine A-26s, led by two B-26 pathfinders, bombed at 11:26 from 13,000 to 13,500 feet. Cloud hid the target, so the bombs were released on radar signals and the crews saw no results. The load was about 58 tons of 500-pound incendiary bombs. Reconnaissance photographs later showed the barracks almost entirely gutted [4].\n\nTHOR has 216 t of high explosive and 177 t of incendiaries on the barracks and 132 t on the yard [2]. The incendiaries are three times the 58 to 59 tons of the 416th, so THOR may have counted these records three times. Which groups attacked the yard, and with how many aircraft, was not found.\n\nThe town was destroyed in April 1945 by bombing and by the ground fighting that followed; Wikipedia says so with reference to the US Army history [5]. Finds there may therefore come from either. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Incendiaries on the barracks: THOR 177 t, 416th Bomb Group 58 to 59 tons (about one third).",
+  "Force: THOR has the Eighth Air Force, all others the Ninth."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 97",
+   "supports": "Yard and barracks at Crailsheim, 330 or more aircraft for all targets",
+   "page": "97"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-04-11166, thor-1945-04-04-11167",
+   "supports": "Yard and barracks as two targets, kinds of bombs"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 667",
+   "supports": "Yard and barracks at Crailsheim, Ninth Air Force",
+   "page": "667"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "416th Bomb Group Mission 261, 4 April 1945",
+   "publisher": "416th Bombardment Group (L) archive",
+   "origin": "416th Bomb Group records",
+   "url": "https://416th.com/missions/mission261.html",
+   "supports": "39 A-26s, time, height, incendiaries, damage to the barracks",
+   "claims": {
+    "date": "1945-04-04",
+    "place": "Crailsheim",
+    "force": "416th Bomb Group",
+    "aircraft": "A-26",
+    "aircraftCount": 39,
+    "tons": 58,
+    "target": "barracks area"
+   },
+   "quote": "Unobserved due to cloud cover."
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Crailsheim",
+   "publisher": "Wikipedia",
+   "origin": "US Army, The Last Offensive",
+   "url": "https://en.wikipedia.org/wiki/Crailsheim",
+   "supports": "Town destroyed by US bombing and shelling",
+   "claims": {
+    "place": "Crailsheim"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Combat Chronology, THOR and a unit record agree on day, place and target.",
+ "searched": [
+  "Crailsheim Luftangriff 4. April 1945 Bahnhof Kaserne B-26 A-26 Bombardierung Stadtarchiv",
+  "Crailsheim Kriegsende 1945 Luftangriffe Februar April Fliegerhorst Bahnhof Tote Stadtchronik Zerstörung",
+  "Crailsheim marshalling yard barracks 4 April 1945 B-26 Marauder 394th 387th 397th Bomb Group mission"
+ ],
+ "researched": "2026-12-26"
+}

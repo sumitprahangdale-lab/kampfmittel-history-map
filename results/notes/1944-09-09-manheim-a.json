@@ -1,0 +1,92 @@
+{
+ "eventIds": [
+  "thor-1944-09-09-7264"
+ ],
+ "date": "1944-09-09",
+ "place": "Mannheim",
+ "short": "On 9 September 1944, 387 B-17s were credited with the Mannheim marshalling yard, about 100 of them bombing across the river at Ludwigshafen. The attack lasted from 10:34 to 11:10. Many bombs missed the yard: they fell in the north, at Waldhof and the Industriehafen.",
+ "long": "Day and place are certain. The Combat Chronology has 387 of 419 B-17s on the Mannheim yard, by sight and by radar [1]. The regional attack list splits them: 286 aircraft with 530 short tons of high explosive and 315 of incendiaries on the yard, and 103 aircraft on the city area of Ludwigshafen [3]. THOR's record matches the first part [2]. The American Air Museum has 1,149.2 tons in all [4], the sum of both parts.\n\nThe bombs did not fall where they were meant to. The attack list quotes German reports: 10:34 to 11:10, centre of the attack in the north of the city, 2,000 to 3,000 high-explosive and 60,000 stick incendiary bombs and 500 liquid ones. It names hits at Daimler-Benz, Kuhbuckel and Gartenstadt [3]. The 457th Bomb Group agrees: it bombed by radar through cloud, and its strikes appeared in Waldhof, about 12,000 feet (3.7 km) from the aiming point. Several aircraft released early, over an industrial area and the railway bridge across the Industriehafen [5].\n\nFor possible ordnance this matters more than the target name: Waldhof, Gartenstadt and the Industriehafen were hit, not only the yard. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: Combat Chronology 387 on Mannheim; attack list 286 and THOR 288, with the rest under Ludwigshafen.",
+  "Place: the yard was the target, but German reports and the 457th Bomb Group put the hits in the north of the city.",
+  "High-explosive bombs: 2,000 in one German report, 3,000 in another."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1554",
+   "supports": "387 of 419 B-17s on the Mannheim marshalling yard",
+   "page": "1554"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-09-7264",
+   "supports": "288 B-17s, 530 t and 315 t on the yard"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "Mull & Partner for the City of Mannheim",
+   "origin": "Mull & Partner attack list (USSBS data, Stadtarchiv Mannheim, German wartime reports)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "286 aircraft, 845 short tons, times, bomb counts and districts hit",
+   "claims": {
+    "date": "1944-09-09",
+    "place": "Mannheim",
+    "force": "Eighth AF",
+    "aircraftCount": 286,
+    "tons": 845,
+    "target": "marshalling yard"
+   },
+   "quote": "Schwerpunkt: Norden der Stadt.",
+   "page": "annex, attack list"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission 614",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://www.americanairmuseum.com/mission/321",
+   "supports": "1,149.2 T on the Mannheim marshalling yards",
+   "claims": {
+    "date": "1944-09-09",
+    "place": "Mannheim",
+    "force": "Eighth AF",
+    "tons": 1149.2,
+    "target": "marshalling yard"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Mission No. 119, 9 September 1944",
+   "publisher": "457th Bomb Group Association",
+   "origin": "457th Bomb Group records",
+   "url": "https://457thbombgroupassoc.org/mission-no-119/",
+   "supports": "Radar bombing; strikes in Waldhof and at the Industriehafen",
+   "claims": {
+    "date": "1944-09-09",
+    "place": "Mannheim",
+    "target": "marshalling yards"
+   },
+   "quote": "The pattern of the strikes appeared in Waidhof"
+  }
+ ],
+ "rating": "strong",
+ "why": "Combat Chronology, THOR, the attack list and a unit account agree on day, place and target.",
+ "searched": [
+  "9 September 1944 Mannheim marshalling yard Ludwigshafen bomb group mission 8th Air Force 614 B-17 results"
+ ],
+ "researched": "2026-12-26"
+}

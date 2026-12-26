@@ -1,0 +1,105 @@
+{
+ "eventIds": [
+  "thor-1944-12-24-8626",
+  "thor-1944-12-24-8627"
+ ],
+ "date": "1944-12-24",
+ "place": "Merzhausen airfield near Usingen (Taunus)",
+ "short": "On 24 December 1944, shortly before 15:00, 118 B-17s bombed the airfield at Merzhausen in the Taunus, with more than 2,800 bombs of 100 pounds and some larger ones. 35 bombs hit the village. KAMI's point at Karlsruhe is wrong by about 145 km.",
+ "long": "Day and target are certain, and the place is Merzhausen west of Usingen, not Karlsruhe. The Combat Chronology names the Merzhausen air depot in the Christmas Eve attack on airfields around Frankfurt and Giessen [3]. The American Air Museum does the same [5]. An aerial photograph of the airfield carries this date [1].\n\nA detailed local study gives the course of the attack [4]. 40 aircraft of the 303rd and 37 of the 379th Bomb Group carried 100-pound bombs, more than 2,800 in all. 38 of the 91st dropped 432 bombs of 250 pounds and 200 of 500 pounds on the buildings; three stray B-17s joined in. The total was about 253 tonnes. The runway became a field of craters. Five soldiers died and at least eleven were wounded.\n\nThree things in the study matter for possible ordnance [4]. Part of the 100-pound bombs probably had long-delay fuzes. Many bombs fell in front of, beside and behind the airfield. 35 bombs struck the village of Merzhausen, where three farms burned, four people were hurt and four duds were counted.\n\nTHOR splits the attack into 123 aircraft on the airfield and 158 on the 'city area', with 641 t together [2]. That is far above the 118 aircraft and 253 tonnes of the study, and points to double counting. The Combat Chronology's 198 lies between the two and stays unexplained.",
+ "disagreements": [
+  "Position: KAMI's point is at Karlsruhe, about 145 km from Merzhausen in the Taunus.",
+  "Aircraft: THOR 123 and 158, Combat Chronology 198, local study 118.",
+  "Tonnage: THOR 641 t in two records, local study about 253 tonnes.",
+  "Target: THOR has a separate attack on the 'city area'; the local study has 35 bombs on the village as part of the same attack."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 50.3167,
+   "lon": 8.4667,
+   "precision": "town",
+   "why": "The study describes the airfield as north-east of Merzhausen, west of Usingen; the point is KAMI's own gazetteer point for Merzhausen, Taunus. The airfield itself lies a little to the north-east of it.",
+   "sources": [
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "[Aerial view of airfield near Merzhausen, Germany]",
+   "publisher": "The Museum of Flight",
+   "origin": "US Army Air Forces reconnaissance photograph",
+   "url": "https://digitalcollections.museumofflight.org/items/show/48007",
+   "supports": "Photograph of the airfield dated 24 December 1944",
+   "claims": {
+    "date": "1944-12-24",
+    "place": "Merzhausen",
+    "target": "airfield"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-24-8626, thor-1944-12-24-8627",
+   "supports": "Day, B-17s, airfield and built-up area"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 424",
+   "supports": "198 B-17s on the Merzhausen air depot",
+   "page": "424"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Das Kriegsende im Taunus (Helmut Hujer)",
+   "publisher": "Self-published, Usingen, 4th edition 2024",
+   "origin": "H. Hujer: war diary of Luftgau XIV, de Raaf, letter of a villager",
+   "url": "https://epflicht-hessen.hebis.de/hlbrm/download/pdf/8606740",
+   "supports": "Time, groups, bomb kinds, casualties, hits in the village, long-delay fuzes, duds",
+   "claims": {
+    "date": "1944-12-24",
+    "place": "Merzhausen",
+    "aircraft": "B-17",
+    "aircraftCount": 118,
+    "tons": 253,
+    "target": "airfield"
+   },
+   "quote": "war vermutlich mit Langzeitzündern versehen",
+   "page": "16-17, 23-27"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "8th Air Force mission 760",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://americanairmuseum.com/mission/470?page=2",
+   "supports": "Merzhausen air depot among the targets",
+   "claims": {
+    "date": "1944-12-24",
+    "place": "Merzhausen",
+    "force": "Eighth AF",
+    "target": "air depot"
+   },
+   "quote": "airfields at Ettinghausen, Kirch Gons, Nidda, Merzhausen and Giessen"
+  }
+ ],
+ "rating": "strong",
+ "why": "Combat Chronology, THOR, a dated photograph and a detailed local study agree on day and target.",
+ "searched": [
+  "Merzhausen Flugplatz Usingen Bombenangriff 24. Dezember 1944 B-17 Heiligabend",
+  "Hujer Merzhausen Flugplatz Kriegsende im Taunus 24. Dezember 1944 Bomben Altweilnau Tote Wilhelmsdorf"
+ ],
+ "researched": "2026-12-26"
+}

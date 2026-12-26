@@ -1,0 +1,116 @@
+{
+ "eventIds": [
+  "thor-1944-09-09-7263"
+ ],
+ "date": "1944-09-09",
+ "place": "Ludwigshafen",
+ "short": "On 9 September 1944 about 103 B-17s bombed Ludwigshafen, as part of the large attack on the Mannheim marshalling yard. They dropped about 305 short tons. THOR's 206 aircraft and 610 tons are exactly twice that.",
+ "long": "That Ludwigshafen was bombed on this day is well supported; the numbers in THOR are not. The regional attack list has 103 aircraft with 248 short tons of high explosive and 57 of incendiaries on the city area of Ludwigshafen [3]. THOR's 206 aircraft, 496 t and 114 t are exactly double [2].\n\nThe Combat Chronology does not name Ludwigshafen. It counts 387 B-17s on the Mannheim yard [1], which is close to the attack list's 286 for Mannheim plus 103 for Ludwigshafen. The American Air Museum likewise shows only Mannheim, with 1,149.2 tons, the sum of both cities in the attack list [4]. The aircraft were therefore most likely sent against Mannheim, and part of the bombs came down on the other side of the Rhine.\n\nThe 457th Bomb Group confirms the link: Ludwigshafen was its target in case of clear sight, but cloud led it to bomb Mannheim by radar [5]. A regional newspaper tells of a B-17 of the 91st Bomb Group lost on the raid on Ludwigshafen that day, which 12 of its aircraft attacked [6].\n\nTHOR calls the target industry [2], the attack list the city area [3]; no source names a works or a district. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: THOR 206, attack list 103 (exactly half).",
+  "Tonnage: THOR 610 t, attack list 305 short tons.",
+  "Place: the Combat Chronology and the American Air Museum count these aircraft under Mannheim.",
+  "Target: THOR industry, attack list city area."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 103,
+   "why": "The attack list has exactly half of THOR's aircraft and tonnage, and its two parts add up to the Combat Chronology's 387.",
+   "sources": [
+    1,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1554",
+   "supports": "387 B-17s on Mannheim; Ludwigshafen not named",
+   "page": "1554"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-09-7263",
+   "supports": "Day and place, industry as target"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "Mull & Partner for the City of Mannheim",
+   "origin": "Mull & Partner attack list (USSBS data, Stadtarchiv Mannheim, German wartime reports)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "103 aircraft, 305 short tons on the city area of Ludwigshafen",
+   "claims": {
+    "date": "1944-09-09",
+    "place": "Ludwigshafen",
+    "force": "Eighth AF",
+    "aircraftCount": 103,
+    "tons": 305,
+    "target": "city area"
+   },
+   "page": "annex, attack list"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission 614",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://www.americanairmuseum.com/mission/321",
+   "supports": "1,149.2 T under Mannheim, the sum of both cities",
+   "claims": {
+    "date": "1944-09-09",
+    "place": "Mannheim",
+    "force": "Eighth AF",
+    "tons": 1149.2,
+    "target": "marshalling yard"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Mission No. 119, 9 September 1944",
+   "publisher": "457th Bomb Group Association",
+   "origin": "457th Bomb Group records",
+   "url": "https://457thbombgroupassoc.org/mission-no-119/",
+   "supports": "Ludwigshafen briefed as visual target, Mannheim bombed by radar",
+   "claims": {
+    "date": "1944-09-09",
+    "place": "Mannheim",
+    "target": "marshalling yards"
+   }
+  },
+  {
+   "n": 6,
+   "tier": "C",
+   "title": "Ganz besondere Zeit-Geschichte",
+   "publisher": "Die Rheinpfalz",
+   "origin": "Local research on a crashed B-17",
+   "url": "https://www.rheinpfalz.de/lokal/neustadt_artikel,-ganz-besondere-zeit-geschichte-_arid,316087.html",
+   "supports": "B-17 of the 91st Bomb Group lost on the raid on Ludwigshafen",
+   "claims": {
+    "date": "1944-09-09",
+    "place": "Ludwigshafen",
+    "aircraft": "B-17",
+    "aircraftCount": 12
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, the attack list and a press report agree on day and place; only the numbers differ.",
+ "searched": [
+  "9 September 1944 Mannheim marshalling yard Ludwigshafen bomb group mission 8th Air Force 614 B-17 results"
+ ],
+ "researched": "2026-12-26"
+}

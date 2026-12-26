@@ -1,0 +1,103 @@
+{
+ "eventIds": [
+  "thor-1945-01-05-8975"
+ ],
+ "date": "1945-01-05",
+ "place": "Ludwigshafen and Mannheim",
+ "short": "On 5 January 1945 about 150 to 160 Lancasters bombed the railway yards at Ludwigshafen by day. THOR files the raid under Mannheim, with only 52 aircraft. German reports count few bombs in Mannheim itself: 2 mines and 120 high-explosive bombs.",
+ "long": "Day, force and kind of target are certain; the place in KAMI is probably on the wrong side of the Rhine. A forum copy of the Bomber Command diary has 160 Lancasters of No. 3 Group on the railway yards at Ludwigshafen, two of them lost [4]. A Bomber Command target photograph of that day, held by the IBCC, is captioned Ludwigshafen. It shows the docks and a marshalling yard, with craters all over the area [1].\n\nTHOR and the regional attack list both name the Mannheim yard instead, with the same 745 tons [2][3]. The attack list has 152 aircraft; THOR's 52 looks like the same number with its first digit lost. The list also quotes a German report that 150 Lancasters dropped 2 mines and 120 high-explosive bombs on Mannheim [3]. That is only a small part of 745 tons, which fits a raid aimed at Ludwigshafen with some bombs falling east of the river.\n\nFor KAMI the main load belongs to the Ludwigshafen yards, and a smaller number of bombs to Mannheim. The exact yard is not named. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Place: THOR and the attack list say Mannheim; the target photograph and the Bomber Command diary say Ludwigshafen.",
+  "Aircraft: THOR 52, attack list 152, Bomber Command diary 160."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 49.47,
+   "lon": 8.45,
+   "precision": "town",
+   "why": "The target photograph and the Bomber Command diary name Ludwigshafen; the point is KAMI's own point for that town.",
+   "sources": [
+    1,
+    4
+   ]
+  },
+  {
+   "field": "aircraftCount",
+   "to": 152,
+   "why": "The attack list has the same tonnage as THOR but 152 aircraft; the diary has 160.",
+   "sources": [
+    3,
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Ludwigshafen (target photograph, 5 January 1945)",
+   "publisher": "IBCC Digital Archive",
+   "origin": "RAF Bomber Command target photograph",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/39758",
+   "supports": "Ludwigshafen docks and marshalling yard under attack, many craters",
+   "claims": {
+    "date": "1945-01-05",
+    "place": "Ludwigshafen",
+    "force": "RAF Bomber Command"
+   },
+   "quote": "Bomb craters are visible all over the area."
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-05-8975",
+   "supports": "Day, Lancasters, 745 t, marshalling yard under Mannheim"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "Mull & Partner for the City of Mannheim",
+   "origin": "Mull & Partner attack list (USSBS data, Stadtarchiv Mannheim, German wartime reports)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "152 aircraft, 745 short tons; German count of bombs in Mannheim",
+   "claims": {
+    "date": "1945-01-05",
+    "place": "Mannheim",
+    "force": "RAF Bomber Command",
+    "aircraftCount": 152,
+    "tons": 745,
+    "target": "marshalling yard"
+   },
+   "quote": "150 Lancaster werfen 2 Minen und 120 Sprengbomben",
+   "page": "annex, attack list"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "RAF Bomber Command diary, January 1945",
+   "publisher": "WW2Aircraft.net forum",
+   "origin": "RAF Bomber Command campaign diary",
+   "url": "https://ww2aircraft.net/forum/threads/raf-bomber-command-diary-jan-1945.635",
+   "supports": "160 Lancasters of No. 3 Group on the yards at Ludwigshafen",
+   "claims": {
+    "date": "1945-01-05",
+    "place": "Ludwigshafen",
+    "force": "RAF Bomber Command",
+    "aircraft": "Lancaster",
+    "aircraftCount": 160,
+    "target": "railway yards"
+   }
+  }
+ ],
+ "rating": "disputed",
+ "why": "All agree on day, force and yard as target, but two sources say Mannheim and two Ludwigshafen.",
+ "searched": [
+  "Bomber Command 5/6 January 1945 Mannheim OR Ludwigshafen marshalling yard Lancasters daylight 3 Group"
+ ],
+ "researched": "2026-12-26"
+}

@@ -1,0 +1,84 @@
+{
+ "eventIds": [
+  "thor-1944-09-08-7249"
+ ],
+ "date": "1944-09-08",
+ "place": "Karlsruhe",
+ "short": "On 8 September 1944, 247 B-24s bombed the Karlsruhe marshalling yard with about 640 to 665 tons. One group bombed by radar; later photographs showed no hits on its aiming point. Where that group's bombs fell is not known.",
+ "long": "Day and target are certain, and the numbers agree well. The Combat Chronology has 247 of 300 B-24s on the Karlsruhe marshalling yard [1]. THOR has 243, with 491 t of high explosive and 149 t of incendiaries [2]. The American Air Museum has 664.7 tons on the yards [4]. The shorter chronology mentions a marshalling yard in the Rhineland for that day, without its name [3].\n\nThe accounts differ on how the bombs were aimed. The Combat Chronology says that the main targets of the day were attacked by sight [1]. The 392nd Bomb Group bombed Karlsruhe by radar. Thirty-three of its aircraft dropped 380 bombs of 500 pounds. The crews thought the result was good, but later photographs showed no hits on the aiming point. One more of its aircraft bombed Ludwigshafen together with a group of B-17s [5].\n\nFor possible ordnance this means that at least one group's 500-pound bombs landed somewhere other than the yard. The page does not say where, and no local account of the day was found in this run. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: Combat Chronology 247, THOR 243.",
+  "Tonnage: THOR 640 t, American Air Museum 664.7 T.",
+  "Method: by sight in the Combat Chronology, by radar at the 392nd Bomb Group."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1551",
+   "supports": "247 of 300 B-24s on the Karlsruhe marshalling yard",
+   "page": "1551"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-08-7249",
+   "supports": "243 B-24s, 491 t and 149 t on the yard"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 487",
+   "supports": "A marshalling yard in the Rhineland among the targets",
+   "page": "487"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission 611",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://americanairmuseum.com/mission/318",
+   "supports": "664.7 T on the Karlsruhe marshalling yards",
+   "claims": {
+    "date": "1944-09-08",
+    "place": "Karlsruhe",
+    "force": "Eighth AF",
+    "tons": 664.7,
+    "target": "marshalling yard"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "392nd Bomb Group, mission 163",
+   "publisher": "392nd Bomb Group Memorial Association",
+   "origin": "392nd Bomb Group records",
+   "url": "https://b24.net/MM090844.htm",
+   "supports": "33 aircraft, 380 bombs of 500 lb by radar, no hits on the aiming point",
+   "claims": {
+    "date": "1944-09-08",
+    "place": "Karlsruhe",
+    "aircraft": "B-24",
+    "aircraftCount": 33
+   },
+   "quote": "later photos showed no hits on the MPI"
+  }
+ ],
+ "rating": "strong",
+ "why": "Combat Chronology, THOR, the museum and a unit record agree on day and place, three of them on the target.",
+ "searched": [
+  "8 September 1944 Karlsruhe marshalling yard B-24 bomb group mission 2nd Bomb Division results Luftangriff"
+ ],
+ "researched": "2026-12-26"
+}

@@ -1,0 +1,106 @@
+{
+ "eventIds": [
+  "thor-1944-11-05-8030",
+  "thor-1944-11-05-8031"
+ ],
+ "date": "1944-11-05",
+ "place": "Homburg (Saar)",
+ "short": "On 5 November 1944 medium bombers of the US Ninth Air Force attacked an ordnance depot at Homburg in the Saar, about 24 km north-east of Saarbrücken. Both US chronologies misprint the town as Hamburg. KAMI's point near Tuttlingen is wrong by about 200 km.",
+ "long": "THOR has two records for Homburg on this day: an ammunition dump with 564 t and the marshalling yard with 128 t of high explosive [1]. The history of the 397th Bomb Group settles which Homburg it was. On the day after its attack of 4 November it followed a radar pathfinder to the ordnance depot at Homburg, fifteen miles north-east of Saarbrücken. The depot held ammunition for the German divisions at Luxembourg, Metz and Belfort [4].\n\nBoth US chronologies report 160 B-26s and A-20s that day against ammunition, ordnance and supply depots 'at Hamburg' [2][3]. The target types are the same, and the mediums of the Ninth Air Force were supporting the front in the west. This is almost certainly a misprint for Homburg. KAMI therefore also holds a wrong event for Hamburg (cart-1944-11-05-2103-1), which is this attack.\n\nKAMI's point at 47.93, 8.93 lies near Tuttlingen; Homburg (Saar) station is at 49.33, 7.34 [5]. Other THOR records named Homburg use the same wrong point and should be checked.\n\nThe page gives no number of aircraft, bomb type or result for the group [4]. Bombing behind a pathfinder points to cloud, so hits away from the depot are possible. Where the depot lay is not stated. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Place: THOR and the 397th Bomb Group say Homburg; both chronologies say Hamburg.",
+  "Position: KAMI's point is near Tuttlingen, about 200 km from Homburg (Saar).",
+  "Aircraft: unknown in THOR, 160 in the chronologies."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 49.3278,
+   "lon": 7.3369,
+   "precision": "town",
+   "why": "The unit history names Homburg, fifteen miles north-east of Saarbrücken; the point is the main station of that town.",
+   "sources": [
+    4,
+    5
+   ]
+  },
+  {
+   "field": "aircraftCount",
+   "to": 160,
+   "why": "Both chronologies give 160 for the depots at 'Hamburg', which are the depots at Homburg.",
+   "sources": [
+    2,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-11-05-8030, thor-1944-11-05-8031",
+   "supports": "Ammunition dump and marshalling yard at Homburg, medium bombers"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1343",
+   "supports": "160 B-26s and A-20s on ammunition, ordnance and supply depots, printed as Hamburg",
+   "page": "1343"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 535",
+   "supports": "Same report, printed as Hamburg",
+   "page": "535"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "397th Bomb Group history 1944",
+   "publisher": "B26.com, 397th Bomb Group",
+   "origin": "397th Bomb Group history",
+   "url": "https://www.b26.com/page/397th_bomb_group_history/397_Group_History_1944.pdf",
+   "supports": "Ordnance depot at Homburg near Saarbrücken, pathfinder attack",
+   "claims": {
+    "date": "1944-11-05",
+    "place": "Homburg (Saar)",
+    "force": "397th Bomb Group",
+    "target": "ordnance depot"
+   },
+   "quote": "attacked the ordnance depot at Homburg"
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Homburg (Saar) Hauptbahnhof",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Homburg_(Saar)_Hbf",
+   "supports": "Coordinates of the station",
+   "claims": {
+    "place": "Homburg (Saar)",
+    "lat": 49.32778,
+    "lon": 7.33694
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and a unit history independently name Homburg and a depot on this day; the chronologies match in everything but one letter.",
+ "searched": [
+  "5 November 1944 Homburg ammunition dump marshalling yard Ninth Air Force B-26 bomb group mission Saar",
+  "Homburg Saar Luftangriff 5. November 1944 Bahnhof Munitionslager Bomben",
+  "Homburg Germany ammunition dump 5 November 1944 B-26 Marauder 9th Bombardment Division 397th Bomb Group"
+ ],
+ "researched": "2026-12-26"
+}

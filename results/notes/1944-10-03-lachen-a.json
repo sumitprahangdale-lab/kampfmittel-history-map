@@ -1,0 +1,78 @@
+{
+ "eventIds": [
+  "thor-1944-10-03-7608"
+ ],
+ "date": "1944-10-03",
+ "place": "Lachen-Speyerdorf airfield",
+ "short": "On 3 October 1944 about 111 B-24s bombed the airfield of Lachen-Speyerdorf near Neustadt an der Weinstraße by sight. THOR's 330 aircraft and 882 tons are about three times too high. No local account of the damage was found.",
+ "long": "Day and target are well supported. The Combat Chronology has 338 B-24s sent to Gaggenau and Lachen/Speyerdorf. Of these, 111 hit Lachen/Speyerdorf, 30 the Speyer airfield and 2 more Lachen as a target of opportunity; the attack was visual [1]. The shorter chronology only speaks of an airfield in the Karlsruhe area for that day [3].\n\nTHOR has 330 B-24s with 480 t of high explosive and 402 t of incendiaries [2]. Its aircraft number is almost three times 111. The other records of that day in THOR show the same pattern, so the true load was probably near 160 t of high explosive and 134 t of incendiaries. That is a calculation, not a figure from a source.\n\nThe American Air Museum page for the mission lists Lachen, but only the 5 tons of the target of opportunity; several of its entries carry no name [4]. Bombs also fell on the Speyer airfield, about 15 km to the east, on the same mission [1][4]. No source opened says how the bombs were spread over the airfield. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: THOR 330, Combat Chronology 111 (and 2 on Lachen as a target of opportunity).",
+  "Tonnage: the American Air Museum shows only 5 T under the name Lachen; THOR 882 t."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 111,
+   "why": "Combat Chronology; THOR is almost exactly three times this number.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1444",
+   "supports": "111 of 338 B-24s on Lachen/Speyerdorf, visual; 2 on Lachen, 30 on Speyer airfield",
+   "page": "1444"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-10-03-7608",
+   "supports": "Day, B-24s, airfield, kinds of bombs"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 509",
+   "supports": "An airfield in the Karlsruhe area among the assigned targets",
+   "page": "509"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission 662",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://americanairmuseum.com/mission/371",
+   "supports": "Lachen and the Speyer airfield among the targets",
+   "claims": {
+    "date": "1944-10-03",
+    "place": "Lachen",
+    "force": "Eighth AF",
+    "tons": 5,
+    "target": "transportation target"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Combat Chronology and THOR agree on day, place, aircraft type and target; the museum page names Lachen too.",
+ "searched": [
+  "3 October 1944 Lachen-Speyerdorf airfield B-24 bomb group mission fragmentation 8th Air Force",
+  "Flugplatz Lachen-Speyerdorf Bombenangriff 3. Oktober 1944 Neustadt Weinstraße Luftangriff",
+  "\"Lachen\" Speyerdorf airfield October 1944 458th OR 466th OR 467th bomb group Liberators"
+ ],
+ "researched": "2026-12-26"
+}

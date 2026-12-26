@@ -1,0 +1,110 @@
+{
+ "eventIds": [
+  "thor-1945-02-25-10067"
+ ],
+ "date": "1945-02-25",
+ "place": "Schwäbisch Hall-Hessental airfield",
+ "short": "THOR's 'Schwabisch' is the airfield Schwäbisch Hall-Hessental. On 25 February 1945, 93 B-24s bombed it with about 249 tons. THOR's 357 aircraft and 846 tons are far too high. KAMI already has this attack in a second record, at the right place.",
+ "long": "Day and target are certain. The Combat Chronology has 368 B-24s sent to Aschaffenburg and to two airfields, Giebelstadt (96) and Schwäbisch Hall (93) [1]. The American Air Museum gives the same 93 aircraft and 249 tons for Schwäbisch Hall [3]. The 458th Bomb Group lists the target for one of its lead crews that day [4].\n\nTHOR has 357 aircraft with 702 t of high explosive and 144 t of incendiaries under the cut-off name 'Schwabisch' [2]. That is more than three times the museum figures. Its split does show that both high explosive and incendiaries were used.\n\nKAMI holds the same attack twice: this THOR record, and a record from the chronology with 93 B-24s placed at Hessental. The THOR point lies about 14 km east of the airfield. The two should be read as one attack.\n\nA wiki page speaks of 53 civilians killed in the town on this day [5]. It gives no source, and it does not mention the airfield, so this is a lead only. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: THOR 357, Combat Chronology and American Air Museum 93.",
+  "Tonnage: THOR 846 t, American Air Museum 249 T.",
+  "Position: KAMI's THOR point is about 14 km east of the airfield."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 49.118,
+   "lon": 9.783,
+   "precision": "site",
+   "why": "All sources mean the airfield Schwäbisch Hall-Hessental. The coordinates are those KAMI already uses for this airfield in its other record of the same attack.",
+   "sources": [
+    1,
+    3
+   ]
+  },
+  {
+   "field": "aircraftCount",
+   "to": 93,
+   "why": "Combat Chronology and American Air Museum agree.",
+   "sources": [
+    1,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 524",
+   "supports": "93 B-24s on the Schwäbisch Hall airfield",
+   "page": "524"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-25-10067",
+   "supports": "Day, B-24s, airfield, kinds of bombs"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "8th Air Force mission 847",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://www.americanairmuseum.com/mission/561?page=0",
+   "supports": "93 aircraft, 249 T on the airfield",
+   "claims": {
+    "date": "1945-02-25",
+    "place": "Schwäbisch Hall",
+    "force": "Eighth AF",
+    "aircraft": "B-24",
+    "aircraftCount": 93,
+    "tons": 249,
+    "target": "airfield"
+   },
+   "quote": "airfields at Giebelstadt and Schwebisch-Hall"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Chimples crew, 755th Squadron",
+   "publisher": "458th Bombardment Group (H)",
+   "origin": "458th Bomb Group records",
+   "url": "https://458bg.com/?p=1786",
+   "supports": "Schwäbisch Hall as target of mission 189",
+   "claims": {
+    "date": "1945-02-25",
+    "place": "Schwäbisch Hall",
+    "aircraft": "B-24"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Bombing of Schwäbisch Hall in World War II",
+   "publisher": "Military Wiki (Fandom)",
+   "origin": "Wikipedia, no source given",
+   "url": "https://military-history.fandom.com/wiki/Bombing_of_Schw%C3%A4bisch_Hall_in_World_War_II",
+   "supports": "53 civilians killed on this day (lead only)",
+   "claims": {
+    "date": "1945-02-25",
+    "place": "Schwäbisch Hall"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Combat Chronology, museum mission data, THOR and a unit page agree on day and target.",
+ "searched": [
+  "25 February 1945 Schwäbisch Hall Hessental airfield B-24 bomb group mission Me 262 results",
+  "Windmüller Das Ende des 2. Weltkrieges in Schwäbisch Hall Fliegerhorst Hessental 25. Februar 1945 22. März 1945 Bomben"
+ ],
+ "researched": "2026-12-26"
+}

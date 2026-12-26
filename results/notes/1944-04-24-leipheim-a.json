@@ -1,0 +1,119 @@
+{
+ "eventIds": [
+  "thor-1944-04-24-6322",
+  "cart-1944-04-24-1390-5"
+ ],
+ "date": "1944-04-24",
+ "place": "Leipheim airfield",
+ "short": "On 24 April 1944, 98 B-24s bombed the airfield at Leipheim by sight. THOR's 291 aircraft and 675 tons are three times too high. One group dropped 1,352 bombs of 100 pounds and reported the hangars destroyed.",
+ "long": "Day and target are certain. The Combat Chronology has 230 B-24s sent to bomb airfields: 120 hit Gablingen and 98 Leipheim [1]. The shorter chronology names Leipheim among the targets too [3]. The page of the 445th Bomb Group, which flew to Gablingen, repeats the number of 98 [5].\n\nTHOR has 291 B-24s with 540 t of high explosive and 135 t of incendiaries [2]. That is three times 97 aircraft, so the true load was probably near 180 t of high explosive and 45 t of incendiaries. This is a calculation, not a figure from a source.\n\nThe 392nd Bomb Group had Leipheim as its main target. Twenty-six of its aircraft took off. The group bombed by sight, counted 1,352 bombs of 100 pounds on the target, and reported hangars and the buildings around them wiped out [4]. For possible ordnance this means a very large number of small bombs around the hangars.\n\nNo German account of the day was found. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: THOR 291, Combat Chronology 98.",
+  "Position: KAMI's point is at the town; the air base lies about 1.5 km to the north-east."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 48.44,
+   "lon": 10.2361,
+   "precision": "site",
+   "why": "The target was the airfield, not the town; these are the coordinates of the Leipheim air base.",
+   "sources": [
+    4,
+    6
+   ]
+  },
+  {
+   "field": "aircraftCount",
+   "to": 98,
+   "why": "Combat Chronology; THOR is about three times this number.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 76",
+   "supports": "98 B-24s on the Leipheim airfield",
+   "page": "76"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-04-24-6322",
+   "supports": "Day, B-24s, airfield, kinds of bombs"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 366",
+   "supports": "Leipheim among the airfields and works attacked",
+   "page": "366"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "392nd Bomb Group, mission 71",
+   "publisher": "392nd Bomb Group Memorial Association",
+   "origin": "392nd Bomb Group records",
+   "url": "https://www.b24.net/MM042444.htm",
+   "supports": "1,352 bombs of 100 lb, visual, hangars destroyed",
+   "claims": {
+    "date": "1944-04-24",
+    "place": "Leipheim",
+    "aircraft": "B-24",
+    "target": "airfield"
+   },
+   "quote": "Bombing was conducted visually with excellent results"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Mission 57, 24 April 1944",
+   "publisher": "445th Bomb Group",
+   "origin": "USAAF Combat Chronology",
+   "url": "https://445bg.org/mission-57.html",
+   "supports": "98 aircraft on Leipheim, 120 on Gablingen",
+   "claims": {
+    "date": "1944-04-24",
+    "place": "Leipheim",
+    "force": "Eighth AF",
+    "aircraft": "B-24",
+    "aircraftCount": 98,
+    "target": "airfield"
+   }
+  },
+  {
+   "n": 6,
+   "tier": "D",
+   "title": "Leipheim: Air Base",
+   "publisher": "mil-airfields.de",
+   "origin": "mil-airfields.de",
+   "url": "https://mil-airfields.de/de/leipheim.htm",
+   "supports": "Coordinates of the air base",
+   "claims": {
+    "place": "Leipheim",
+    "lat": 48.44,
+    "lon": 10.2361
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Combat Chronology, THOR and a unit record agree on day, place and target.",
+ "searched": [
+  "Fliegerhorst Leipheim Bombenangriff 24. April 1944 19. März 1945 9. April 1945 Messerschmitt Werk zerstört Tote"
+ ],
+ "researched": "2026-12-26"
+}

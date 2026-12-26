@@ -1,0 +1,90 @@
+{
+ "eventIds": [
+  "thor-1944-09-13-7397"
+ ],
+ "date": "1944-09-13",
+ "place": "Ulm",
+ "short": "On 13 September 1944 about 65 B-24s bombed a munitions dump at Ulm by sight, with about 161 tons. THOR names the Magirus works instead and has 272 aircraft and 652 tons, about four times as much.",
+ "long": "Day and town are certain; the exact target is not. The Combat Chronology has 342 B-24s sent to the airfield Schwäbisch Hall (65), a munitions dump at Ulm (65) and Weissenhorn (45), bombing by sight [1]. The American Air Museum also calls the target at Ulm a munitions dump and gives 161 tons [4]. The shorter chronology lists an ordnance depot among the targets of that day, without a place [3].\n\nTHOR names the Magirus works, with 272 B-24s, 468 t of high explosive, 172 t of incendiaries and 12 t of fragmentation bombs [2]. Its totals are about four times those of the other two sources, so the records seem to be counted four times. The true load would then be near 117 t of high explosive, 43 t of incendiaries and 3 t of fragmentation bombs. This is a calculation, not a figure from a source.\n\nIt stays open whether the bombs fell on a depot, on the vehicle works, or on both. No source opened says where the munitions dump lay, and no local account was found. The place should therefore be read as Ulm in general, not as one works. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Target: THOR Magirus works; Combat Chronology and American Air Museum a munitions dump.",
+  "Aircraft: THOR 272, Combat Chronology 65.",
+  "Tonnage: THOR 652 t, American Air Museum 161 T."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 65,
+   "why": "Combat Chronology; THOR is about four times higher in aircraft and tonnage.",
+   "sources": [
+    1,
+    4
+   ]
+  },
+  {
+   "field": "targetType",
+   "to": "depot",
+   "why": "The Combat Chronology and the museum name a munitions dump; only THOR names the Magirus works.",
+   "sources": [
+    1,
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1563",
+   "supports": "65 B-24s on a munitions dump at Ulm, visual",
+   "page": "1563"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-13-7397",
+   "supports": "Day, B-24s, kinds of bombs; Magirus works as target"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 492",
+   "supports": "Ordnance depot among the targets, no place given",
+   "page": "492"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission 628",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://www.americanairmuseum.com/mission/335?page=4",
+   "supports": "161 T on a munitions dump at Ulm",
+   "claims": {
+    "date": "1944-09-13",
+    "place": "Ulm",
+    "force": "Eighth AF",
+    "aircraft": "B-24",
+    "aircraftCount": 65,
+    "tons": 161,
+    "target": "munitions dump"
+   },
+   "quote": "a munitions dump at Ulm (65)"
+  }
+ ],
+ "rating": "disputed",
+ "why": "The sources agree on day and town but contradict each other on the target.",
+ "searched": [
+  "13 September 1944 Ulm ordnance depot B-24 bomb group mission ammunition dump Magirus Weissenhorn"
+ ],
+ "researched": "2026-12-26"
+}

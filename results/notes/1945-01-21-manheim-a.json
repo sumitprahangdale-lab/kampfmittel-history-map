@@ -1,0 +1,85 @@
+{
+ "eventIds": [
+  "thor-1945-01-21-9261"
+ ],
+ "date": "1945-01-21",
+ "place": "Mannheim",
+ "short": "On 21 January 1945 about 254 B-17s bombed the Mannheim marshalling yard by radar; others hit the Lanz vehicle works and the Rhine bridges. German reports count 2,500 to 3,000 high-explosive and 60,000 stick incendiary bombs, and heavy damage to the town hall and local court.",
+ "long": "Day and target are certain. The Combat Chronology has 254 B-17s on the marshalling yard, 21 on the Lanz military vehicle factory and 16 on the road and rail bridges, with three more on the vehicle works and one B-24 on Mannheim from other forces. The bombs were aimed by radar [1]. The shorter chronology names the same targets [3].\n\nTHOR agrees almost exactly for the yard: 246 aircraft with 554 t of high explosive and 170 t of incendiaries [2]. The regional attack list has 282 aircraft and 825 short tons for yard, Lanz works and bridge together [4]. The American Air Museum page lists the same targets without numbers [5].\n\nThe attack list quotes two German counts: 3,000 high-explosive, 60,000 stick and 200 liquid incendiary bombs, or 2,500 high-explosive bombs. Town hall and local court were heavily damaged, several police precincts moderately [4]. So bombs also fell in the built-up city and not only on the yard. This fits bombing by radar.\n\nTHOR books the hits on the Lanz works and the bridge as separate records, which KAMI lists on their own. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Aircraft on the yard: THOR 246, Combat Chronology 254; attack list 282 for all three targets together.",
+  "High-explosive bombs: 3,000 in one German report, 2,500 in another."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 705",
+   "supports": "254 B-17s on the yard, 21 on Lanz, 16 on the bridges, radar bombing",
+   "page": "705"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-21-9261",
+   "supports": "246 aircraft, 554 t and 170 t on the yard"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 602",
+   "supports": "Vehicle plant, bridge and marshalling yard at Mannheim",
+   "page": "602"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "Mull & Partner for the City of Mannheim",
+   "origin": "Mull & Partner attack list (USSBS data, Stadtarchiv Mannheim, German wartime reports)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "282 aircraft, 825 short tons, German bomb counts and damage",
+   "claims": {
+    "date": "1945-01-21",
+    "place": "Mannheim",
+    "force": "Eighth AF",
+    "aircraftCount": 282,
+    "tons": 825,
+    "target": "marshalling yard, Lanz works and railway bridge"
+   },
+   "quote": "Abwurf von 2500 Sprb.",
+   "page": "annex, attack list"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "8th Air Force mission 803",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://americanairmuseum.com/mission/513",
+   "supports": "Mannheim yards, bridges and Lanz vehicle plant as targets",
+   "claims": {
+    "date": "1945-01-21",
+    "place": "Mannheim",
+    "force": "Eighth AF",
+    "target": "marshalling yards, bridges, vehicle plant"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Combat Chronology, THOR and German reports in the attack list agree on day, place and target.",
+ "searched": [
+  "8th Air Force mission 21 January 1945 Mannheim marshalling yard 1st Air Division bomb group Micro-H results"
+ ],
+ "researched": "2026-12-26"
+}

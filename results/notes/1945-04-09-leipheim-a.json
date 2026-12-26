@@ -1,0 +1,102 @@
+{
+ "eventIds": [
+  "thor-1945-04-09-11277"
+ ],
+ "date": "1945-04-09",
+ "place": "Leipheim airfield",
+ "short": "On 9 April 1945, 88 B-24s bombed the airfield at Leipheim, one of ten jet airfields in southern Germany attacked that day. THOR's 264 aircraft and 615 tons are exactly three times too high. No account of the damage was found.",
+ "long": "Day and target are certain. The Combat Chronology has 402 B-24s sent to the airfields Lechfeld (109), Memmingen (96), Leipheim (88) and Landsberg [1]. The shorter chronology sums them up as ten airfields used by jets [3]. The American Air Museum lists the Leipheim airfield among the targets and speaks of ten airfields around Munich [4].\n\nTHOR has 264 B-24s with 537 t of high explosive and 78 t of incendiaries [2]. That is exactly three times 88 aircraft. The true load was therefore probably near 179 t of high explosive and 26 t of incendiaries. This is a calculation, not a figure from a source.\n\nThe unit pages opened for that day deal with other airfields. No source opened describes where on the airfield the bombs fell, what sizes they were, or how much was destroyed. Leipheim had been bombed by sight only three weeks earlier, on 19 March, so finds there cannot be tied to one day without more evidence. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: THOR 264, Combat Chronology 88 (exactly one third).",
+  "Position: KAMI's point is at the town; the air base lies about 1.5 km to the north-east."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 48.44,
+   "lon": 10.2361,
+   "precision": "site",
+   "why": "The target was the airfield, not the town; these are the coordinates of the Leipheim air base.",
+   "sources": [
+    4,
+    5
+   ]
+  },
+  {
+   "field": "aircraftCount",
+   "to": 88,
+   "why": "Combat Chronology; THOR is exactly three times this number.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 108",
+   "supports": "88 B-24s on the Leipheim airfield",
+   "page": "108"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-09-11277",
+   "supports": "Day, B-24s, airfield, kinds of bombs"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 671",
+   "supports": "Ten jet airfields bombed",
+   "page": "671"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission 935",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://americanairmuseum.com/mission/1055?page=1",
+   "supports": "Leipheim airfield among the targets",
+   "claims": {
+    "date": "1945-04-09",
+    "place": "Leipheim",
+    "force": "Eighth AF",
+    "target": "airfield"
+   },
+   "quote": "hammered ten airfields in the vicinity of Munich"
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Leipheim: Air Base",
+   "publisher": "mil-airfields.de",
+   "origin": "mil-airfields.de",
+   "url": "https://mil-airfields.de/de/leipheim.htm",
+   "supports": "Coordinates of the air base",
+   "claims": {
+    "place": "Leipheim",
+    "lat": 48.44,
+    "lon": 10.2361
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Combat Chronology, THOR and the museum agree on day, place and target.",
+ "searched": [
+  "Leipheim airfield 19 March 1945 OR 9 April 1945 B-24 bomb group mission Me 262 Liberator results",
+  "Leipheim Fliegerhorst Geschichte Bombenangriffe 1944 1945 Me 262 Kampfmittel Konversion Areal Pro"
+ ],
+ "researched": "2026-12-26"
+}
