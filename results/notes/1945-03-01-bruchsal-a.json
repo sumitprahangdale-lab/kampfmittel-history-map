@@ -1,0 +1,76 @@
+{
+ "eventIds": [
+  "thor-1945-03-01-10148",
+  "1945-03-01-bruchsal-marshalling-yard"
+ ],
+ "date": "1945-03-01",
+ "place": "Bruchsal",
+ "short": "On 1 March 1945 about 115 B-17s aimed at the Bruchsal railway junction and destroyed most of the town centre. The raid lasted some 40 minutes. A local historian counts 895 high-explosive bombs and almost 50,000 incendiaries; at least 782 people died.",
+ "long": "The US chronology has 115 B-17s on the Bruchsal marshalling yard [1], THOR 114 with 228 t of high explosive and 114 t of incendiaries [2]. A detailed article by Hubert Bläsi counts 116 aircraft of the 1st Air Division in three groups [3].\n\nThe three groups had different aiming points along the railway: the Büchenau bridge, the tracks beside the station building and the underpass at Rheinstraße. The first bombs fell shortly before 14:00, later ones at 14:13 and 14:35. The bombs reached far into the town: Kaiserstraße, Damianstor, Schlossstraße, Schönbornstraße, the town hall and the railway signal works in Rheinstraße are named as hit [3].\n\nThe article gives 895 high-explosive bombs and almost 50,000 stick incendiaries. A photograph in it shows one aircraft's load of eight 500-pound high-explosive bombs and two 500-pound incendiary containers. By the end of 1945 the registry had recorded 782 deaths and about 150 people were still missing; the author assumes at least 1,000 dead [3].\n\nIn terms of area, the railway from the Büchenau bridge to the Rheinstraße underpass and the whole centre have to be regarded as hit. The article mentions neither fuzes nor duds, which does not mean there were none.",
+ "disagreements": [
+  "Aircraft: 114 (THOR), 115 (chronology), 116 (local history).",
+  "Dead: 782 registered, at least 1,000 estimated."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1079",
+   "supports": "115 B-17s on the marshalling yard, mostly by radar",
+   "page": "1079"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-01-10148",
+   "supports": "114 B-17s, 228 t and 114 t"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Die Zerstörung Bruchsals im Zweiten Weltkrieg (Hubert Bläsi)",
+   "publisher": "Badische Landesbibliothek, regionalia",
+   "origin": "local history by H. Bläsi",
+   "url": "https://regionalia.blb-karlsruhe.de/files/21691/BLB_Blaesi_Zerstoerung_Bruchsals.pdf",
+   "supports": "aiming points, times, streets, bomb numbers, dead",
+   "page": "276-285",
+   "quote": "fast totale Zerstörung der Innenstadt",
+   "claims": {
+    "date": "1945-03-01",
+    "place": "Bruchsal",
+    "force": "Eighth AF",
+    "aircraft": "B-17",
+    "aircraftCount": 116,
+    "target": "railway junction"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission 857",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission database",
+   "url": "https://www.americanairmuseum.com/archive/mission/857?page=5",
+   "supports": "Bruchsal marshalling yards among the targets",
+   "claims": {
+    "date": "1945-03-01",
+    "place": "Bruchsal",
+    "force": "Eighth AF",
+    "target": "marshalling yards"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Chronology, THOR and a detailed local history agree on day, place, target and number.",
+ "searched": [
+  "Bruchsal Luftangriff 1. März 1945 Bahnhof Bomben Tote B-17 vollständig zerstört Innenstadt"
+ ],
+ "researched": "2026-12-27"
+}

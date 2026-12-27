@@ -1,0 +1,82 @@
+{
+ "eventIds": [
+  "thor-1943-11-17-5432"
+ ],
+ "date": "1943-11-17",
+ "place": "Mannheim and Ludwigshafen",
+ "short": "In the night of 17 to 18 November 1943 about 80 RAF pathfinder bombers attacked blind by radar. The aim was Mannheim or the I.G. Farben works at Ludwigshafen, sources differ. In Mannheim 15 mines, 61 high-explosive bombs and about 1,100 incendiaries were counted.",
+ "long": "THOR has 75 Lancasters on the city area of Mannheim with 345 t of high explosive [2]. The operations ledger of 156 Squadron records the order: target Mannheim, blind bombing with the H2S radar, a force of seventy-odd aircraft plus pathfinders, zero hour 20:00 [1].\n\nThe attack list for the Mannheim region quotes local reports of bombs between 20:00 and 20:26. They count 40 to 50 aircraft, 15 mines, 61 high-explosive bombs, 1,000 stick incendiaries and 100 phosphorus bombs, with houses destroyed [3].\n\nA private copy of the Bomber Command diary names Ludwigshafen as the target, with 66 Lancasters and 17 Halifaxes of 8 Group, no target markers, and the belief that the I.G. Farben works were hit [4]. The two towns face each other across the Rhine, so both statements can be true for one raid.\n\nThe locally counted bombs are far fewer than THOR's tonnage suggests. The rest may have fallen in Ludwigshafen or outside. The larger raid on the following night, 18 to 19 November, is a separate event. No source names fuzes or duds.",
+ "disagreements": [
+  "Target: Mannheim in the squadron ledger and THOR, Ludwigshafen in the copy of the Bomber Command diary.",
+  "Aircraft: THOR 75 Lancasters, the diary copy 66 Lancasters and 17 Halifaxes, local reports 40 to 50."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Operational Record ledger (156 Squadron)",
+   "publisher": "IBCC Digital Archive",
+   "origin": "156 Squadron operations ledger",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/19703",
+   "supports": "target, radar method, zero hour",
+   "page": "156-157",
+   "quote": "156 required for target MANNHEIM 'B'",
+   "claims": {
+    "date": "1943-11-17",
+    "place": "Mannheim",
+    "force": "RAF Bomber Command"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1943-11-17-5432",
+   "supports": "75 Lancasters, city area, 345 t"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim (list by Mull & Partner, 2012)",
+   "origin": "Mannheim attack list (Stadtarchiv Mannheim, Mehner reports, Bundesarchiv)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "time, 15 mines, 61 high-explosive bombs, 1,000 stick and 100 phosphorus bombs",
+   "page": "annex, attack list",
+   "claims": {
+    "date": "1943-11-17",
+    "place": "Mannheim",
+    "aircraftCount": 75,
+    "tons": 345,
+    "target": "city area"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bomber Command missions (private copy)",
+   "publisher": "Fred Vogels (private site)",
+   "origin": "RAF Bomber Command campaign diary",
+   "url": "https://www.backtonormandy.org/the-history/air-force-operations/airplanes-allies-and-axis-lost/lancaster/68306-RAF50568.html",
+   "supports": "83 aircraft, H2S, Ludwigshafen and I.G. Farben",
+   "claims": {
+    "date": "1943-11-17",
+    "place": "Ludwigshafen",
+    "force": "RAF Bomber Command",
+    "aircraft": "Lancaster, Halifax",
+    "aircraftCount": 83,
+    "target": "I.G. Farben works"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "A squadron ledger, THOR and local reports agree on night and place; only the exact aim differs.",
+ "searched": [
+  "17/18 November 1943 Mannheim Ludwigshafen 83 Lancasters H2S no target indicators Pathfinder raid",
+  "Mannheim Luftangriffe Liste 19./20. Mai 1942 17./18. November 1943 27. Mai 1944 21. Januar 1945 Luftbildauswertung"
+ ],
+ "researched": "2026-12-27"
+}

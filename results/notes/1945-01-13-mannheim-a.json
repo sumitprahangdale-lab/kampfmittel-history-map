@@ -1,0 +1,90 @@
+{
+ "eventIds": [
+  "thor-1945-01-13-9119",
+  "1945-01-13-mannheim-bridge",
+  "1945-01-13-mannheim-transport"
+ ],
+ "date": "1945-01-13",
+ "place": "Mannheim",
+ "short": "On 13 January 1945 B-17s attacked the Rhine railway and road bridges at Mannheim by sight, 76 aircraft in the US chronology, 107 with 314 t in THOR. Local reports count about 500 bombs, three of them duds. Main station and district heating plant were hit too.",
+ "long": "The US chronology has 76 B-17s bombing the railway and road bridges at Mannheim visually, within a force of 315 sent against several Rhine bridges [1]. THOR has 107 B-17s with 314 t of high explosive [2], and the attack list for the Mannheim region repeats these figures [3].\n\nThe local reports in that list call it a heavy attack in winter cold, with five mines and 500 high-explosive bombs, three of which did not explode. Besides the Rhine bridge they name the main station and the district heating plant as hit [3].\n\nThe raid did not bring the bridges down. German engineers blew up the bridges between Mannheim and Ludwigshafen on 20 March 1945 [4]. In addition, 45 P-51s flew a fighter-bomber mission the same day against targets at Mannheim, Trier and elsewhere [1]; no source says what they hit in Mannheim.\n\nBombs aimed at a bridge can lie on both banks and in the river. The three duds are what was noticed at the time, not a complete count.",
+ "disagreements": [
+  "Aircraft: chronology 76, THOR and Mannheim list 107."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 688-689",
+   "supports": "76 B-17s on the bridges, visual; 45 P-51s against Mannheim, Trier and others",
+   "page": "688-689"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-13-9119",
+   "supports": "107 B-17s, bridge, 314 t"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim (list by Mull & Partner, 2012)",
+   "origin": "Mannheim attack list (Stadtarchiv Mannheim, Mehner reports, Bundesarchiv)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "107 aircraft, 314 short tons, about 500 bombs, 3 duds, station and heating plant hit",
+   "page": "annex, attack list",
+   "claims": {
+    "date": "1945-01-13",
+    "place": "Mannheim",
+    "force": "Eighth AF",
+    "aircraftCount": 107,
+    "tons": 314,
+    "target": "railway bridge"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Vor 75 Jahren - Die Zerstörung der Rheinbrücken zwischen Karlsruhe und Mannheim, Teil 1 (Ulrich Boeyng)",
+   "publisher": "Badische Heimat 2/3, 2020",
+   "origin": "U. Boeyng, bridge history",
+   "url": "https://regionalia.blb-karlsruhe.de/files/20395/BLB_Boeyng_Rheinbruecken_Karlsruhe_Mannheim.pdf",
+   "supports": "bridges blown up on 20 March 1945",
+   "page": "355, 359",
+   "claims": {
+    "place": "Mannheim-Ludwigshafen",
+    "target": "Rhine bridges"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "8th Air Force mission 791",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission database",
+   "url": "https://americanairmuseum.com/mission/501",
+   "supports": "Mannheim rail bridge among the targets",
+   "claims": {
+    "date": "1945-01-13",
+    "place": "Mannheim",
+    "force": "Eighth AF",
+    "target": "rail bridge"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Chronology, THOR and local reports agree on day and target.",
+ "searched": [
+  "Rheinbrücke Maximiliansau Maxau Bombenangriff 13. Januar 1945 B-17 Eisenbahnbrücke Zerstörung Rheinbrücken Karlsruhe Mannheim",
+  "Mannheim Luftangriffe Liste 19./20. Mai 1942 17./18. November 1943 27. Mai 1944 21. Januar 1945 Luftbildauswertung"
+ ],
+ "researched": "2026-12-27"
+}

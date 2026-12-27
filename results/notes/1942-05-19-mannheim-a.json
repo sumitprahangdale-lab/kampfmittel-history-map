@@ -1,0 +1,80 @@
+{
+ "eventIds": [
+  "thor-1942-05-19-4215"
+ ],
+ "date": "1942-05-19",
+ "place": "Mannheim",
+ "short": "RAF raid in the night of 19 to 20 May 1942. 197 bombers were sent and 11 were lost. Most bombing photographs showed forest or open country, and only a small part of the load fell in the city, mainly around the harbour.",
+ "long": "THOR has 168 aircraft on the city area with 103 t of high explosive and 261 t of incendiaries [1]. The attack list for the Mannheim region has 167 aircraft and the same tonnage, but its local reports speak of far less: about 40 aircraft, one mine, 15 high-explosive bombs and 1,500 incendiaries on the harbour and the airfield [3].\n\nA Halifax pilot who bombed at 01:49 from 16,000 feet recalled that his navigator doubted the flares were over Mannheim. His account, quoting the published war diaries, gives 197 aircraft sent and 11 lost, and says most photographs showed forest or open country [2]. A private copy of the Bomber Command diary adds that no more than about ten aircraft loads fell in the city, that some 600 incendiaries burnt out four small firms at the Rhine harbour, and that two firemen died [4].\n\nSo date and target are certain, but most of the tonnage did not land in Mannheim. It fell in the country around it, and no page opened says where. The point in the city is therefore misleading for most of the load. No source names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: THOR 168, Mannheim list 167, other sources 197 sent.",
+  "Bombs: 364 t in THOR, but only about 40 aircraft and 1,516 bombs counted locally."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1942-05-19-4215",
+   "supports": "168 aircraft, 103 t and 261 t, city area"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "19/20th May 1942 Target Mannheim",
+   "publisher": "IBCC Digital Archive",
+   "origin": "account of a 102 Squadron Halifax pilot, quoting the Bomber Command War Diaries",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/omeka/collections/document/40201",
+   "supports": "bombing time and height, 197 sent and 11 lost, photographs of open country",
+   "quote": "showed forests or open country",
+   "claims": {
+    "date": "1942-05-19",
+    "place": "Mannheim",
+    "force": "RAF Bomber Command",
+    "aircraftCount": 197
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim (list by Mull & Partner, 2012)",
+   "origin": "Mannheim attack list (Stadtarchiv Mannheim, Mehner reports, Bundesarchiv)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "167 aircraft, 364 short tons; local count of 15 high-explosive bombs, 1 mine and 1,500 incendiaries",
+   "page": "annex, attack list",
+   "claims": {
+    "date": "1942-05-19",
+    "place": "Mannheim",
+    "aircraftCount": 167,
+    "tons": 364,
+    "target": "city area"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bomber Command missions (private copy)",
+   "publisher": "Fred Vogels (private site)",
+   "origin": "RAF Bomber Command campaign diary",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/249663-bombercommand0761.html",
+   "supports": "aircraft types, ten loads in the city, harbour fires, two dead",
+   "claims": {
+    "place": "Mannheim",
+    "force": "RAF Bomber Command",
+    "aircraft": "Wellington, Stirling, Halifax, Hampden, Lancaster, Manchester",
+    "aircraftCount": 197
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, a crew account and the local attack list agree on night and target.",
+ "searched": [
+  "Bomber Command 19/20 May 1942 Mannheim 197 aircraft raid bombs forests Rhine light damage night raid report",
+  "Mannheim Luftangriffe Liste 19./20. Mai 1942 17./18. November 1943 27. Mai 1944 21. Januar 1945 Luftbildauswertung"
+ ],
+ "researched": "2026-12-27"
+}

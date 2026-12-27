@@ -1,0 +1,93 @@
+{
+ "eventIds": [
+  "thor-1945-04-01-11141"
+ ],
+ "date": "1945-04-01",
+ "place": "Vaihingen (which one is open)",
+ "short": "On 1 April 1945 the 320th Bombardment Group sent 59 B-26s against a barracks and depot area at Vaihingen. Which Vaihingen is not settled. KAMI's point is Vaihingen an der Enz, where two local studies mention no such raid; Stuttgart-Vaihingen is the other candidate.",
+ "long": "THOR lists B-26s on a depot at Vaihingen with 243 t of high explosive and 108 t of incendiaries [2]. The mission list of the 320th Bombardment Group names the target more exactly as a barracks and depot area and has four entries for the day: two of 27 aircraft and two small ones of two and three [1]. The Ninth Air Force flew no bomber missions that day because of the weather [3], so its records cannot help.\n\nNeither military source says which Vaihingen is meant. KAMI's point is the town on the Enz. A study of Vaihingen an der Enz from 1933 to 1945 covers the camp, the quarry site and the last days of the war, but the text read contains no air raid on the town [4]. A documentation on neighbouring Oberriexingen for the same weeks mentions none either [5]. A raid by nearly 60 medium bombers would be expected to appear there.\n\nThat makes Stuttgart-Vaihingen, about 24 km to the south-east, a serious possibility, but no page opened proves it. Until it is settled, neither place should be treated as clear. The group's mission record may show the aiming point. No source names bomb types or duds.",
+ "disagreements": [
+  "Place: KAMI has Vaihingen an der Enz; the sources only say Vaihingen, and local studies of the Enz town know no such raid."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 59,
+   "why": "Sum of the four entries in the group's mission list.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "B-26 320th Bomb Group 1945 Missions",
+   "publisher": "320th B.G. Reunion Association",
+   "origin": "mission records of the 320th Bombardment Group",
+   "url": "https://320thbg.org/1945_missions.html",
+   "supports": "four missions with 27, 27, 3 and 2 aircraft, barracks and depot area",
+   "claims": {
+    "date": "1945-04-01",
+    "place": "Vaihingen",
+    "force": "320th Bombardment Group",
+    "aircraft": "B-26",
+    "aircraftCount": 59,
+    "target": "barracks and depot area"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-01-11141",
+   "supports": "B-26s, depot, 243 t and 108 t"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "Center for Air Force History",
+   "origin": "USAAF chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 664",
+   "supports": "no Ninth Air Force bomber operations on this day",
+   "page": "664"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Im Angesicht des Terrors. Die Vaihinger Bevölkerung 1933 bis 1945 (Manfred Scheck)",
+   "publisher": "Badische Landesbibliothek, regionalia",
+   "origin": "local study by M. Scheck",
+   "url": "https://regionalia.blb-karlsruhe.de/files/20079/BLB_Scheck_Vaihinger_Bevoelkerung_1933_1945.pdf",
+   "supports": "mentions no air raid on Vaihingen an der Enz",
+   "page": "157-182",
+   "claims": {
+    "place": "Vaihingen an der Enz"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Dokumentation zu drei Zivilopfern der letzten Kriegstage in Oberriexingen",
+   "publisher": "Stadt Oberriexingen",
+   "origin": "local study by P. Schad and A. Brunotte",
+   "url": "https://www.oberriexingen.de/fileadmin/user_upload/DokumentationOberriexingerZivilopfer1945.pdf",
+   "supports": "mentions no air raid near Oberriexingen around 1 April 1945",
+   "claims": {
+    "place": "Oberriexingen"
+   }
+  }
+ ],
+ "rating": "disputed",
+ "why": "Day, aircraft and target type are confirmed by two origins, but local studies do not support KAMI's place.",
+ "searched": [
+  "Vaihingen Enz Ostersonntag 1. April 1945 Luftangriff Depot Kleinglattbach Bomben B-26",
+  "Stuttgart-Vaihingen Kurmärker Kaserne Luftangriff 1. April 1945",
+  "320th Bombardment Group 1945 missions list B-26 Vaihingen"
+ ],
+ "researched": "2026-12-27"
+}
