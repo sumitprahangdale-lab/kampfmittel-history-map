@@ -1,0 +1,85 @@
+{
+ "date": "1945-05-08",
+ "place": "Dresden, Loschwitz Elbe bridge",
+ "lat": 51.053,
+ "lon": 13.81,
+ "locPrecision": "area",
+ "plusMinusM": 1500,
+ "confidence": 78,
+ "missionClass": "ground",
+ "targetType": "city",
+ "force": "Red Army, 1st Ukrainian Front",
+ "summary": "Soviet troops crossed the Loschwitz bridge at dawn and occupied Dresden; retreating German troops had blown up other Elbe bridges.",
+ "short": "Soviet troops had reached the Elbe in the north of Dresden on the evening of 7 May 1945. At dawn on 8 May they crossed the Loschwitz bridge and held the whole city by late morning. Retreating Germans blew up several other bridges.",
+ "long": "The city of Dresden states that the Soviet army occupied Dresden on 8 May 1945 [1]. A local history site describes the course: Soviet units reached the Elbe in the north of the city on the evening of 7 May, crossed the Loschwitz bridge at dawn on 8 May, entered the old town from the east and held the whole city that morning [3].\n\nThe same site says that German troops blew up several Elbe bridges as they fled [3]. The city confirms this for the Augustus bridge, where the sixth pier and the arches next to it were destroyed shortly before the end of the war [2]. A local wiki dates that demolition to 7 May 1945 [4]; only weak sources give the day, so it is not listed as an event of its own.\n\nNo source opened describes shelling or street fighting on this day at a named place.",
+ "disagreements": [
+  "A local wiki discussion mentions an entry of the Red Army already on 7 May 1945; the city and the local history site give 8 May."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Destruction",
+   "publisher": "City of Dresden",
+   "origin": "City of Dresden, city history",
+   "url": "https://dresden.de/en/city/07/01/destruction.php",
+   "supports": "Soviet army occupied Dresden on 8 May 1945",
+   "claims": {
+    "date": "1945-05-08",
+    "place": "Dresden",
+    "force": "Soviet army"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Geschichte der Augustusbrücke",
+   "publisher": "City of Dresden",
+   "origin": "City of Dresden, bridge project",
+   "url": "https://www.dresden.de/de/stadtraum/zentrale-projekte/augustusbruecke/geschichte.php",
+   "supports": "sixth pier and adjoining arches blown up by German troops shortly before the end of the war",
+   "claims": {
+    "place": "Dresden, Augustusbrücke",
+    "force": "German troops"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Befreiung Dresdens am 8. Mai 1945",
+   "publisher": "Das alte Dresden",
+   "origin": "Das alte Dresden, lexicon",
+   "url": "https://www.das-alte-dresden.de/service/lexikon/detail/befreiung-dresdens-am-8-mai-1945",
+   "supports": "advance on 7 May, crossing at Loschwitz at dawn on 8 May, several bridges blown up",
+   "quote": "Im Morgengrauen des 8. Mai überschritten sowjetische Truppen die Loschwitzer Elbbrücke",
+   "claims": {
+    "date": "1945-05-08",
+    "place": "Dresden, Loschwitzer Elbbrücke",
+    "force": "Soviet troops, 1st Ukrainian Front"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Augustusbrücke",
+   "publisher": "Stadtwiki Dresden",
+   "origin": "Stadtwiki Dresden, no source named for the entry",
+   "url": "https://www.stadtwikidd.de/wiki/Augustusbr%C3%BCcke",
+   "supports": "demolition dated to 7 May 1945",
+   "claims": {
+    "date": "1945-05-07",
+    "place": "Dresden, Augustusbrücke",
+    "force": "German troops"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The city and an independent local history site agree on the day; the crossing point rests on the second one.",
+ "searched": [
+  "Dresden Artilleriebeschuss Mai 1945 Rote Armee Einmarsch Brücken gesprengt",
+  "Dresden Kriegsende sowjetische Luftangriffe Mai 1945 Gefechte",
+  "Kampfmittel Dresden historische Erkundung Luftangriffe Angriffsliste",
+  "Dresden 7. Mai 1945 Augustusbrücke Carolabrücke Sprengung"
+ ],
+ "researched": "2026-12-27"
+}
