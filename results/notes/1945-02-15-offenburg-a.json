@@ -1,0 +1,81 @@
+{
+ "eventIds": [
+  "thor-1945-02-15-9651"
+ ],
+ "date": "1945-02-15",
+ "place": "Offenburg",
+ "short": "On 15 February 1945 the 320th Bombardment Group sent 54 B-26s against the Offenburg marshalling yards and two more against gun positions nearby. THOR gives the city area as target, with 228 t of high explosive and 60 t of incendiaries.",
+ "long": "The mission list of the 320th Bombardment Group has two entries for 15 February 1945: 54 aircraft on the Offenburg marshalling yards, with a strike photograph, and two aircraft on gun positions near Offenburg, without photographs [1]. The small second mission was probably meant to keep the flak down, but the list does not say so.\n\nTHOR has B-26s on the city area with 228 t of high explosive, 60 t of incendiaries and 6 t of fragmentation bombs, and no number of aircraft [2]. That is more than one group of 54 aircraft normally explains, so other groups may have taken part. The Ninth Air Force reports only rail bridges at Sinzig and Mayen and nearby targets for its B-26s that day [3], so the bombers over Offenburg belonged to a different command.\n\nThe yard is the better-supported target. Incendiaries point to fires in the built-up area beside the railway, but no local report for this day was found. An article on the raids on neighbouring Lahr mentions Offenburg only in passing, for attacks on its railway repair works before August 1944 [4]. No source names bomb types, fuzes or duds.",
+ "disagreements": [
+  "Target: city area in THOR, marshalling yards in the group's list."
+ ],
+ "suggestions": [
+  {
+   "field": "targetType",
+   "to": "marshalling yard",
+   "why": "The group's list names the marshalling yards.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "B-26 320th Bomb Group 1945 Missions",
+   "publisher": "320th B.G. Reunion Association",
+   "origin": "mission records of the 320th Bombardment Group",
+   "url": "https://320thbg.org/1945_missions.html",
+   "supports": "54 aircraft on the marshalling yards, 2 on gun positions",
+   "claims": {
+    "date": "1945-02-15",
+    "place": "Offenburg",
+    "force": "320th Bombardment Group",
+    "aircraft": "B-26",
+    "aircraftCount": 56,
+    "target": "marshalling yards, gun positions"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-15-9651",
+   "supports": "B-26s, city area, 228 t, 60 t, 6 t"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "Center for Air Force History",
+   "origin": "USAAF chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 624",
+   "supports": "Ninth Air Force B-26s went to Sinzig and Mayen",
+   "page": "624"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Fliegerangriffe im Zweiten Weltkrieg auf die Stadt Lahr (Norbert Klein)",
+   "publisher": "Badische Landesbibliothek, regionalia",
+   "origin": "local study by N. Klein",
+   "url": "https://regionalia.blb-karlsruhe.de/files/24205/BLB_Klein_Fliegerangriffe_Lahr.pdf",
+   "supports": "Offenburg repair works attacked before August 1944",
+   "page": "89-90",
+   "claims": {
+    "place": "Offenburg",
+    "target": "railway repair works"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The group's mission list and THOR agree on day, aircraft type and town.",
+ "searched": [
+  "Offenburg Fliegerangriff 15. Februar 1945 Bomben Stadt Marauder Tote Kaserne Bahnhof",
+  "320th Bombardment Group 1945 missions list B-26 Offenburg"
+ ],
+ "researched": "2026-12-27"
+}

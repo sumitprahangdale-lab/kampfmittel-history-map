@@ -1,0 +1,82 @@
+{
+ "eventIds": [
+  "thor-1945-04-20-11459",
+  "cart-1945-04-20-2726-4"
+ ],
+ "date": "1945-04-20",
+ "place": "Nördlingen",
+ "short": "On 20 April 1945 B-26s of the US Ninth Air Force bombed Nördlingen. THOR names the marshalling yard as target, with 276 t of high explosive, the US chronology an ordnance depot. No unit report or local account was found that settles it.",
+ "long": "THOR has B-26s on the marshalling yard at Nördlingen with 276 t of high explosive and gives no number of aircraft [1]. Both editions of the US chronology name an ordnance depot at Nördlingen instead, as one of several targets of 564 medium bombers that day; they place the marshalling yards at Memmingen and Wittenberg [2][3]. The 564 are the total of the day, not the number over Nördlingen.\n\nTwo groups can be ruled out from their mission lists. The 416th Bombardment Group flew to Deggendorf and Annaburg [4], the 320th to the ammunition dump at Kösching near Ingolstadt [5]. The attackers must be sought among the other B-26 groups.\n\nDay, town and air force agree. Whether bombs fell at the railway or at a depot, and where that depot stood, is open; searches for a local report found nothing usable. Both the railway area and military sites of the time should be considered until a unit record or the town archive gives an answer. No source names bomb types, fuzes or duds.",
+ "disagreements": [
+  "Target: marshalling yard in THOR, ordnance depot in the chronology."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-20-11459",
+   "supports": "B-26s, marshalling yard, 276 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "Center for Air Force History",
+   "origin": "USAAF chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 683",
+   "supports": "ordnance depot at Nördlingen",
+   "page": "683"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 134",
+   "supports": "ordnance depot at Nördlingen",
+   "page": "134"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "416th Bomb Group combat missions",
+   "publisher": "416th Bomb Group Archive",
+   "origin": "mission list of the 416th Bombardment Group",
+   "url": "https://416th.com/missions/combat_missions.html",
+   "supports": "this group flew to Deggendorf and Annaburg",
+   "claims": {
+    "date": "1945-04-20",
+    "place": "Deggendorf, Annaburg",
+    "aircraft": "A-26"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "B",
+   "title": "B-26 320th Bomb Group 1945 Missions",
+   "publisher": "320th B.G. Reunion Association",
+   "origin": "mission records of the 320th Bombardment Group",
+   "url": "https://320thbg.org/1945_missions.html",
+   "supports": "this group flew to Kösching",
+   "claims": {
+    "date": "1945-04-20",
+    "place": "Ingolstadt Kösching",
+    "aircraft": "B-26",
+    "target": "ammunition dump"
+   }
+  }
+ ],
+ "rating": "disputed",
+ "why": "THOR and the chronology agree on day and town but name different targets.",
+ "searched": [
+  "Nördlingen Luftangriff 20. April 1945 Bahnhof Marauder Tote Bomben St. Salvator Kriegsende",
+  "Nördlingen Bombenangriffe April 1945 Bahnhof St. Georg beschädigt Stadtarchiv Nördlingen",
+  "Nördlingen April 1945 Fliegerangriff Bahnhof Heeresverpflegungslager B-26 bomb group mission"
+ ],
+ "researched": "2026-12-27"
+}

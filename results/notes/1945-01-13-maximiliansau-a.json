@@ -1,0 +1,86 @@
+{
+ "eventIds": [
+  "thor-1945-01-13-9120"
+ ],
+ "date": "1945-01-13",
+ "place": "Maximiliansau and Maxau (Rhine bridges)",
+ "short": "On 13 January 1945 B-17s attacked the Rhine bridges between Maximiliansau and Maxau by sight. THOR has 103 aircraft with 315 t, the chronology 159. One group reported a direct hit, but the bridges stood until an artillery shell set off the demolition charges on 21 March.",
+ "long": "The US chronology has 159 B-17s on the railway bridge at Maximiliansau, bombing visually [1]. THOR has 103 with 315 t of high explosive [2]. The 457th Bombardment Group sent 36 aircraft and reports a direct hit on the bridge, accurate flak and the loss of its lead aircraft, which exploded over the target [3]. The American Air Museum also lists the bridge among the day's targets [4].\n\nThe road and the railway bridge stood side by side between Maximiliansau and Maxau near Karlsruhe and were about 292 metres long. An article on the Rhine bridges says that several air raids only damaged them, without giving dates. On 21 March 1945 an artillery shell hit a chamber already filled with explosive; the charges went off and both spans fell into the river [5].\n\nBecause the bridge joins two towns, bombs can lie on both banks, at Maximiliansau and at Maxau, and in the Rhine. The bridges had also been attacked on 11 December 1944. No source names bomb types, fuzes or duds.",
+ "disagreements": [
+  "Aircraft: 159 in the chronology, 103 in THOR."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 688",
+   "supports": "159 B-17s, visual",
+   "page": "688"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-13-9120",
+   "supports": "103 B-17s, bridge, 315 t"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Mission No. 173",
+   "publisher": "457th Bomb Group Association",
+   "origin": "mission narrative of the 457th Bombardment Group",
+   "url": "https://457thbombgroupassoc.org/mission-no-173/",
+   "supports": "36 aircraft, direct hit, lead aircraft lost",
+   "quote": "scored a direct hit on the target",
+   "claims": {
+    "date": "1945-01-13",
+    "place": "Maximiliansau",
+    "force": "457th Bombardment Group",
+    "aircraftCount": 36,
+    "target": "bridge"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission 791",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission database",
+   "url": "https://americanairmuseum.com/mission/501",
+   "supports": "Maximiliansau rail bridge among the targets",
+   "claims": {
+    "date": "1945-01-13",
+    "place": "Maximiliansau",
+    "force": "Eighth AF",
+    "target": "rail bridge"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Vor 75 Jahren - Die Zerstörung der Rheinbrücken zwischen Karlsruhe und Mannheim, Teil 1 (Ulrich Boeyng)",
+   "publisher": "Badische Heimat 2/3, 2020",
+   "origin": "U. Boeyng, bridge history",
+   "url": "https://regionalia.blb-karlsruhe.de/files/20395/BLB_Boeyng_Rheinbruecken_Karlsruhe_Mannheim.pdf",
+   "supports": "bridges only damaged from the air, fell on 21 March 1945",
+   "page": "355-356",
+   "claims": {
+    "place": "Maximiliansau-Maxau",
+    "target": "Rhine bridges"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Chronology, THOR and a group narrative agree on day and target.",
+ "searched": [
+  "Rheinbrücke Maximiliansau Maxau Bombenangriff 13. Januar 1945 B-17 Eisenbahnbrücke Zerstörung Rheinbrücken Karlsruhe Mannheim"
+ ],
+ "researched": "2026-12-27"
+}

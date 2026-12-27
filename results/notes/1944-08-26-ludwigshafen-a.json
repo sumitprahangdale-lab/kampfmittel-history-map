@@ -1,0 +1,98 @@
+{
+ "eventIds": [
+  "thor-1944-08-26-7188",
+  "thor-1944-08-26-7189",
+  "cart-1944-08-26-1843-1"
+ ],
+ "date": "1944-08-26",
+ "place": "Ludwigshafen",
+ "short": "On 26 August 1944 B-24s bombed the I.G. Farben works at Ludwigshafen, 41 aircraft in the US chronology, 47 with 126 short tons in a regional list. THOR's 94 aircraft and 250 t are twice that. About 200 bombs fell in Mannheim across the Rhine.",
+ "long": "The US chronology sent 109 B-24s to the chemical works at Ludwigshafen. Only 41 bombed them; the others turned to the yards at Ehrang and Konz-Karthaus, to Alzey and other places [1]. The 95 aircraft in the second edition are the total for all these targets [2]. The attack list for the Mannheim region has 47 aircraft with 126 short tons of high explosive on the I.G. Farben works [4]. THOR has 94 aircraft with 250 t, twice as many, and a further four on the city area [3]. The American Air Museum gives 105.5 tons [5].\n\nPart of the load fell on the other bank. Local reports quoted in the regional list have 200 high-explosive bombs and one mine in Mannheim between 10:30 and 10:50, with damage at the Strebel works and the Deutsche Kabelwerke, and speak of about 100 Liberators at 7,000 metres [4]. The official figures show no attack on Mannheim that day, so these must be bombs meant for Ludwigshafen.\n\nThe area to consider therefore covers the chemical works and the Mannheim industrial districts opposite. No source names bomb types, fuzes or duds.",
+ "disagreements": [
+  "Aircraft: 41 (chronology), 47 (regional list), 94 (THOR).",
+  "Tons: 105.5 (American Air Museum), 126 (regional list), 250 (THOR)."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 41,
+   "why": "Aircraft that bombed the works according to the chronology; the regional list has 47.",
+   "sources": [
+    1,
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 250",
+   "supports": "41 B-24s on the chemical works",
+   "page": "250"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "Center for Air Force History",
+   "origin": "USAAF chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 477",
+   "supports": "95 B-24s on Ludwigshafen and four other targets together",
+   "page": "477"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-08-26-7188, thor-1944-08-26-7189",
+   "supports": "94 aircraft, 250 t on industry; 4 aircraft, 2 t on the city"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim (list by Mull & Partner, 2012)",
+   "origin": "Mannheim attack list (Stadtarchiv Mannheim, Mehner reports, Bundesarchiv)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "47 aircraft, 126 short tons on I.G. Farben; 200 bombs in Mannheim, 10:30 to 10:50",
+   "page": "annex, attack list",
+   "claims": {
+    "date": "1944-08-26",
+    "place": "Ludwigshafen",
+    "force": "Eighth AF",
+    "aircraftCount": 47,
+    "tons": 126,
+    "target": "I.G. Farben chemical works"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "8th Air Force mission 576",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission database",
+   "url": "https://www.americanairmuseum.com/mission/283",
+   "supports": "105.5 tons on the chemical works",
+   "claims": {
+    "date": "1944-08-26",
+    "place": "Ludwigshafen",
+    "force": "Eighth AF",
+    "tons": 105.5,
+    "target": "chemical works"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Chronology, THOR and the regional list agree on day, place and target.",
+ "searched": [
+  "Ludwigshafen Oppau 26 August 1944 B-24 mission 576 I.G. Farben bomb group report bombs results strategic bombing survey",
+  "Mannheim Luftangriffe Liste 19./20. Mai 1942 17./18. November 1943 27. Mai 1944 21. Januar 1945 Luftbildauswertung"
+ ],
+ "researched": "2026-12-27"
+}

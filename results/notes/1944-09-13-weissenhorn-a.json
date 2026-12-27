@@ -1,0 +1,99 @@
+{
+ "eventIds": [
+  "thor-1944-09-13-7398"
+ ],
+ "date": "1944-09-13",
+ "place": "Weißenhorn",
+ "short": "On 13 September 1944 about 45 B-24s bombed a depot at Weißenhorn by sight, with some 108 tons. THOR's 126 aircraft and 303 t are nearly three times higher. The sources call it a munitions dump; a state report describes a Wehrmacht fuel depot there.",
+ "long": "The US chronology has 342 B-24s sent out that day, 45 of them bombing Weißenhorn, by sight [1]. The American Air Museum gives 108.3 tons and calls the target a munitions dump [4]. THOR has 126 aircraft and 303 t on a depot [2], nearly three times as much. The same excess is found in THOR's entry for Ulm on that day.\n\nWhat the depot was needs care. The Bavarian environment agency describes a fuel depot of the Wehrmacht in the forest west of the old town, in use from 1938 to 1945, about 11 hectares in size, with twelve raised tanks of 600 cubic metres each. It is now part of the Eschach industrial area. The report mentions no ammunition and no raid in September 1944. It does say that an air raid on 9 April 1945 hit the depot hard, destroyed tanks and covered the surroundings with craters up to two metres deep [3].\n\nWhether the September bombs were aimed at this fuel depot or at an ammunition site elsewhere near the town is not settled. A large army ammunition works stood at Straß, about 13 km to the north [5]. Until this is clear, the forest around Eschach and its surroundings should be regarded as possibly hit. No source names bomb types, fuzes or duds.",
+ "disagreements": [
+  "Aircraft: 45 in the chronology, 126 in THOR.",
+  "Tons: 108.3 in the American Air Museum list, 303 in THOR.",
+  "Target: munitions dump in US sources, the depot known locally held fuel."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 45,
+   "why": "Chronology and mission page agree.",
+   "sources": [
+    1,
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1563",
+   "supports": "45 B-24s on Weißenhorn, visual",
+   "page": "1563"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-13-7398",
+   "supports": "126 B-24s, depot, 303 t"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Militärdepot Weißenhorn, positive examples of land recycling",
+   "publisher": "Bayerisches Landesamt für Umwelt, 2014",
+   "origin": "Wasserwirtschaftsamt Donauwörth, site investigation",
+   "url": "https://www.lfu.bayern.de/altlasten/flaechenrecycling/positivbeispiele/doc/weissenhorn_militaer.pdf",
+   "supports": "fuel depot, position, tanks, raid of 9 April 1945",
+   "claims": {
+    "date": "1945-04-09",
+    "place": "Weißenhorn",
+    "target": "Wehrmacht fuel depot"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission 628",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission database",
+   "url": "https://www.americanairmuseum.com/mission/335?page=4",
+   "supports": "108.3 tons on a munitions dump at Weißenhorn",
+   "claims": {
+    "date": "1944-09-13",
+    "place": "Weissenhorn",
+    "force": "Eighth AF",
+    "aircraft": "B-24",
+    "aircraftCount": 45,
+    "tons": 108.3,
+    "target": "munitions dump"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Army Ammunition Facility Straß",
+   "publisher": "TracesOfWar",
+   "origin": "TracesOfWar",
+   "url": "https://www.tracesofwar.com/sights/131956/Army-Ammunition-Facility-Stra.htm",
+   "supports": "ammunition works at Straß, coordinates",
+   "claims": {
+    "place": "Straß, Nersingen",
+    "lat": 48.414085,
+    "lon": 10.157559
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Chronology and THOR agree on day, place and depot; which depot it was remains open.",
+ "searched": [
+  "Weißenhorn Luftangriff 13. September 1944 Munitionsanstalt Muna Straß Bomben B-24 Weissenhorn 45 Liberator",
+  "Heeresmunitionsanstalt Straß Bühl Neu-Ulm Weißenhorn Muna Bombenangriff September 1944 April 1945 Eschach Wald"
+ ],
+ "researched": "2026-12-27"
+}

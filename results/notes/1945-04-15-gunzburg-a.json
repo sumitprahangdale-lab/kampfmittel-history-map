@@ -1,0 +1,82 @@
+{
+ "eventIds": [
+  "thor-1945-04-15-11379",
+  "cart-1945-04-15-2706-1"
+ ],
+ "date": "1945-04-15",
+ "place": "Günzburg",
+ "short": "On 15 April 1945 medium bombers of the US Ninth Air Force attacked the Günzburg marshalling yard, one of two primary targets of the day beside Ulm. THOR has 274 t of high explosive. No unit report or local account was found.",
+ "long": "THOR lists B-26s and A-20s on the Günzburg marshalling yard with 274 t of high explosive and 12 t of fragmentation bombs, without a number of aircraft [1]. It files them under the Eighth Air Force. Both editions of the US chronology report them as Ninth Air Force bombers: Günzburg and Ulm were the primary targets of all medium bombers that day, and several other places were hit, among them three marshalling yards. One edition has 268 aircraft in total, the other 258 [2][3]. That total must not be read as the number over Günzburg.\n\nWhich groups flew to Günzburg could not be settled. The 416th Bombardment Group went to Ulm that afternoon with 40 aircraft [4], and the 320th was bombing coastal defences in western France [5].\n\nDay and target are therefore certain at the level of the air force, but there is nothing on time, hits, deaths or duds. The unit histories of the Ninth Air Force's B-26 groups and the town archive would be the next places to look.",
+ "disagreements": [
+  "Force: Eighth Air Force in THOR, Ninth Air Force in the chronology.",
+  "Total of the day: 268 or 258 aircraft in two editions of the chronology."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-15-11379",
+   "supports": "B-26 and A-20, marshalling yard, 274 t and 12 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "Center for Air Force History",
+   "origin": "USAAF chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 677",
+   "supports": "268 medium bombers on Günzburg, Ulm and others",
+   "page": "677"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 122",
+   "supports": "258 medium bombers, same targets",
+   "page": "122"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "416th Bomb Group combat missions",
+   "publisher": "416th Bomb Group Archive",
+   "origin": "mission list of the 416th Bombardment Group",
+   "url": "https://416th.com/missions/combat_missions.html",
+   "supports": "this group flew to Ulm, not Günzburg",
+   "claims": {
+    "date": "1945-04-15",
+    "place": "Ulm",
+    "aircraft": "A-26, B-26",
+    "aircraftCount": 40,
+    "target": "marshalling yards"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "B",
+   "title": "B-26 320th Bomb Group 1945 Missions",
+   "publisher": "320th B.G. Reunion Association",
+   "origin": "mission records of the 320th Bombardment Group",
+   "url": "https://320thbg.org/1945_missions.html",
+   "supports": "this group was over western France",
+   "claims": {
+    "date": "1945-04-15",
+    "place": "Jaffé defences, west coast of France",
+    "aircraft": "B-26"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the air force chronology agree on day, place and target; unit and local records are missing.",
+ "searched": [
+  "Günzburg Luftangriff 15. April 1945 Bahnhof Bomben Marauder Kriegsende Günzburg zerstört Tote"
+ ],
+ "researched": "2026-12-27"
+}

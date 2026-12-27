@@ -1,0 +1,103 @@
+{
+ "eventIds": [
+  "thor-1945-01-21-9267",
+  "1945-01-21-pforzheim-marshalling-yard",
+  "carter-1945-01-21-602-59"
+ ],
+ "date": "1945-01-21",
+ "place": "Pforzheim",
+ "short": "On 21 January 1945 B-17s and B-24s bombed the Pforzheim marshalling yard as a target of opportunity. The US chronology adds up to 51 aircraft, THOR has 112. One bomber meant for Pforzheim dropped its load on Bruchsal instead.",
+ "long": "Pforzheim was not a planned target that day. The US chronology lists its marshalling yard under targets of opportunity for all three bomber forces: 24 and 16 B-17s and 11 B-24s, 51 aircraft together; the B-24s bombed by sight [1]. THOR has 112 aircraft with 250 t of high explosive and 46 t of incendiaries, more than twice that number [2]. A second edition confirms the yard without numbers [3]. The American Air Museum lists Pforzheim twice for the mission, once with the marshalling yards as target [4].\n\nAccording to Hubert Bläsi's article on Bruchsal, one heavy bomber meant for Pforzheim dropped ten high-explosive bombs and many incendiaries on Bruchsal around noon, where 18 people died [5]. This shows how far single loads strayed.\n\nWikipedia, citing the Pforzheim historian Christian Groh, gives 56 casualties for the raid [6]. No page opened names the streets that were hit. The raid came a month before the destruction of the town on 23 February. No source names bomb types or duds.",
+ "disagreements": [
+  "Aircraft: 51 in the chronology, 112 in THOR."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 51,
+   "why": "Sum of the three groups in the chronology.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 705",
+   "supports": "24 and 16 B-17s and 11 B-24s on the yard",
+   "page": "705"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-21-9267",
+   "supports": "112 aircraft, 250 t and 46 t"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "Center for Air Force History",
+   "origin": "USAAF chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 602",
+   "supports": "Pforzheim marshalling yard",
+   "page": "602"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission 803",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission database",
+   "url": "https://americanairmuseum.com/mission/513",
+   "supports": "Pforzheim marshalling yards among the targets",
+   "claims": {
+    "date": "1945-01-21",
+    "place": "Pforzheim",
+    "force": "Eighth AF",
+    "target": "marshalling yards"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Die Zerstörung Bruchsals im Zweiten Weltkrieg (Hubert Bläsi)",
+   "publisher": "Badische Landesbibliothek, regionalia",
+   "origin": "local history by H. Bläsi",
+   "url": "https://regionalia.blb-karlsruhe.de/files/21691/BLB_Blaesi_Zerstoerung_Bruchsals.pdf",
+   "supports": "bomber meant for Pforzheim hit Bruchsal, 18 dead",
+   "claims": {
+    "date": "1945-01-21",
+    "place": "Pforzheim"
+   }
+  },
+  {
+   "n": 6,
+   "tier": "D",
+   "title": "Bombing of Pforzheim in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Christian Groh, Pforzheimer Zeitung 2005 (as cited)",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Pforzheim_in_World_War_II",
+   "supports": "56 casualties",
+   "claims": {
+    "date": "1945-01-21",
+    "place": "Pforzheim",
+    "force": "USAAF"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Chronology, THOR and a regional history agree on day and place; only the number differs.",
+ "searched": [
+  "Pforzheim Luftangriff 21. Januar 1945 Tote Bahnhof Stadtarchiv Pforzheim Fliegerangriffe Liste"
+ ],
+ "researched": "2026-12-27"
+}

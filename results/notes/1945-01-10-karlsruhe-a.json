@@ -1,0 +1,82 @@
+{
+ "eventIds": [
+  "thor-1945-01-10-9090",
+  "1945-01-10-karlsruhe-marshalling-yard"
+ ],
+ "date": "1945-01-10",
+ "place": "Karlsruhe",
+ "short": "On 10 January 1945 about 105 B-17s bombed the Karlsruhe marshalling yard with some 312 t of high explosive. The city chronicle counts the day among the daylight raids on Karlsruhe. No account of the damage was found.",
+ "long": "The US chronology has 105 B-17s on the marshalling yard at Karlsruhe, part of a force of 429 whose other targets were mainly bridges and yards at Cologne [1]. THOR has 106 aircraft with 312 t of high explosive and no incendiaries [2].\n\nThe chronicle of the city of Karlsruhe names 10 January 1945 as one of the days on which the series of daylight raids continued, but has no entry of its own for it [3]. The American Air Museum lists the yard among the targets [4] and holds a strike photograph of the 447th Bombardment Group from this raid, which shows that this group was over Karlsruhe [5]. The page does not describe what the picture shows.\n\nNone of the pages says whether the crews bombed by sight or by radar, nor which parts of the yard or the neighbouring districts were hit. The strike photograph would be the best next step to narrow down the area. No source names bomb types, fuzes or duds.",
+ "disagreements": [],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 683",
+   "supports": "105 B-17s on the marshalling yard",
+   "page": "683"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-10-9090",
+   "supports": "106 B-17s, 312 t"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Karlsruher Stadtchronik, 1940 to 1949",
+   "publisher": "Stadt Karlsruhe",
+   "origin": "City of Karlsruhe chronicle",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/epoche.php?suchstring=194",
+   "supports": "10 January 1945 among the daylight raids",
+   "claims": {
+    "date": "1945-01-10",
+    "place": "Karlsruhe"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission 789",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission database",
+   "url": "https://www.americanairmuseum.com/mission/499",
+   "supports": "Karlsruhe marshalling yards among the targets",
+   "claims": {
+    "date": "1945-01-10",
+    "place": "Karlsruhe",
+    "force": "Eighth AF",
+    "target": "marshalling yards"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "447th Bomb Group strike photo, Karlsruhe, 10 January 1945",
+   "publisher": "American Air Museum in Britain",
+   "origin": "Pictorial History of the 447th Bombardment Group",
+   "url": "https://americanairmuseum.com/media/42462",
+   "supports": "strike photograph of the raid",
+   "claims": {
+    "date": "1945-01-10",
+    "place": "Karlsruhe",
+    "force": "447th Bombardment Group"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Chronology, THOR and the city chronicle agree on the day.",
+ "searched": [
+  "mission 10 January 1945 Karlsruhe marshalling yard B-17 bomb group mission report 500 lb GP bombs results",
+  "Karlsruhe Stadtchronik Januar 1945 Luftangriff 10. Januar 1945 Rangierbahnhof Güterbahnhof"
+ ],
+ "researched": "2026-12-27"
+}

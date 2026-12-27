@@ -1,0 +1,39 @@
+{
+ "date": "1945-04-09",
+ "place": "Weißenhorn",
+ "lat": 48.3,
+ "lon": 10.1667,
+ "locPrecision": "town",
+ "missionClass": "other",
+ "targetType": "depot",
+ "force": "not named in the source",
+ "summary": "Air raid hit the Wehrmacht fuel depot in the forest west of Weißenhorn hard; tanks destroyed, many craters.",
+ "short": "On 9 April 1945 an air raid badly hit the Wehrmacht fuel depot in the forest west of Weißenhorn. Tanks were destroyed and the surroundings were covered with craters up to two metres deep. The source names neither force nor aircraft.",
+ "long": "The Bavarian environment agency describes the former military depot at Weißenhorn as an example of a cleaned-up site. The Wehrmacht ran a fuel depot there from 1938 to 1945, in a forest west of the old town, to supply airfields of the region. It had twelve raised tanks of 600 cubic metres each and covered about 11 hectares [1].\n\nShortly before the end of the war, on 9 April 1945, an air raid hit it hard. Some of the tanks were destroyed, and the surroundings were covered with bomb craters up to two metres deep. The agency regards this raid as probably the largest source of the pollution found later [1].\n\nThe Bundeswehr used about four hectares until 1998. The site is now part of the Eschach industrial area and was cleaned between 2008 and 2014 [1].\n\nThe report names neither the air force nor the aircraft, and it is the only source found. The depot was therefore entered with the position of the town; the site itself lies to the west of it. The source names no bomb types and no duds.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Militärdepot Weißenhorn, positive examples of land recycling",
+   "publisher": "Bayerisches Landesamt für Umwelt, 2014",
+   "origin": "Wasserwirtschaftsamt Donauwörth, site investigation",
+   "url": "https://www.lfu.bayern.de/altlasten/flaechenrecycling/positivbeispiele/doc/weissenhorn_militaer.pdf",
+   "supports": "day, target, damage and position west of the town",
+   "quote": "wurde das Lager bei einem Luftangriff schwer getroffen",
+   "claims": {
+    "date": "1945-04-09",
+    "place": "Weißenhorn",
+    "target": "Wehrmacht fuel depot"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One report of a state agency with exact day and site; no second source.",
+ "confidence": 65,
+ "plusMinusM": 4000,
+ "searched": [
+  "Heeresmunitionsanstalt Straß Bühl Neu-Ulm Weißenhorn Muna Bombenangriff September 1944 April 1945 Eschach Wald"
+ ],
+ "researched": "2026-12-27"
+}

@@ -1,0 +1,78 @@
+{
+ "eventIds": [
+  "thor-1944-12-23-8562",
+  "cart-1944-12-23-2278-3"
+ ],
+ "date": "1944-12-23",
+ "place": "Homburg (Saar)",
+ "short": "On 23 December 1944 B-17s bombed the marshalling yard and the railway junction at Homburg in the Saarland. The chronology has 58 aircraft on the yard, THOR 103 for the town with 283 t. KAMI's point near Tuttlingen is wrong by about 190 km.",
+ "long": "The US chronology describes a force of 152 B-17s sent to the marshalling yards at Homburg and Kaiserslautern and to the railway junction at Homburg. It counts 58 on the Homburg yard and 40 on Kaiserslautern, but prints no number for the junction [1]. A second edition writes Homburg/Saar for both targets [2]. THOR has 103 B-17s with 251 t of high explosive and 32 t of incendiaries on the Homburg yard [3]. If some 45 aircraft went for the junction, both sources fit together; no page says so.\n\nThe American Air Museum also lists Homburg twice for this mission, once as marshalling yards and once as rail junction [4].\n\nKAMI's point comes from THOR's coordinates and lies in southern Baden. The chronology leaves no doubt that the town in the Saarland is meant. KAMI has many other events with the same wrong coordinates for Homburg; each of them needs its own check, because the name may stand for more than one town.\n\nNo page opened describes damage or deaths. No source names bomb types, fuzes or duds.",
+ "disagreements": [
+  "Place: THOR's coordinates are in southern Baden, the chronology names Homburg/Saar.",
+  "Aircraft: 58 on the yard in the chronology, 103 in THOR."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 49.3167,
+   "lon": 7.3333,
+   "precision": "town",
+   "why": "The chronology names Homburg/Saar; the point is the town in KAMI's gazetteer.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 422",
+   "supports": "58 B-17s on the yard, others on the junction",
+   "page": "422"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "Center for Air Force History",
+   "origin": "USAAF chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 576",
+   "supports": "Homburg/Saar, yard and junction",
+   "page": "576"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-23-8562",
+   "supports": "103 B-17s, 251 t and 32 t"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission 757",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission database",
+   "url": "https://americanairmuseum.com/mission/467",
+   "supports": "Homburg listed as marshalling yards and as rail junction",
+   "claims": {
+    "date": "1944-12-23",
+    "place": "Homburg",
+    "force": "Eighth AF",
+    "target": "marshalling yards, rail junction"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Chronology and THOR agree on day and target, and the chronology names Homburg in the Saar.",
+ "searched": [
+  "Homburg Saar Bombenangriff 23. Dezember 1944 Bahnhof B-17 marshalling yard bomb group mission"
+ ],
+ "researched": "2026-12-27"
+}
