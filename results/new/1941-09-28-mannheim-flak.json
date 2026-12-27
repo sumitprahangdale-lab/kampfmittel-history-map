@@ -1,0 +1,39 @@
+{
+ "date": "1941-09-28",
+ "place": "Mannheim",
+ "lat": 49.4875,
+ "lon": 8.466,
+ "locPrecision": "town",
+ "missionClass": "medium",
+ "targetType": "anti-aircraft position",
+ "force": "unknown",
+ "summary": "Light air raid: ten high-explosive bombs and 14 flares; the anti-aircraft position at the 110er-Weg is named.",
+ "short": "Light air raid: ten high-explosive bombs and 14 flares; the anti-aircraft position at the 110er-Weg is named.",
+ "long": "The city archive's chronicle, as quoted in the attack list, records a light raid on 28 September 1941 with ten high-explosive bombs and 14 flares, and names the anti-aircraft position at the 110er-Weg [1]. The row gives no attacking force and no Allied record. The 110er-Weg could not be placed from the report, so the point is the town centre. The list was compiled for an official ordnance survey published by the city; the works it cites were not opened in this run, so this counts as one source.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Luftbildauswertung zur Kampfmittelvorerkundung, Mannheim, Spinelli-Barracks (attack list)",
+   "publisher": "Luftbilddatenbank Dr. Carls GmbH, on the website of the city of Mannheim",
+   "origin": "Attack list for Mannheim by Mull & Partner, after Stadtarchiv Mannheim, Luftkriegsereignisse in Mannheim 1939-1945 (Wolf, 2003)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "date, place and details of this attack",
+   "claims": {
+    "date": "1941-09-28",
+    "place": "Mannheim"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One official survey report with an attack list drawn from archive records; no second source was opened for this day.",
+ "searched": [
+  "Mannheim erster Luftangriff Juni 1940 Bomben Rheinau Neckarau Stadtarchiv MARCHIVUM Chronik Luftkrieg Tote",
+  "\"Luftkriegsereignisse in Mannheim 1939-1945\" Stadtarchiv Mannheim PDF",
+  "Mannheim Tiefflieger Jagdbomber März 1945 Artilleriebeschuss Mannheim 22. März 1945"
+ ],
+ "confidence": 65,
+ "plusMinusM": 5000,
+ "researched": "2026-12-27"
+}

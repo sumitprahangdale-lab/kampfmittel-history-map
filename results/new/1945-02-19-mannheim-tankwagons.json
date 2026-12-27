@@ -1,0 +1,40 @@
+{
+ "date": "1945-02-19",
+ "place": "Mannheim, marshalling yard",
+ "lat": 49.4559,
+ "lon": 8.5217,
+ "locPrecision": "area",
+ "missionClass": "fighter-bomber",
+ "targetType": "marshalling yard",
+ "force": "unknown",
+ "summary": "At 13:25 bombs set tank wagons on fire in the marshalling yard; more bombs and strafing hit traffic targets.",
+ "short": "At 13:25 bombs set tank wagons on fire in the marshalling yard; more bombs and strafing hit traffic targets.",
+ "long": "A German command report quoted in the attack list has several high-explosive bombs at 13:25 on 19 February 1945. Tank wagons burned out in the marshalling yard, and single bombs and gunfire hit traffic targets elsewhere. The city archive records fighter-bomber attacks with 13 and a further 10 high-explosive bombs. A separate row has the Ninth Air Force at the Ludwigshafen yard with 8 short tons [1]. The force over Mannheim is not named. The list was compiled for an official ordnance survey published by the city; the works it cites were not opened in this run, so this counts as one source.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Luftbildauswertung zur Kampfmittelvorerkundung, Mannheim, Spinelli-Barracks (attack list)",
+   "publisher": "Luftbilddatenbank Dr. Carls GmbH, on the website of the city of Mannheim",
+   "origin": "Attack list for Mannheim by Mull & Partner, after Stadtarchiv Mannheim, Luftkriegsereignisse in Mannheim 1939-1945 (Wolf, 2003); daily reports of the Wehrmacht command (Mehner)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "date, place and details of this attack",
+   "claims": {
+    "date": "1945-02-19",
+    "place": "Mannheim, marshalling yard",
+    "target": "marshalling yard, traffic targets"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One official survey report with an attack list drawn from archive records; no second source was opened for this day.",
+ "searched": [
+  "Mannheim erster Luftangriff Juni 1940 Bomben Rheinau Neckarau Stadtarchiv MARCHIVUM Chronik Luftkrieg Tote",
+  "\"Luftkriegsereignisse in Mannheim 1939-1945\" Stadtarchiv Mannheim PDF",
+  "Mannheim Tiefflieger Jagdbomber März 1945 Artilleriebeschuss Mannheim 22. März 1945"
+ ],
+ "confidence": 75,
+ "plusMinusM": 3000,
+ "researched": "2026-12-27"
+}

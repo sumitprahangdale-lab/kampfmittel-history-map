@@ -1,0 +1,43 @@
+{
+ "date": "1945-03-26",
+ "place": "Mannheim-Waldhof, bridge",
+ "lat": 49.533,
+ "lon": 8.483,
+ "locPrecision": "area",
+ "missionClass": "fighter-bomber",
+ "targetType": "bridge",
+ "force": "First Tactical Air Force (Provisional), USAAF",
+ "summary": "Eight aircraft attacked a bridge at Waldhof on the day of the Rhine crossing; the bridge was reported destroyed.",
+ "short": "Eight aircraft attacked a bridge at Waldhof on the day of the Rhine crossing; the bridge was reported destroyed.",
+ "long": "On the day American infantry crossed the Rhine at Sandhofen, eight aircraft of the First Tactical Air Force with about 4 short tons attacked a bridge at Mannheim-Waldhof. Their operation report says it was destroyed [1]. The list does not name the bridge or what it crossed, so the point is only the district. The list was compiled for an official ordnance survey published by the city; the works it cites were not opened in this run, so this counts as one source.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Luftbildauswertung zur Kampfmittelvorerkundung, Mannheim, Spinelli-Barracks (attack list)",
+   "publisher": "Luftbilddatenbank Dr. Carls GmbH, on the website of the city of Mannheim",
+   "origin": "Attack list for Mannheim by Mull & Partner, after US and RAF attack summaries of the USSBS (NARA RG 243); 1st TAF operation reports, Form 34 (USAFHRA 549.308)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "date, place and details of this attack",
+   "claims": {
+    "date": "1945-03-26",
+    "place": "Mannheim-Waldhof, bridge",
+    "force": "First Tactical Air Force (Provisional), USAAF",
+    "aircraftCount": 8,
+    "tons": 4,
+    "target": "bridge"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One official survey report with an attack list drawn from archive records; no second source was opened for this day.",
+ "searched": [
+  "Mannheim erster Luftangriff Juni 1940 Bomben Rheinau Neckarau Stadtarchiv MARCHIVUM Chronik Luftkrieg Tote",
+  "\"Luftkriegsereignisse in Mannheim 1939-1945\" Stadtarchiv Mannheim PDF",
+  "Mannheim Tiefflieger Jagdbomber März 1945 Artilleriebeschuss Mannheim 22. März 1945"
+ ],
+ "confidence": 70,
+ "plusMinusM": 2500,
+ "researched": "2026-12-27"
+}

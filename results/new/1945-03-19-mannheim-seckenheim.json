@@ -1,0 +1,43 @@
+{
+ "date": "1945-03-19",
+ "place": "Mannheim-Seckenheim and Neuostheim, railway",
+ "lat": 49.467,
+ "lon": 8.545,
+ "locPrecision": "area",
+ "missionClass": "fighter-bomber",
+ "targetType": "marshalling yard and railway line",
+ "force": "First Tactical Air Force (Provisional), USAAF",
+ "summary": "Two flights of eight aircraft attacked Seckenheim yard and the tracks near Neuostheim with high-explosive, incendiary and fragmentation bombs.",
+ "short": "Two flights of eight aircraft attacked Seckenheim yard and the tracks near Neuostheim with high-explosive, incendiary and fragmentation bombs.",
+ "long": "Two rows for 19 March 1945 cover the railway in the south-east of the city. Eight aircraft of the First Tactical Air Force attacked the yard at Seckenheim with 3 short tons, and eight more the tracks between Neuostheim and Neuhermsheim with 4 short tons, hitting nine wagons and fighting German aircraft. The city archive confirms low-level attacks near Seckenheim [1]. Both loads included fragmentation bombs. The point lies between the two places. The list was compiled for an official ordnance survey published by the city; the works it cites were not opened in this run, so this counts as one source.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Luftbildauswertung zur Kampfmittelvorerkundung, Mannheim, Spinelli-Barracks (attack list)",
+   "publisher": "Luftbilddatenbank Dr. Carls GmbH, on the website of the city of Mannheim",
+   "origin": "Attack list for Mannheim by Mull & Partner, after Stadtarchiv Mannheim, Luftkriegsereignisse in Mannheim 1939-1945 (Wolf, 2003); US and RAF attack summaries of the USSBS (NARA RG 243); 1st TAF operation reports, Form 34 (USAFHRA 549.308)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "date, place and details of this attack",
+   "claims": {
+    "date": "1945-03-19",
+    "place": "Mannheim-Seckenheim and Neuostheim, railway",
+    "force": "First Tactical Air Force (Provisional), USAAF",
+    "aircraftCount": 16,
+    "tons": 7,
+    "target": "Seckenheim yard; tracks at Neuostheim"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One official survey report with an attack list drawn from archive records; no second source was opened for this day.",
+ "searched": [
+  "Mannheim erster Luftangriff Juni 1940 Bomben Rheinau Neckarau Stadtarchiv MARCHIVUM Chronik Luftkrieg Tote",
+  "\"Luftkriegsereignisse in Mannheim 1939-1945\" Stadtarchiv Mannheim PDF",
+  "Mannheim Tiefflieger Jagdbomber März 1945 Artilleriebeschuss Mannheim 22. März 1945"
+ ],
+ "confidence": 75,
+ "plusMinusM": 3000,
+ "researched": "2026-12-27"
+}

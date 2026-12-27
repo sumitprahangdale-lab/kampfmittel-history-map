@@ -1,0 +1,43 @@
+{
+ "date": "1940-06-05",
+ "place": "Mannheim and Ludwigshafen, Neckar bridge and goods stations",
+ "lat": 49.485,
+ "lon": 8.46,
+ "locPrecision": "area",
+ "missionClass": "medium",
+ "targetType": "railway yards and chemical works",
+ "force": "RAF Bomber Command",
+ "summary": "Night raid on 6 June 1940, 01:00 to 02:15: about 50 bombs, hits at the Neckar bridge, main goods station, Ludwigshafen yard and IG Farben.",
+ "short": "Night raid on 6 June 1940, 01:00 to 02:15: about 50 bombs, hits at the Neckar bridge, main goods station, Ludwigshafen yard and IG Farben.",
+ "long": "The list has this raid under 5 June 1940. German command reports put it between 01:00 and 02:15 on 6 June, with about 50 bombs and hits at the Neckar bridge, the main goods station, the marshalling yard at Ludwigshafen and the IG Farben works. The city archive counts only 15 high-explosive and 15 incendiary bombs in open ground [1]. The point is a middle position between these places. The force is not named in the row; it is taken from the report's statement that raids up to 1943 were almost only by the RAF. The list was compiled for an official ordnance survey published by the city; the works it cites were not opened in this run, so this counts as one source.",
+ "disagreements": [
+  "The list is dated 5 June 1940, the report it quotes says 6 June, 01:00 to 02:15.",
+  "About 50 bombs with hits on rail and industry in one record, 15 high-explosive bombs in open ground in the other."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Luftbildauswertung zur Kampfmittelvorerkundung, Mannheim, Spinelli-Barracks (attack list)",
+   "publisher": "Luftbilddatenbank Dr. Carls GmbH, on the website of the city of Mannheim",
+   "origin": "Attack list for Mannheim by Mull & Partner, after Stadtarchiv Mannheim, Luftkriegsereignisse in Mannheim 1939-1945 (Wolf, 2003); daily reports of the Wehrmacht command (Mehner)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "date, place and details of this attack",
+   "claims": {
+    "date": "1940-06-05",
+    "place": "Mannheim and Ludwigshafen, Neckar bridge and goods stations",
+    "force": "not named in the row"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One official survey report with an attack list drawn from archive records; no second source was opened for this day.",
+ "searched": [
+  "Mannheim erster Luftangriff Juni 1940 Bomben Rheinau Neckarau Stadtarchiv MARCHIVUM Chronik Luftkrieg Tote",
+  "\"Luftkriegsereignisse in Mannheim 1939-1945\" Stadtarchiv Mannheim PDF",
+  "Mannheim Tiefflieger Jagdbomber März 1945 Artilleriebeschuss Mannheim 22. März 1945"
+ ],
+ "confidence": 70,
+ "plusMinusM": 3000,
+ "researched": "2026-12-27"
+}

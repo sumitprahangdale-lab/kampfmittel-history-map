@@ -1,0 +1,46 @@
+{
+ "date": "1945-03-03",
+ "place": "Mannheim-Neuostheim, airfield",
+ "lat": 49.475,
+ "lon": 8.51,
+ "locPrecision": "area",
+ "missionClass": "fighter-bomber",
+ "targetType": "airfield",
+ "force": "US Ninth Air Force",
+ "summary": "At 12:25 ten fighter-bombers dropped 20 high-explosive bombs; the airstrip was the target and the Pionierpark was hit.",
+ "short": "At 12:25 ten fighter-bombers dropped 20 high-explosive bombs; the airstrip was the target and the Pionierpark was hit.",
+ "long": "The attack list has the Ninth Air Force at the Mannheim landing ground on 3 March 1945 and gives its position in whole minutes of latitude and longitude. A German command report puts the attack at 12:25, with 20 high-explosive bombs and hits on the Pionierpark. The city archive likewise counts ten fighter-bombers and 20 bombs [1]. The Allied table has only 1 short ton, so it may be incomplete. The list was compiled for an official ordnance survey published by the city; the works it cites were not opened in this run, so this counts as one source.",
+ "disagreements": [
+  "1 short ton in the Allied table, 20 bombs in both German records."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Luftbildauswertung zur Kampfmittelvorerkundung, Mannheim, Spinelli-Barracks (attack list)",
+   "publisher": "Luftbilddatenbank Dr. Carls GmbH, on the website of the city of Mannheim",
+   "origin": "Attack list for Mannheim by Mull & Partner, after Stadtarchiv Mannheim, Luftkriegsereignisse in Mannheim 1939-1945 (Wolf, 2003); US and RAF attack summaries of the USSBS (NARA RG 243); daily reports of the Wehrmacht command (Mehner)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "date, place and details of this attack",
+   "claims": {
+    "date": "1945-03-03",
+    "place": "Mannheim-Neuostheim, airfield",
+    "force": "US Ninth Air Force",
+    "lat": 49.4833,
+    "lon": 8.5,
+    "aircraftCount": 10,
+    "target": "air strip"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One official survey report with an attack list drawn from archive records; no second source was opened for this day.",
+ "searched": [
+  "Mannheim erster Luftangriff Juni 1940 Bomben Rheinau Neckarau Stadtarchiv MARCHIVUM Chronik Luftkrieg Tote",
+  "\"Luftkriegsereignisse in Mannheim 1939-1945\" Stadtarchiv Mannheim PDF",
+  "Mannheim Tiefflieger Jagdbomber März 1945 Artilleriebeschuss Mannheim 22. März 1945"
+ ],
+ "confidence": 78,
+ "plusMinusM": 1500,
+ "researched": "2026-12-27"
+}

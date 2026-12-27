@@ -1,0 +1,40 @@
+{
+ "date": "1945-02-15",
+ "place": "Mannheim-Seckenheim, near the railway station",
+ "lat": 49.46,
+ "lon": 8.563,
+ "locPrecision": "area",
+ "missionClass": "fighter-bomber",
+ "targetType": "railway station",
+ "force": "unknown",
+ "summary": "Two high-explosive bombs and one liquid incendiary near Seckenheim station; fighter-bombers strafed all day.",
+ "short": "Two high-explosive bombs and one liquid incendiary near Seckenheim station; fighter-bombers strafed all day.",
+ "long": "The city archive's chronicle, as quoted in the attack list, records bombs near Seckenheim station on 15 February 1945: two high-explosive and one liquid incendiary. Anti-aircraft fire and fighter-bomber gunfire went on all day [1]. The attacking unit is not named. The point is the area of the district and station, not a crater position. The list was compiled for an official ordnance survey published by the city; the works it cites were not opened in this run, so this counts as one source.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Luftbildauswertung zur Kampfmittelvorerkundung, Mannheim, Spinelli-Barracks (attack list)",
+   "publisher": "Luftbilddatenbank Dr. Carls GmbH, on the website of the city of Mannheim",
+   "origin": "Attack list for Mannheim by Mull & Partner, after Stadtarchiv Mannheim, Luftkriegsereignisse in Mannheim 1939-1945 (Wolf, 2003)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "date, place and details of this attack",
+   "claims": {
+    "date": "1945-02-15",
+    "place": "Mannheim-Seckenheim, near the railway station",
+    "target": "near Seckenheim station"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One official survey report with an attack list drawn from archive records; no second source was opened for this day.",
+ "searched": [
+  "Mannheim erster Luftangriff Juni 1940 Bomben Rheinau Neckarau Stadtarchiv MARCHIVUM Chronik Luftkrieg Tote",
+  "\"Luftkriegsereignisse in Mannheim 1939-1945\" Stadtarchiv Mannheim PDF",
+  "Mannheim Tiefflieger Jagdbomber März 1945 Artilleriebeschuss Mannheim 22. März 1945"
+ ],
+ "confidence": 72,
+ "plusMinusM": 1500,
+ "researched": "2026-12-27"
+}

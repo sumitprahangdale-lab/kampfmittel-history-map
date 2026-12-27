@@ -1,0 +1,58 @@
+{
+ "date": "1940-06-04",
+ "place": "Mannheim",
+ "lat": 49.4875,
+ "lon": 8.466,
+ "locPrecision": "town",
+ "missionClass": "medium",
+ "targetType": "city area",
+ "force": "RAF Bomber Command",
+ "summary": "Night raid by six RAF aircraft on Mannheim, the first in the attack list for the city: 10 high-explosive and 15 stick incendiary bombs.",
+ "short": "Night raid by six RAF aircraft on Mannheim, the first in the attack list for the city: 10 high-explosive and 15 stick incendiary bombs.",
+ "long": "The attack list opens with a night raid on 4 June 1940: six RAF aircraft, about 4 short tons of high explosive, city area as target. For the same raid it quotes the city archive's count of 10 high-explosive and 15 stick incendiary bombs [1]. No street or district is named. A history of the air war over neighbouring Ludwigshafen puts that city's first larger raid in the same night, with Oppau hit most [2]. The list was compiled for an official ordnance survey published by the city; the works it cites were not opened in this run, so this counts as one source.",
+ "disagreements": [
+  "The Mannheim list names the city area of Mannheim; the Ludwigshafen text says that mainly Oppau, across the Rhine, was hit that night."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Luftbildauswertung zur Kampfmittelvorerkundung, Mannheim, Spinelli-Barracks (attack list)",
+   "publisher": "Luftbilddatenbank Dr. Carls GmbH, on the website of the city of Mannheim",
+   "origin": "Attack list for Mannheim by Mull & Partner, after Stadtarchiv Mannheim, Luftkriegsereignisse in Mannheim 1939-1945 (Wolf, 2003); US and RAF attack summaries of the USSBS (NARA RG 243)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "date, place and details of this attack",
+   "claims": {
+    "date": "1940-06-04",
+    "place": "Mannheim",
+    "force": "RAF Bomber Command",
+    "aircraftCount": 6,
+    "tons": 4,
+    "target": "city area"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Der Luftkrieg über Ludwigshafen im Zweiten Weltkrieg",
+   "publisher": "klaus-j-becker.de (Bunkermuseum)",
+   "origin": "Local history of Ludwigshafen, no sources named",
+   "url": "https://klaus-j-becker.de/docs/Bunkermuseum/LuftkriegLudwigshafen.pdf",
+   "supports": "first larger raid on neighbouring Ludwigshafen in the night of 4 to 5 June 1940",
+   "claims": {
+    "date": "1940-06-04",
+    "place": "Ludwigshafen, mainly Oppau"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One official survey report with an attack list drawn from archive records; no second source was opened for this day.",
+ "searched": [
+  "Mannheim erster Luftangriff Juni 1940 Bomben Rheinau Neckarau Stadtarchiv MARCHIVUM Chronik Luftkrieg Tote",
+  "\"Luftkriegsereignisse in Mannheim 1939-1945\" Stadtarchiv Mannheim PDF",
+  "Mannheim Tiefflieger Jagdbomber März 1945 Artilleriebeschuss Mannheim 22. März 1945"
+ ],
+ "confidence": 75,
+ "plusMinusM": 5000,
+ "researched": "2026-12-27"
+}

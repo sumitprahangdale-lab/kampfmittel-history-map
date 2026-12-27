@@ -1,0 +1,45 @@
+{
+ "date": "1940-07-11",
+ "place": "Mannheim",
+ "lat": 49.4875,
+ "lon": 8.466,
+ "locPrecision": "town",
+ "missionClass": "medium",
+ "targetType": "city area",
+ "force": "RAF Bomber Command",
+ "summary": "Night raid: ten high-explosive bombs, most in open ground; the Kuhbuckel anti-aircraft position was hit.",
+ "short": "Night raid: ten high-explosive bombs, most in open ground; the Kuhbuckel anti-aircraft position was hit.",
+ "long": "In the night of 11 July 1940 one RAF aircraft with 2 short tons is listed against the city area. The city archive counts ten high-explosive bombs, most of them in open ground, and a hit on the Kuhbuckel anti-aircraft position [1]. The exact place of that position is not given in the report, so the point stays at the town centre. The list was compiled for an official ordnance survey published by the city; the works it cites were not opened in this run, so this counts as one source.",
+ "disagreements": [
+  "One aircraft with 2 short tons in the Allied tables, ten bombs in the city archive's count."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Luftbildauswertung zur Kampfmittelvorerkundung, Mannheim, Spinelli-Barracks (attack list)",
+   "publisher": "Luftbilddatenbank Dr. Carls GmbH, on the website of the city of Mannheim",
+   "origin": "Attack list for Mannheim by Mull & Partner, after Stadtarchiv Mannheim, Luftkriegsereignisse in Mannheim 1939-1945 (Wolf, 2003); US and RAF attack summaries of the USSBS (NARA RG 243)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "date, place and details of this attack",
+   "claims": {
+    "date": "1940-07-11",
+    "place": "Mannheim",
+    "force": "RAF Bomber Command",
+    "aircraftCount": 1,
+    "tons": 2,
+    "target": "city area"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One official survey report with an attack list drawn from archive records; no second source was opened for this day.",
+ "searched": [
+  "Mannheim erster Luftangriff Juni 1940 Bomben Rheinau Neckarau Stadtarchiv MARCHIVUM Chronik Luftkrieg Tote",
+  "\"Luftkriegsereignisse in Mannheim 1939-1945\" Stadtarchiv Mannheim PDF",
+  "Mannheim Tiefflieger Jagdbomber März 1945 Artilleriebeschuss Mannheim 22. März 1945"
+ ],
+ "confidence": 70,
+ "plusMinusM": 5000,
+ "researched": "2026-12-27"
+}

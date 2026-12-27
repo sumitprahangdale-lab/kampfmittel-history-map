@@ -1,0 +1,43 @@
+{
+ "date": "1945-03-01",
+ "place": "Mannheim-Rheinau",
+ "lat": 49.433,
+ "lon": 8.53,
+ "locPrecision": "area",
+ "missionClass": "fighter-bomber",
+ "targetType": "buildings and gun positions",
+ "force": "First Tactical Air Force (Provisional), USAAF",
+ "summary": "Fighter-bombers dropped 16 high-explosive and eight incendiary bombs of 500 lb on buildings and gun positions at Rheinau.",
+ "short": "Fighter-bombers dropped 16 high-explosive and eight incendiary bombs of 500 lb on buildings and gun positions at Rheinau.",
+ "long": "On the day of the last large RAF raid on Mannheim, 15 aircraft of the First Tactical Air Force attacked at Rheinau. Their operation report, as quoted in the attack list, names 16 general-purpose bombs of 500 lb and eight 500 lb bombs marked IB, read here as incendiary, on buildings and machine-gun positions [1]. The place within the district is not given. The list was compiled for an official ordnance survey published by the city; the works it cites were not opened in this run, so this counts as one source.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Luftbildauswertung zur Kampfmittelvorerkundung, Mannheim, Spinelli-Barracks (attack list)",
+   "publisher": "Luftbilddatenbank Dr. Carls GmbH, on the website of the city of Mannheim",
+   "origin": "Attack list for Mannheim by Mull & Partner, after 1st TAF operation reports, Form 34 (USAFHRA 549.308)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "date, place and details of this attack",
+   "claims": {
+    "date": "1945-03-01",
+    "place": "Mannheim-Rheinau",
+    "force": "First Tactical Air Force (Provisional), USAAF",
+    "aircraftCount": 15,
+    "tons": 6,
+    "target": "buildings and machine-gun positions"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One official survey report with an attack list drawn from archive records; no second source was opened for this day.",
+ "searched": [
+  "Mannheim erster Luftangriff Juni 1940 Bomben Rheinau Neckarau Stadtarchiv MARCHIVUM Chronik Luftkrieg Tote",
+  "\"Luftkriegsereignisse in Mannheim 1939-1945\" Stadtarchiv Mannheim PDF",
+  "Mannheim Tiefflieger Jagdbomber März 1945 Artilleriebeschuss Mannheim 22. März 1945"
+ ],
+ "confidence": 72,
+ "plusMinusM": 2500,
+ "researched": "2026-12-27"
+}

@@ -1,0 +1,42 @@
+{
+ "date": "1944-09-10",
+ "place": "Mannheim-Sandhofen, airfield",
+ "lat": 49.549,
+ "lon": 8.456,
+ "locPrecision": "area",
+ "missionClass": "fighter",
+ "targetType": "airfield",
+ "force": "unknown",
+ "summary": "Seven Mustangs strafed the Sandhofen airfield; German fighters on the ground were destroyed.",
+ "short": "Seven Mustangs strafed the Sandhofen airfield; German fighters on the ground were destroyed.",
+ "long": "The city archive's chronicle, as quoted in the attack list, records a strafing attack by seven Mustangs on the Sandhofen air base on 10 September 1944. Aircraft of the types Bf 109 and Bf 110 were destroyed [1]. The row leaves the air force blank and mentions no bombs, so gun ammunition is what the source supports. The list was compiled for an official ordnance survey published by the city; the works it cites were not opened in this run, so this counts as one source.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Luftbildauswertung zur Kampfmittelvorerkundung, Mannheim, Spinelli-Barracks (attack list)",
+   "publisher": "Luftbilddatenbank Dr. Carls GmbH, on the website of the city of Mannheim",
+   "origin": "Attack list for Mannheim by Mull & Partner, after Stadtarchiv Mannheim, Luftkriegsereignisse in Mannheim 1939-1945 (Wolf, 2003)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "date, place and details of this attack",
+   "claims": {
+    "date": "1944-09-10",
+    "place": "Mannheim-Sandhofen, airfield",
+    "aircraft": "Mustang",
+    "aircraftCount": 7,
+    "target": "Sandhofen air base"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One official survey report with an attack list drawn from archive records; no second source was opened for this day.",
+ "searched": [
+  "Mannheim erster Luftangriff Juni 1940 Bomben Rheinau Neckarau Stadtarchiv MARCHIVUM Chronik Luftkrieg Tote",
+  "\"Luftkriegsereignisse in Mannheim 1939-1945\" Stadtarchiv Mannheim PDF",
+  "Mannheim Tiefflieger Jagdbomber März 1945 Artilleriebeschuss Mannheim 22. März 1945"
+ ],
+ "confidence": 72,
+ "plusMinusM": 2000,
+ "researched": "2026-12-27"
+}

@@ -1,0 +1,40 @@
+{
+ "date": "1945-02-28",
+ "place": "Mannheim",
+ "lat": 49.4875,
+ "lon": 8.466,
+ "locPrecision": "town",
+ "missionClass": "fighter-bomber",
+ "targetType": "city area",
+ "force": "unknown",
+ "summary": "Seven fighter-bombers strafed Mannheim; 11 high-explosive and two liquid incendiary bombs fell, and a night raid followed.",
+ "short": "Seven fighter-bombers strafed Mannheim; 11 high-explosive and two liquid incendiary bombs fell, and a night raid followed.",
+ "long": "The city archive's chronicle, as quoted in the attack list, records strafing by seven fighter-bombers on 28 February 1945, 11 high-explosive bombs and two liquid incendiaries, and also a night attack [1]. How the bombs divide between day and night is not clear. No district, target or unit is named, so the point is the town centre. The list was compiled for an official ordnance survey published by the city; the works it cites were not opened in this run, so this counts as one source.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Luftbildauswertung zur Kampfmittelvorerkundung, Mannheim, Spinelli-Barracks (attack list)",
+   "publisher": "Luftbilddatenbank Dr. Carls GmbH, on the website of the city of Mannheim",
+   "origin": "Attack list for Mannheim by Mull & Partner, after Stadtarchiv Mannheim, Luftkriegsereignisse in Mannheim 1939-1945 (Wolf, 2003)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "date, place and details of this attack",
+   "claims": {
+    "date": "1945-02-28",
+    "place": "Mannheim",
+    "aircraftCount": 7
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One official survey report with an attack list drawn from archive records; no second source was opened for this day.",
+ "searched": [
+  "Mannheim erster Luftangriff Juni 1940 Bomben Rheinau Neckarau Stadtarchiv MARCHIVUM Chronik Luftkrieg Tote",
+  "\"Luftkriegsereignisse in Mannheim 1939-1945\" Stadtarchiv Mannheim PDF",
+  "Mannheim Tiefflieger Jagdbomber März 1945 Artilleriebeschuss Mannheim 22. März 1945"
+ ],
+ "confidence": 65,
+ "plusMinusM": 5000,
+ "researched": "2026-12-27"
+}

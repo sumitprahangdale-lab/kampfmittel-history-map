@@ -1,0 +1,43 @@
+{
+ "date": "1940-06-23",
+ "place": "Mannheim",
+ "lat": 49.4875,
+ "lon": 8.466,
+ "locPrecision": "town",
+ "missionClass": "medium",
+ "targetType": "city area",
+ "force": "RAF Bomber Command",
+ "summary": "4 RAF aircraft are listed against the city area of Mannheim with 7 tons of high explosive.",
+ "short": "4 RAF aircraft are listed against the city area of Mannheim with 7 tons of high explosive.",
+ "long": "For 1940-06-23 the attack list gives 4 RAF aircraft with 7 short tons of high explosive against the city area of Mannheim. The row draws on the summary tables of the US Strategic Bombing Survey and on Bomber Command attack data. No German report is quoted, so it is not known where in or around the city the bombs fell or whether they did damage [1]. The point is the town centre. The list was compiled for an official ordnance survey published by the city; the works it cites were not opened in this run, so this counts as one source.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Luftbildauswertung zur Kampfmittelvorerkundung, Mannheim, Spinelli-Barracks (attack list)",
+   "publisher": "Luftbilddatenbank Dr. Carls GmbH, on the website of the city of Mannheim",
+   "origin": "Attack list for Mannheim by Mull & Partner, after US and RAF attack summaries of the USSBS (NARA RG 243)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "date, place and details of this attack",
+   "claims": {
+    "date": "1940-06-23",
+    "place": "Mannheim",
+    "force": "RAF Bomber Command",
+    "aircraftCount": 4,
+    "tons": 7,
+    "target": "city area"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One official survey report with an attack list drawn from archive records; no second source was opened for this day.",
+ "searched": [
+  "Mannheim erster Luftangriff Juni 1940 Bomben Rheinau Neckarau Stadtarchiv MARCHIVUM Chronik Luftkrieg Tote",
+  "\"Luftkriegsereignisse in Mannheim 1939-1945\" Stadtarchiv Mannheim PDF",
+  "Mannheim Tiefflieger Jagdbomber März 1945 Artilleriebeschuss Mannheim 22. März 1945"
+ ],
+ "confidence": 55,
+ "plusMinusM": 5000,
+ "researched": "2026-12-27"
+}

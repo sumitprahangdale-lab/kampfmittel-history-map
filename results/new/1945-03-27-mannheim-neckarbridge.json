@@ -1,0 +1,68 @@
+{
+ "date": "1945-03-27",
+ "place": "Mannheim, Friedrich-Ebert-Brücke (Neckar)",
+ "lat": 49.4905,
+ "lon": 8.4885,
+ "locPrecision": "site",
+ "missionClass": "other",
+ "targetType": "bridge demolition",
+ "force": "Wehrmacht",
+ "summary": "The Wehrmacht blew up the Friedrich-Ebert bridge over the Neckar as American troops closed in from the north.",
+ "short": "The Wehrmacht blew up the Friedrich-Ebert bridge over the Neckar, then called Adolf-Hitler-Brücke, on 27 March 1945. An official survey says the last Neckar bridge went that day; the city archive gives 25 March for the Neckar bridges.",
+ "long": "A page on the industrial heritage of the region dates the demolition of the Friedrich-Ebert bridge by the Wehrmacht to 27 March 1945. From 1933 it had been called Adolf-Hitler-Brücke [3]. An official ordnance survey, which cites the city archive's chronicle, says the last Neckar bridge was blown up on 27 March while American troops advanced from Sandhofen [1]. It does not name the bridge. An article of the city archive puts the Neckar bridges as a group on 25 March [2].\n\nThe demolitions may have been spread over several days. No source describes the charges.",
+ "disagreements": [
+  "The city archive article gives 25 March 1945 for the Neckar bridges; the other two sources give 27 March."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Luftbildauswertung zur Kampfmittelvorerkundung, Mannheim, Spinelli-Barracks (attack list)",
+   "publisher": "Luftbilddatenbank Dr. Carls GmbH, on the website of the city of Mannheim",
+   "origin": "Chronik der Stadt Mannheim, as cited in the survey",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "last Neckar bridge blown up on 27 March",
+   "claims": {
+    "date": "1945-03-27",
+    "place": "Mannheim, last Neckar bridge"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Die Übergabe Mannheims am 29. März 1945",
+   "publisher": "MARCHIVUM (Ulrich Nieß)",
+   "origin": "Stadtarchiv Mannheim",
+   "url": "https://www.marchivum.de/de/geschichte/blog/die-uebergabe-mannheims-am-29-maerz-1945",
+   "supports": "Neckar bridges blown up, but on 25 March",
+   "claims": {
+    "date": "1945-03-25",
+    "place": "Mannheim, Neckar bridges"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Friedrich-Ebert-Brücke",
+   "publisher": "Rhein-Neckar-Industriekultur (Kornelia Junge)",
+   "origin": "Rhein-Neckar-Industriekultur",
+   "url": "https://www.rhein-neckar-industriekultur.de/objekte/friedrich-ebert-bruecke",
+   "supports": "day, bridge and the Wehrmacht as author",
+   "quote": "Am 27. März 1945 wurde sie durch die Wehrmacht gesprengt",
+   "claims": {
+    "date": "1945-03-27",
+    "place": "Mannheim, Friedrich-Ebert-Brücke",
+    "force": "Wehrmacht"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "Two sources agree on 27 March, but the city archive article gives 25 March for the Neckar bridges.",
+ "searched": [
+  "Mannheim Tiefflieger Jagdbomber März 1945 Artilleriebeschuss Mannheim 22. März 1945",
+  "Mannheim März 1945 Rheinbrücke gesprengt 20. März Artilleriebeschuss Neckarbrücken Friedrich-Ebert-Brücke Sprengung"
+ ],
+ "confidence": 70,
+ "plusMinusM": 600,
+ "researched": "2026-12-27"
+}

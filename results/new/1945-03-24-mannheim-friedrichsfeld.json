@@ -1,0 +1,43 @@
+{
+ "date": "1945-03-24",
+ "place": "Mannheim-Friedrichsfeld",
+ "lat": 49.443,
+ "lon": 8.577,
+ "locPrecision": "area",
+ "missionClass": "fighter-bomber",
+ "targetType": "town and traffic centre",
+ "force": "US Ninth Air Force",
+ "summary": "Ninth Air Force aircraft made two attacks on Friedrichsfeld with about 3 tons each.",
+ "short": "Ninth Air Force aircraft made two attacks on Friedrichsfeld with about 3 tons each.",
+ "long": "The attack list has two Ninth Air Force rows for Friedrichsfeld on 24 March 1945: 24 aircraft against a target marked TC, probably traffic centre, and 12 against the town, each with about 3 short tons. The city archive notes fighter-bombers all day without an air-raid warning [1]. No unit, hour or damage is given. The list was compiled for an official ordnance survey published by the city; the works it cites were not opened in this run, so this counts as one source.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Luftbildauswertung zur Kampfmittelvorerkundung, Mannheim, Spinelli-Barracks (attack list)",
+   "publisher": "Luftbilddatenbank Dr. Carls GmbH, on the website of the city of Mannheim",
+   "origin": "Attack list for Mannheim by Mull & Partner, after Stadtarchiv Mannheim, Luftkriegsereignisse in Mannheim 1939-1945 (Wolf, 2003); US and RAF attack summaries of the USSBS (NARA RG 243)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "date, place and details of this attack",
+   "claims": {
+    "date": "1945-03-24",
+    "place": "Mannheim-Friedrichsfeld",
+    "force": "US Ninth Air Force",
+    "aircraftCount": 36,
+    "tons": 6,
+    "target": "traffic centre and town"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One official survey report with an attack list drawn from archive records; no second source was opened for this day.",
+ "searched": [
+  "Mannheim erster Luftangriff Juni 1940 Bomben Rheinau Neckarau Stadtarchiv MARCHIVUM Chronik Luftkrieg Tote",
+  "\"Luftkriegsereignisse in Mannheim 1939-1945\" Stadtarchiv Mannheim PDF",
+  "Mannheim Tiefflieger Jagdbomber März 1945 Artilleriebeschuss Mannheim 22. März 1945"
+ ],
+ "confidence": 68,
+ "plusMinusM": 2000,
+ "researched": "2026-12-27"
+}

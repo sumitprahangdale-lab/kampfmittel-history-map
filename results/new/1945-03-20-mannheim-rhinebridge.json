@@ -1,0 +1,70 @@
+{
+ "date": "1945-03-20",
+ "place": "Mannheim and Ludwigshafen, Rhine bridges",
+ "lat": 49.4811,
+ "lon": 8.4569,
+ "locPrecision": "site",
+ "missionClass": "other",
+ "targetType": "bridge demolition",
+ "force": "Wehrmacht",
+ "summary": "German engineers blew up the Rhine bridges between Mannheim and Ludwigshafen at about 18:30, with a second blast at 22:15.",
+ "short": "German engineers blew up the Rhine bridges between Mannheim and Ludwigshafen at about 18:30 on 20 March 1945. A second demolition followed at 22:15.",
+ "long": "The daily chronicle of the Mannheim city archive says the Wehrmacht blew up the Rhine bridge at about 18:30 on 20 March 1945 and set off a second charge at 22:15 [1]. An article of the archive repeats the day [2]. A study of the Rhine bridges gives the same date and says that two old bridges of 1867 and 1868 and the newer rail bridge of 1932 were destroyed, to stop the Allied advance [3].\n\nThe sources say nothing about the charges or about any that failed. For possible remains in the river bed this leaves the question open.",
+ "disagreements": [
+  "The city archive speaks of one Rhine bridge and two blasts; the bridge study counts two old bridges and one new one."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "20. März 1945 (Chronikstar)",
+   "publisher": "MARCHIVUM",
+   "origin": "Stadtarchiv Mannheim",
+   "url": "https://www.marchivum.de/de/archiv/recherche/chronikstar/20-maerz-1945",
+   "supports": "day, both hours and the Wehrmacht as author",
+   "quote": "Gegen 18:30 Uhr wird die Rheinbrücke von der Wehrmacht gesprengt",
+   "claims": {
+    "date": "1945-03-20",
+    "place": "Mannheim, Rhine bridge",
+    "force": "Wehrmacht"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Die Übergabe Mannheims am 29. März 1945",
+   "publisher": "MARCHIVUM (Ulrich Nieß)",
+   "origin": "Stadtarchiv Mannheim",
+   "url": "https://www.marchivum.de/de/geschichte/blog/die-uebergabe-mannheims-am-29-maerz-1945",
+   "supports": "day of the Rhine bridge demolition",
+   "claims": {
+    "date": "1945-03-20",
+    "place": "Mannheim, Rhine bridge"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Vor 75 Jahren – Die Zerstörung der Rheinbrücken zwischen Karlsruhe und Mannheim",
+   "publisher": "Badische Heimat 2/3 (2020)",
+   "origin": "Ulrich Boeyng",
+   "url": "https://regionalia.blb-karlsruhe.de/files/20395/BLB_Boeyng_Rheinbruecken_Karlsruhe_Mannheim.pdf",
+   "page": "355, 359",
+   "supports": "day, bridges destroyed, purpose",
+   "claims": {
+    "date": "1945-03-20",
+    "place": "Rhine bridges Mannheim-Ludwigshafen",
+    "force": "German engineers"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The city archive and an independent bridge study agree on day and place.",
+ "searched": [
+  "Mannheim Tiefflieger Jagdbomber März 1945 Artilleriebeschuss Mannheim 22. März 1945",
+  "Mannheim März 1945 Rheinbrücke gesprengt 20. März Artilleriebeschuss Neckarbrücken Friedrich-Ebert-Brücke Sprengung"
+ ],
+ "confidence": 80,
+ "plusMinusM": 300,
+ "researched": "2026-12-27"
+}

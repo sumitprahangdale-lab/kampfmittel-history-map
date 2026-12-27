@@ -1,0 +1,44 @@
+{
+ "date": "1945-02-21",
+ "place": "Mannheim, marshalling yard",
+ "lat": 49.4559,
+ "lon": 8.5217,
+ "locPrecision": "area",
+ "missionClass": "fighter-bomber",
+ "targetType": "marshalling yard",
+ "force": "First Tactical Air Force (Provisional), USAAF",
+ "summary": "Fighter-bombers dropped 33 bombs of 500 lb on the marshalling yard and strafed it; 65 wagons and a locomotive were claimed.",
+ "short": "Fighter-bombers dropped 33 bombs of 500 lb on the marshalling yard and strafed it; 65 wagons and a locomotive were claimed.",
+ "long": "The operation report of the First Tactical Air Force, as quoted in the attack list, has 33 general-purpose bombs of 500 lb on the marshalling yard on 21 February 1945, with strafing. It claims 65 wagons, two trucks, one locomotive and one building. The city archive counts nine high-explosive bombs from fighter-bombers and another 20 in a separate harassing raid [1]. The list was compiled for an official ordnance survey published by the city; the works it cites were not opened in this run, so this counts as one source.",
+ "disagreements": [
+  "33 bombs in the American report, nine in the city archive's count for the fighter-bomber attack."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Luftbildauswertung zur Kampfmittelvorerkundung, Mannheim, Spinelli-Barracks (attack list)",
+   "publisher": "Luftbilddatenbank Dr. Carls GmbH, on the website of the city of Mannheim",
+   "origin": "Attack list for Mannheim by Mull & Partner, after Stadtarchiv Mannheim, Luftkriegsereignisse in Mannheim 1939-1945 (Wolf, 2003); US and RAF attack summaries of the USSBS (NARA RG 243); 1st TAF operation reports, Form 34 (USAFHRA 549.308)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "date, place and details of this attack",
+   "claims": {
+    "date": "1945-02-21",
+    "place": "Mannheim, marshalling yard",
+    "force": "First Tactical Air Force (Provisional), USAAF",
+    "tons": 8,
+    "target": "marshalling yard"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One official survey report with an attack list drawn from archive records; no second source was opened for this day.",
+ "searched": [
+  "Mannheim erster Luftangriff Juni 1940 Bomben Rheinau Neckarau Stadtarchiv MARCHIVUM Chronik Luftkrieg Tote",
+  "\"Luftkriegsereignisse in Mannheim 1939-1945\" Stadtarchiv Mannheim PDF",
+  "Mannheim Tiefflieger Jagdbomber März 1945 Artilleriebeschuss Mannheim 22. März 1945"
+ ],
+ "confidence": 75,
+ "plusMinusM": 3000,
+ "researched": "2026-12-27"
+}
