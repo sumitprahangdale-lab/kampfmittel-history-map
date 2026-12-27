@@ -1,0 +1,41 @@
+{
+ "eventIds": [
+  "thor-1944-11-26-8236",
+  "cart-1944-11-26-2181-1"
+ ],
+ "date": "1944-11-26",
+ "place": "Bad Bergzabern",
+ "short": "THOR and the US chronology agree that Ninth Air Force medium bombers attacked a supply depot at Bergzabern on 26 November 1944. No unit record or local account was found, so the exact spot is unknown.",
+ "long": "THOR has B-26s with 462 tons of high explosive on a supply depot at Bergzabern [1]. The US chronology says that 173 medium and light bombers hit supply, storage and ordnance depots at Gaulsheim, Bergzabern, Giessen, Reichenbach and Homburg [2]. The number 173 is for all five places together, so it must not be read as the force over Bergzabern.\n\nTwo searches in German and English found no unit report, town history or press article on this raid. A chronology of the 387th Bombardment Group was opened, but only its early part could be read and it did not mention the town.\n\nWhere the depot lay, how much of it was hit and whether bombs fell on the town remain open. THOR's 462 tons would be a large amount for part of a force of 173 medium bombers, so the figure should be used with care.",
+ "disagreements": [],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-11-26-8236",
+   "supports": "B-26 on a supply depot, 462 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology 1941-45 (Carter & Mueller)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "cart-1944-11-26-2181-1",
+   "supports": "depots at five towns, among them Bergzabern, 173 aircraft in all",
+   "page": "554"
+  }
+ ],
+ "rating": "weak",
+ "why": "Only KAMI's own two records; nothing further was found.",
+ "searched": [
+  "Bad Bergzabern Luftangriff 26. November 1944 B-26 Marauder supply depot bombing",
+  "Bad Bergzabern Bombenangriff November 1944 Bahnhof Nachschublager Stadtgeschichte Kriegsende Bomben",
+  "\"Bergzabern\" 26 November 1944 B-26 bomb group mission storage area 386th OR 322nd OR 323rd OR 344th OR 387th OR 394th OR 397th"
+ ],
+ "researched": "2026-12-27"
+}

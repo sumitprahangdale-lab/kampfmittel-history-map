@@ -1,0 +1,69 @@
+{
+ "eventIds": [
+  "thor-1944-12-11-8455",
+  "carter-1944-12-11-566-52"
+ ],
+ "date": "1944-12-11",
+ "place": "Mannheim",
+ "short": "On 11 December 1944 US heavy bombers attacked the Rhine bridges at Mannheim, 171 B-17s according to THOR. A crew record speaks of full cloud, aiming by Gee-H and bombs of 1,000 and 2,000 lb. The bridges stood until March 1945.",
+ "long": "THOR has 171 B-17s with 504 tons of high explosive on the bridge at Mannheim [1]. The US chronology names road and rail bridges at Mannheim among the targets of over 1,400 bombers that day [2]. The American Air Museum's entry for the mission lists bridges at Mannheim, and one crew record there names the railway bridge over the Rhine [3].\n\nThat crew flew at 21,800 feet, found the target completely under cloud and bombed by the radio aid Gee-H. Its load was two bombs of 2,000 lb and two of 1,000 lb, general purpose. Flak was moderate. A caption on the same page says that all but two men of a B-17 of the 381st Bombardment Group were killed on this mission [3].\n\nThe raid did not bring the bridges down: German engineers blew up the old and the new Rhine bridges on 20 March 1945 [4]. For ordnance it matters that large bombs were dropped through cloud, so that they may have fallen away from the bridge on either bank or in the river. How far is not stated in any source opened.",
+ "disagreements": [],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-11-8455",
+   "supports": "171 B-17s, bridge, 504 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology 1941-45 (Carter & Mueller)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "carter-1944-12-11-566-52",
+   "supports": "road and rail bridges at Mannheim",
+   "page": "566"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "8th Air Force mission entry",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://www.americanairmuseum.com/mission/456",
+   "supports": "bridges as target; load, height and aiming of one crew",
+   "claims": {
+    "date": "1944-12-11",
+    "place": "Mannheim",
+    "aircraft": "B-17",
+    "target": "railway bridge over the Rhine"
+   },
+   "quote": "Bombed G-H"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Vor 75 Jahren - die Zerstörung der Rheinbrücken zwischen Karlsruhe und Mannheim (Ulrich Boeyng)",
+   "publisher": "Badische Heimat, Badische Landesbibliothek",
+   "origin": "U. Boeyng, Badische Heimat 2020",
+   "url": "https://regionalia.blb-karlsruhe.de/files/20395/BLB_Boeyng_Rheinbruecken_Karlsruhe_Mannheim.pdf",
+   "supports": "bridges blown up by German engineers on 20 March 1945",
+   "claims": {
+    "place": "Mannheim",
+    "target": "Rhine bridges"
+   },
+   "page": "355"
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, the chronology and a crew record name the same day and target.",
+ "searched": [
+  "Rheinbrücke Maximiliansau Karlsruhe Luftangriff 11. Dezember 1944 B-24 Liberator Bomben"
+ ],
+ "researched": "2026-12-27"
+}

@@ -1,0 +1,102 @@
+{
+ "eventIds": [
+  "thor-1945-04-17-11416",
+  "thor-1945-04-17-11417",
+  "cart-1945-04-17-2714-3"
+ ],
+ "date": "1945-04-17",
+ "place": "Tübingen",
+ "short": "On 17 April 1945 US medium bombers attacked the ordnance depot and the marshalling yard in Tübingen. It was one of the town's heaviest raids. The freight depot was a target and the Loretto and Hindenburg barracks were damaged.",
+ "long": "The Ninth Air Force's 9th Bombardment Division attacked the marshalling yard and the ordnance depot at Tübingen [3][4]. The 416th Bombardment Group sent 38 A-26s against the ordnance depot in the late afternoon; they were over the target at 18:25. Three flights scored excellent results, two were undetermined, and one could not release its bombs because of a malfunction [1].\n\nThe town's own page calls this the heaviest raid on the freight depot and names one forced labourer who was killed [2]. An air photo survey for a building site in the Südstadt counts 18 raids on Tübingen from 1942 to 1945 and puts 17 April 1945 among the three heaviest. It says that the Loretto and Hindenburg barracks were damaged, that the raids fell almost only south of the Neckar, and that most craters in its area first show on photographs of 18 April [5].\n\nThe unit page gives a point for the depot in the south of the town, but warns that the place really hit may differ [1]. The page names no bomb types.",
+ "disagreements": [
+  "Results: the unit's summary gives three excellent flights, its group history speaks of five good to excellent ones [1]."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 48.51218,
+   "lon": 9.07946,
+   "precision": "site",
+   "why": "Target point of the ordnance depot on the unit's mission page; it applies to the depot, not to the marshalling yard.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Mission # 276, April 17, 1945",
+   "publisher": "416th Bombardment Group Archive",
+   "origin": "mission records of the 416th Bombardment Group",
+   "url": "https://www.416th.com/missions/mission276.html",
+   "supports": "38 A-26s on the ordnance depot, time, results, target point",
+   "claims": {
+    "date": "1945-04-17",
+    "place": "Tübingen",
+    "lat": 48.51218,
+    "lon": 9.07946,
+    "force": "416th Bombardment Group",
+    "aircraft": "A-26",
+    "aircraftCount": 38,
+    "target": "ordnance depot"
+   },
+   "quote": "Tubingen, Germany -- Ordnance Depot"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Freight Depot: Prisoners of War and Forced Labor",
+   "publisher": "City of Tübingen",
+   "origin": "City of Tübingen, history path",
+   "url": "https://www.tuebingen.de/en/3327/16987/16989.html",
+   "supports": "heaviest raid on the freight depot, one named victim",
+   "claims": {
+    "date": "1945-04-17",
+    "place": "Tübingen freight depot",
+    "target": "freight depot"
+   },
+   "quote": "The heaviest raid took place on April 17, 1945"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-17-11416",
+   "supports": "A-26 on the depot, B-26 on the marshalling yard"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "Combat Chronology 1941-45 (Carter & Mueller)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "cart-1945-04-17-2714-3",
+   "supports": "yard and ordnance depot at Tübingen",
+   "page": "680"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Vorerkundung auf Kampfmittelbelastung, Marienburger Straße",
+   "publisher": "LBA Luftbildauswertung GmbH, published by the City of Tübingen",
+   "origin": "LBA air photo survey 2024",
+   "url": "https://www.tuebingen.de/ratsdokumente/vorlage/2025_152_anlage_10.pdf",
+   "supports": "18 raids, barracks damaged, craters first seen on 18 April",
+   "claims": {
+    "date": "1945-04-17",
+    "place": "Tübingen, Südstadt"
+   },
+   "page": "9-10"
+  }
+ ],
+ "rating": "strong",
+ "why": "Unit record, city page and two US databases agree on day, town and targets.",
+ "searched": [
+  "Luftangriff Tübingen 17. April 1945 Güterbahnhof Marauder Bomben Zeughaus Muna"
+ ],
+ "researched": "2026-12-27"
+}

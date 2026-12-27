@@ -1,0 +1,94 @@
+{
+ "eventIds": [
+  "thor-1944-12-11-8456",
+  "cart-1944-12-11-2235-5"
+ ],
+ "date": "1944-12-11",
+ "place": "Maximiliansau (Maxau bridges)",
+ "short": "On 11 December 1944 B-24s attacked the Rhine bridges between Maximiliansau and Maxau, 158 aircraft with 407 tons according to THOR. The bridges were only damaged by air raids; an artillery hit brought them down on 21 March 1945.",
+ "long": "THOR has 158 B-24s with 407 tons of high explosive on the bridge at Maximiliansau [1]. The US chronology names the road and rail bridges there [2], and the American Air Museum's mission entry lists the bridge as a target, without numbers [4]. On the other bank, the chronicle of the city of Karlsruhe counts 11 December 1944 among its daylight raids [3]. This may be the same attack, but the chronicle does not say so.\n\nA regional study says that several Allied air raids only damaged the two bridges. An artillery shell hit a demolition chamber on 21 March 1945 and both spans fell into the Rhine [5]. The bridges, one for the road and one for the railway, had been opened in 1938 [5].\n\nThe bombs of 11 December therefore did not destroy the target. Where they fell is not described in any source opened, and neither are bomb types. KAMI has a further attack on the bridge on 13 January 1945.",
+ "disagreements": [
+  "Aircraft: the chronology's 1,400 is the number for all targets of the day [2], not for this bridge; THOR has 158 [1]."
+ ],
+ "suggestions": [
+  {
+   "field": "targetType",
+   "to": "bridge",
+   "why": "The chronology record is filed as marshalling yard, but it names the bridges at Maximiliansau.",
+   "sources": [
+    1,
+    2,
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-11-8456",
+   "supports": "158 B-24s, bridge, 407 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology 1941-45 (Carter & Mueller)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "cart-1944-12-11-2235-5",
+   "supports": "bridges at Maximiliansau",
+   "page": "566"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Karlsruher Stadtchronik 1940-1949",
+   "publisher": "Stadtarchiv Karlsruhe",
+   "origin": "City of Karlsruhe chronicle",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/epoche.php?suchstring=194",
+   "supports": "daylight raid on Karlsruhe on this day",
+   "claims": {
+    "date": "1944-12-11",
+    "place": "Karlsruhe"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission entry",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://www.americanairmuseum.com/mission/456",
+   "supports": "bridge listed as a target of the mission",
+   "claims": {
+    "date": "1944-12-11",
+    "place": "Maximiliansau",
+    "target": "bridge"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Vor 75 Jahren - die Zerstörung der Rheinbrücken zwischen Karlsruhe und Mannheim (Ulrich Boeyng)",
+   "publisher": "Badische Heimat, Badische Landesbibliothek",
+   "origin": "U. Boeyng, Badische Heimat 2020",
+   "url": "https://regionalia.blb-karlsruhe.de/files/20395/BLB_Boeyng_Rheinbruecken_Karlsruhe_Mannheim.pdf",
+   "supports": "bridges only damaged from the air, fell on 21 March 1945",
+   "claims": {
+    "place": "Maxau - Maximiliansau",
+    "target": "Rhine bridges"
+   },
+   "page": "356-359"
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the chronology agree on day, town and target; the mission entry and the Karlsruhe chronicle fit.",
+ "searched": [
+  "Rheinbrücke Maximiliansau Karlsruhe Luftangriff 11. Dezember 1944 B-24 Liberator Bomben",
+  "11 December 1944 Maximiliansau bridge B-24 bomb group mission Karlsruhe Rhine bridge 2000 lb bombs results"
+ ],
+ "researched": "2026-12-27"
+}

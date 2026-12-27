@@ -1,0 +1,97 @@
+{
+ "eventIds": [
+  "thor-1945-03-14-10578"
+ ],
+ "date": "1945-03-14",
+ "place": "Homburg (Saar)",
+ "short": "KAMI shows this raid in the wrong place. In the night of 14 to 15 March 1945 Bomber Command attacked Homburg in the Saar, close to the front, with 161 aircraft at the same time as Zweibrücken. The map point near Tuttlingen is an error.",
+ "long": "THOR records 514 tons of high explosive on the city area of Homburg, but its coordinates lie in southern Baden, near Tuttlingen [1]. The target was Homburg in the Saar. Two online copies of the Bomber Command diary say that 161 aircraft, 127 Halifaxes, 23 Lancasters and 11 Mosquitos of 4 and 8 Groups, went to Homburg on the same task as the raid on Zweibrücken: to block the town for German troops and supplies on their way to the front. Two Halifaxes were lost. There was no local report, but the attack was thought to be as successful as the other [3][4].\n\nA local newspaper confirms the place. It reports the recovery of remains from a Halifax with a French crew that crashed in the woods near Homburg-Sanddorf in the night to 15 March 1945, during the raids on Zweibrücken and Homburg [2].\n\nTHOR's 52 aircraft are filed as Lancaster and light; the Halifaxes, the largest part of the force, do not appear in the type. Bomb sizes and damage are not given in the pages opened. Other THOR records under the name Homburg have the same wrong coordinates.",
+ "disagreements": [
+  "Place: THOR's coordinates (47.93, 8.93) lie in southern Baden, the target was in the Saar.",
+  "Aircraft: 52 in THOR [1], 161 in the campaign diary [3][4]."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 49.3167,
+   "lon": 7.3333,
+   "precision": "town",
+   "why": "The raid was flown together with Zweibrücken and an aircraft crashed at Homburg-Sanddorf; the point is Homburg (Saar) in KAMI's gazetteer.",
+   "sources": [
+    2,
+    4
+   ]
+  },
+  {
+   "field": "aircraftCount",
+   "to": 161,
+   "why": "127 Halifaxes, 23 Lancasters and 11 Mosquitos.",
+   "sources": [
+    3,
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-14-10578",
+   "supports": "city area of Homburg, 514 t, wrong coordinates"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Unter der Erde liegt der Krieg",
+   "publisher": "Die Rheinpfalz",
+   "origin": "AG Vermisstenforschung (U. Benkel)",
+   "url": "https://www.rheinpfalz.de/startseite_artikel,-unter-der-erde-liegt-der-krieg-_arid,628455.html",
+   "supports": "Halifax lost near Homburg-Sanddorf in the night to 15 March 1945 during the raids",
+   "claims": {
+    "date": "1945-03-15",
+    "place": "Homburg (Saar)",
+    "aircraft": "Halifax"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bomber Command missions day by day",
+   "publisher": "Back to Normandy",
+   "origin": "RAF Bomber Command campaign diary",
+   "url": "https://www.backtonormandy.org/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250695-bombercommand1793.html",
+   "supports": "161 aircraft by type, two lost (no date on the part read)",
+   "claims": {
+    "place": "Homburg",
+    "force": "RAF Bomber Command, 4 and 8 Groups",
+    "aircraft": "Halifax, Lancaster, Mosquito",
+    "aircraftCount": 161
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Chronology of World War II",
+   "publisher": "ron84z.neocities.org",
+   "origin": "RAF Bomber Command campaign diary",
+   "url": "https://ron84z.neocities.org/45/03/450314.html",
+   "supports": "same figures, with the date and the purpose",
+   "claims": {
+    "date": "1945-03-14",
+    "place": "Homburg",
+    "force": "RAF Bomber Command, 4 and 8 Groups",
+    "aircraft": "Halifax, Lancaster, Mosquito",
+    "aircraftCount": 161
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR's record, a regional paper and the campaign diary fit in night and town; the place near Zweibrücken is clear.",
+ "searched": [
+  "Homburg Saar Luftangriff 14. März 1945 Royal Air Force Lancaster Bomben Tote"
+ ],
+ "researched": "2026-12-27"
+}

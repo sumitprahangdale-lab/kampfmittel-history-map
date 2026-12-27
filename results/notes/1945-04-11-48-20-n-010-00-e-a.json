@@ -1,0 +1,91 @@
+{
+ "eventIds": [
+  "thor-1945-04-11-11319"
+ ],
+ "date": "1945-04-11",
+ "place": "Straß near Nersingen (Muna Straß)",
+ "short": "THOR's nameless dump is very probably the army ammunition depot at Straß, east of Neu-Ulm. The 320th Bombardment Group flew there with 36 B-26s on this day. The depot also held V-2 rockets and chemical weapons.",
+ "long": "THOR gives only a dump at rounded coordinates [2]. The mission list of the 320th Bombardment Group names the target for this day: the Straß/Bühl ammunition dump, mission 543 with 36 aircraft and strike photographs [1]. The list has missions to this dump on 11 and 14 April 1945 only. That fits the German account, which says that American aircraft attacked the depot on two days in April 1945 to destroy its V-2 store, but gives no exact dates [3].\n\nThe depot, called Heeresmunitionsanstalt or Muna Straß, lay in the forest between Straß, Fahlheim and Bibertal [3]. It finished and stored ammunition and also held V-2 rockets and chemical weapons [4]. When US ground troops came near, the Wehrmacht destroyed the administration building and the rockets; the bunkers with gas munitions were handed over on 23 April [3].\n\nFor ordnance this means that bombs, depot stocks and remains of the demolition can lie in the same forest. THOR lists only high explosive for this day. That THOR means this depot is an inference from day, aircraft type and target type.",
+ "disagreements": [
+  "Place: THOR's point (48.33, 10.00) is rounded and lies about 15 km from the depot.",
+  "Number: the unit list gives 36 aircraft of one group [1]; THOR's 504 tons point to a larger force."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 48.4172,
+   "lon": 10.1667,
+   "precision": "site",
+   "why": "The unit list names the Straß/Bühl dump; two pages place the depot here, within about 800 m of each other.",
+   "sources": [
+    1,
+    3,
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "B-26 320th Bomb Group 1945 Missions",
+   "publisher": "320th B.G. Reunion Association",
+   "origin": "mission records of the 320th Bombardment Group",
+   "url": "https://320thbg.org/1945_missions.html",
+   "supports": "mission 543 with 36 aircraft and strike photographs",
+   "claims": {
+    "force": "320th Bombardment Group",
+    "date": "1945-04-11",
+    "place": "Straß/Bühl",
+    "aircraft": "B-26",
+    "aircraftCount": 36,
+    "target": "ammunition dump"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-11-11319",
+   "supports": "B-26 on a dump at rounded coordinates"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Heeresmunitionsanstalt Straß",
+   "publisher": "German Wikipedia",
+   "origin": "Aubele, Straß. Zur Geschichte eines Dorfes im Ulmer Winkel (1982)",
+   "url": "https://de.wikipedia.org/wiki/Heeresmunitionsanstalt_Stra%C3%9F",
+   "supports": "US raids on two days in April 1945; position of the depot",
+   "claims": {
+    "lat": 48.4172,
+    "lon": 10.1667,
+    "place": "Straß, Nersingen",
+    "target": "ammunition depot, V-2 store"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Army Ammunition Facility Straß",
+   "publisher": "TracesOfWar",
+   "origin": "TracesOfWar",
+   "url": "https://www.tracesofwar.com/sights/131956/Army-Ammunition-Facility-Stra.htm",
+   "supports": "what the depot stored; its position",
+   "claims": {
+    "lat": 48.414085,
+    "lon": 10.157559,
+    "place": "Straß, Nersingen"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the unit's own mission list agree on day, aircraft and target type; the place comes from the unit list.",
+ "searched": [
+  "Muna Straß Nersingen Munitionsanstalt Luftangriff April 1945 Bomben",
+  "Muna Straß Neu-Ulm Bombardierung 11. April 1945 14. April 1945 Munitionsanstalt Nersingen Geschichte"
+ ],
+ "researched": "2026-12-27"
+}

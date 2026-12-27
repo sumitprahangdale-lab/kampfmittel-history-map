@@ -1,0 +1,71 @@
+{
+ "eventIds": [
+  "thor-1945-04-15-11383",
+  "1945-04-15-ulm-marshalling-yard",
+  "carter-1945-04-15-677-79"
+ ],
+ "date": "1945-04-15",
+ "place": "Ulm",
+ "short": "On the afternoon of 15 April 1945 Ninth Air Force medium bombers attacked the Ulm marshalling yard through full cloud. The 416th Bombardment Group alone sent 40 aircraft with incendiaries. Photographs next day showed twelve hits just south of the sidings.",
+ "long": "The US chronology says that 268 B-26s and A-26s bombed the marshalling yards at Günzburg and Ulm and other targets on this day [3]. THOR gives 358 tons of high explosive and 108 tons of incendiaries for Ulm [2].\n\nThe page of the 416th Bombardment Group shows one part of the attack in detail. Its 40 aircraft, 38 A-26s and two B-26 pathfinders, were over the target at 14:50 at about 4,000 metres. The cloud was complete, so they dropped incendiary bombs by the pathfinder method and could not see the result. Photographs taken the next day showed twelve hits just south of the main sorting sidings, with minor damage to tracks and wagons [1].\n\nThis means that much of the load did not hit the yard. Other groups must have dropped the high explosive in THOR's record; they are not named in the pages opened. A second and larger attack on the same yard followed on 19 April.",
+ "disagreements": [],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 48.40624,
+   "lon": 9.97429,
+   "precision": "site",
+   "why": "Target point of the marshalling yard on the unit's mission page.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Mission # 272, April 15, 1945",
+   "publisher": "416th Bombardment Group Archive",
+   "origin": "mission records of the 416th Bombardment Group",
+   "url": "https://416th.com/missions/mission272.html",
+   "supports": "40 aircraft, time, height, incendiaries, twelve hits south of the sidings",
+   "claims": {
+    "date": "1945-04-15",
+    "place": "Ulm",
+    "lat": 48.40624,
+    "lon": 9.97429,
+    "force": "416th Bombardment Group",
+    "aircraft": "A-26, B-26",
+    "aircraftCount": 40,
+    "target": "marshalling yards"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-15-11383",
+   "supports": "medium bombers on the marshalling yard, 358 t and 108 t"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Combat Chronology 1941-45 (Carter & Mueller)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "carter-1945-04-15-677-79",
+   "supports": "Ninth Air Force medium bombers on the Ulm yard; 268 aircraft for Günzburg, Ulm and others",
+   "page": "677"
+  }
+ ],
+ "rating": "strong",
+ "why": "The unit's mission record, THOR and the chronology agree on day, town and target.",
+ "searched": [
+  "Ulm Luftangriff 15. April 1945 Güterbahnhof Marauder Tote Stadtarchiv Ulm Luftangriffe Liste",
+  "416th Bombardment Group A-26 mission April 1945 Ulm marshalling yard Gunzburg ordnance depot missions list"
+ ],
+ "researched": "2026-12-27"
+}

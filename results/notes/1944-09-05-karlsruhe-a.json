@@ -1,0 +1,69 @@
+{
+ "eventIds": [
+  "thor-1944-09-05-7238"
+ ],
+ "date": "1944-09-05",
+ "place": "Karlsruhe",
+ "short": "On 5 September 1944 B-24s of the 2nd Bombardment Division bombed the Karlsruhe marshalling yard with about 465 tons. THOR and a mission database agree on target and tonnage; the city chronicle lists a daylight raid for this day.",
+ "long": "THOR has 185 B-24s with 364 tons of high explosive and 104 tons of incendiaries on the marshalling yard, 468 tons together [1]. The mission database of the American Air Museum gives 463.5 tons for the same target and names six groups of the 2nd Bombardment Division: the 389th, 445th, 453rd, 458th, 466th and 467th. It adds that no fighter escort was thought necessary [4]. The US chronology also names the Karlsruhe marshalling yard among the targets of over 650 heavy bombers [2].\n\nThe chronicle of the city lists 5 September 1944 in a series of daylight raids that began on 9 August and went on with 8 and 15 September [3]. It gives no damage or dead for this single day.\n\nThe pages opened say nothing on bomb sizes, on the time or on where the bombs fell. Because several raids hit the yard within a few days, traces in the ground can hardly be assigned to one of them.",
+ "disagreements": [
+  "Tons: 468 in THOR [1], 463.5 in the mission database [4], a small difference."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-05-7238",
+   "supports": "185 B-24s, marshalling yard, 364 t and 104 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology 1941-45 (Carter & Mueller)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, p. 485",
+   "supports": "Karlsruhe marshalling yard among the targets",
+   "page": "485"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Karlsruher Stadtchronik 1940-1949",
+   "publisher": "Stadtarchiv Karlsruhe",
+   "origin": "City of Karlsruhe chronicle",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/epoche.php?suchstring=194",
+   "supports": "daylight raid on 5 September 1944",
+   "claims": {
+    "date": "1944-09-05",
+    "place": "Karlsruhe"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission entry",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://www.americanairmuseum.com/mission/312?page=3",
+   "supports": "target, tonnage and groups",
+   "claims": {
+    "date": "1944-09-05",
+    "place": "Karlsruhe",
+    "force": "2nd Bomb Division",
+    "tons": 463.5,
+    "target": "marshalling yards"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, the chronology, the city chronicle and the mission database agree on the day; two agree closely on the tonnage.",
+ "searched": [
+  "5 September 1944 Karlsruhe marshalling yard B-24 mission 2nd Bombardment Division bomb group mission report"
+ ],
+ "researched": "2026-12-27"
+}

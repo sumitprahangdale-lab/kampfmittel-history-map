@@ -1,0 +1,62 @@
+{
+ "eventIds": [
+  "thor-1943-04-16-4912"
+ ],
+ "date": "1943-04-16",
+ "place": "Mannheim / Ludwigshafen",
+ "short": "In the night of 16 to 17 April 1943 the RAF bombed Mannheim and Ludwigshafen while its heavy force went to Pilsen. Wellingtons, Stirlings and Halifaxes attacked, and 18 did not return. THOR counts 125 aircraft with 394 tons.",
+ "long": "THOR has 125 aircraft, filed as Lancaster and medium, with 290 tons of high explosive and 104 tons of incendiaries on the city area [1]. A newspaper of 19 April 1943 prints the Air Ministry's report: more than 600 bombers attacked two targets, Lancasters and Halifaxes the Skoda works at Pilsen, and Wellingtons, Stirlings and Halifaxes the armaments centre of Mannheim-Ludwigshafen. It was called the 56th RAF raid on this area. The attack was described as concentrated, with smoke up to 6,000 feet; 18 aircraft were missing there [2].\n\nThe mission lists of a researcher, based on Chorley's loss register, also give Mannheim as the second target of this night [3].\n\nThe wartime report praises its own side, so its words on success need care. The pages opened name no districts, dead or bomb numbers for Mannheim. The report speaks of 4,000 lb bombs, but it is not clear for which of the two targets. As both towns were the target, bombs may lie on both banks of the Rhine.",
+ "disagreements": [
+  "Aircraft types: THOR files them as Lancaster and medium [1]; the Air Ministry names Wellingtons, Stirlings and Halifaxes and sends the Lancasters to Pilsen [2]."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1943-04-16-4912",
+   "supports": "125 aircraft, city area, 290 t and 104 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Rain of Bombs (Wairarapa Times-Age, 19 April 1943)",
+   "publisher": "Papers Past, National Library of New Zealand",
+   "origin": "British Air Ministry communiqué",
+   "url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/WAITA19430419.2.34.2",
+   "supports": "types of aircraft, 18 missing, Mannheim-Ludwigshafen as target",
+   "claims": {
+    "date": "1943-04-16",
+    "place": "Mannheim-Ludwigshafen",
+    "force": "RAF Bomber Command",
+    "aircraft": "Wellington, Stirling, Halifax",
+    "target": "armaments centre"
+   },
+   "page": "3",
+   "quote": "the armaments centre of Mannheim-Ludwigshafen"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "76 RAF losses, 16-17 April 1943, Plzen and Mannheim",
+   "publisher": "Kenn Webb",
+   "origin": "Chorley, RAF Bomber Command Losses",
+   "url": "https://kennwebb.squarespace.com/blog/avi-raf-76-raf-losses-16-17-april-1943-plzen-mannheim",
+   "supports": "Mannheim as the second target of the night",
+   "claims": {
+    "date": "1943-04-16",
+    "place": "Mannheim",
+    "force": "RAF Bomber Command"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the Air Ministry's report agree on night and town.",
+ "searched": [
+  "Mannheim Luftangriff 16./17. April 1943 Royal Air Force Wellington Stirling Halifax Schäden Tote"
+ ],
+ "researched": "2026-12-27"
+}

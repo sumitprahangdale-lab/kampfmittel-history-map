@@ -1,0 +1,72 @@
+{
+ "eventIds": [
+  "thor-1945-01-20-9239",
+  "1945-01-20-mannheim-marshalling-yard",
+  "1945-01-20-mannheim-city-area"
+ ],
+ "date": "1945-01-20",
+ "place": "Mannheim / Ludwigshafen",
+ "short": "On 20 January 1945 B-17s attacked the railway bridge over the Rhine between Mannheim and Ludwigshafen through cloud. THOR counts 156 aircraft with 389 tons. The crews could not see results.",
+ "long": "THOR has 156 B-17s with 389 tons of high explosive on the bridge at Mannheim [2]. The diary of the 322nd Squadron, 91st Bombardment Group, confirms the target: the railway bridge over the Rhine between Mannheim and Ludwigshafen. The group bombed by radar, results were not observed, and eleven aircraft of the low squadron had minor flak damage [1]. The diary heads the mission Ludwigshafen, so the same attack can appear under either town.\n\nKAMI's chronology records add that 170 of 230 B-17s attacked the marshalling yard and the railway bridge, and that 21 more bombed Mannheim as a target of opportunity [4]. The bridge survived; German engineers blew it up on 20 March 1945 [3].\n\nThe bombing was blind, so bombs may lie on both banks. No source opened gives bomb sizes or says where the bombs fell. The American Air Museum's mission entry for this day does not show Mannheim on the parts that were read.",
+ "disagreements": [
+  "Aircraft: 156 in THOR for the bridge [2], 170 in the chronology for yard and bridge [4].",
+  "Town: the squadron diary heads the mission Ludwigshafen [1], the other records Mannheim."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "322nd Squadron Dailies 1945",
+   "publisher": "91st Bombardment Group (H)",
+   "origin": "91st Bombardment Group squadron diary",
+   "url": "http://www.91stbombgroup.com/Dailies/322nd1945.html",
+   "supports": "railway bridge Mannheim-Ludwigshafen, radar bombing, no results seen",
+   "claims": {
+    "date": "1945-01-20",
+    "place": "Mannheim-Ludwigshafen",
+    "force": "91st Bombardment Group",
+    "target": "railway bridge over the Rhine"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-20-9239",
+   "supports": "156 B-17s, bridge, 389 t"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Vor 75 Jahren - die Zerstörung der Rheinbrücken zwischen Karlsruhe und Mannheim (Ulrich Boeyng)",
+   "publisher": "Badische Heimat, Badische Landesbibliothek",
+   "origin": "U. Boeyng, Badische Heimat 2020",
+   "url": "https://regionalia.blb-karlsruhe.de/files/20395/BLB_Boeyng_Rheinbruecken_Karlsruhe_Mannheim.pdf",
+   "supports": "bridges blown up by German engineers on 20 March 1945",
+   "claims": {
+    "place": "Mannheim",
+    "target": "Rhine bridges"
+   },
+   "page": "355"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "USAAF Combat Operations, January 1945",
+   "publisher": "Aircrew Remembered",
+   "origin": "USAAF chronology",
+   "kami": "1945-01-20-mannheim-marshalling-yard",
+   "supports": "170 of 230 B-17s on yard and bridge; 21 on a target of opportunity"
+  }
+ ],
+ "rating": "strong",
+ "why": "A squadron diary and THOR agree on day, place and target.",
+ "searched": [
+  "Eighth Air Force mission 801 20 January 1945 Heilbronn Mannheim bridge marshalling yard B-17 American Air Museum",
+  "bomb group mission 20 January 1945 Mannheim railroad bridge Rhine B-17 1st Air Division results 2000 lb bombs"
+ ],
+ "researched": "2026-12-27"
+}

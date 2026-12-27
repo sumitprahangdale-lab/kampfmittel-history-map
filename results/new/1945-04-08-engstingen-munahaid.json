@@ -1,0 +1,60 @@
+{
+ "date": "1945-04-08",
+ "place": "Kleinengstingen (Muna Haid)",
+ "lat": 48.386,
+ "lon": 9.2981,
+ "locPrecision": "town",
+ "missionClass": "medium",
+ "targetType": "ammunition depot",
+ "force": "USAAF, 320th Bombardment Group",
+ "aircraft": "B-26",
+ "aircraftCount": 54,
+ "summary": "B-26s of the 320th Bombardment Group bombed the ammunition depot at Haid near Kleinengstingen, one day before the larger attack of 9 April.",
+ "short": "On 8 April 1945 US medium bombers attacked the ammunition depot at Haid near Kleinengstingen. The 320th Bombardment Group lists two missions with 36 and 18 B-26s and strike photographs. A local history says that the raids of 8 and 9 April badly damaged the depot.",
+ "long": "KAMI's air records show nothing here for 8 April 1945. The mission list of the 320th Bombardment Group has two missions on that day to the ammunition storage area at Kleinengstingen, numbers 536 and 537, with 36 and 18 aircraft, both with strike photographs [1]. The group flew the B-26.\n\nA local history of the Engstingen garrison names the same day: attacks on 8 and 9 April 1945 with more than 300 aircraft damaged the Munitionsanstalt Haid heavily, after earlier raids without much effect. On 23 April German troops blew up what was left; many munitions did not explode and stayed in the ground [2].\n\nThe depot lay on land of Großengstingen [2], where a barracks stood later. The map point is the village of Kleinengstingen, which the unit list names, and not the depot itself. Bomb types and the exact area hit are not given.",
+ "disagreements": [
+  "Aircraft: 54 for one group on 8 April [1]; more than 300 for both days and all units in the local history [2]."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "B-26 320th Bomb Group 1945 Missions",
+   "publisher": "320th B.G. Reunion Association",
+   "origin": "mission records of the 320th Bombardment Group",
+   "url": "https://320thbg.org/1945_missions.html",
+   "supports": "missions 536 and 537 with 36 and 18 aircraft",
+   "claims": {
+    "force": "320th Bombardment Group",
+    "date": "1945-04-08",
+    "place": "Kleinengstingen",
+    "aircraft": "B-26",
+    "aircraftCount": 54,
+    "target": "ammunition storage area"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Munitionsanstalt Haid",
+   "publisher": "Ehemalige Garnison Engstingen",
+   "origin": "local history of the Engstingen garrison",
+   "url": "https://eberhard-finckh-kaserne.de/munitionsanstalt-haid-engstingen/",
+   "supports": "attacks on 8 and 9 April, heavy damage",
+   "claims": {
+    "date": "1945-04-08",
+    "place": "Muna Haid, Großengstingen",
+    "target": "ammunition depot"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The unit's list and a local history agree on day and place, but only one of them is an official origin.",
+ "confidence": 80,
+ "plusMinusM": 5000,
+ "searched": [
+  "320th Bomb Group 17th Bomb Group B-26 missions April 1945 Kleinengstingen ammunition dump Strass ammunition dump Ulm",
+  "Kleinengstingen Haid Muna April 1945 Bombenangriff Marauder Munitionslager Zeitzeugen Trochtelfingen"
+ ],
+ "researched": "2026-12-27"
+}

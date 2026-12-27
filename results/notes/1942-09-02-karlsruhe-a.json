@@ -1,0 +1,101 @@
+{
+ "eventIds": [
+  "thor-1942-09-02-4495"
+ ],
+ "date": "1942-09-02",
+ "place": "Karlsruhe",
+ "short": "In the night of 2 to 3 September 1942 about 200 RAF aircraft bombed Karlsruhe. The centre, Mühlburg and the Rhine harbour burned, 73 people died. The load included 254 high-explosive bombs and mines, and some 68,000 incendiaries.",
+ "long": "The city chronicle dates the raid to 3 September and counts 73 dead and 711 injured. It names the Landesgewerbeamt, the Markgräfliches Palais, the Christuskirche, today's Reinhold-Frank-Straße, the Körnerstraße and many works in the Rhine harbour as destroyed, and says that flares marked the target first [1].\n\nA study by the state library gives the load: 254 mines and high-explosive bombs of over 200 tons, 162 rubber and benzol incendiaries, 240 phosphorus bombs and 67,700 stick incendiaries of 195 tons, plus 86 flares. About 1.5 square kilometres were destroyed, mostly in the centre and in Mühlburg; 461 buildings were totally destroyed [4]. THOR has 221 and 213 tons, which is close [2].\n\nThe campaign diary has 200 aircraft of five types, some 200 fires and eight losses [5]; the Air Ministry also reported eight lost bombers [3]. THOR's 77 aircraft are therefore only a part of the force.\n\nThe raid left mines, high-explosive, phosphorus and stick incendiary bombs in the area described.",
+ "disagreements": [
+  "Aircraft: 77 in THOR [2], 200 in two other sources [4][5].",
+  "Date: THOR uses the evening of 2 September, the city chronicle 3 September [1]; it is the same night."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 200,
+   "why": "Both the library study and the campaign diary give 200.",
+   "sources": [
+    4,
+    5
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Karlsruher Stadtchronik 1940-1949",
+   "publisher": "Stadtarchiv Karlsruhe",
+   "origin": "City of Karlsruhe chronicle",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/epoche.php?suchstring=194",
+   "supports": "dead, injured, buildings, works in the harbour",
+   "claims": {
+    "date": "1942-09-03",
+    "place": "Karlsruhe, centre, Westendstraße, Rhine harbour"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1942-09-02-4495",
+   "supports": "77 aircraft, 221 t and 213 t"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Karlsruhe bombed (Evening Star, 4 September 1942)",
+   "publisher": "Papers Past, National Library of New Zealand",
+   "origin": "British Air Ministry communiqué",
+   "url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/ESD19420904.2.38",
+   "supports": "Karlsruhe as main target, eight bombers lost",
+   "claims": {
+    "place": "Karlsruhe",
+    "force": "RAF"
+   },
+   "quote": "We lost eight bombers"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Article by Ludger Syré on the destruction of the Badische Landesbibliothek",
+   "publisher": "Badische Landesbibliothek Karlsruhe",
+   "origin": "L. Syré, BuB 2005",
+   "url": "https://www.blb-karlsruhe.de/files/user_upload/PDF/7_Textarchiv/2005_Syre_Zerstoerung_BLB.pdf",
+   "supports": "number and types of bombs, districts, buildings destroyed",
+   "claims": {
+    "date": "1942-09-03",
+    "place": "Karlsruhe, centre and Mühlburg",
+    "force": "RAF",
+    "aircraftCount": 200,
+    "tons": 395
+   },
+   "page": "4-6"
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Chronology of World War II",
+   "publisher": "ron84z.neocities.org",
+   "origin": "RAF Bomber Command campaign diary",
+   "url": "https://ron84z.neocities.org/42/09/420902.html",
+   "supports": "200 aircraft of five types, 200 fires, 73 dead, eight lost",
+   "claims": {
+    "date": "1942-09-02",
+    "place": "Karlsruhe",
+    "force": "RAF Bomber Command",
+    "aircraftCount": 200
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "City chronicle, library study, Air Ministry statement and THOR agree on night, town and scale.",
+ "searched": [
+  "Karlsruhe Luftangriff 2./3. September 1942 Tote Bomben Rheinhafen Westhochschule",
+  "Bomber Command 2/3 September 1942 Karlsruhe 200 aircraft Wellingtons Lancasters Halifaxes Stirlings Hampdens 200 fires seen 8 lost campaign diary"
+ ],
+ "researched": "2026-12-27"
+}

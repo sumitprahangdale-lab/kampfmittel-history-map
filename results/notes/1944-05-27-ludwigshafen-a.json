@@ -1,0 +1,85 @@
+{
+ "eventIds": [
+  "thor-1944-05-27-6461",
+  "cart-1944-05-27-1500-1"
+ ],
+ "date": "1944-05-27",
+ "place": "Ludwigshafen / Mannheim",
+ "short": "On 27 May 1944 B-17s of the 1st Bombardment Division bombed the railway yards of Ludwigshafen and Mannheim. THOR has 151 aircraft with 369 tons at Ludwigshafen. One group report names 500 lb general-purpose bombs, dropped with visual results.",
+ "long": "THOR has 151 B-17s with 369 tons of high explosive on the marshalling yard at Ludwigshafen [2]. The mission database of the American Air Museum gives 367.5 tons for the same town, but calls the target an industrial complex. A narrative of the 457th Bombardment Group on the same page says that six wings went to bomb the marshalling yards in the twin cities of Ludwigshafen and Mannheim, with fair results and heavy flak [4]. The US chronology names both towns [3].\n\nThe report of the 303rd Bombardment Group shows the other half of the attack. Ludwigshafen was its secondary target; 35 of its aircraft bombed the Mannheim yards with 350 bombs of 500 lb, type M64, ten in each aircraft, from about 7,500 metres. Results were called excellent [1]. That the groups over Ludwigshafen carried the same load is likely, but not shown.\n\nKAMI's THOR point (8.37 east) lies several kilometres west of the town. The two yards face each other across the Rhine, so bombs meant for one could fall near the other.",
+ "disagreements": [
+  "Target: marshalling yard in THOR [2] and in the 457th's narrative, industrial complex in the mission database's own entry [4].",
+  "Position: THOR's point lies west of the town."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 49.47,
+   "lon": 8.45,
+   "precision": "town",
+   "why": "KAMI's chronology record of the same raid already stands at the town; THOR's longitude of 8.37 is too far west.",
+   "sources": [
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "303rd BG (H) Combat Mission No. 161",
+   "publisher": "303rd Bomb Group Association",
+   "origin": "303rd Bombardment Group combat mission report",
+   "url": "https://www.303rdbg.com/missionreports/161.pdf",
+   "supports": "Mannheim yards bombed with 350 bombs of 500 lb; Ludwigshafen as secondary target",
+   "claims": {
+    "date": "1944-05-27",
+    "place": "Mannheim",
+    "force": "303rd Bombardment Group",
+    "aircraft": "B-17",
+    "aircraftCount": 35,
+    "target": "marshalling yards"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-05-27-6461",
+   "supports": "151 B-17s, marshalling yard, 369 t"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Combat Chronology 1941-45 (Carter & Mueller)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "cart-1944-05-27-1500-1",
+   "supports": "Ludwigshafen and Mannheim among the targets",
+   "page": "395"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission entry",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://www.americanairmuseum.com/mission/81?page=1",
+   "supports": "tonnage; narrative of the 457th Bombardment Group",
+   "claims": {
+    "date": "1944-05-27",
+    "place": "Ludwigshafen",
+    "tons": 367.5,
+    "target": "industrial complex"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, the chronology and the mission database agree on day and town, two of them closely on the tonnage.",
+ "searched": [
+  "Ludwigshafen Luftangriff 27. Mai 1944 Rangierbahnhof Mundenheim B-17 Tote"
+ ],
+ "researched": "2026-12-27"
+}

@@ -1,0 +1,88 @@
+{
+ "eventIds": [
+  "thor-1945-03-01-10158",
+  "1945-03-01-heilbronn-marshalling-yard"
+ ],
+ "date": "1945-03-01",
+ "place": "Heilbronn",
+ "short": "On 1 March 1945 about 123 B-17s bombed the Heilbronn marshalling yard through cloud with 1,044 high-explosive bombs of 500 lb and 528 incendiary containers. The yard was badly hit, but one group's bombs fell in fields between Sontheim and Flein.",
+ "long": "The Stadtarchiv's book gives the details from the American reports [3]. The 351st Bombardment Group bombed with 34 B-17s at 14:37, the 91st and 401st with 66 at 14:38 to 14:41, and 23 aircraft of the 398th at 15:08 and 15:09. The group records confirm the target: the 401st names Heilbronn and bombing by radar and Gee-H [1], the 91st the marshalling yard, Gee-H and results that could not be seen [2].\n\nThe bombs were 291, 556 and 197 high-explosive bombs of 500 lb, and 148, 280 and 100 incendiary containers [3]. The 1,044 high-explosive bombs make 261 short tons, exactly THOR's figure [4].\n\nWhere they fell matters: those of the 351st landed mostly on open fields between Sontheim and Flein, those of the 398th between the old Neckar and the canal. The final report describes the yard's western exit and through tracks towards Karlsruhe as cut, the harbour tracks as heavily hit and the wagon repair shops as destroyed [3]. Unexploded bombs are therefore possible well south of the yard. No dead are given in the pages read.",
+ "disagreements": [
+  "Aircraft: 131 in THOR [4], about 123 from the book's figures [3], 107 assigned in the chronology [5]."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "401st Bomb Group, Mission No. 219, Heilbronn (document 53620)",
+   "publisher": "American Air Museum in Britain",
+   "origin": "401st Bombardment Group mission narrative",
+   "url": "https://americanairmuseum.com/media/49451",
+   "supports": "target Heilbronn, radar and Gee-H, no results seen",
+   "claims": {
+    "date": "1945-03-01",
+    "place": "Heilbronn",
+    "force": "401st Bomb Group",
+    "aircraft": "B-17"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "A",
+   "title": "322nd Squadron Dailies 1945",
+   "publisher": "91st Bombardment Group (H)",
+   "origin": "91st Bombardment Group squadron diary",
+   "url": "http://www.91stbombgroup.com/Dailies/322nd1945.html",
+   "supports": "Heilbronn marshalling yard, Gee-H, results not seen",
+   "claims": {
+    "date": "1945-03-01",
+    "place": "Heilbronn",
+    "force": "91st Bombardment Group",
+    "target": "marshalling yard"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Heilbronn 1944/45. Leben und Sterben einer Stadt (Bläsi, Schrenk)",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "8th Air Force mission and interpretation reports, evaluated by H. Bläsi",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/20-blaesi-1944.pdf",
+   "supports": "groups, times, bomb numbers and sizes, where the bombs fell, damage",
+   "claims": {
+    "date": "1945-03-01",
+    "place": "Heilbronn; Sontheim and Flein",
+    "force": "8th Air Force, 1st Air Division",
+    "aircraft": "B-17",
+    "aircraftCount": 123,
+    "target": "marshalling yard"
+   },
+   "page": "118-122"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-01-10158",
+   "supports": "131 B-17s, 261 t high explosive, 131 t incendiaries"
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "USAAF Combat Operations, March 1945",
+   "publisher": "Aircrew Remembered",
+   "origin": "USAAF chronology",
+   "kami": "1945-03-01-heilbronn-marshalling-yard",
+   "supports": "107 B-17s assigned"
+  }
+ ],
+ "rating": "strong",
+ "why": "Two group records, the city archive's book and THOR agree; the high-explosive tonnage matches exactly.",
+ "searched": [
+  "Heilbronn Luftangriff 1. März 1945 B-17 Rangierbahnhof Böckingen Tote Stadtarchiv"
+ ],
+ "researched": "2026-12-27"
+}

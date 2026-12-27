@@ -1,0 +1,94 @@
+{
+ "eventIds": [
+  "thor-1945-02-25-10046"
+ ],
+ "date": "1945-02-25",
+ "place": "Siegelsbach (Muna)",
+ "short": "The target was the army ammunition works at Siegelsbach, next to Obergimpern. On Sunday 25 February 1945, 91 B-26s bombed it in two waves. Munition houses blew up, tracks were cut and at least six people died.",
+ "long": "THOR calls the target Gimpern and lists it as troops [2]. The 320th Bombardment Group's list names it: Siegelsbach ammunition dump, 45 aircraft [1]. A local historian describes the raid on the Heeres-Munitions-Anstalt in detail. The first 45 B-26s, which had started at Dijon-Longvic, arrived at 13:55, another 46 at 14:32 [3].\n\nMunition houses filled with shells, powder or TNT exploded and left deep craters; exploding V-2 fuzes tore one some 25 metres deep. Many hits cut the tracks inside the works. As it was a Sunday, few people were there. One carpenter and five Italian military internees are named among the dead [3].\n\nThe works lay in the forest between Siegelsbach, Obergimpern and Wagenbach and had 75 munition houses, 18 kilometres of track and a store for V-2 rockets. A second raid by 36 aircraft followed on 2 March and fell mostly on open ground between village and works [3]. Bombs from both raids and scattered depot munitions can therefore lie there. The sources do not name the bomb types.",
+ "disagreements": [
+  "Target: THOR says troops [2], the other sources say ammunition works [1][3].",
+  "Aircraft: 45 in the list of one group [1], 91 in two waves in the local history [3]."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 49.2697,
+   "lon": 9.0897,
+   "precision": "town",
+   "why": "Both other sources name Siegelsbach; the point is the village in KAMI's gazetteer, the works lay in the forest towards Obergimpern.",
+   "sources": [
+    1,
+    3
+   ]
+  },
+  {
+   "field": "targetType",
+   "to": "depot",
+   "why": "The target was the army ammunition works.",
+   "sources": [
+    1,
+    3
+   ]
+  },
+  {
+   "field": "aircraftCount",
+   "to": 91,
+   "why": "45 and 46 aircraft in two waves.",
+   "sources": [
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "B-26 320th Bomb Group 1945 Missions",
+   "publisher": "320th B.G. Reunion Association",
+   "origin": "mission records of the 320th Bombardment Group",
+   "url": "https://320thbg.org/1945_missions.html",
+   "supports": "mission 481 with 45 aircraft and strike photographs",
+   "claims": {
+    "force": "320th Bombardment Group",
+    "date": "1945-02-25",
+    "place": "Siegelsbach",
+    "aircraft": "B-26",
+    "aircraftCount": 45,
+    "target": "ammunition dump"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-25-10046",
+   "supports": "B-26 at Gimpern, 525 t high explosive and 18 t incendiaries"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Militärstandort Siegelsbach (Rudolf Petzold)",
+   "publisher": "Badische Landesbibliothek, regionalia",
+   "origin": "local history by R. Petzold",
+   "url": "https://regionalia.blb-karlsruhe.de/files/17559/BLB_Petzold_Militaerstandort_Siegelsbach.pdf",
+   "supports": "two waves with times, damage, dead, position of the works",
+   "claims": {
+    "date": "1945-02-25",
+    "place": "Siegelsbach",
+    "aircraft": "B-26",
+    "aircraftCount": 91,
+    "target": "Heeres-Munitions-Anstalt"
+   },
+   "page": "299-312"
+  }
+ ],
+ "rating": "strong",
+ "why": "Unit list, local history and THOR agree on day, aircraft and place.",
+ "searched": [
+  "Luftangriff Bad Rappenau Siegelsbach Untergimpern 25. Februar 1945 Marauder Muna Bomben"
+ ],
+ "researched": "2026-12-27"
+}

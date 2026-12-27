@@ -1,0 +1,82 @@
+{
+ "eventIds": [
+  "thor-1945-01-20-9237",
+  "1945-01-20-heilbronn-marshalling-yard"
+ ],
+ "date": "1945-01-20",
+ "place": "Heilbronn",
+ "short": "On 20 January 1945, 187 B-17s flew to the Heilbronn marshalling yard. They bombed by radar through cloud between 11:31 and 11:56 and dropped 547 bombs of 1,000 lb and 1,087 of 500 lb. Damage to the yard was slight.",
+ "long": "The Stadtarchiv's book evaluates the American reports. The 4th Combat Wing was to bomb Heilbronn with 111 B-17s, of which 91 arrived; the 96 B-17s of the 13th Combat Wing turned there from Breisach. Together 187 aircraft approached [1]. KAMI's chronology record has the same number [4], THOR has 175 [2]. The mission list of the American Air Museum also names the Heilbronn marshalling yard for this day [3].\n\nSeventeen squadrons dropped 547 high-explosive bombs of 1,000 lb and 1,087 of 500 lb at 11:31, 11:39, 11:40 and 11:56, from 7,000 to 8,500 metres and aimed by H2X radar. Photographs were mostly covered by cloud and showed craters at the narrow southern entrance of the yard. A later report on the raids of 20 and 21 January called the new damage to the city very slight: five per cent of the yard tracks and half of the passenger station could not be used [1].\n\nWhere most of the 1,634 bombs fell is therefore not documented. No fuzes are named, and the pages read give no number of dead.",
+ "disagreements": [
+  "Aircraft: 175 in THOR [2], 187 in the book and the chronology [1][4]."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 187,
+   "why": "91 and 96 aircraft of two combat wings.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Heilbronn 1944/45. Leben und Sterben einer Stadt (Bläsi, Schrenk)",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "8th Air Force mission and interpretation reports, evaluated by H. Bläsi",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/20-blaesi-1944.pdf",
+   "supports": "aircraft, bomb numbers and sizes, times, damage",
+   "claims": {
+    "date": "1945-01-20",
+    "place": "Heilbronn",
+    "force": "8th Air Force, 4th and 13th Combat Wing",
+    "aircraft": "B-17",
+    "aircraftCount": 187,
+    "target": "marshalling yard"
+   },
+   "page": "114-117"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-20-9237",
+   "supports": "175 B-17s, 510 t high explosive"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "8th Air Force mission entry",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://www.americanairmuseum.com/mission/511?page=0",
+   "supports": "Heilbronn marshalling yards among the targets of the day",
+   "claims": {
+    "date": "1945-01-20",
+    "place": "Heilbronn",
+    "target": "marshalling yards"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "USAAF Combat Operations, January 1945",
+   "publisher": "Aircrew Remembered",
+   "origin": "USAAF chronology",
+   "kami": "1945-01-20-heilbronn-marshalling-yard",
+   "supports": "187 of 223 B-17s"
+  }
+ ],
+ "rating": "strong",
+ "why": "The city archive's book, based on mission reports, and THOR agree on day, place, type and roughly on number.",
+ "searched": [
+  "Eighth Air Force mission 801 20 January 1945 Heilbronn Mannheim bridge marshalling yard B-17 American Air Museum",
+  "Heilbronn Luftangriff 1. März 1945 B-17 Rangierbahnhof Böckingen Tote Stadtarchiv"
+ ],
+ "researched": "2026-12-27"
+}

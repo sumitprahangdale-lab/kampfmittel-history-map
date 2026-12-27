@@ -1,0 +1,73 @@
+{
+ "eventIds": [
+  "thor-1945-04-05-11189"
+ ],
+ "date": "1945-04-05",
+ "place": "Kleinengstingen (Muna Haid)",
+ "short": "The dump in THOR is very probably the ammunition depot near Kleinengstingen. The 320th Bombardment Group lists two missions there on 5 April 1945: 36 B-26s that dropped no bombs, and 18 against the storage area.",
+ "long": "THOR records B-26s on a dump at rounded coordinates [2]. The mission list of the 320th Bombardment Group has two missions for 5 April 1945 to the ammunition dump at Kleinengstingen: number 533 with 36 aircraft, marked as no bomb drop, and number 534 with 18 aircraft against the storage area, without a remark [1]. This group also flew to the same depot on 8 and 9 April.\n\nThe local history of the garrison does not mention 5 April. It describes the attacks before 8 April as without success and dates the heavy damage to 8 and 9 April [3].\n\nSo an attack on this day is likely, but it was smaller than THOR's 420 tons suggest, unless other groups also bombed; the sources opened do not say. That THOR means this depot is an inference from day, aircraft and target type.",
+ "disagreements": [
+  "Bombs: THOR has 420 tons [2]; 36 of the 54 aircraft in the unit's list dropped nothing [1].",
+  "Place: THOR's rounded point is about 20 km from Kleinengstingen."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 48.386,
+   "lon": 9.2981,
+   "precision": "town",
+   "why": "The unit list names Kleinengstingen for this day; the point is the village, the depot lay outside it.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "B-26 320th Bomb Group 1945 Missions",
+   "publisher": "320th B.G. Reunion Association",
+   "origin": "mission records of the 320th Bombardment Group",
+   "url": "https://320thbg.org/1945_missions.html",
+   "supports": "missions 533 (36 aircraft, no bomb drop) and 534 (18 aircraft)",
+   "claims": {
+    "force": "320th Bombardment Group",
+    "date": "1945-04-05",
+    "place": "Kleinengstingen",
+    "aircraft": "B-26",
+    "aircraftCount": 54,
+    "target": "ammunition dump"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-05-11189",
+   "supports": "B-26 on a dump at rounded coordinates"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Munitionsanstalt Haid",
+   "publisher": "Ehemalige Garnison Engstingen",
+   "origin": "local history of the Engstingen garrison",
+   "url": "https://eberhard-finckh-kaserne.de/munitionsanstalt-haid-engstingen/",
+   "supports": "earlier attacks without success, heavy damage only on 8 and 9 April",
+   "claims": {
+    "place": "Muna Haid, Großengstingen",
+    "target": "ammunition depot"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "Unit list and THOR fit in day, aircraft and target type, but the place is inferred and most aircraft of the group did not bomb.",
+ "searched": [
+  "320th Bomb Group 17th Bomb Group B-26 missions April 1945 Kleinengstingen ammunition dump Strass ammunition dump Ulm",
+  "Muna Haid Großengstingen Munitionsanstalt Luftangriff April 1945"
+ ],
+ "researched": "2026-12-27"
+}

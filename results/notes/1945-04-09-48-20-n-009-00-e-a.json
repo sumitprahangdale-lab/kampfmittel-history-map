@@ -1,0 +1,96 @@
+{
+ "eventIds": [
+  "thor-1945-04-09-11262"
+ ],
+ "date": "1945-04-09",
+ "place": "Kleinengstingen (Muna Haid)",
+ "short": "THOR's nameless dump is almost certainly the ammunition depot at Haid near Kleinengstingen on the Swabian Alb. The 17th and 320th Bombardment Groups bombed it with B-26s on 9 April 1945, one day after a first heavy attack. It was badly damaged.",
+ "long": "THOR gives only rounded coordinates and the word dump [3]. A US Air Force photograph caption fills the gap: 137 B-26s of the 17th and 320th Bombardment Groups dropped 240 tons of bombs on the Klein Engstingen West ammunition dump on 9 April 1945 [1]. The 320th's mission list has three missions that day to the same dump, with 27, 17 and 27 aircraft [2].\n\nA local history of the garrison says that the Muna Haid was heavily damaged by attacks on 8 and 9 April 1945 with more than 300 aircraft. Earlier raids had done little. German troops blew up what was left on 23 April, and many munitions did not go off and stayed in the ground [4]. This matters for ordnance: bomb remains and depot stocks can lie in the same area.\n\nThat THOR means this depot is an inference from day, aircraft type and target type. The rounded point lies about 20 kilometres from the village. No source opened here names the bomb types.",
+ "disagreements": [
+  "Tons: 240 in the photo caption [1], 552 in THOR [3].",
+  "Aircraft: 137 in the caption for the day [1]; the local history speaks of more than 300 for 8 and 9 April together [4].",
+  "Place: THOR's rounded point is about 20 km from Kleinengstingen."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 48.386,
+   "lon": 9.2981,
+   "precision": "town",
+   "why": "The caption and the unit list name Klein Engstingen; the point is the village in KAMI's gazetteer, the depot lay outside it on the Großengstingen side.",
+   "sources": [
+    1,
+    2,
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Photo caption 342-FH-3A20659-81049AC",
+   "publisher": "US National Archives, shown by Fold3",
+   "origin": "USAAF photograph collection (NARA RG 342)",
+   "url": "https://www.fold3.com/document/161303861/",
+   "supports": "137 B-26s, 240 tons, both groups, target name and day",
+   "claims": {
+    "date": "1945-04-09",
+    "place": "Klein Engstingen",
+    "force": "17th and 320th Bomb Groups",
+    "aircraft": "B-26",
+    "aircraftCount": 137,
+    "tons": 240,
+    "target": "ammunition dump"
+   },
+   "quote": "Klein Engstingen West Ammo Dump"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "B-26 320th Bomb Group 1945 Missions",
+   "publisher": "320th B.G. Reunion Association",
+   "origin": "mission records of the 320th Bombardment Group",
+   "url": "https://320thbg.org/1945_missions.html",
+   "supports": "missions 538 to 540 with 27, 17 and 27 aircraft",
+   "claims": {
+    "force": "320th Bombardment Group",
+    "date": "1945-04-09",
+    "place": "Kleinengstingen",
+    "aircraft": "B-26",
+    "aircraftCount": 71,
+    "target": "ammunition dump"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-09-11262",
+   "supports": "B-26 on a dump at rounded coordinates"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Munitionsanstalt Haid",
+   "publisher": "Ehemalige Garnison Engstingen",
+   "origin": "local history of the Engstingen garrison",
+   "url": "https://eberhard-finckh-kaserne.de/munitionsanstalt-haid-engstingen/",
+   "supports": "attacks on 8 and 9 April, heavy damage, demolition on 23 April",
+   "claims": {
+    "date": "1945-04-09",
+    "place": "Muna Haid, Großengstingen",
+    "target": "ammunition depot"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Archive caption, unit list and local history agree on day and depot; the link to THOR's point is an inference.",
+ "searched": [
+  "9th Bombardment Division Marauder mission 9 April 1945 ammunition dump Jungingen OR Hechingen OR Haid OR Engstingen B-26",
+  "Kleinengstingen Haid Muna April 1945 Bombenangriff Marauder Munitionslager Zeitzeugen Trochtelfingen"
+ ],
+ "researched": "2026-12-27"
+}

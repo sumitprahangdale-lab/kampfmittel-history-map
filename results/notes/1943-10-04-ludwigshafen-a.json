@@ -1,0 +1,57 @@
+{
+ "eventIds": [
+  "thor-1943-10-04-5295"
+ ],
+ "date": "1943-10-04",
+ "place": "Ludwigshafen",
+ "short": "In the night of 4 October 1943 Lancasters bombed Ludwigshafen while the main force went to Frankfurt. The sources differ greatly on its size: THOR has 114 Lancasters with 516 tons, a chronology only 6 on a scattered diversionary raid.",
+ "long": "THOR lists 114 Lancasters with 284 tons of high explosive and 232 tons of incendiaries on industry at Ludwigshafen [1]. For the same night it has a second record, 58 Lancasters on the city area of Mannheim [2].\n\nAn online chronology describes the night differently. The main attack by 406 aircraft, 162 of them Lancasters, went to Frankfurt. Only 6 Lancasters made a diversionary raid on Ludwigshafen, without loss, and their marking and bombing were scattered [3].\n\nBoth agree that Lancasters bombed Ludwigshafen that night. They cannot both be right on the number, and it was not possible to settle this from the pages opened: the chronology may have a typing error, or THOR may count aircraft that belong to another target. Until a Bomber Command report is found, the bomb load in KAMI should be treated as uncertain. If the marking was scattered, bombs may also have fallen outside the chemical works.",
+ "disagreements": [
+  "Aircraft: 114 Lancasters in THOR [1], 6 in the chronology [3].",
+  "Kind of raid: an attack on industry in THOR [1], a diversion in the chronology [3]."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1943-10-04-5295",
+   "supports": "114 Lancasters, industry, 284 t and 232 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1943-10-04-5296",
+   "supports": "58 Lancasters on Mannheim in the same night"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Chronology of World War II",
+   "publisher": "ron84z.neocities.org",
+   "origin": "RAF Bomber Command campaign diary",
+   "url": "https://ron84z.neocities.org/43/10/431004.html",
+   "supports": "diversionary raid by 6 Lancasters, scattered",
+   "claims": {
+    "date": "1943-10-04",
+    "place": "Ludwigshafen",
+    "force": "RAF Bomber Command",
+    "aircraft": "Lancaster",
+    "aircraftCount": 6
+   }
+  }
+ ],
+ "rating": "disputed",
+ "why": "Day and town agree, but the number of aircraft differs by a factor of almost twenty.",
+ "searched": [
+  "Bomber Command 4/5 October 1943 Frankfurt Lancasters diversionary raid Ludwigshafen",
+  "Bomber Command night 4/5 October 1943 Ludwigshafen 66 Lancasters diversion Mannheim Frankfurt night raid report Boozer G-H Corona"
+ ],
+ "researched": "2026-12-27"
+}

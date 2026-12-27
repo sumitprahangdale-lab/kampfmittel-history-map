@@ -1,0 +1,58 @@
+{
+ "eventIds": [
+  "thor-1944-12-30-8801"
+ ],
+ "date": "1944-12-30",
+ "place": "Mannheim",
+ "short": "On 30 December 1944 B-17s attacked the Mannheim marshalling yard, 183 aircraft with 466 tons of high explosive according to THOR. Two mission lists confirm day and target. Nothing was found on where the bombs fell.",
+ "long": "THOR has 183 B-17s with 466 tons of high explosive on the marshalling yard at Manheim, its spelling for Mannheim [1]. The mission entry of the American Air Museum for 30 December 1944 lists the marshalling yards at Mannheim among many railway targets of the day [2]. A roster of the 447th Bombardment Group names the Mannheim rail yards for the same day [3].\n\nThese lists settle day, town and target. None of the pages opened gives bomb types, times, the way of aiming, damage or casualties. The site is Mannheim on the Rhine and not the village of Manheim near Kerpen: the American Air Museum writes Mannheim, and THOR's own coordinates lie there.",
+ "disagreements": [],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-30-8801",
+   "supports": "183 B-17s, marshalling yard, 466 t"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "8th Air Force mission entry",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://www.americanairmuseum.com/mission/480",
+   "supports": "Mannheim marshalling yards among the targets of the day",
+   "claims": {
+    "date": "1944-12-30",
+    "place": "Mannheim",
+    "target": "marshalling yards"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Mission roster for Mannheim rail yards on 30 December 1944",
+   "publisher": "USAAF Nose Art Research Project",
+   "origin": "USAAF Nose Art Research Project",
+   "url": "http://www.usaaf-noseart.co.uk/mission.php?mission=2184",
+   "supports": "447th Bomb Group to the Mannheim rail yards",
+   "claims": {
+    "date": "1944-12-30",
+    "place": "Mannheim",
+    "force": "447th Bomb Group",
+    "target": "rail yards"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One official database, confirmed in day and target by a museum's mission list.",
+ "searched": [
+  "Eighth Air Force mission 30 December 1944 Mannheim marshalling yard B-17 mission 770 American Air Museum",
+  "bomb group mission 30 December 1944 Mannheim marshalling yard 3rd Air Division B-17 385th 447th 94th results PFF bombs"
+ ],
+ "researched": "2026-12-27"
+}
