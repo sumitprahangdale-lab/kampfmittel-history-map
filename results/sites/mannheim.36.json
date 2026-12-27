@@ -1,0 +1,55 @@
+{
+ "name": "Deutsche Bergin-AG für Holzhydrolyse, Werk Mannheim-Rheinau",
+ "what": "Works in Mannheim-Rheinau that turned wood into sugar, alcohol and yeast by the process of Friedrich Bergius.",
+ "period": "plant listed in 1933",
+ "short": "The Rheinau works of the Bergius company, whose head office was in Heidelberg. It made sugar from wood, and from that alcohol, yeast and animal feed. The guide counted 150 workers in 1938. No page read reports what happened to it in the war.",
+ "long": "The company was founded in 1920 for coal and oil chemistry and took its new name, for wood hydrolysis, on 30 July 1932. Its seat was at Albert-Ueberle-Straße 5 in Heidelberg, and Friedrich Bergius chaired the supervisory board. The handbook of 1933 lists factory and tank buildings at Mannheim-Rheinau with rail and water access, and full production of wood sugar and dried feed as the plan [2].\n\nThe British guide of 1944 gives 150 workers in 1938 and an annual capacity of 6,000 tons of wood sugar, besides alcohol and yeast. It says that the main works were in Heidelberg [1]. The handbook names only the seat there and the plant in Rheinau [2], so Rheinau was probably the real production site.\n\nNo source read describes raids, damage, forced labour or the time after 1945.",
+ "attacks": [],
+ "position": {
+  "lat": 49.4253,
+  "lon": 8.53,
+  "plusMinusM": 2000,
+  "confidence": "medium",
+  "confidencePct": 62,
+  "basis": "district",
+  "why": "Guide and handbook both say Rheinau; the handbook adds rail and water access, so the works stood towards the harbour. No street was found. The point is Rheinau in the KAMI gazetteer, not the works.",
+  "sources": [
+   1,
+   2
+  ]
+ },
+ "disagreements": [
+  "The guide says that the main works were in Heidelberg; the handbook of 1933 lists only the head office there and the plant in Rheinau."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 470",
+   "page": "470",
+   "supports": "Products, workers and capacity"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Handbuch der deutschen Aktien-Gesellschaften 1933: Deutsche Bergin-AG für Holzhydrolyse",
+   "publisher": "Universitätsbibliothek Mannheim (scan)",
+   "origin": "Handbuch der deutschen Aktien-Gesellschaften 1933",
+   "url": "https://digi.bib.uni-mannheim.de/~jkamlah/Handbuch_dt_AG_old/Auflage_25-45/1006345701_193300384/pdf/1006345701_0995.pdf",
+   "supports": "Company history, seat and works at Rheinau",
+   "claims": {
+    "place": "Mannheim-Rheinau"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "Guide and company handbook describe the same plant, but only before the war.",
+ "searched": [
+  "Deutsche Bergin AG Holzhydrolyse Mannheim-Rheinau Werk Holzverzuckerung Standort Geschichte",
+  "Holzhydrolyse Rheinau Bergius Mannheim Holzzucker Werk 1945 CIOS BIOS report \"Rheinau\" wood saccharification plant bomb damage"
+ ],
+ "researched": "2026-12-27"
+}

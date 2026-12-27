@@ -1,0 +1,85 @@
+{
+ "name": "Städtisches Elektrizitätswerk Karlsruhe (am Rheinhafen)",
+ "what": "Coal-fired power station of the city of Karlsruhe at the Rhine harbour, in service from 1901.",
+ "nameToday": "Heizkraftwerk West",
+ "period": "from 1901",
+ "today": "Heat and power station West of the city utility",
+ "short": "The city power station stood at the Rhine harbour, in Honsellstraße, and not in the town centre as the British guide says. It opened in 1901 and was enlarged in 1916. After the war it became the heat and power plant West. No damage report was found.",
+ "long": "The city council decided on its own power station in January 1898. The site at the Rhine harbour was chosen to serve the city and the new port and to bring in coal by water. The plant at Honsellstraße 35 started in April 1901 with two generators of 400 kW and got another engine and boiler house in 1916 [3].\n\nThe British guide of 1944 estimates 50 MW, with 21 MW installed in 1933 and a new set of 32 MW from Brown Boveri in 1940. It says that the station was in the centre of the town [1]. The VDE history places it at the harbour, about 4 km to the west [3].\n\nThe raid of early September 1942 hit many businesses in the harbour [2], but no source read says whether the power station was among them.\n\nThree boiler houses were added in the 1960s, and the plant became the heat and power station West [3]. Global Energy Monitor lists a gas-fired unit of 42 MW there [4].",
+ "attacks": [],
+ "position": {
+  "lat": 49.0144,
+  "lon": 8.3481,
+  "plusMinusM": 350,
+  "confidence": "high",
+  "confidencePct": 86,
+  "basis": "coordinates",
+  "why": "Global Energy Monitor prints these coordinates as exact for the plant West. VDE gives Honsellstraße 35 at the Rhine harbour and says the station of 1901 was converted into this plant. The guide's \"centre of the town\" is wrong. The plus/minus allows for old and new parts of the site.",
+  "sources": [
+   3,
+   4
+  ]
+ },
+ "disagreements": [
+  "Place: the guide says the centre of the town; VDE says Honsellstraße 35 at the Rhine harbour."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 377",
+   "page": "377",
+   "supports": "Capacity in 1933 and 1940, grid connection"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Karlsruher Stadtchronik, 1940 to 1949",
+   "publisher": "Stadt Karlsruhe, Stadtarchiv",
+   "origin": "Karlsruher Stadtchronik",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/epoche.php?suchstring=194",
+   "supports": "Harbour hit in September 1942",
+   "claims": {
+    "date": "1942-09-03",
+    "place": "Karlsruhe",
+    "target": "city, many businesses in the Rheinhafen"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Städtisches Elektrizitätswerk Karlsruhe",
+   "publisher": "VDE, Geschichte der Elektrotechnik",
+   "origin": "VDE",
+   "url": "https://www.vde.com/de/geschichte/karte/baden-wuerttemberg/staedtisches-elektrizitaetswerk-karlsruhe",
+   "supports": "Address, history and later conversion",
+   "claims": {
+    "place": "Karlsruhe, Honsellstraße 35"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Stadtwerke Karlsruhe West power station",
+   "publisher": "Global Energy Monitor",
+   "origin": "Global Energy Monitor",
+   "url": "https://gem.wiki/Stadtwerke_Karlsruhe_West_power_station",
+   "supports": "Coordinates marked as exact",
+   "claims": {
+    "place": "Karlsruhe",
+    "lat": 49.0144,
+    "lon": 8.3481
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The history of the plant is well supported; the guide disagrees on its place, and no source covers damage.",
+ "searched": [
+  "Stadtwiki Karlsruhe Elektrizitätswerk Kraftwerk Honsellstraße Rheinhafen städtisches Elektrizitätswerk 1901 Geschichte",
+  "Heizkraftwerk West Karlsruhe power station coordinates Global Energy Monitor Stadtwerke Honsellstraße"
+ ],
+ "researched": "2026-12-27"
+}

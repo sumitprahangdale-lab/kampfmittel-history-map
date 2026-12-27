@@ -1,0 +1,78 @@
+{
+ "name": "Erste Mannheimer Dampfmühle von Ed. Kauffmann Söhne GmbH (Kauffmannmühle)",
+ "what": "Steam flour mill in Hafenstraße in Mannheim, built from 1881 to 1883, which worked until 1960.",
+ "nameToday": "Kauffmannmühle",
+ "period": "1883 to 1960",
+ "today": "Arts centre zeitraumexit in the surviving buildings",
+ "short": "The first steam mill of Mannheim, built by the Kauffmann firm from 1881 to 1883. The arts centre that uses it says it was spared any damage in both wars and milled until 1960. Fire damaged it in 1982. The silo, about 30 metres high, still stands.",
+ "long": "The mill was built from 1881 to 1883 for Kauffmann and Sons by the Mannheim architects Philipp Jelmoli and Karl Blatt. In 1905 it was extended with another store and a silo by the water. The silo is about 30 metres high [3].\n\nThe British guide of 1944 names the firm and Hafenstraße, but no capacity [1]. A file of the city archive shows that Hafenstraße is in the Jungbusch district [2].\n\nThe arts centre zeitraumexit, which has used the building since 2007, writes that the mill suffered no damage in either world war and went on producing until it closed in 1960. A fire damaged it in 1982, and one of the stores was pulled down in 1983 [3]. This statement about the war comes from one source only and says nothing about bombs that fell nearby.",
+ "attacks": [],
+ "position": {
+  "lat": 49.494209,
+  "lon": 8.469318,
+  "plusMinusM": 1200,
+  "confidence": "medium",
+  "confidencePct": 65,
+  "basis": "district",
+  "why": "The guide gives Hafenstraße without number, and the city archive places that street in the Jungbusch. No page read prints a number or coordinates. The point is a marker on the edge of that district, already used in KAMI for the shipyard, not the mill.",
+  "sources": [
+   1,
+   2,
+   4
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 471",
+   "page": "471",
+   "supports": "Name and street"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Jungbusch 21 Hafenstraße (planning file, 62/2019_00307)",
+   "publisher": "MARCHIVUM Mannheim / Deutsche Digitale Bibliothek",
+   "origin": "MARCHIVUM",
+   "url": "https://www.deutsche-digitale-bibliothek.de/item/6DSNRT3E3EGIPYJQQO7UGCPGOAZ62WZR?lang=en",
+   "supports": "Shows that Hafenstraße is in the Jungbusch",
+   "claims": {
+    "place": "Mannheim-Jungbusch, Hafenstraße"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "The Kauffmannmühle",
+   "publisher": "zeitraumexit e.V.",
+   "origin": "zeitraumexit",
+   "url": "https://www.zeitraumexit.de/node/695",
+   "supports": "Building history, no war damage, closure and present use",
+   "claims": {
+    "place": "Mannheim"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "KAMI facility entry mannheim.15",
+   "publisher": "KAMI Atlas",
+   "origin": "KAMI mannheim.15",
+   "kami": "mannheim.15",
+   "supports": "Point at the edge of the Jungbusch, where Hafenstraße lies"
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide and the present user describe the same mill; the absence of damage rests on one source.",
+ "searched": [
+  "Mannheim Mühlen Geschichte Werner & Nicola Germania Mühle Pfälzische Mühlenwerke Hildebrand Kauffmann Industriekultur",
+  "Kauffmannmühle Mannheim Jungbusch Hafenstraße Kulturdenkmal Dampfmühle Eduard Kauffmann Söhne Adresse",
+  "zeitraumexit Mannheim Hafenstraße 68 Kauffmannmühle Koordinaten Jungbusch"
+ ],
+ "researched": "2026-12-27"
+}

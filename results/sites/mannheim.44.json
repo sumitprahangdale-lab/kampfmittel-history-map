@@ -1,0 +1,63 @@
+{
+ "name": "H. Hildebrand & Söhne – Rheinmühlenwerke AG, Mannheim",
+ "what": "Large milling company at the Industriehafen in Mannheim with two works, Rheinmühle and Hildebrand.",
+ "period": "Rheinmühlenwerke founded 1897, merged 1930",
+ "short": "A merger of two milling firms in 1930, with its seat at Hombuschstraße 5 by the Industriehafen. It ran the Rheinmühle, with two mills under one roof, and the Hildebrand mill on its own site of 26,000 square metres. Its fate in the war was not found.",
+ "long": "The Rheinmühlenwerke were founded in 1897. In 1930 the milling firm H. Hildebrand & Söhne of Mannheim-Industriehafen was brought into the company, which then took the joint name. Its seat was at Hombuschstraße 5 [2]; the British guide of 1944 prints this as \"Hambusch Str.\" at the Industriehafen [1].\n\nThe handbook of 1933 describes two works. The Rheinmühle had two mills in one building, with capacities of 3,000 and 800 double hundredweight a day, or together 380 tonnes. The Hildebrand works had its own site of 26,000 square metres with rail and water access, a grain silo and a mill building. The largest shareholder was the Deutsche Mühlenvereinigung in Berlin [2].\n\nNo page read covers the war years, any damage, or what became of the mills.",
+ "attacks": [],
+ "position": {
+  "lat": 49.510836,
+  "lon": 8.45143,
+  "plusMinusM": 1500,
+  "confidence": "medium",
+  "confidencePct": 62,
+  "basis": "district",
+  "why": "Guide and handbook give Hombuschstraße 5 at the Industriehafen. No page read prints coordinates. The point is the Neidig works at the same harbour, already placed in KAMI, not the mill. The two works may have stood on separate sites.",
+  "sources": [
+   1,
+   2,
+   3
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 471",
+   "page": "471",
+   "supports": "Name and address at the Industriehafen"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Handbuch der deutschen Aktien-Gesellschaften 1933: H. Hildebrand & Söhne – Rheinmühlenwerke AG",
+   "publisher": "Universitätsbibliothek Mannheim (scan)",
+   "origin": "Handbuch der deutschen Aktien-Gesellschaften 1933",
+   "url": "https://digi.bib.uni-mannheim.de/~jkamlah/Handbuch_dt_AG_old/Auflage_25-45/1006345701_193300384/pdf/1006345701_1413.pdf",
+   "supports": "Merger, address, works and capacity",
+   "claims": {
+    "place": "Mannheim, Hombuschstraße 5"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "KAMI facility entry mannheim.24",
+   "publisher": "KAMI Atlas",
+   "origin": "KAMI mannheim.24",
+   "kami": "mannheim.24",
+   "supports": "Coordinates of a neighbouring works at the Industriehafen"
+  }
+ ],
+ "rating": "moderate",
+ "why": "Guide and company handbook agree on name and address; nothing covers the war years.",
+ "searched": [
+  "Mannheim Mühlen Geschichte Werner & Nicola Germania Mühle Pfälzische Mühlenwerke Hildebrand Kauffmann Industriekultur",
+  "Hildebrand Rheinmühlenwerke Mannheim Hombuschstraße Industriehafen Mühle Geschichte Aurora Mühle"
+ ],
+ "researched": "2026-12-27"
+}

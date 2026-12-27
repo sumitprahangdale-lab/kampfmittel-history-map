@@ -1,0 +1,50 @@
+{
+ "name": "Umspannwerk Scheibenhardt (Badenwerk), Karlsruhe",
+ "what": "High-voltage substation south-west of Karlsruhe that linked the city power station with the grid of Baden.",
+ "short": "A main substation about three miles south-west of the city. Lines of 100 to 150 kV ran from it to Karlsruhe, Mannheim, Marbach, Forbach and Offenburg. No page describing its buildings, any raid or its present state could be opened.",
+ "long": "The British guide of 1944 places the substation about 3 miles south-west of Karlsruhe. It describes it as part of the RWE grid, with lines of 100 to 150 kV to the municipal power station and to Mannheim, Marbach, Forbach and Offenburg [1].\n\nThe regional grid of Baden belonged to Badenwerk, founded in 1921. Its company handbook does not name the substation on the page read. It says that the head office in Karlsruhe was badly damaged in May 1944 and that the plants stayed able to work despite many single cases of damage [2]. Whether Scheibenhardt was one of these is not known.\n\nA city history of electricity in Karlsruhe exists and may answer this, but the file could not be opened.",
+ "attacks": [],
+ "position": {
+  "lat": 48.9667,
+  "lon": 8.3667,
+  "plusMinusM": 1500,
+  "confidence": "medium",
+  "confidencePct": 62,
+  "basis": "district",
+  "why": "The guide names Scheibenhardt, about 3 miles south-west of the city. The point is Scheibenhardt in the KAMI gazetteer, which fits that distance and direction. It is rounded and marks the place, not the substation.",
+  "sources": [
+   1
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 378",
+   "page": "378",
+   "supports": "Place and lines"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Handbuch der deutschen Aktien-Gesellschaften 1949: Badenwerk AG",
+   "publisher": "Universitätsbibliothek Mannheim (scan)",
+   "origin": "Handbuch der deutschen Aktien-Gesellschaften 1949",
+   "url": "https://digi.bib.uni-mannheim.de/~jkamlah/Handbuch_dt_AG_old/Auflage_25-45/1006345701_194900504/pdf/1006345701_0983.pdf",
+   "supports": "War damage to the company in general",
+   "claims": {
+    "place": "Karlsruhe"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the guide describes the substation itself.",
+ "searched": [
+  "Umspannwerk Scheibenhardt Karlsruhe Badenwerk 1926 Geschichte Luftangriff Bulach"
+ ],
+ "researched": "2026-12-27"
+}

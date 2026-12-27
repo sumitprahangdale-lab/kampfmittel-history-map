@@ -1,0 +1,77 @@
+{
+ "name": "Ludwigshafener Walzmühle AG",
+ "what": "Very large grain mill on the Rhine at Ludwigshafen that ground wheat, rye and durum semolina.",
+ "period": "1885 or 1895 onwards",
+ "today": "The mill buildings are described by the city as a landmark",
+ "short": "One of the largest mills in Europe, on the Rhine in Ludwigshafen. It burned down in 1905 and was rebuilt in 1906. Bombs in February 1945 cut its milling and silo capacity. The two mill buildings with the tower between them are a landmark of the city.",
+ "long": "The company took over an existing mill of Kaufmann, Strauss & Co. from the start of 1895 [2]; the city gives 1885 as the founding year of the mill itself [3]. A great fire destroyed it in 1905, and it was rebuilt in 1906 to a design by Adolf Lipps, with a water tank in the tower between its two buildings [3]. The mill had its own unloading plant on the Rhine and a railway siding. Before the war it could process 7,500 double hundredweight, or 750 tonnes, a day, and its silos held 15,000 tonnes [2].\n\nBomb damage in February 1945 reduced both the milling and the silo capacity. The figures left after the raid cannot be read in the scan [2].\n\nThe British guide credits the mill with 8,000 tons a day and storage for 450,000 tons [1]. Both are far above the company's own figures and look like errors by a factor of ten or more.",
+ "attacks": [
+  {
+   "date": "1945-02",
+   "text": "Bomb damage reduced milling and silo capacity. The day is not given.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "position": {
+  "lat": 49.4811,
+  "lon": 8.4353,
+  "plusMinusM": 3000,
+  "confidence": "medium",
+  "confidencePct": 60,
+  "basis": "district",
+  "why": "All sources place the mill in Ludwigshafen, and the handbook puts it on the Rhine. No page read gives a street or coordinates. The point is Ludwigshafen in the KAMI gazetteer, not the mill, which lies east of it on the river. It replaces the centre of Mannheim on the wrong bank.",
+  "sources": [
+   1,
+   2,
+   3
+  ]
+ },
+ "disagreements": [
+  "Capacity: the guide says 8,000 tons a day and 450,000 tons of storage; the company handbook says about 750 tonnes a day and 15,000 tonnes.",
+  "Founding: 1885 in the city leaflet, 1894/95 in the handbook, which may mean the company and not the mill."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 471",
+   "page": "471",
+   "supports": "British view of size and capacity"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Handbuch der deutschen Aktien-Gesellschaften 1949: Ludwigshafener Walzmühle",
+   "publisher": "Universitätsbibliothek Mannheim (scan)",
+   "origin": "Handbuch der deutschen Aktien-Gesellschaften 1949",
+   "url": "https://digi.bib.uni-mannheim.de/~jkamlah/Handbuch_dt_AG_old/Auflage_25-45/1006345701_194900501/pdf/1006345701_0043.pdf",
+   "supports": "Company history, capacity and bomb damage in February 1945",
+   "claims": {
+    "place": "Ludwigshafen am Rhein"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Radroute Kulturdenkmäler am Wasser",
+   "publisher": "Stadt Ludwigshafen am Rhein",
+   "origin": "Stadt Ludwigshafen",
+   "url": "https://www.ludwigshafen.de:443/fileadmin/Websites/Stadt_Ludwigshafen/Nachhaltig/Verkehr/Radfahren/Radrouten/radroute_kulturdenkmaeler_am_wasser.pdf",
+   "supports": "Fire, rebuilding and description of the buildings",
+   "claims": {
+    "place": "Ludwigshafen am Rhein"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "Company handbook and city leaflet agree on the fire and rebuilding; only the handbook reports the bomb damage.",
+ "searched": [
+  "Walzmühle Ludwigshafen Geschichte Mühle Zweiter Weltkrieg zerstört Rheinufer Süd"
+ ],
+ "researched": "2026-12-27"
+}

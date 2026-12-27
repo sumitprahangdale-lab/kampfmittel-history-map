@@ -1,0 +1,93 @@
+{
+ "name": "Gebrüder Giulini, Werk Ludwigshafen-Mundenheim",
+ "what": "Chemical works at Ludwigshafen that produced alumina, the raw material for aluminium, with about 1,700 workers in 1938.",
+ "period": "from 1851",
+ "short": "The Giulini firm moved from Mannheim to Ludwigshafen around 1850 and became an important alumina producer. The British guide put its output at 80,000 to 90,000 tons a year. Eighteen RAF bombers were sent against the works on 9 August 1940. What they hit is not known.",
+ "long": "The Giulini family had made sulphuric acid at Mannheim since 1823 [3]. In February 1851 a local commission approved their chemical works in Ludwigshafen, which a city historian sees as the start of the later chemical city [4].\n\nThe British guide of 1944 places the works in Mundenheim. It gives an alumina capacity of 80,000 tons in 1939, estimated at 90,000 tons by 1943, and some 1,700 workers in 1938 [1].\n\nTHOR records 18 Whitley bombers against the aluminium works on 9 August 1940, with 28 tons of high explosive and 4 tons of incendiaries [2]. This shows the target ordered. It does not prove hits on the works. Ludwigshafen as a whole counted 124 air raids [4], but no page read says which of them struck Giulini.\n\nThe company, now BK Giulini, today has its seat in Ladenburg [5]. What stands on the wartime site was not confirmed.",
+ "attacks": [
+  {
+   "date": "1940-08-09",
+   "text": "18 RAF Whitleys were sent against the aluminium works with 28 tons of high explosive and 4 tons of incendiaries. Hits are not confirmed.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "position": {
+  "lat": 49.4572,
+  "lon": 8.4203,
+  "plusMinusM": 2000,
+  "confidence": "medium",
+  "confidencePct": 55,
+  "basis": "district",
+  "why": "Only the guide names Mundenheim; the histories say Ludwigshafen. The point is Mundenheim in the KAMI gazetteer, not the works. A newspaper page on the present works could not be opened, and no page gave a street.",
+  "sources": [
+   1
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 466",
+   "page": "466",
+   "supports": "Suburb, alumina capacity and workforce"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-08-09-315",
+   "supports": "Attack with Giulini as the named target"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Giulini, Paul Franz (Helmuth Bachelin), Neue Deutsche Biographie 6 (1964), p. 420",
+   "publisher": "Deutsche Biographie",
+   "origin": "Neue Deutsche Biographie",
+   "url": "https://www.deutsche-biographie.de/pnd136488285.html",
+   "supports": "Origin of the firm and rebuilding at Ludwigshafen in 1851",
+   "claims": {
+    "place": "Mannheim-Wohlgelegen and Ludwigshafen"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Geschichte der Stadt Ludwigshafen (Klaus J. Becker)",
+   "publisher": "Klaus J. Becker",
+   "origin": "Klaus J. Becker",
+   "url": "https://www.klaus-j-becker.de/docs/Texte2012/GeschichteLudwigshafen.pdf",
+   "supports": "Approval of the works in 1851 and number of raids on the city",
+   "claims": {
+    "place": "Ludwigshafen am Rhein"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "BK Giulini feiert 200-jähriges Jubiläum",
+   "publisher": "CHEManager",
+   "origin": "BK Giulini company history",
+   "url": "https://chemanager-online.com/de/news/bk-giulini-feiert-200-jaehriges-jubilaeum",
+   "supports": "Company history and present seat",
+   "claims": {
+    "place": "Ladenburg"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "Guide and THOR agree on the target; the local histories confirm the firm at Ludwigshafen but say nothing on the war years.",
+ "searched": [
+  "Gebrüder Giulini Ludwigshafen Mundenheim Aluminium Tonerde Werk Geschichte Giulinistraße Zweiter Weltkrieg",
+  "Giulini Chemie Ludwigshafen Giulinistraße 2 Mundenheim Gründung 1851 Aluminiumhütte Tonerdewerk Bombenschäden 1943 Unternehmensgeschichte"
+ ],
+ "researched": "2026-12-27"
+}

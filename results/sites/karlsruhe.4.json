@@ -1,0 +1,91 @@
+{
+ "name": "Rheinhafen Karlsruhe",
+ "what": "Inland port of Karlsruhe, opened in 1901, which handled mainly coal and timber.",
+ "period": "from 1901",
+ "today": "Working river port",
+ "short": "The Rhine harbour has served Karlsruhe since 1901. A canal links its basins with the river. In the raid of early September 1942 many businesses in the harbour were hit. After the war, rubble from the city was to be tipped there. It is still a working port.",
+ "long": "The harbour has been in use since 1901 [4]. A report of 1934 by the harbour director describes the canal to the Rhine, widened in 1933 and 1934, the north basin opened in 1913, the south-west basin opened in 1917 and a fifth basin for oil then being built [3]. The report appeared in a Nazi newspaper.\n\nThe British guide of 1944 counts five basins and a canal one mile long. It says that the RAF had badly damaged the harbour area and that much had been repaired since [1].\n\nThe city chronicle confirms the damage. In the great raid that it dates to 3 September 1942, many businesses in the harbour were among the places hit; 73 people died in the city [2]. KAMI's THOR record lists the raid on the city under 2 September 1942, which fits a night attack.\n\nAfter the war, rubble from the city was to be dumped in the harbour under a contract of October 1945 [2]. This may matter for the ground there. No source read names bomb types.",
+ "attacks": [
+  {
+   "date": "1942-09-03",
+   "text": "Many businesses in the harbour were hit in the great night raid on the city.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "position": {
+  "lat": 49.0154588,
+  "lon": 8.347376,
+  "plusMinusM": 1500,
+  "confidence": "medium",
+  "confidencePct": 78,
+  "basis": "coordinates",
+  "why": "The route link of the regional tourist board leads to this point at the harbour. It is a visitor point and not the measured centre of the basins. The canal alone is a mile long, so the plus/minus is wide.",
+  "sources": [
+   4
+  ]
+ },
+ "disagreements": [
+  "Date: the city chronicle files the raid under 3 September 1942, THOR under 2 September. Probably the same night."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 378",
+   "page": "378",
+   "supports": "Basins, canal, damage and repair"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Karlsruher Stadtchronik, 1940 to 1949",
+   "publisher": "Stadt Karlsruhe, Stadtarchiv",
+   "origin": "Karlsruher Stadtchronik",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/epoche.php?suchstring=194",
+   "supports": "Raid of September 1942 and rubble after 1945",
+   "claims": {
+    "date": "1942-09-03",
+    "place": "Karlsruhe",
+    "target": "city, many businesses in the Rheinhafen"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Rheinhafen und Stichkanal (Der Führer, 14 July 1934)",
+   "publisher": "Badische Landesbibliothek (scan)",
+   "origin": "Harbour director Pfeiff, 1934",
+   "url": "https://digital.blb-karlsruhe.de/download/pdf/3480810.pdf",
+   "supports": "Basins and canal in 1934",
+   "claims": {
+    "place": "Karlsruhe, Rheinhafen"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Rheinhafen Karlsruhe",
+   "publisher": "Schwarzwald Tourismus",
+   "origin": "Schwarzwald Tourismus",
+   "url": "https://www.schwarzwald-tourismus.info/attraktionen/rheinhafen-karlsruhe-68d250e146",
+   "supports": "Opening year, address and route point",
+   "claims": {
+    "place": "Rheinhafen, 76189 Karlsruhe",
+    "lat": 49.0154588,
+    "lon": 8.347376
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Guide and city chronicle independently report the damage to the harbour.",
+ "searched": [
+  "Rheinhafen Karlsruhe Luftangriff 1941 1942 1944 Zerstörung Hafenbecken Geschichte Stadtarchiv",
+  "Rheinhafen Karlsruhe Koordinaten Hafenbecken Wikipedia Port of Karlsruhe coordinates history 1901"
+ ],
+ "researched": "2026-12-27"
+}

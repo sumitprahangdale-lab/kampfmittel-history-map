@@ -1,0 +1,28 @@
+{
+ "name": "Werner & Nicola, Germania-Mühlenwerke Mannheim",
+ "what": "Flour mill in Lagerstraße, Mannheim, with a daily capacity of 300 tons.",
+ "short": "A flour mill in Lagerstraße, known to KAMI only from the British guide of 1944. The guide gives 300 tons of flour a day and storage for about 20,000 tons. Two searches found no page on its history, damage or exact site.",
+ "long": "The British guide of 1944 places these mills in Lagerstraße in Mannheim and gives a milling capacity of 300 tons a day and an estimated storage capacity of 20,000 tons. It adds that many other mills and grain silos of considerable size stood in the built-up area of the city [1].\n\nTwo searches for the firm and its street brought no page that describes this mill. Its history, any damage in the war and what stands there today are open.",
+ "attacks": [],
+ "positionNote": "The guide names Lagerstraße. Two searches found no page that places the mill or the street, and the street is not in the KAMI street table.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 471",
+   "page": "471",
+   "supports": "Street, milling and storage capacity"
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the 1944 guide describes this mill.",
+ "searched": [
+  "Mannheim Mühlen Geschichte Werner & Nicola Germania Mühle Pfälzische Mühlenwerke Hildebrand Kauffmann Industriekultur",
+  "Werner & Nicola Germania-Mühlenwerke Mannheim Lagerstraße Mühlauhafen Mühle zerstört 1943"
+ ],
+ "researched": "2026-12-27"
+}

@@ -1,0 +1,64 @@
+{
+ "name": "Sunlicht AG, Seifenfabrik Mannheim-Rheinau",
+ "what": "Large soap works in Mannheim-Rheinau, opened in 1900, with 1,900 workers in 1938.",
+ "period": "from 1900",
+ "short": "The Sunlight soap company opened its works in Rheinau in 1900. The guide says it had belonged to Unilever and employed 1,900 people in 1938. The boiling house stood at Rhenaniastraße 80-88. No page read tells what happened to the works in the war.",
+ "long": "The Sunlight company was one of the first large firms to settle at the new Rheinau harbour; the city archive dates the opening of the soap works to 1900 [2]. An architectural archive holds a photograph of its brick boiling house at Rhenaniastraße 80-88, designed by the architects Jelmoli and Blatt [3].\n\nThe British guide of 1944 says that the factory had formerly belonged to Unilever and had 1,900 workers in 1938 [1].\n\nNone of the pages read describes war production, raids or damage at this works, or its later use.",
+ "attacks": [],
+ "position": {
+  "lat": 49.4253,
+  "lon": 8.53,
+  "plusMinusM": 2000,
+  "confidence": "medium",
+  "confidencePct": 68,
+  "basis": "district",
+  "why": "The address, Rhenaniastraße 80-88, is certain, but no page read prints coordinates. The point is Rheinau in the KAMI gazetteer, not the works, which stood by the harbour. The address can be placed exactly later.",
+  "sources": [
+   2,
+   3
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 470",
+   "page": "470",
+   "supports": "Owner and workforce in 1938"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Rheinau, Geschichte und Gegenwart (panel)",
+   "publisher": "MARCHIVUM Mannheim",
+   "origin": "MARCHIVUM",
+   "url": "https://zeitzeugen.marchivum.de/sites/default/files/2018-04/Rheinau.pdf",
+   "supports": "Opening of the soap works in 1900",
+   "claims": {
+    "place": "Mannheim-Rheinau"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Siedhaus der Sunlicht AG",
+   "publisher": "Deutsches Dokumentationszentrum für Kunstgeschichte, Bildarchiv Foto Marburg",
+   "origin": "Bildarchiv Foto Marburg",
+   "url": "https://www.deutsche-digitale-bibliothek.de/item/WLU2TCAMHOM5GUT635P7OFSYY7ESKQRE",
+   "supports": "Address and architects of the boiling house",
+   "claims": {
+    "place": "Mannheim-Rheinau, Rhenaniastraße 80-88"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "City archive, architectural archive and guide agree on the firm and the district; the war years remain open.",
+ "searched": [
+  "Sunlicht Mannheim Rheinau Seifenfabrik Geschichte Rhenaniastraße Unilever Zweiter Weltkrieg Industriekultur"
+ ],
+ "researched": "2026-12-27"
+}

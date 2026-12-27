@@ -1,0 +1,76 @@
+{
+ "name": "Junker & Ruh AG, Karlsruhe",
+ "what": "Stove and cooker factory in Siemensstraße, believed by the British to make parts for the arms works DWM.",
+ "period": "1870 to 1968",
+ "today": "Factory halls demolished in 1975",
+ "short": "A big maker of stoves and cookers, on Siemensstraße from 1912. The guide believed it made parts for the arms works. In 1941 it had an order for ovens for air-raid shelters. Raids in 1942 and 1944 are said to have destroyed more than half of the plant.",
+ "long": "Junker & Ruh was founded on 1 February 1870 and first made sewing machines, then more and more stoves and gas cookers [2][3]. From 1912 its factory stood at Siemensstraße 1; land on Bannwaldallee had been bought in 1910. The street was renamed Junker-und-Ruh-Straße in 1951 [3].\n\nThe British guide of 1944 gives 1,400 workers before the war and believed that the firm made parts for Deutsche Waffen- und Munitionsfabriken [1]. A collector's history mentions an order of 1941 for 3,600 ovens for air-raid shelters. It says that raids in September 1942 and in September and December 1944 destroyed more than half of the plant, and that surviving machines went to Thuringia [3].\n\nA company profile of the 1950s confirms the wrecked works: about 30 men began to clear the rubble in 1945 [2].\n\nNeff took over the firm in 1965, production ended in 1968, and the halls were pulled down in 1975 [3].",
+ "attacks": [
+  {
+   "date": "1942-09",
+   "text": "Raids hit the plant, according to a collectors' site.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "date": "1944-09",
+   "text": "Raids hit the plant again, same source.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "date": "1944-12",
+   "text": "Raids hit the plant again, same source.",
+   "sources": [
+    3
+   ]
+  }
+ ],
+ "positionNote": "The address is Siemensstraße 1, renamed Junker-und-Ruh-Straße in 1951; the firm also held land on Bannwaldallee. No page read prints coordinates, and the street is not in the KAMI street table. The address can be placed exactly later.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 380",
+   "page": "380",
+   "supports": "Products, workforce and suspected war work"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Company profiles: Industrie-Werke Karlsruhe, Junker + Ruh (about 1955)",
+   "publisher": "Badische Landesbibliothek (scan)",
+   "origin": "Junker + Ruh company profile",
+   "url": "https://digital.blb-karlsruhe.de/download/pdf/952856.pdf",
+   "supports": "Founding and destroyed works in 1945",
+   "claims": {
+    "place": "Karlsruhe"
+   },
+   "page": "company profile section"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Junker & Ruh: history",
+   "publisher": "Fiddlebase (collectors' site)",
+   "origin": "Fiddlebase",
+   "url": "https://www.fiddlebase.com/german-machines/junker-ruh/history",
+   "supports": "Addresses, raids by month, takeover and demolition",
+   "claims": {
+    "place": "Karlsruhe, Siemensstraße 1"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "Guide and company profile support the works and its destruction; the months of the raids come from a private site.",
+ "searched": [
+  "Junker & Ruh Karlsruhe Fabrik Siemensstraße Bannwaldallee Geschichte Zweiter Weltkrieg Rüstung"
+ ],
+ "researched": "2026-12-27"
+}

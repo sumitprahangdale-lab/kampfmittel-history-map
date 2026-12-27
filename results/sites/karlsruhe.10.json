@@ -1,0 +1,66 @@
+{
+ "name": "Gustav Genschow & Co. AG, Werk Karlsruhe-Durlach",
+ "what": "Ammunition works between Durlach and Wolfartsweier that made sporting cartridges, percussion caps and lead shot.",
+ "period": "from 1888",
+ "short": "Maker of hunting and sporting ammunition with works at Durlach and Wolfartsweier. The guide thought more than 2,000 people worked there in 1942. The company says bombs and low-flying aircraft hit it hard in the war. Production was then banned, and rebuilding began in 1950.",
+ "long": "The works grew out of a shot and wad factory at Durlach, founded in 1888, and a percussion cap and cartridge factory at Wolfartsweier, dated 1897. They were joined in 1904. The site lay between Durlach and Wolfartsweier on the main road B 3 [2].\n\nThe British guide of 1944 says that Durlach made mostly small shot, while Wolfartsweier produced complete sporting cartridges and percussion caps. It gives 1,000 workers in peacetime and, from ground reports, more than 2,000 in 1942 [1].\n\nThe company writes in two later brochures that its works suffered heavily during the war from bombs, low-level attacks and other fighting. It gives no dates. After 1945 the Allies banned production and had plant removed; rebuilding started in 1950 [2][3].\n\nNo page read states what the works made for the army or whether forced labourers worked there.",
+ "attacks": [],
+ "position": {
+  "lat": 49.0047,
+  "lon": 8.471,
+  "plusMinusM": 2500,
+  "confidence": "medium",
+  "confidencePct": 66,
+  "basis": "district",
+  "why": "The company places the works on the B 3 between Durlach and Wolfartsweier. The point is Durlach in the KAMI gazetteer, so the works should lie to the south of it. The gazetteer puts Wolfartsweier wrongly at the centre of Karlsruhe, where the old sign stood.",
+  "sources": [
+   1,
+   2
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 379",
+   "page": "379",
+   "supports": "Products, workers and the two places"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Gustav Genschow & Co. GmbH, Karlsruhe-Durlach (company brochure)",
+   "publisher": "Badische Landesbibliothek (scan)",
+   "origin": "Genschow company history",
+   "url": "https://digital.blb-karlsruhe.de/download/pdf/960298.pdf",
+   "supports": "Origin, site, war damage and rebuilding",
+   "claims": {
+    "place": "between Karlsruhe-Durlach and Wolfartsweier"
+   },
+   "page": "52"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Gustav Genschow & Co. AG, Karlsruhe-Durlach (company brochure)",
+   "publisher": "Badische Landesbibliothek (scan)",
+   "origin": "Genschow company history",
+   "url": "https://digital.blb-karlsruhe.de/download/pdf/945136.pdf",
+   "supports": "Same account of the war damage",
+   "claims": {
+    "place": "Karlsruhe-Durlach"
+   },
+   "page": "53"
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide and the company describe the same works; the war damage is the company's own account.",
+ "searched": [
+  "Genschow Durlach Wolfartsweier Munitionsfabrik Geschichte Geco Badische Munitionsfabrik Zwangsarbeiter Standort"
+ ],
+ "researched": "2026-12-27"
+}

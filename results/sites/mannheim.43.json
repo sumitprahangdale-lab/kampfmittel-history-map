@@ -1,0 +1,27 @@
+{
+ "name": "Huber & Co., Mannheim",
+ "what": "Flour mill or grain silo at Industriestraße 4/6 in Mannheim, listed by the British guide of 1944.",
+ "short": "Known only from the British guide of 1944, which gives the name and the address Industriestraße 4/6. The guide counts it among the larger flour mills and grain silos of the city. No page on the firm was found.",
+ "long": "The British guide of 1944 lists Huber & Co. at \"4/6 Industries Str.\" among the flour mills and grain silos of considerable size in the built-up area of Mannheim. It says that no details of their capacity were available [1].\n\nThe search on the mills of Mannheim brought no page that names this firm. Its history, what it stored or milled in the war, any damage and what stands there today are open.",
+ "attacks": [],
+ "positionNote": "The guide gives Industriestraße 4/6. No page read names the firm or places the street, and the street is not in the KAMI street table.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 471",
+   "page": "471",
+   "supports": "Name and address"
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the 1944 guide names this firm.",
+ "searched": [
+  "Mannheim Mühlen Geschichte Werner & Nicola Germania Mühle Pfälzische Mühlenwerke Hildebrand Kauffmann Industriekultur"
+ ],
+ "researched": "2026-12-27"
+}

@@ -1,0 +1,85 @@
+{
+ "name": "Deutsche Waffen- und Munitionsfabriken AG (DWM), Werk Karlsruhe",
+ "what": "Main arms works of Karlsruhe, which made cartridges, guns, anti-aircraft guns and fuel tanks in the war.",
+ "nameToday": "Hallenbau (ZKM, Hochschule für Gestaltung, Städtische Galerie)",
+ "period": "1872 to the late 1970s",
+ "today": "ZKM, university of design and city gallery in the former factory hall",
+ "short": "Arms and ammunition works in the west of the town centre, begun in 1872. In 1944 it made about 2.5 million projectiles a month, besides guns and tanks for fuel. Thousands of forced labourers worked here. Bombs caused only limited damage. The great factory hall is now the ZKM arts centre.",
+ "long": "A cartridge factory was founded in 1872 on what is now Gartenstraße. It grew under Wilhelm Lorenz and became DWM after its sale in 1889. The hall building, 312 metres long and with ten light wells, was put up from 1915 to 1918 to a design by Philipp Jakob Manz [2].\n\nIn the Second World War the works made guns and gun parts, anti-aircraft guns, fuel tanks, heaters and pumps. Ammunition came second, but output still reached 2.5 million projectiles a month in 1944, and work went on until February 1945. Thousands of foreign workers, mainly Poles and Soviet citizens, had to work here and lived in barracks and inn halls in Bulach and Beiertheim [2].\n\nThe British guide of 1944 says that bombing had already cut the output by 1942 and that new shops were being built [1]. The architectural history agrees that raids hit the site, but calls the damage limited, thanks to the works fire brigade [2]. Neither gives dates.\n\nThe plant was dismantled after the war and reopened in 1947; the firm was later known as IWKA and left the site in the late 1970s. Since 1997 the hall has housed the ZKM [2][3].",
+ "attacks": [],
+ "position": {
+  "lat": 49.0022675,
+  "lon": 8.383163,
+  "plusMinusM": 450,
+  "confidence": "high",
+  "confidencePct": 90,
+  "basis": "coordinates",
+  "why": "The city tourist office links its route to this point for the hall in Lorenzstraße. The architectural history confirms that this hall was the main building of the works, between Lorenzstraße, Brauerstraße and Gartenstraße. The plus/minus allows for the rest of the large site.",
+  "sources": [
+   1,
+   2,
+   4
+  ]
+ },
+ "disagreements": [
+  "Damage: the guide says that bombing had considerably reduced the work by 1942; the architectural history calls the damage limited."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 379",
+   "page": "379",
+   "supports": "British view of products, damage and street"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Von der Waffenschmiede zum Kunstzentrum (Gerhard Kabierske)",
+   "publisher": "Badische Heimat / Badische Landesbibliothek",
+   "origin": "Kabierske",
+   "url": "https://regionalia.blb-karlsruhe.de/files/21552/BLB_Kabierske_Waffenfabrik_Karlsruhe.pdf",
+   "supports": "History, production, forced labour, damage and streets",
+   "claims": {
+    "place": "Karlsruhe, Gartenstraße, Brauerstraße and Lorenzstraße"
+   },
+   "page": "678-688"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Geschichte und Architektur des Hallenbaus",
+   "publisher": "Karlsruhe Tourismus",
+   "origin": "Karlsruhe Tourismus",
+   "url": "https://www.karlsruhe-erleben.de/en/kunst-kultur/hallenbau/geschichte-und-architektur-des-hallenbaus-in-karlsruhe",
+   "supports": "Opening of the ZKM and forced labour",
+   "claims": {
+    "place": "Karlsruhe, Gartenstraße"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Hallenbau (visitor page)",
+   "publisher": "Karlsruhe Tourismus",
+   "origin": "Karlsruhe Tourismus",
+   "url": "https://www.karlsruhe-erleben.de/en/attraktion/hallenbau-ad46606736",
+   "supports": "Address and route point of the hall",
+   "claims": {
+    "place": "Karlsruhe, Lorenzstraße",
+    "lat": 49.0022675,
+    "lon": 8.383163
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Guide and a detailed architectural history agree on the works, its place, its products and bomb damage.",
+ "searched": [
+  "Deutsche Waffen- und Munitionsfabriken Karlsruhe Gartenstraße Hallenbau A Munitionsfabrik Zweiter Weltkrieg Bombenangriff Zwangsarbeiter",
+  "ZKM Karlsruhe Lorenzstraße 19 coordinates latitude longitude Hallenbau"
+ ],
+ "researched": "2026-12-27"
+}

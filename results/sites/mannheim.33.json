@@ -1,0 +1,53 @@
+{
+ "name": "Kali-Chemie AG, Werk Wohlgelegen (Chemische Fabrik Wohlgelegen)",
+ "what": "Chemical works in Mannheim-Wohlgelegen, begun in 1823, that made sulphuric, nitric and hydrochloric acid.",
+ "period": "1823 to late 1960s",
+ "today": "Gewerbegebiet Wohlgelegen, a business park",
+ "short": "The oldest chemical works of Mannheim, founded by the Giulini family in 1823 to make sulphuric acid. It later belonged to Kali-Chemie. It was pulled down in the late 1960s for the Wohlgelegen business park. No page read describes raids or damage at the works.",
+ "long": "The Giulini family set up a sulphuric acid works on a former farm at Wohlgelegen in 1823 [2][3]. The family moved its own business to Ludwigshafen around 1850. The Mannheim works joined the Verein chemischer Fabriken in Mannheim in 1854 [2], grew with its own workers' colony and later became part of Kali-Chemie [3].\n\nThe British guide of 1944 lists sulphuric, nitric, hydrochloric and accumulator acid as its products and places it in the suburb of Wohlgelegen [1]. The works was demolished in the late 1960s to make room for the present business park [3].\n\nNo source read gives a raid on the works, damage or forced labour. That is a gap in the sources, not proof that it was spared.",
+ "attacks": [],
+ "positionNote": "The pages name the district Wohlgelegen and the business park that replaced the works, but no street or coordinates. The KAMI gazetteer gives Wohlgelegen the same point as Jungbusch and Neckarstadt, so it is not reliable and was not used.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 469",
+   "page": "469",
+   "supports": "Products and suburb in 1944"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Giulini, Paul Franz (Helmuth Bachelin), Neue Deutsche Biographie 6 (1964), p. 420",
+   "publisher": "Deutsche Biographie",
+   "origin": "Neue Deutsche Biographie",
+   "url": "https://www.deutsche-biographie.de/pnd136488285.html",
+   "supports": "Founding in 1823 and merger of 1854",
+   "claims": {
+    "place": "Mannheim-Wohlgelegen and Ludwigshafen"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Wie die Industrie nach Mannheim kam (book extract)",
+   "publisher": "verlag regionalkultur",
+   "origin": "Wie die Industrie nach Mannheim kam",
+   "url": "https://verlag-regionalkultur.de/presse/bib/bib_05-160-0.pdf",
+   "supports": "Site, later name Kali-Chemie and demolition",
+   "claims": {
+    "place": "Mannheim-Wohlgelegen"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide and two independent histories describe the same works, but none covers the war years.",
+ "searched": [
+  "Verein Chemischer Fabriken Mannheim Wohlgelegen Kali-Chemie Werk Geschichte Standort Industriekultur"
+ ],
+ "researched": "2026-12-27"
+}

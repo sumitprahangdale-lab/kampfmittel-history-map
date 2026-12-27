@@ -1,0 +1,78 @@
+{
+ "name": "Reichsbahn-Ausbesserungswerk (RAW) Schwetzingen",
+ "what": "Railway repair works between Schwetzingen and Plankstadt that repaired more than 30,000 goods wagons in 1943.",
+ "period": "1918 to 1989",
+ "today": "Logistics centre and redevelopment area; listed wagon hall II in Borsigstraße",
+ "short": "A large repair works for goods wagons, open from 1918 to 1989, on 25 hectares between Schwetzingen and Plankstadt. It peaked in 1943. A raid on 19 March 1945 killed 22 employees. About 18 percent of the buildings were damaged. A listed wagon hall still stands in Borsigstraße.",
+ "long": "The town approved the works in 1912. The first buildings were ready in 1916, and it went into service on 2 January 1918 on a site of almost 25 hectares between Schwetzingen and Plankstadt, linked to Schwetzingen station and the Mannheim marshalling yard [3].\n\nAir-raid planning began in October 1939. Three deep bunkers for 100 people each and one high bunker for 200 to 300 were built in the early 1940s. In 1943, the busiest year, 30,320 goods wagons were repaired [3].\n\nThe raid of 19 March 1945 killed 22 employees at the lift shaft of the southern office building. Damage to the structures over the war was put at 17.9 percent [3]. The source does not name bomb types.\n\nThe works shrank after 1985 and closed at the turn of 1989 to 1990; the tracks were gone by September 1991 [3]. Wagon hall II of 1918 in Borsigstraße is listed and stood empty when the state put it up for sale. A logistics centre lies directly to the north [2].\n\nThe guide calls Schwetzingen a southern suburb of Mannheim [1]. It is a town of its own, some 15 km from the centre of Mannheim.",
+ "attacks": [
+  {
+   "date": "1945-03-19",
+   "text": "Air raid killed 22 employees at the lift shaft of the southern office building.",
+   "sources": [
+    3
+   ]
+  }
+ ],
+ "position": {
+  "lat": 49.3781,
+  "lon": 8.5819,
+  "plusMinusM": 2000,
+  "confidence": "medium",
+  "confidencePct": 76,
+  "basis": "district",
+  "why": "The monument office gives Borsigstraße, about 1 km from town centre, station and palace; the local history says between Schwetzingen and Plankstadt. Neither prints coordinates. The point is Schwetzingen in the KAMI gazetteer, so the works should lie to its east. The old sign stood in Mannheim, some 15 km away.",
+  "sources": [
+   2,
+   3
+  ]
+ },
+ "disagreements": [
+  "Building date of the first halls: 1916 in the local history, 1918 for wagon hall II at the monument office. Different buildings may be meant."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 464",
+   "page": "464",
+   "supports": "Guide entry with 1,000 workers"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Schwetzingen, Borsigstraße: Wagenrichthalle II",
+   "publisher": "Regierungspräsidium Baden-Württemberg, Denkmalpflege",
+   "origin": "Denkmalpflege Baden-Württemberg",
+   "url": "https://rp.baden-wuerttemberg.de/themen/denkmal/verkauf/rhein-neckar-kreis/68723-schwetzingen-borsigstrasse/",
+   "supports": "Address, listed hall and present surroundings",
+   "claims": {
+    "place": "Schwetzingen, Borsigstraße"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Das Ausbesserungswerk: ein Stück Eisenbahngeschichte in Schwetzingen (Siegfried Born), Badische Heimat 1/2004",
+   "publisher": "Badische Heimat / Badische Landesbibliothek",
+   "origin": "Born, Badische Heimat 2004",
+   "url": "https://regionalia.blb-karlsruhe.de/files/20527/BLB_Born_Ausbesserungswerk_Schwetzingen.pdf",
+   "supports": "History, site, output, bunkers, raid of 19 March 1945 and closure",
+   "claims": {
+    "date": "1945-03-19",
+    "place": "Schwetzingen, Ausbesserungswerk",
+    "target": "railway repair works"
+   },
+   "page": "91-104"
+  }
+ ],
+ "rating": "strong",
+ "why": "The monument office and a detailed local history describe the same works, and the guide matches them.",
+ "searched": [
+  "Eisenbahn-Ausbesserungswerk Schwetzingen Geschichte Reichsbahn Ausbesserungswerk Standort Luftangriff"
+ ],
+ "researched": "2026-12-27"
+}

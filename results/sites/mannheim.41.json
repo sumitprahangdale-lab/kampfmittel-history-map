@@ -1,0 +1,77 @@
+{
+ "name": "Pfälzische Mühlenwerke AG, Mannheim (Pfalzmühle)",
+ "what": "Large flour mill on the Industriehafen in Mannheim, built from 1906 to 1909.",
+ "nameToday": "Pfalzmühle Mannheim",
+ "period": "from 1906",
+ "today": "The listed mill still stands",
+ "short": "The Pfalzmühle stands on the Industriehafen, at the southern end of the Friesenheimer Insel. It was built from 1906 to 1909, sold its flour under the name Goldpuder and is a listed building. The page read says nothing about damage in the war.",
+ "long": "The company was founded at Schifferstadt in 1898. It moved its seat to Mannheim in 1907 and ran the new mill from 1909; the architect was Gustav Uhlmann. In 1928 it had 170 workers and 46 clerks [3]. A photograph archive shows a six-storey brick mill, dated 1911, with the address Rheinrottstraße 6 [2], the same number and street as in the British guide of 1944, which prints the name as \"Rheinroth\" and gives nothing else [1].\n\nThe Werhahn group bought the mill in 1975, and it passed to the Bindewald and Gutting group in 2014. The page of the industrial heritage society contradicts itself on whether flour is still milled there. Its present address is Mühlenstraße 1, and it is protected as a monument [3].\n\nNo source read mentions raids, damage or war work at this mill.",
+ "attacks": [],
+ "position": {
+  "lat": 49.510836,
+  "lon": 8.45143,
+  "plusMinusM": 1500,
+  "confidence": "medium",
+  "confidencePct": 70,
+  "basis": "district",
+  "why": "The address is certain: Rheinrottstraße 6 in 1944, now Mühlenstraße 1, at the Industriehafen. No page read prints coordinates. The point is the Neidig works at the same harbour, already placed in KAMI, not the mill. The address can be placed exactly later.",
+  "sources": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 471",
+   "page": "471",
+   "supports": "Name and address in 1944"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Pfälzische Mühlenwerke, Industriehafen, Mannheim",
+   "publisher": "Bildarchiv Foto Marburg / Deutsche Digitale Bibliothek",
+   "origin": "Bildarchiv Foto Marburg",
+   "url": "https://www.deutsche-digitale-bibliothek.de/item/CAXOCPVTRD3MYYHOLCIR4GSTLFZOFNUS?lang=en",
+   "supports": "Address and building",
+   "claims": {
+    "place": "Mannheim, Rheinrottstraße 6"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Pfalzmühle Mannheim",
+   "publisher": "Rhein-Neckar-Industriekultur e.V.",
+   "origin": "Rhein-Neckar-Industriekultur",
+   "url": "https://rhein-neckar-industriekultur.de/druck/6934",
+   "supports": "History, owners, present address and monument status",
+   "claims": {
+    "place": "Mannheim, Mühlenstraße 1"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "KAMI facility entry mannheim.24",
+   "publisher": "KAMI Atlas",
+   "origin": "KAMI mannheim.24",
+   "kami": "mannheim.24",
+   "supports": "Coordinates of a neighbouring works at the Industriehafen"
+  }
+ ],
+ "rating": "strong",
+ "why": "Guide, photograph archive and heritage society agree on the mill and its place.",
+ "searched": [
+  "Mannheim Mühlen Geschichte Werner & Nicola Germania Mühle Pfälzische Mühlenwerke Hildebrand Kauffmann Industriekultur"
+ ],
+ "researched": "2026-12-27"
+}

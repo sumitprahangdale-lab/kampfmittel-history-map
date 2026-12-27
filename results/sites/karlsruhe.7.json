@@ -1,0 +1,89 @@
+{
+ "name": "Reichsbahn-Ausbesserungswerk (RAW) Karlsruhe",
+ "what": "Main railway workshops in the Südstadt of Karlsruhe, which repaired passenger coaches and wagons in the war.",
+ "period": "1849 to 1997",
+ "today": "City Park housing area; former canteen and water tower survive",
+ "short": "The oldest railway workshops of Baden, open from 1849 to 1997 in the Südstadt. RAF Bomber Command named them as target on 5 and 6 August 1941, with 152 aircraft in two nights. One account says the works was 95 percent destroyed in the war. The City Park housing area stands there now.",
+ "long": "The workshops of the Baden state railway began in 1849 and lay in the Südstadt, between the eastern Kriegsstraße, now Ludwig-Erhard-Allee, and Stuttgarter Straße. At their peak, at the end of the First World War, they had more than 5,200 staff. Locomotive work had moved away by 1932, and the works then specialised in coaches and wagons [5]. This fits the British guide of 1944, which gives 2,000 workers on coaches and goods wagons and names the works at Durlach and Offenburg as partners [1].\n\nTHOR names the railway workshops as the target of two raids: 118 aircraft with 206 tons of high explosive and 28 tons of incendiaries on 5 August 1941 [3], and 34 Hampdens with 36 and 4 tons on 6 August [4]. The city chronicle, under 6 August 1941, counts 27 dead and 9 injured, the first victims of the air war in Karlsruhe [2]. It does not say whether the workshops were hit.\n\nThe encyclopedia puts the wartime destruction at 95 percent, without dates or a clear source [5]. The works was rebuilt, closed in 1997 and gave way to the City Park housing area, finished in 2017. The old canteen and the water tower remain [5].",
+ "attacks": [
+  {
+   "date": "1941-08-05",
+   "text": "118 RAF aircraft were sent against the railway workshops with 206 tons of high explosive and 28 tons of incendiaries. Hits on the works are not confirmed.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "date": "1941-08-06",
+   "text": "34 Hampdens were sent against the same target with 36 tons of high explosive and 4 tons of incendiaries.",
+   "sources": [
+    4
+   ]
+  }
+ ],
+ "positionNote": "The works lay in the Südstadt between today's Ludwig-Erhard-Allee and Stuttgarter Straße (Wikipedia). No page read prints coordinates, and neither street is in the KAMI street table.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 379",
+   "page": "379",
+   "supports": "Workforce, tasks and partner works"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Karlsruher Stadtchronik, 1940 to 1949",
+   "publisher": "Stadt Karlsruhe, Stadtarchiv",
+   "origin": "Karlsruher Stadtchronik",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/epoche.php?suchstring=194",
+   "supports": "Raid and victims of August 1941",
+   "claims": {
+    "date": "1941-08-06",
+    "place": "Karlsruhe",
+    "force": "British aircraft"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1941-08-05-3179",
+   "supports": "Raid with the railway workshops as target"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1941-08-06-3194",
+   "supports": "Second raid with the same target"
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Karlsruhe Railway Repair Works",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Karlsruhe_Railway_Repair_Works",
+   "supports": "Site, history, destruction and present use",
+   "claims": {
+    "place": "Karlsruhe Südstadt",
+    "target": "railway repair works"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the city chronicle agree on the raid of early August 1941, and the guide confirms the works; the degree of destruction is thinly supported.",
+ "searched": [
+  "Karlsruhe Luftangriffe Zweiter Weltkrieg Hauptbahnhof Rangierbahnhof Angriff Industrie Stadtlexikon Luftkrieg"
+ ],
+ "researched": "2026-12-27"
+}

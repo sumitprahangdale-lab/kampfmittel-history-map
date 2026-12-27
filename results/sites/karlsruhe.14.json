@@ -1,0 +1,77 @@
+{
+ "name": "Schaerer-Werke, Karlsruhe",
+ "what": "Machine tool factory in Hansastraße by the Rhine harbour that made lathes and drilling machines.",
+ "short": "A maker of lathes with some 400 workers in 1939, in Hansastraße at the Rhine harbour. A history of the city's engineering firms says the war hit it hard, without details. After the war it belonged to Industrie-Werke Karlsruhe, which went on selling Schaerer lathes.",
+ "long": "The British guide of 1944 gives the works in Hansastraße some 400 workers in 1939 and names lathes and drilling machines as its products [1].\n\nA history of engineering in Karlsruhe, written around 1961, calls the company badly hit by the war. It had by then become a subsidiary of Industrie-Werke Karlsruhe and also made variable-speed gears [3]. A company profile of the 1950s lists Schaerer lathes and copying lathes among the products of Industrie-Werke Karlsruhe [4].\n\nHansastraße lies at the Rhine harbour. The city chronicle says that many businesses in the harbour were hit in the great raid of early September 1942 [2], but it does not name Schaerer. No source read dates the damage to this works.",
+ "attacks": [],
+ "position": {
+  "lat": 49.0114,
+  "lon": 8.3297,
+  "plusMinusM": 600,
+  "confidence": "medium",
+  "confidencePct": 62,
+  "basis": "street",
+  "why": "The guide names Hansastraße. The point is the middle of that street at the Rhine harbour in the KAMI street table (OpenStreetMap). No second source confirms the street, and the house number is not known.",
+  "sources": [
+   1
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 380",
+   "page": "380",
+   "supports": "Street, products and workforce"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Karlsruher Stadtchronik, 1940 to 1949",
+   "publisher": "Stadt Karlsruhe, Stadtarchiv",
+   "origin": "Karlsruher Stadtchronik",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/epoche.php?suchstring=194",
+   "supports": "Harbour businesses hit in September 1942",
+   "claims": {
+    "date": "1942-09-03",
+    "place": "Karlsruhe",
+    "target": "city, many businesses in the Rheinhafen"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Der stärkste Zweig der Karlsruher Industrie: 120 Jahre industrieller Maschinenbau (Hans Th. Baué, about 1961)",
+   "publisher": "Badische Landesbibliothek (scan)",
+   "origin": "Baué, Karlsruher Maschinenbau",
+   "url": "https://digital.blb-karlsruhe.de/download/pdf/966610.pdf",
+   "supports": "War damage and later owner",
+   "claims": {
+    "place": "Karlsruhe"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Company profiles: Industrie-Werke Karlsruhe (about 1955)",
+   "publisher": "Badische Landesbibliothek (scan)",
+   "origin": "Industrie-Werke Karlsruhe company profile",
+   "url": "https://digital.blb-karlsruhe.de/download/pdf/952856.pdf",
+   "supports": "Schaerer lathes made by Industrie-Werke Karlsruhe",
+   "claims": {
+    "place": "Karlsruhe"
+   },
+   "page": "company profile section"
+  }
+ ],
+ "rating": "moderate",
+ "why": "Guide and industrial history describe the same firm, and one source reports heavy war damage.",
+ "searched": [
+  "Industrie-Werke Karlsruhe Schaerer Werke Hansastraße Drehbänke Karlsruhe Rheinhafen Fabrik Geschichte"
+ ],
+ "researched": "2026-12-27"
+}

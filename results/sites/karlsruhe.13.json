@@ -1,0 +1,54 @@
+{
+ "name": "Nähmaschinenfabrik Karlsruhe AG vormals Haid & Neu",
+ "what": "Sewing machine factory in Karl-Wilhelm-Straße, believed by the British to make small arms in the war.",
+ "period": "from 1860",
+ "short": "One of the oldest sewing machine makers in Germany, founded in 1860. It stood in Karl-Wilhelm-Straße, not in Wilhelmstraße. The guide believed that it made small arms. The company reported only slight war damage, almost all repaired by 1949. Singer took it over in 1958.",
+ "long": "The firm was founded in 1860 by Georg Haid and Carl Neu [3] and became a stock company in 1883. By the start of the war it had made about three million sewing machines [2].\n\nThe British guide of 1944 gives some 800 workers before the war, mentions refrigerators as a second product and believed that the works then made small arms [1]. The German sources read name no war production, so this is unconfirmed.\n\nThe company handbook of 1949 says that the works itself had only slight war damage, almost fully repaired. A subsidiary suffered considerable damage [2]. No raid is dated.\n\nThe firm was joined to Singer in 1958 [3].\n\nThe address in the handbook is Karl-Wilhelm-Straße; the number, perhaps 4 to 48, is hard to read in the scan [2]. The guide's heading, \"Karl Wilhelmstr.\", means the same street [1]. It must not be confused with Wilhelmstraße in the Südstadt.",
+ "attacks": [],
+ "positionNote": "The street is Karl-Wilhelm-Straße, but no page read prints coordinates. The KAMI street table has Wilhelmstraße in the Südstadt for this entry. That is a different street, so the point was not used and the present sign is probably wrong.",
+ "disagreements": [
+  "The KAMI street table matched \"Wilhelmstraße\"; the company handbook gives Karl-Wilhelm-Straße."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 380",
+   "page": "380",
+   "supports": "Products, workforce and suspected war work"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Handbuch der deutschen Aktien-Gesellschaften 1949: Nähmaschinenfabrik Karlsruhe vorm. Haid & Neu",
+   "publisher": "Universitätsbibliothek Mannheim (scan)",
+   "origin": "Handbuch der deutschen Aktien-Gesellschaften 1949",
+   "url": "https://digi.bib.uni-mannheim.de/~jkamlah/Handbuch_dt_AG_old/Auflage_25-45/1006345701_194900502/pdf/1006345701_0023.pdf",
+   "supports": "Address, history and slight war damage",
+   "claims": {
+    "place": "Karlsruhe, Karl-Wilhelm-Straße"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Der stärkste Zweig der Karlsruher Industrie: 120 Jahre industrieller Maschinenbau (Hans Th. Baué, about 1961)",
+   "publisher": "Badische Landesbibliothek (scan)",
+   "origin": "Baué, Karlsruher Maschinenbau",
+   "url": "https://digital.blb-karlsruhe.de/download/pdf/966610.pdf",
+   "supports": "Founders and takeover by Singer",
+   "claims": {
+    "place": "Karlsruhe"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "Guide and handbook agree on firm and street; the war production is only a British belief.",
+ "searched": [
+  "Haid & Neu Nähmaschinenfabrik Karlsruhe Karl-Wilhelm-Straße Geschichte Rüstung Bombenangriff Haid-und-Neu-Straße"
+ ],
+ "researched": "2026-12-27"
+}

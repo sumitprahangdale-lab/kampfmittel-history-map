@@ -1,0 +1,61 @@
+{
+ "name": "Aktiengesellschaft für Mühlenbetrieb, Mannheim",
+ "what": "Flour mill or grain firm at Hafenstraße 68/70 in Mannheim, listed by the British guide of 1944.",
+ "short": "The guide of 1944 lists this mill at Hafenstraße 68/70 and says nothing more about it. Hafenstraße is in the Jungbusch, beside the harbour. One search for the company found no page about this mill, so its history and any damage are open.",
+ "long": "The British guide of 1944 names the firm among the flour mills and grain silos of considerable size in the built-up area of Mannheim. It gives the address Hafenstraße 68/70 and no capacity [1]. The printed name, \"Mühlenletrieb\", is a misprint for Mühlenbetrieb.\n\nA planning file of the city archive shows that Hafenstraße lies in the Jungbusch district by the harbour [2]. The search for the company brought up only other mill companies. What the mill made in the war, whether it was hit and what became of it remain open.",
+ "attacks": [],
+ "position": {
+  "lat": 49.494209,
+  "lon": 8.469318,
+  "plusMinusM": 1200,
+  "confidence": "medium",
+  "confidencePct": 60,
+  "basis": "district",
+  "why": "The guide gives Hafenstraße 68/70 and the city archive places Hafenstraße in the Jungbusch. No page read prints coordinates. The point is a marker on the edge of that district, already used in KAMI for the shipyard, not the mill.",
+  "sources": [
+   1,
+   2,
+   3
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 471",
+   "page": "471",
+   "supports": "Name and address"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Jungbusch 21 Hafenstraße (planning file, 62/2019_00307)",
+   "publisher": "MARCHIVUM Mannheim / Deutsche Digitale Bibliothek",
+   "origin": "MARCHIVUM",
+   "url": "https://www.deutsche-digitale-bibliothek.de/item/6DSNRT3E3EGIPYJQQO7UGCPGOAZ62WZR?lang=en",
+   "supports": "Shows that Hafenstraße is in the Jungbusch",
+   "claims": {
+    "place": "Mannheim-Jungbusch, Hafenstraße"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "KAMI facility entry mannheim.15",
+   "publisher": "KAMI Atlas",
+   "origin": "KAMI mannheim.15",
+   "kami": "mannheim.15",
+   "supports": "Point at the edge of the Jungbusch, where Hafenstraße lies"
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the guide names the mill; the other source just places the street.",
+ "searched": [
+  "Aktiengesellschaft für Mühlenbetrieb Mannheim Hafenstraße 68 Mühle Neustadt Handelshafen Geschichte"
+ ],
+ "researched": "2026-12-27"
+}

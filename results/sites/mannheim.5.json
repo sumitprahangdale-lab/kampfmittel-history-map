@@ -1,0 +1,246 @@
+{
+ "name": "Rangierbahnhof Ludwigshafen am Rhein",
+ "what": "Marshalling yard at Ludwigshafen that could sort up to 2,200 wagons a day, with a railway repair shop near by.",
+ "period": "from the late 19th century",
+ "short": "The marshalling yard of Ludwigshafen was a repeated target. THOR lists eleven attacks on it by name from November 1940 to February 1945. The heaviest, on 5 November 1944, brought 182 B-17 with 533 tons of bombs. The yard was later given up and the station was moved.",
+ "long": "The British guide of 1944 gives the yards a capacity of 2,200 wagons in 24 hours and mentions a repair shop in the same area [1]. An encyclopedia article says the yard was built in the late 19th century on the line towards Neustadt, when the station was still a terminus near the Rhine [15].\n\nThe RAF sent only a few aircraft against the yard in 1940 and 1941 [2][3][4][5]. The large raids were American: on 27 May 1944 [6], 25 and 27 September 1944 [7][8], 5 November 1944 [9], and 6 January and 1 February 1945 [10][12]. The US chronology also names the Ludwigshafen yard among the targets of 5 November 1944 [13] and 1 February 1945 [14]. THOR records high explosive in all of them, and incendiaries on 25 September 1944 and 1 February 1945. Several raids were flown together with attacks on the chemical works and on Mannheim, so bombs meant for the yard may lie far from it.\n\nThe railway was partly destroyed. A new station opened west of the centre in 1969, and freight and marshalling work went to Mannheim [15].",
+ "attacks": [
+  {
+   "date": "1940-11-28",
+   "text": "Marshalling yard attacked: 2 Wellingtons, 2 tons of high explosive.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "date": "1940-12-03",
+   "text": "Marshalling yard attacked: 1 Whitley, 1 ton of high explosive.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "date": "1941-04-29",
+   "text": "Marshalling yard attacked: 1 Whitley, 1 ton of high explosive.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "date": "1941-07-21",
+   "text": "Marshalling yard attacked: 2 Wellingtons, 3 tons of high explosive.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "date": "1944-05-27",
+   "text": "Marshalling yard attacked: 151 B-17, 369 tons of high explosive.",
+   "sources": [
+    6
+   ]
+  },
+  {
+   "date": "1944-09-25",
+   "text": "Marshalling yard attacked: 63 B-17, 140 tons of high explosive and 33 tons of incendiaries.",
+   "sources": [
+    7
+   ]
+  },
+  {
+   "date": "1944-09-27",
+   "text": "Marshalling yard attacked: 107 B-17 and B-24, 310 tons of high explosive.",
+   "sources": [
+    8
+   ]
+  },
+  {
+   "date": "1944-11-05",
+   "text": "Marshalling yard attacked: 182 B-17, 533 tons of high explosive.",
+   "sources": [
+    9
+   ]
+  },
+  {
+   "date": "1945-01-06",
+   "text": "Marshalling yard attacked: 70 B-17, 205 tons of high explosive.",
+   "sources": [
+    10
+   ]
+  },
+  {
+   "date": "1945-01-13",
+   "text": "Marshalling yard attacked: 1 B-17, 3 tons of high explosive.",
+   "sources": [
+    11
+   ]
+  },
+  {
+   "date": "1945-02-01",
+   "text": "Marshalling yard attacked: 82 B-17, 202 tons of high explosive and 42 tons of incendiaries.",
+   "sources": [
+    12
+   ]
+  }
+ ],
+ "position": {
+  "lat": 49.4811,
+  "lon": 8.4353,
+  "plusMinusM": 2500,
+  "confidence": "medium",
+  "confidencePct": 60,
+  "basis": "district",
+  "why": "The guide names Ludwigshafen only. The point is Ludwigshafen in the KAMI gazetteer, not the yard. The present station was built on a new site after the war, so its coordinates were not used. The point replaces the centre of Mannheim on the wrong bank of the Rhine.",
+  "sources": [
+   1
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 464",
+   "page": "464",
+   "supports": "Capacity and repair shop"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-11-28-1769",
+   "supports": "Attack on the marshalling yard on 1940-11-28"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-12-03-1797",
+   "supports": "Attack on the marshalling yard on 1940-12-03"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1941-04-29-2427",
+   "supports": "Attack on the marshalling yard on 1941-04-29"
+  },
+  {
+   "n": 5,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1941-07-21-3075",
+   "supports": "Attack on the marshalling yard on 1941-07-21"
+  },
+  {
+   "n": 6,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-05-27-6461",
+   "supports": "Attack on the marshalling yard on 1944-05-27"
+  },
+  {
+   "n": 7,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-25-7480",
+   "supports": "Attack on the marshalling yard on 1944-09-25"
+  },
+  {
+   "n": 8,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-27-7513",
+   "supports": "Attack on the marshalling yard on 1944-09-27"
+  },
+  {
+   "n": 9,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-11-05-8036",
+   "supports": "Attack on the marshalling yard on 1944-11-05"
+  },
+  {
+   "n": 10,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-06-9016",
+   "supports": "Attack on the marshalling yard on 1945-01-06"
+  },
+  {
+   "n": 11,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-13-9116",
+   "supports": "Attack on the marshalling yard on 1945-01-13"
+  },
+  {
+   "n": 12,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-01-9371",
+   "supports": "Attack on the marshalling yard on 1945-02-01"
+  },
+  {
+   "n": 13,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "cart-1944-11-05-2102-2",
+   "supports": "Ludwigshafen marshalling yard among the targets of 5 November 1944"
+  },
+  {
+   "n": 14,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "cart-1945-02-01-2430-2",
+   "supports": "Ludwigshafen marshalling yard among the targets of 1 February 1945"
+  },
+  {
+   "n": 15,
+   "tier": "D",
+   "title": "Ludwigshafen (Rhein) Hauptbahnhof",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ludwigshafen_(Rhein)_Hauptbahnhof",
+   "supports": "History of station and yard",
+   "claims": {
+    "place": "Ludwigshafen am Rhein"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the US chronology agree on the raids of 5 November 1944 and 1 February 1945; the guide confirms the yard.",
+ "searched": [
+  "Rangierbahnhof Ludwigshafen Hauptbahnhof Geschichte Bombardierung 1944 1945 Reichsbahn Ausbesserungswerk"
+ ],
+ "researched": "2026-12-27"
+}

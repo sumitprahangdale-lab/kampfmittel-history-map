@@ -1,0 +1,62 @@
+{
+ "name": "Verein Deutscher Oelfabriken, Werk Mannheim",
+ "what": "Oil mill and refinery at the Industriehafen in Mannheim that pressed seed and refined edible oils and fats.",
+ "period": "company founded 1887",
+ "short": "Head office and main works of a large oil company founded in 1887, at the Industriehafen. Bombs in 1944 and 1945 hit mainly the extraction plant and the refinery. Refining began again in 1945 in a makeshift plant, and a new extraction plant was due in 1948.",
+ "long": "The company was founded on 1 July 1887. Its seat was at the Industriehafen in Mannheim, at Bonadiesstraße 3; the street name is garbled in the scan. It also had works in Hamburg. The Mannheim works got its own power plant in 1933, and an explosion on 27 June 1934 stopped the extraction for several weeks. Its silos held 14,000 tonnes [2].\n\nThe British guide of 1944 gives a capacity of 108,000 tons of seed a year in 1938 [1].\n\nThe company handbook of 1949 reports bomb damage in 1944/45, mainly to the extraction plant and the refinery. It gives no days. Refining restarted in 1945 in a temporary plant, and a new extraction plant was to be finished in autumn 1948 [2].",
+ "attacks": [],
+ "position": {
+  "lat": 49.510836,
+  "lon": 8.45143,
+  "plusMinusM": 1500,
+  "confidence": "medium",
+  "confidencePct": 65,
+  "basis": "district",
+  "why": "Guide and handbook place the works at the Industriehafen, Bonadiesstraße 3. No page read prints coordinates. The point is the Neidig works at the same harbour, already placed in KAMI, not the oil mill, so the plus/minus covers the harbour basin.",
+  "sources": [
+   1,
+   2,
+   3
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 471",
+   "page": "471",
+   "supports": "Location at the Industriehafen and capacity"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Handbuch der deutschen Aktien-Gesellschaften 1949: Verein Deutscher Oelfabriken",
+   "publisher": "Universitätsbibliothek Mannheim (scan)",
+   "origin": "Handbuch der deutschen Aktien-Gesellschaften 1949",
+   "url": "https://digi.bib.uni-mannheim.de/~jkamlah/Handbuch_dt_AG_old/Auflage_25-45/1006345701_194900502/pdf/1006345701_0172.pdf",
+   "supports": "Address, history and war damage",
+   "claims": {
+    "place": "Mannheim-Industriehafen, Bonadiesstraße 3"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "KAMI facility entry mannheim.24",
+   "publisher": "KAMI Atlas",
+   "origin": "KAMI mannheim.24",
+   "kami": "mannheim.24",
+   "supports": "Coordinates of a neighbouring works at the Industriehafen"
+  }
+ ],
+ "rating": "moderate",
+ "why": "Guide and company handbook agree on the works and place; the damage rests on the handbook alone.",
+ "searched": [
+  "Verein Deutscher Oelfabriken Mannheim Industriehafen Ölfabrik Bonadiesstraße Geschichte Bunge"
+ ],
+ "researched": "2026-12-27"
+}

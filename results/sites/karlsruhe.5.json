@@ -1,0 +1,114 @@
+{
+ "name": "Eisenbahnknoten Karlsruhe (Hauptbahnhof)",
+ "what": "Railway junction on the main line to Basle, with lines to Pforzheim and Stuttgart, Heidelberg and across the Rhine.",
+ "period": "present station since 1913",
+ "today": "Main station in use",
+ "short": "Karlsruhe lies on the main line to Switzerland, with branches to Stuttgart, Heidelberg and the Palatinate. The present main station opened in October 1913 beside the marshalling yard. The yard was hit again and again in 1944. The station was damaged but not destroyed.",
+ "long": "The British guide of 1944 stresses the line to Basle as a chief route to Switzerland and Italy, the line through Pforzheim to Stuttgart, the branch to Bruchsal and Heidelberg, and the branch over the Rhine north of the harbour canal [1].\n\nThe present main station opened in the night of 22 to 23 October 1913, between the Südstadt and the marshalling yard. It was damaged by bombs in the war but not destroyed [6].\n\nTHOR records three American raids aimed at the marshalling yard: on 27 May [3], 5 September [4] and 8 September 1944 [5]. All used high explosive, and the two in September also incendiaries. The city chronicle says that the raid of 27 May fell on Rintheim, Hagsfeld, Grötzingen and around the Mühlburger Tor, so many bombs missed the yard. It adds an attack on railway targets on 11 June 1944 that hit the marshalling yard, the Südstadt and the Oststadt hard and killed 108 people [2]. KAMI has no record of a raid on Karlsruhe on that day, so the date needs checking.\n\nThe marshalling yard has its own entry in KAMI.",
+ "attacks": [
+  {
+   "date": "1944-05-27",
+   "text": "Raid aimed at the marshalling yard beside the station: 99 B-17, 240 tons of high explosive.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "date": "1944-06-11",
+   "text": "Attack on railway targets: marshalling yard, Südstadt and Oststadt hit hard, 108 dead. Date only in the city chronicle.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "date": "1944-09-05",
+   "text": "Raid aimed at the marshalling yard beside the station: 185 B-24, 364 tons of high explosive and 104 tons of incendiaries.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "date": "1944-09-08",
+   "text": "Raid aimed at the marshalling yard beside the station: 243 B-24, 491 tons of high explosive and 149 tons of incendiaries.",
+   "sources": [
+    5
+   ]
+  }
+ ],
+ "positionNote": "The station lies between the Südstadt and the marshalling yard, but the pages that could be opened print no coordinates. Three tries to open the encyclopedia article on the station failed; a copy of it left the coordinates out.",
+ "disagreements": [
+  "11 June 1944 in the city chronicle has no matching raid on Karlsruhe among the KAMI records.",
+  "THOR gives the marshalling yard as the target of 27 May 1944; the city chronicle names mainly outlying districts as hit."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 378",
+   "page": "378",
+   "supports": "Lines meeting at Karlsruhe"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Karlsruher Stadtchronik, 1940 to 1949",
+   "publisher": "Stadt Karlsruhe, Stadtarchiv",
+   "origin": "Karlsruher Stadtchronik",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/epoche.php?suchstring=194",
+   "supports": "Raids of 27 May and 11 June 1944",
+   "claims": {
+    "date": "1944-06-11",
+    "place": "Karlsruhe, marshalling yard, Südstadt and Oststadt",
+    "target": "railway"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-05-27-6459",
+   "supports": "Raid on the marshalling yard on 1944-05-27"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-05-7238",
+   "supports": "Raid on the marshalling yard on 1944-09-05"
+  },
+  {
+   "n": 5,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-08-7249",
+   "supports": "Raid on the marshalling yard on 1944-09-08"
+  },
+  {
+   "n": 6,
+   "tier": "D",
+   "title": "Karlsruhe Hauptbahnhof",
+   "publisher": "Wikipedia, read at Wikiwand",
+   "origin": "Wikipedia",
+   "url": "https://www.wikiwand.com/en/articles/Karlsruhe_Hauptbahnhof",
+   "supports": "Opening, place beside the yard and damage",
+   "claims": {
+    "place": "Karlsruhe Hauptbahnhof"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "City chronicle and THOR both report the raid of 27 May 1944; the chronicle's date of 11 June has no match.",
+ "searched": [
+  "Karlsruhe Luftangriffe Zweiter Weltkrieg Hauptbahnhof Rangierbahnhof Angriff Industrie Stadtlexikon Luftkrieg"
+ ],
+ "researched": "2026-12-27"
+}

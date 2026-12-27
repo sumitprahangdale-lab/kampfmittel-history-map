@@ -1,0 +1,94 @@
+{
+ "name": "Gritzner-Kayser AG, Durlach",
+ "what": "Sewing machine and bicycle factory at Durlach, which the British believed to be making small arms in the war.",
+ "period": "from 1872",
+ "short": "One of the big factories of Durlach, making sewing machines since 1872. The guide thought that 3,000 people were making small arms there. In October 1946 a medicine maker moved into part of the buildings. Pfaff took over the firm after 1957. No raid on the works itself was found.",
+ "long": "Max Gritzner began to make sewing machines on an industrial scale in 1872 [3]. Gritznerstraße in Durlach leads from Pfinztalstraße to the works and is named after him [4].\n\nThe British guide of 1944 says that the company had made sewing machines and bicycles, was believed to employ some 3,000 workers and made small arms and parts. It places the works south of Durlach station, over a considerable area [1]. No German source read confirms the arms production.\n\nThe city chronicle says that the great high-explosive raid of 4 December 1944 began at Durlach, but it does not name the works [2]. In October 1946 the medicine company Schwabe started production in Gritzner-Kayser buildings [2]. Pfaff gained control in 1957, and the plants became part of Pfaff in 1961 [3].",
+ "attacks": [],
+ "position": {
+  "lat": 49.001995,
+  "lon": 8.462423,
+  "plusMinusM": 1000,
+  "confidence": "medium",
+  "confidencePct": 75,
+  "basis": "district",
+  "why": "The guide places the works south of Durlach station, and a street directory says that Gritznerstraße leads to it. The point is the station, with coordinates from Wikipedia, not the works, which lies near by.",
+  "sources": [
+   1,
+   4,
+   5
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 380",
+   "page": "380",
+   "supports": "War work, workforce and place south of the station"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Karlsruher Stadtchronik, 1940 to 1949",
+   "publisher": "Stadt Karlsruhe, Stadtarchiv",
+   "origin": "Karlsruher Stadtchronik",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/epoche.php?suchstring=194",
+   "supports": "Raid of 4 December 1944 and later use by Schwabe",
+   "claims": {
+    "date": "1944-12-04",
+    "place": "Durlach, Weststadt and Mühlburg"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Der stärkste Zweig der Karlsruher Industrie: 120 Jahre industrieller Maschinenbau (Hans Th. Baué, about 1961)",
+   "publisher": "Badische Landesbibliothek (scan)",
+   "origin": "Baué, Karlsruher Maschinenbau",
+   "url": "https://digital.blb-karlsruhe.de/download/pdf/966610.pdf",
+   "supports": "Founding and takeover by Pfaff",
+   "claims": {
+    "place": "Karlsruhe"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Straßenverzeichnis Karlsruhe: Gritznerstraße, Durlach",
+   "publisher": "Badische Landesbibliothek (scan)",
+   "origin": "Karlsruhe street directory",
+   "url": "https://digital.blb-karlsruhe.de/download/pdf/1010841.pdf",
+   "supports": "Street leading to the works",
+   "claims": {
+    "place": "Durlach, Gritznerstraße"
+   },
+   "page": "120"
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Karlsruhe-Durlach station",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Karlsruhe-Durlach_station",
+   "supports": "Coordinates of the station",
+   "claims": {
+    "place": "Durlach station",
+    "lat": 49.001995,
+    "lon": 8.462423
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "Guide, city chronicle and industrial history describe the same works; its war production rests on the guide alone.",
+ "searched": [
+  "Gritzner-Kayser Durlach Fabrik Geschichte Rüstung Zweiter Weltkrieg Gritznerstraße Zwangsarbeiter",
+  "Liste der Kulturdenkmale Karlsruhe Durlach Gritzner Fabrik Koordinaten Gritznerstraße Pfaff Badische Maschinenfabrik"
+ ],
+ "researched": "2026-12-27"
+}
