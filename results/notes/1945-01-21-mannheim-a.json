@@ -1,0 +1,88 @@
+{
+ "eventIds": [
+  "thor-1945-01-21-9262",
+  "thor-1945-01-21-9263",
+  "1945-01-21-mannheim-marshalling-yard",
+  "1945-01-21-mannheim-industry",
+  "carter-1945-01-21-602-57"
+ ],
+ "date": "1945-01-21",
+ "place": "Mannheim",
+ "short": "On 21 January 1945 B-17s attacked the Mannheim marshalling yard, the Lanz works and the Rhine bridges, mostly by radar. The yard was the main target with 254 aircraft. Local reports count about 2,500 high-explosive bombs, 17 duds and 60,000 incendiaries, also in the city centre.",
+ "long": "The US chronology has 254 B-17s on the marshalling yard, 21 on the Lanz vehicle factory and 16 on the road and railway bridges. Three more B-17s hit the vehicle factory and one B-24 the city as targets of opportunity [1]. THOR has 16 aircraft on the bridge with 48 t and 80 on Lanz with 108 t and 104 t [2]; it keeps the yard under the misspelt name Manheim as a separate event. A second edition names plant, bridge, communications centre and yard [3].\n\nThe attack list for the Mannheim region adds everything up to 282 aircraft with 629 short tons of high explosive and 196 of incendiaries. It quotes local reports of a heavy attack on the city itself. A wartime file counts about 2,500 high-explosive bombs, 17 of them duds, and 60,000 incendiaries, and names buildings in the centre and the Kaiser-Wilhelm barracks as hit; another report has 3,000 high-explosive bombs [4].\n\nBombing by radar explains the wide spread. The whole city area has to be regarded as hit, not only the three targets. The 17 duds are those reported at the time, not a complete count. No source names fuzes.",
+ "disagreements": [
+  "Lanz works: 24 aircraft in the chronology, 80 in THOR.",
+  "Bombs: about 2,500 or 3,000 high-explosive bombs in two local reports."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 705",
+   "supports": "254 on the yard, 21 and 3 on Lanz, 16 on bridges, radar",
+   "page": "705"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-21-9262, thor-1945-01-21-9263",
+   "supports": "bridge 48 t, Lanz 108 t and 104 t"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "Center for Air Force History",
+   "origin": "USAAF chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 602",
+   "supports": "vehicle plant, bridge, communications centre and yard",
+   "page": "602"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim (list by Mull & Partner, 2012)",
+   "origin": "Mannheim attack list (Stadtarchiv Mannheim, Mehner reports, Bundesarchiv)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "282 aircraft, 825 short tons, about 2,500 bombs, 17 duds, 60,000 incendiaries",
+   "page": "annex, attack list",
+   "claims": {
+    "date": "1945-01-21",
+    "place": "Mannheim",
+    "force": "Eighth AF",
+    "aircraftCount": 282,
+    "tons": 825,
+    "target": "marshalling yard, Lanz works, railway bridge"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "8th Air Force mission 803",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission database",
+   "url": "https://americanairmuseum.com/mission/513",
+   "supports": "bridges, yards, vehicle plant and communications centre listed",
+   "claims": {
+    "date": "1945-01-21",
+    "place": "Mannheim",
+    "force": "Eighth AF",
+    "target": "bridges, marshalling yards, vehicle plant"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Chronology, THOR and local wartime reports agree on day and targets.",
+ "searched": [
+  "Mannheim Luftangriffe Liste 19./20. Mai 1942 17./18. November 1943 27. Mai 1944 21. Januar 1945 Luftbildauswertung"
+ ],
+ "researched": "2026-12-27"
+}

@@ -1,0 +1,68 @@
+{
+ "eventIds": [
+  "thor-1944-05-27-6462"
+ ],
+ "date": "1944-05-27",
+ "place": "Mannheim",
+ "short": "On 27 May 1944, at 13:12, B-17s bombed the Mannheim marshalling yard and the city centre. The US chronology has 125 aircraft on the yard and 19 in the area, together THOR's 144. Local reports count about 950 high-explosive bombs in Mannheim.",
+ "long": "THOR writes the town as Manheim and has 144 B-17s with 341 t of high explosive on the marshalling yard [1]. The US chronology splits this into 125 aircraft on the yard and 19 on the Mannheim area, while 150 others bombed the yard at Ludwigshafen [2]. A second edition names both towns among the targets [3].\n\nThe attack list for the Mannheim region quotes local reports of a very heavy attack at 13:12 on the city centre and at the same time on the railway. They count one mine, 950 high-explosive, 200 liquid and 200 incendiary bombs, and name the station and the Lanz works as damaged [4].\n\nMannheim and Ludwigshafen were attacked in the same mission and lie on opposite banks of the Rhine, so bombs of one target can lie in the other town. KAMI holds Ludwigshafen as a separate event. The area to regard as hit is larger than the yard and includes the centre. No source names fuzes or duds.",
+ "disagreements": [
+  "Area: THOR names only the yard, local reports also the city centre."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-05-27-6462",
+   "supports": "144 B-17s, marshalling yard, 341 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1226",
+   "supports": "125 on the yard, 19 on the area, 150 on Ludwigshafen",
+   "page": "1226"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "Center for Air Force History",
+   "origin": "USAAF chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 395",
+   "supports": "Mannheim among the marshalling yards attacked",
+   "page": "395"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim (list by Mull & Partner, 2012)",
+   "origin": "Mannheim attack list (Stadtarchiv Mannheim, Mehner reports, Bundesarchiv)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "time, 341 short tons, city centre and railway, bomb numbers, station and Lanz damaged",
+   "page": "annex, attack list",
+   "claims": {
+    "date": "1944-05-27",
+    "place": "Mannheim",
+    "force": "Eighth AF",
+    "aircraftCount": 144,
+    "tons": 341,
+    "target": "marshalling yard"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Chronology, THOR and local reports agree on day, place and target.",
+ "searched": [
+  "Mannheim Luftangriffe Liste 19./20. Mai 1942 17./18. November 1943 27. Mai 1944 21. Januar 1945 Luftbildauswertung"
+ ],
+ "researched": "2026-12-27"
+}

@@ -1,0 +1,112 @@
+{
+ "eventIds": [
+  "thor-1944-02-20-5849",
+  "thor-1944-02-20-5850"
+ ],
+ "date": "1944-02-20",
+ "place": "Helmstedt (Lower Saxony)",
+ "short": "The target was Helmstedt in Lower Saxony, not Helmstadt near Sinsheim. On Sunday 20 February 1944 at 12:23, 58 B-24s bombed the town after cloud covered their targets. The town's memorial board counts 130 dead. KAMI's point is about 350 km off.",
+ "long": "THOR writes Helmstadt and places the event in Baden [1]. The US chronology has 58 B-24s on Helmstedt that day, together with Brunswick, Gotha and Oschersleben [2]. All other sources agree on Helmstedt.\n\nThe bombers were sent against the aircraft industry in central Germany on the first day of the Big Week. Marking by radar failed and part of the force took Helmstedt as a last resort [3]. The 392nd Bombardment Group had set out for Halberstadt and reports 420 general-purpose bombs of 500 pounds on such an unplanned target, with fair results [4].\n\nA memorial board made by a school with the town archive gives the time as 12:23. The attack lasted only a few minutes, 130 German civilians and forced labourers died and many buildings were damaged or destroyed; a town plan on the board marks the damage [5].\n\nTHOR adds a separate entry for the marshalling yard with 102 t, which fits the 392nd's 105 tons. For Helmstadt near Sinsheim there is no evidence of a raid on this day, so the two entries should be moved. The named bomb type is the 500-pound general-purpose bomb; THOR also has over 200 t of incendiaries. No source names duds.",
+ "disagreements": [
+  "Place: THOR Helmstadt in Baden, all other sources Helmstedt in Lower Saxony.",
+  "Tons: 158.57 in the American Air Museum list, 318 in THOR's two entries."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 52.2294,
+   "lon": 11.009,
+   "precision": "town",
+   "why": "All sources except THOR name Helmstedt; the point is the town in KAMI's gazetteer.",
+   "sources": [
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "field": "aircraftCount",
+   "to": 58,
+   "why": "Number given by the chronology and the mission page.",
+   "sources": [
+    2,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-02-20-5849, thor-1944-02-20-5850",
+   "supports": "B-24s, city area and marshalling yard, name Helmstadt"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 563",
+   "supports": "58 B-24s on Helmstedt",
+   "page": "563"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "8th Air Force mission 226, Big Week day 1",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission database",
+   "url": "https://www.americanairmuseum.com/mission/1634?page=2",
+   "supports": "58 B-24s on Helmstedt as last resort, 158.57 tons",
+   "claims": {
+    "date": "1944-02-20",
+    "place": "Helmstedt",
+    "force": "Eighth AF",
+    "aircraft": "B-24",
+    "aircraftCount": 58,
+    "tons": 158.57,
+    "target": "industrial areas"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "392nd Bomb Group, mission 38",
+   "publisher": "392nd Bomb Group Memorial Association (b24.net)",
+   "origin": "mission records of the 392nd Bombardment Group",
+   "url": "https://www.b24.net/MM022044.htm",
+   "supports": "420 bombs of 500 lb, fair results",
+   "claims": {
+    "date": "1944-02-20",
+    "place": "Helmstedt",
+    "force": "392nd Bombardment Group",
+    "aircraft": "B-24"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Geschichts- und Erinnerungstafel Helmstedt",
+   "publisher": "Stadt Helmstedt, Gymnasium am Bötschenberg",
+   "origin": "school project with the Helmstedt town archive",
+   "url": "https://www.stadt-helmstedt.de/fileadmin/user_upload/00_News/erinnerungstafel-Weltkrieg_2_.pdf",
+   "supports": "time, 130 dead, damage",
+   "quote": "Die Bombardierung dauerte nur wenige Minuten",
+   "claims": {
+    "date": "1944-02-20",
+    "place": "Helmstedt"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Chronology, group records and the town's own memorial agree on Helmstedt and the day.",
+ "searched": [
+  "20 February 1944 Helmstedt B-24 target of opportunity bomb group mission Brunswick Helmstedt Big Week incendiaries",
+  "Luftangriff Helmstedt 20. Februar 1944 Bomben Tote Stadt Helmstedt Bahnhof"
+ ],
+ "researched": "2026-12-27"
+}

@@ -1,0 +1,78 @@
+{
+ "eventIds": [
+  "thor-1944-07-19-6794"
+ ],
+ "date": "1944-07-19",
+ "place": "Leipheim or Laupheim",
+ "short": "THOR has B-24s on the airfield at Leipheim on 19 July 1944, but no other source opened names Leipheim that day. The Eighth Air Force target list has Laupheim, 33 km away, twice instead. Which airfield took these bombs is open.",
+ "long": "THOR lists 147 B-24s on the airfield at Leipheim, with 198 t of high explosive and 144 t of fragmentation bombs. For the same day it also has 135 B-24s on the airfield at Laupheim [1]. The US chronology only speaks of four airfields among the targets in Germany and gives no names [2].\n\nThe American Air Museum's target list for this mission does not contain Leipheim. It names Laupheim twice, once as aircraft factory with 107 tons and once as airfield with 114.9 tons [3]. A third of THOR's Leipheim tonnage is 114 t, almost exactly the second figure. On other days THOR's figures for Leipheim are three times too high, so this entry could belong to about 49 aircraft whose target was recorded once as Leipheim and once as Laupheim. That is a deduction, not a statement of a source.\n\nFor Laupheim the raid is described in detail: 45 B-24s, 115 tons, a hangar, barracks and ten aircraft destroyed [4]. No comparable account was found for Leipheim.\n\nThe entry should therefore not be used as proof of bombs at Leipheim on this day. The airfield was hit on other days in any case.",
+ "disagreements": [
+  "Place: THOR Leipheim, American Air Museum Laupheim.",
+  "Aircraft: 147 in THOR, 45 for Laupheim in the other account."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-07-19-6794, thor-1944-07-19-6791",
+   "supports": "separate entries for Leipheim and Laupheim airfields"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 807",
+   "supports": "four airfields among the targets, not named",
+   "page": "807"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "8th Air Force mission 482",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission database",
+   "url": "https://americanairmuseum.com/mission/189?page=1",
+   "supports": "Laupheim listed twice, Leipheim not at all",
+   "claims": {
+    "date": "1944-07-19",
+    "place": "Laupheim",
+    "force": "Eighth AF",
+    "tons": 114.9,
+    "target": "airfield"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Laupheim Air Base",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia, from local literature",
+   "url": "https://en.wikipedia.org/wiki/Laupheim_Air_Base",
+   "supports": "raid of 19 July 1944 on Laupheim, damage",
+   "claims": {
+    "date": "1944-07-19",
+    "place": "Laupheim",
+    "lat": 48.22028,
+    "lon": 9.91,
+    "force": "Eighth AF",
+    "aircraft": "B-24",
+    "aircraftCount": 45,
+    "tons": 115,
+    "target": "air base"
+   }
+  }
+ ],
+ "rating": "disputed",
+ "why": "THOR says Leipheim, the mission's target list only Laupheim.",
+ "searched": [
+  "Leipheim airfield 19 July 1944 bombing B-24 second bomb division mission 482 Leipheim Messerschmitt",
+  "Laupheim airfield 19 July 1944 B-24 bombed 2nd Bomb Division mission bomb group Laupheim"
+ ],
+ "researched": "2026-12-27"
+}
