@@ -1,0 +1,56 @@
+{
+ "rating": "moderate",
+ "searched": [
+  "Hannover Luftangriffe Liste 1940 erster Luftangriff 19. Mai 1940 Bomben Stadtteile Chronik",
+  "Misburg Luftangriff 19. Mai 1940 Deurag-Nerag Liebrechtstraße",
+  "Sender Hannover-Hemmingen Sprengung April 1945",
+  "Hannover April 1945 Einmarsch 84. US-Infanteriedivision Kämpfe"
+ ],
+ "date": "1941-04-15",
+ "place": "Hannover, Vahrenwald and Hainholz",
+ "lat": 52.397,
+ "lon": 9.727,
+ "locPrecision": "area",
+ "plusMinusM": 3000,
+ "confidence": 60,
+ "missionClass": "medium",
+ "targetType": "city area",
+ "force": "RAF Bomber Command",
+ "summary": "Air raid in the night of 15 to 16 April 1941, with Vahrenwald and Hainholz hit most.",
+ "short": "The city chronicle has an air raid in the night of 15 to 16 April 1941. Together with a raid in June it hit mainly Vahrenwald and Hainholz, Ricklingen and Misburg.",
+ "long": "The chronicle of the Hannover city archive lists two further raids for 1941, in the nights of 15 to 16 April and 15 to 16 June, and says that they hit mainly Vahrenwald and Hainholz, Ricklingen and Misburg [1]. Wikipedia assigns Vahrenwald and Hainholz to the April raid and names the RAF [2]. Bombs, aircraft and deaths are not given.\n\nAllied records in KAMI have a small raid by three aircraft on 17 April 1941. Whether that is the same event under another day is open. The point lies in the area of the two districts.",
+ "disagreements": [
+  "Allied records in KAMI show a small raid on 17 April 1941; the city chronicle has the night of 15 to 16 April."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Stadtchronik Hannover (Mlynek/Röhrbein)",
+   "publisher": "Stadtarchiv Hannover, on hannover.de",
+   "origin": "Stadtarchiv Hannover, city chronicle",
+   "url": "https://hannover.de/content/download/826268/21012579",
+   "supports": "night and districts, for April and June together",
+   "claims": {
+    "date": "1941-04-15",
+    "place": "Vahrenwald/Hainholz, Ricklingen, Misburg"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "D",
+   "title": "Luftangriffe auf Hannover",
+   "publisher": "Wikipedia",
+   "origin": "German Wikipedia",
+   "url": "https://de.wikipedia.org/wiki/Luftangriffe_auf_Hannover",
+   "supports": "districts of the April raid, RAF",
+   "claims": {
+    "date": "1941-04-15",
+    "place": "Vahrenwald and Hainholz",
+    "force": "RAF"
+   }
+  }
+ ],
+ "why": "The city chronicle gives the night; the split of districts between the two raids rests on Wikipedia.",
+ "researched": "2026-12-27"
+}

@@ -1,0 +1,71 @@
+{
+ "rating": "moderate",
+ "searched": [
+  "Hannover Luftangriffe Liste 1940 erster Luftangriff 19. Mai 1940 Bomben Stadtteile Chronik",
+  "Misburg Luftangriff 19. Mai 1940 Deurag-Nerag Liebrechtstraße",
+  "Sender Hannover-Hemmingen Sprengung April 1945",
+  "Hannover April 1945 Einmarsch 84. US-Infanteriedivision Kämpfe"
+ ],
+ "date": "1940-05-19",
+ "place": "Hannover-Misburg, Liebrechtstraße",
+ "lat": 52.385,
+ "lon": 9.855,
+ "locPrecision": "area",
+ "plusMinusM": 2000,
+ "confidence": 78,
+ "missionClass": "medium",
+ "targetType": "oil refineries",
+ "force": "RAF Bomber Command",
+ "summary": "First bombing raid with deaths in the Hannover area: Misburg, Liebrechtstraße, near the Deurag-Nerag refineries.",
+ "short": "The city chronicle records a bombing raid on Misburg, Liebrechtstraße, on 19 May 1940 with the first deaths of the area. Other accounts put it at about 01:00, aimed at the Deurag-Nerag refineries, with 19 dead.",
+ "long": "The chronicle of the Hannover city archive has a bombing raid on Misburg on 19 May 1940, names Liebrechtstraße and speaks of the first deaths [1]. It gives no number, hour or aircraft. A local article puts the attack in the night of 18 to 19 May at about 01:00 and says that the refineries, the cement works, railway installations and the lock at Anderten were targets [2]. Wikipedia names the RAF and counts 19 dead at the refineries [3].\n\nNo source opened gives bomb types or numbers. The point is the district of Misburg, not the street.",
+ "disagreements": [
+  "The city chronicle names Liebrechtstraße; Wikipedia speaks of the refineries, and the local article of several works, railway and the lock."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Stadtchronik Hannover (Mlynek/Röhrbein)",
+   "publisher": "Stadtarchiv Hannover, on hannover.de",
+   "origin": "Stadtarchiv Hannover, city chronicle",
+   "url": "https://hannover.de/content/download/826268/21012579",
+   "supports": "day, Misburg, Liebrechtstraße, first deaths",
+   "claims": {
+    "date": "1940-05-19",
+    "place": "Misburg, Liebrechtstraße"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "D",
+   "title": "Misburg im Weltkrieg und der Wiederaufbau",
+   "publisher": "myheimat.de (Wolfgang Illmer)",
+   "origin": "Local article after a Misburg chronicle of 2012",
+   "url": "https://myheimat.de/hannover-misburg-anderten/kultur/misburg-im-weltkrieg-und-der-wiederaufbau-d2915995.html",
+   "supports": "night of 18 to 19 May, about 01:00, targets",
+   "claims": {
+    "date": "1940-05-19",
+    "place": "Misburg",
+    "target": "refineries, cement works, railway, Anderten lock"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Luftangriffe auf Hannover",
+   "publisher": "Wikipedia",
+   "origin": "German Wikipedia",
+   "url": "https://de.wikipedia.org/wiki/Luftangriffe_auf_Hannover",
+   "supports": "day, RAF, refineries, 19 dead",
+   "claims": {
+    "date": "1940-05-19",
+    "place": "Misburg",
+    "force": "RAF",
+    "target": "refineries"
+   }
+  }
+ ],
+ "why": "The city chronicle confirms day and street; the details rest on weaker sources.",
+ "researched": "2026-12-27"
+}

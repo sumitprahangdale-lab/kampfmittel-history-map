@@ -1,0 +1,55 @@
+{
+ "rating": "moderate",
+ "searched": [
+  "Hannover Luftangriffe Liste 1940 erster Luftangriff 19. Mai 1940 Bomben Stadtteile Chronik",
+  "Misburg Luftangriff 19. Mai 1940 Deurag-Nerag Liebrechtstraße",
+  "Sender Hannover-Hemmingen Sprengung April 1945",
+  "Hannover April 1945 Einmarsch 84. US-Infanteriedivision Kämpfe"
+ ],
+ "date": "1945-04-07",
+ "place": "Hemmingen, Hannover radio transmitter",
+ "lat": 52.324,
+ "lon": 9.735,
+ "locPrecision": "area",
+ "plusMinusM": 2500,
+ "confidence": 78,
+ "missionClass": "other",
+ "targetType": "radio transmitter",
+ "force": "Wehrmacht",
+ "summary": "The Wehrmacht blew up the Hannover radio transmitter at Hemmingen three days before the Americans took the city.",
+ "short": "The installations of the Hannover radio transmitter at Hemmingen were blown up on 7 April 1945. Wikipedia names the Wehrmacht and says that the mast of 1940 was destroyed.",
+ "long": "The chronicle of the Hannover city archive records that the installations of the Hannover transmitter in Hemmingen were blown up on 7 April 1945 [1]. Wikipedia gives the same day, names the Wehrmacht and says that the first mast, built in 1940, was destroyed. It lists a report on the destruction by Alfred Schmidt in a book of 1984, which was not opened [2].\n\nThe chronicle dates the American entry into Hannover to 10 April. No source opened describes the charges or says whether all of them went off. The point is the area of Hemmingen, not the transmitter site.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Stadtchronik Hannover (Mlynek/Röhrbein)",
+   "publisher": "Stadtarchiv Hannover, on hannover.de",
+   "origin": "Stadtarchiv Hannover, city chronicle",
+   "url": "https://hannover.de/content/download/826268/21012579",
+   "supports": "day, place and demolition of the installations",
+   "claims": {
+    "date": "1945-04-07",
+    "place": "Hemmingen, Hannover transmitter"
+   },
+   "quote": "Sprengung der Anlagen des Senders Hannover in Hemmingen"
+  },
+  {
+   "n": 2,
+   "tier": "D",
+   "title": "Sender Hemmingen",
+   "publisher": "Wikipedia",
+   "origin": "German Wikipedia, listing A. Schmidt in 60 Jahre Rundfunk in Hannover (1984)",
+   "url": "https://de.wikipedia.org/wiki/Sender_Hemmingen",
+   "supports": "day, mast of 1940, Wehrmacht",
+   "claims": {
+    "date": "1945-04-07",
+    "place": "Hemmingen transmitter",
+    "force": "Wehrmacht"
+   }
+  }
+ ],
+ "why": "The city chronicle confirms day and place; the second source is only a lead.",
+ "researched": "2026-12-27"
+}

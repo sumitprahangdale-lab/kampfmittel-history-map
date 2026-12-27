@@ -1,0 +1,55 @@
+{
+ "rating": "moderate",
+ "searched": [
+  "Hannover Luftangriffe Liste 1940 erster Luftangriff 19. Mai 1940 Bomben Stadtteile Chronik",
+  "Misburg Luftangriff 19. Mai 1940 Deurag-Nerag Liebrechtstraße",
+  "Sender Hannover-Hemmingen Sprengung April 1945",
+  "Hannover April 1945 Einmarsch 84. US-Infanteriedivision Kämpfe"
+ ],
+ "date": "1940-08-01",
+ "place": "Hannover, Seilerstraße (Südstadt)",
+ "lat": 52.368,
+ "lon": 9.752,
+ "locPrecision": "area",
+ "plusMinusM": 1000,
+ "confidence": 75,
+ "missionClass": "medium",
+ "targetType": "residential area",
+ "force": "unknown",
+ "summary": "Bombs on Seilerstraße in the Südstadt caused the first air raid deaths in the city of Hannover.",
+ "short": "The city chronicle records a bombing raid on Seilerstraße on 1 August 1940 with the first deaths inside the city of Hannover. It names no force and no number of bombs.",
+ "long": "The chronicle of the Hannover city archive records a bombing raid on Hannover, Seilerstraße, on 1 August 1940 and speaks of the first deaths [1]. Wikipedia repeats this, places the street in the Südstadt, and cites the printed edition of the same chronicle among its sources, so it is no independent proof [2]. Neither gives the force, the hour or the number of bombs.\n\nAllied records in KAMI have a single RAF Hampden with 1 ton over Hannover on 2 August 1940. This may be the same night under another day, but no source opened says so. The point is approximate and not a crater position.",
+ "disagreements": [
+  "Allied records in KAMI list a single RAF bomber over Hannover on 2 August 1940; the city chronicle has 1 August."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Stadtchronik Hannover (Mlynek/Röhrbein)",
+   "publisher": "Stadtarchiv Hannover, on hannover.de",
+   "origin": "Stadtarchiv Hannover, city chronicle",
+   "url": "https://hannover.de/content/download/826268/21012579",
+   "supports": "day, street, first deaths",
+   "claims": {
+    "date": "1940-08-01",
+    "place": "Hannover, Seilerstraße"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "D",
+   "title": "Luftangriffe auf Hannover",
+   "publisher": "Wikipedia",
+   "origin": "German Wikipedia",
+   "url": "https://de.wikipedia.org/wiki/Luftangriffe_auf_Hannover",
+   "supports": "day, street, first civilian deaths",
+   "claims": {
+    "date": "1940-08-01",
+    "place": "Hannover, Seilerstraße, Südstadt"
+   }
+  }
+ ],
+ "why": "The city chronicle gives day and street; no independent source was opened.",
+ "researched": "2026-12-27"
+}
