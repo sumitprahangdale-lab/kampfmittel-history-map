@@ -1,0 +1,113 @@
+{
+ "eventIds": [
+  "thor-1945-03-15-10628"
+ ],
+ "date": "1945-03-15",
+ "place": "Wittenberg",
+ "short": "KAMI's marker in Württemberg is wrong. On 15 March 1945 B-17s on the Oranienburg mission bombed a railway centre that Carter and Mueller name as Wittenberge on the Elbe. The number of aircraft is 31 in the US chronology and 58 in THOR.",
+ "long": "The expanded US chronology lists 'Wittenberg (31)' among the targets of opportunity of the 675 B-17s sent to the Oranienburg yard in mission 889 [1]. THOR has 58 B-17s with 170 t of high explosive on an unidentified target at 'Wittenberg' [3]. The printed chronology by Carter and Mueller is more exact: a rail centre at Wittenberge [2]. The American Air Museum writes 'Wittenburg' and calls the target an industrial complex [4].\n\nThe neighbours speak for Wittenberge on the Elbe: Havelberg and Stendal were bombed by the same B-17 forces, and both lie in the same area. The town was a railway junction with arms production, according to a regional newspaper [5]. Wikipedia counts five air raids with 216 dead there, but gives no dates [6]. A local record of 15 March was not found, so the town is very likely but not proven.\n\nThe marker near Schwäbisch Hall should not be used there. The load of 170 t for 58 aircraft is about three tons each, so many high-explosive bombs were dropped. No source names bomb sizes, fuzes or streets.",
+ "disagreements": [
+  "Place: Wittenberg in the expanded chronology and THOR, Wittenberge in Carter and Mueller, Wittenburg in the museum list; KAMI's marker is in Württemberg.",
+  "Aircraft: 31 in the chronology, 58 in THOR.",
+  "Target: rail centre in Carter and Mueller, industrial complex in the museum list, unidentified in THOR."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 53.0043,
+   "lon": 11.7472,
+   "precision": "town",
+   "why": "Carter and Mueller name the rail centre at Wittenberge, and the other targets of opportunity, Havelberg and Stendal, lie in the same area. Town position from KAMI's place list.",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "field": "targetType",
+   "to": "marshalling yard",
+   "why": "Carter and Mueller name a rail centre.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1108",
+   "page": "1108",
+   "supports": "31 B-17s on Wittenberg as target of opportunity, mission 889"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology 1941-45 (Carter & Mueller 1991)",
+   "publisher": "US Air Force, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 648",
+   "page": "648",
+   "supports": "rail center at Wittenberge, with Stendal and Havelberg"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-15-10628",
+   "supports": "58 B-17s, unidentified target, 170 t"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Eighth Air Force mission 889",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://www.americanairmuseum.com/mission/603",
+   "supports": "'Wittenburg', industrial complex",
+   "claims": {
+    "date": "1945-03-15",
+    "place": "Wittenburg",
+    "target": "industrial complex"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Kriegsende 1945 in der Prignitz",
+   "publisher": "Nordkurier, 30 April 2025",
+   "origin": "Nordkurier article",
+   "url": "https://www.nordkurier.de/regional/prignitz/kriegsende-1945-in-der-prignitz-geschichte-und-gedenken-3539435",
+   "supports": "Wittenberge as railway junction with arms production; no raid dates",
+   "claims": {
+    "place": "Wittenberge"
+   }
+  },
+  {
+   "n": 6,
+   "tier": "D",
+   "title": "Wittenberge",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wittenberge",
+   "supports": "five air raids and 216 civilian dead, no dates; town coordinates",
+   "claims": {
+    "place": "Wittenberge",
+    "lat": 53.0,
+    "lon": 11.75
+   }
+  }
+ ],
+ "rating": "disputed",
+ "why": "Day and force agree, but the place name differs between the records and the number of aircraft is 31 or 58.",
+ "searched": [
+  "Wittenberge Prignitz Luftangriff 15. März 1945 Bahnhof Bomben Tote B-17",
+  "Wittenberge Bombenangriff 1944 1945 Bahnhof Singer Werk Stadtgeschichte Opfer"
+ ],
+ "researched": "2026-12-28"
+}

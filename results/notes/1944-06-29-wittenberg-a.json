@@ -1,0 +1,88 @@
+{
+ "eventIds": [
+  "thor-1944-06-29-6665",
+  "cart-1944-06-29-1624-2"
+ ],
+ "date": "1944-06-29",
+ "place": "Wittenberg",
+ "short": "KAMI's marker in Württemberg is wrong; the attack was in north-eastern Germany. The US chronology has 61 B-17s on an aircraft parts factory at Wittenberg and 18 more on the town. A bomb group writes that eight of its aircraft hit the railway yards at Wittenberge on the Elbe.",
+ "long": "The day and the force are certain, the town is not. The expanded US chronology has 61 B-17s on an aircraft components factory at 'Wittenberg', from the force sent to Böhlen near Leipzig, and 18 B-17s from the force sent to Leipzig on 'Wittenberg' as well [1]. THOR has 68 B-17s with 152 t of high explosive on a railway junction [2].\n\nThe 457th Bombardment Group belonged to the Leipzig force. Its history says that eight aircraft of the low box bombed the railway yards at Wittenberge with good results [3]. The American Air Museum repeats this and lists a separate industrial target 'Wittenburg' with 20 tons [4].\n\nTwo different places may be mixed up here: Lutherstadt Wittenberg on the Elbe north of Leipzig, and Wittenberge, also on the Elbe, more than 100 km further north-west. The 61 aircraft on the parts factory could belong to either. Wittenberge had five air raids with 216 dead during the war, according to Wikipedia, which gives no dates [5].\n\nNone of these towns lies near Schwäbisch Hall, where the marker stands. It should not be used in a desk study there. A new position needs a local record or a report of the units that bombed the factory. No source names bomb sizes or fuzes.",
+ "disagreements": [
+  "Place: Wittenberg in the chronology and THOR, Wittenberge in the 457th Bombardment Group history, Wittenburg in the museum list; KAMI's marker is in Württemberg.",
+  "Target: aircraft components factory in the chronology, railway junction in THOR.",
+  "Aircraft: 61 plus 18 in the chronology, 68 in THOR, eight from one group."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 953",
+   "page": "953",
+   "supports": "61 B-17s on an aircraft components factory and 18 on Wittenberg, mission 447"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-06-29-6665",
+   "supports": "68 B-17s on a railway junction, 152 t"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Mission No. 79",
+   "publisher": "457th Bomb Group Association",
+   "origin": "mission history of the 457th Bombardment Group",
+   "url": "https://457thbombgroupassoc.org/mission-no-79/",
+   "supports": "eight aircraft on the railway yards at Wittenberge",
+   "claims": {
+    "date": "1944-06-29",
+    "place": "Wittenberge",
+    "force": "457th Bomb Group",
+    "aircraft": "B-17",
+    "aircraftCount": 8,
+    "target": "railroad marshalling yards"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Eighth Air Force mission 447",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://www.americanairmuseum.com/mission/154?page=0",
+   "supports": "'Wittenburg', industrial complex, 20 tons; repeats the 457th text",
+   "claims": {
+    "date": "1944-06-29",
+    "place": "Wittenburg",
+    "tons": 20,
+    "target": "industrial complex"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Wittenberge",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wittenberge",
+   "supports": "five air raids and 216 civilian dead, no dates",
+   "claims": {
+    "place": "Wittenberge"
+   }
+  }
+ ],
+ "rating": "disputed",
+ "why": "The sources agree on the day but name Wittenberg, Wittenberge and Wittenburg, and a factory as well as railway yards.",
+ "searched": [
+  "Lutherstadt Wittenberg Luftangriff 29. Juni 1944 Arado Werk B-17 Bomben Tote",
+  "Wittenberge Bombenangriff 1944 1945 Bahnhof Singer Werk Stadtgeschichte Opfer"
+ ],
+ "researched": "2026-12-28"
+}

@@ -1,0 +1,59 @@
+{
+ "eventIds": [
+  "thor-1941-05-05-2469",
+  "thor-1941-05-05-2470"
+ ],
+ "date": "1941-05-05",
+ "place": "Mannheim",
+ "short": "In the night of 5 to 6 May 1941 Mannheim was the main target of RAF Bomber Command. THOR has 121 aircraft on the city with 161 t of high explosive and 28 t of incendiaries. The Air Ministry reported large fires; no German damage report was found.",
+ "long": "Day and place are certain. THOR has 121 Hampdens, Wellingtons and Whitleys on the city area with 161 t of high explosive and 28 t of incendiaries, and one Wellington on an industrial target with 2 t [1]. Single aircraft are recorded over Darmstadt, Mainz and Kaiserslautern, which suggests that some crews did not find the main target; that is an inference.\n\nThe Air Ministry communiqué of 6 May, printed in a New Zealand paper the next day, calls Mannheim the chief target in western Germany. It says that large quantities of incendiary and high-explosive bombs were dropped and that many large fires and explosions were seen [2].\n\nA Wikipedia article, citing The Times of 7 May 1941, adds that the fires were seen through gaps in the cloud [3]. Bombing through broken cloud at night was scattered at this stage of the war, so the bombs need not lie in the centre alone; this too is an inference.\n\nWhat the raid did on the ground stays open. The part of the city's own attack list that could be read starts in December 1943. No source opened names districts, deaths, bomb sizes, fuzes or duds.",
+ "disagreements": [],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1941-05-05-2469",
+   "supports": "121 aircraft on the city, 161 t and 28 t; a second entry has one Wellington on industry"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "British Bombers Paste Mannheim, 7 May 1941, page 5",
+   "publisher": "Manawatu Times, Papers Past",
+   "origin": "Air Ministry communiqué, 6 May 1941",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/MT19410507.2.38",
+   "supports": "Mannheim as chief target, incendiaries and high explosive, large fires",
+   "claims": {
+    "place": "Mannheim",
+    "force": "RAF Bomber Command",
+    "target": "industrial centre"
+   },
+   "page": "5",
+   "quote": "many large fires and explosions were observed"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bombing of Mannheim in World War II",
+   "publisher": "Wikipedia",
+   "origin": "The Times, 7 May 1941, as cited by Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Mannheim_in_World_War_II",
+   "supports": "fires seen through gaps in the cloud",
+   "claims": {
+    "date": "1941-05-05",
+    "place": "Mannheim"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the Air Ministry communiqué, two separate origins, agree on night and target.",
+ "searched": [
+  "Mannheim 5/6 May 1941 Bomber Command 141 aircraft Hampden Wellington Whitley raid cloud damage",
+  "Mannheim attack list Spinelli Barracks, rows for May 1941"
+ ],
+ "researched": "2026-12-28"
+}

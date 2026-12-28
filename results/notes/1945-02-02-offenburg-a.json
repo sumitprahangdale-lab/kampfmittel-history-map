@@ -1,0 +1,71 @@
+{
+ "eventIds": [
+  "thor-1945-02-02-9392"
+ ],
+ "date": "1945-02-02",
+ "place": "Offenburg",
+ "short": "THOR records B-26s with 186 t of high explosive on the city of Offenburg on 2 February 1945. No other source for this raid was found. B-26s of the 320th Bombardment Group hit dumps at Ramsbach and Zell am Harmersbach nearby on the same day.",
+ "long": "THOR is the only source: B-26s, number not given, on the city area of Offenburg, 186 t of high explosive [1].\n\nThe day fits a wider operation in the area. The 320th Bombardment Group sent 27 B-26s to an ammunition dump at Ramsbach and 18 to a fuel dump at Zell am Harmersbach, both in the valleys east of Offenburg; its list has no Offenburg mission on this day, only on 15 February [3]. Another B-26 unit must have flown to Offenburg. The US chronology speaks of Ninth Air Force attacks on road and railway bridges east of the Rhine and of defended places, without names [2].\n\nA study of the raids on nearby Lahr mentions that the railway repair works at Offenburg had been attacked several times, without dates; the part that was read does not mention 2 February [4]. A local paper on the bombing of Offenburg came up in the search but could not be opened.\n\nWhether the bombs were really meant for the town, or for its railway, stays open. No source names bomb sizes, fuzes or streets.",
+ "disagreements": [
+  "The mission list of the 320th Bombardment Group has no attack on Offenburg on this day."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-02-9392",
+   "supports": "B-26s on the city area, 186 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 481",
+   "page": "481",
+   "supports": "Ninth Air Force on bridges east of the Rhine; Offenburg not named"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "320th Bomb Group, 1945 missions",
+   "publisher": "320th Bomb Group Reunion Association",
+   "origin": "mission records of the 320th Bombardment Group",
+   "url": "https://320thbg.org/1945_missions.html",
+   "supports": "Ramsbach and Zell am Harmersbach dumps on 2 February; Offenburg only on 15 February",
+   "claims": {
+    "date": "1945-02-02",
+    "place": "Ramsbach; Zell am Harmersbach",
+    "aircraft": "B-26",
+    "aircraftCount": 45,
+    "target": "ammunition dump and fuel dump"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "N. Klein, Fliegerangriffe im Zweiten Weltkrieg auf die Stadt Lahr",
+   "publisher": "Badische Landesbibliothek, Regionalia",
+   "origin": "local study by N. Klein",
+   "url": "https://regionalia.blb-karlsruhe.de/files/24205/BLB_Klein_Fliegerangriffe_Lahr.pdf",
+   "supports": "railway repair works at Offenburg attacked several times, no dates",
+   "claims": {
+    "place": "Offenburg",
+    "target": "railway repair works"
+   },
+   "page": "90"
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR records the raid; the other sources show B-26 activity nearby but not this attack.",
+ "searched": [
+  "Offenburg 2. Februar 1945 Luftangriff Bomben Stadt Tote Stadtarchiv",
+  "Offenburg Luftangriffe 1944 1945 Stadtzentrum Februar 1945 Bombenangriff Tote Eisenbahnausbesserungswerk"
+ ],
+ "researched": "2026-12-28"
+}

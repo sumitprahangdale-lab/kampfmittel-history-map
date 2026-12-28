@@ -1,0 +1,57 @@
+{
+ "eventIds": [
+  "thor-1945-04-19-11441",
+  "cart-1945-04-19-2722-2"
+ ],
+ "date": "1945-04-19",
+ "place": "Gunzburg",
+ "short": "On 19 April 1945 medium bombers of the US 9th Bombardment Division attacked the marshalling yard at Günzburg, 164 t of high explosive. It was the last of three raids between 9 and 19 April that hit the station and industrial areas and killed 53 civilians.",
+ "long": "The US chronology names the marshalling yards at Ulm, Neu-Ulm and Günzburg as primary targets of the 9th Bombardment Division on this day. More than 70 of the 450 or more aircraft sent out could not bomb because of the weather [1]. THOR has B-26s on the Günzburg yard with 164 t of high explosive, without a number of aircraft; its 'Eighth Air Force' is wrong, since the chronology gives the attack to the Ninth [2].\n\nThe House of Bavarian History counts three air raids on Günzburg from 9 to 19 April 1945, without details of each. The station and the industrial areas were damaged, among them most of the factory rooms of the South German cotton industry. In all, 86 residential, 46 commercial and 46 storage buildings were destroyed or heavily damaged and 53 civilians died [3]. These figures are for the three raids together.\n\nThe end of that period, 19 April, matches the US records. How the damage divides between the raids is not known. The surroundings of the station and the cotton works should count as affected. The group that flew to Günzburg was not found, and no source names bomb sizes or fuzes.",
+ "disagreements": [
+  "Force: Eighth Air Force in THOR, Ninth Air Force in the US chronology."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 131",
+   "page": "131",
+   "supports": "yards at Ulm, Neu-Ulm and Günzburg as primary targets of the 9th Bombardment Division"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-19-11441",
+   "supports": "B-26s on the yard, 164 t"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Günzburg, Atlas zum Wiederaufbau",
+   "publisher": "Haus der Bayerischen Geschichte",
+   "origin": "Haus der Bayerischen Geschichte, reconstruction atlas",
+   "url": "https://hdbg.eu/wiederaufbau/orte/detail/guenzburg/81",
+   "supports": "three raids 9 to 19 April 1945, places hit, damage, 53 civilian dead",
+   "claims": {
+    "place": "Günzburg",
+    "target": "station and industrial areas"
+   },
+   "quote": "09. bis 19. April 1945: 3 Luftangriffe"
+  }
+ ],
+ "rating": "strong",
+ "why": "Chronology and THOR agree on day and target, and the Bavarian state's atlas confirms raids up to 19 April on the station.",
+ "searched": [
+  "Günzburg Luftangriff 19. April 1945 Bahnhof Bomben Tote B-26 9th Bombardment Division",
+  "bomb group B-26 A-26 mission 19 April 1945 Gunzburg marshalling yard",
+  "Günzburg Bombenangriffe April 1945 Bahnhof zerstört Tote Kriegsende"
+ ],
+ "researched": "2026-12-28"
+}

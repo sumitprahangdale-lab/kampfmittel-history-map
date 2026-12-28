@@ -1,0 +1,70 @@
+{
+ "eventIds": [
+  "thor-1945-02-25-10068",
+  "1945-02-25-ulm-marshalling-yard"
+ ],
+ "date": "1945-02-25",
+ "place": "Ulm",
+ "short": "On 25 February 1945, 51 B-17s bombed the Ulm marshalling yard as a secondary target, with 77 t of high explosive and 78 t of incendiaries. No local report of the damage was found.",
+ "long": "Two records agree fully. The expanded US chronology has 51 B-17s on the marshalling yard at Ulm, a secondary target of mission 847, whose first force was sent to Friedrichshafen and Munich; the day's bombing was visual [1]. THOR has the same 51 aircraft with 77 t of high explosive and 78 t of incendiaries [2]. The American Air Museum also lists the Ulm marshalling yard for this day [3].\n\nThe high share of incendiaries, half of the load, is worth noting: such a load was dropped to start fires in and around the yard, and stick incendiaries scatter widely. The second part of this sentence is a general inference, not a statement of a source.\n\nThe US 398th Bombardment Group, which flew on the same mission, went to Munich [4]; the groups that turned to Ulm were not found. No local report on this day came up in the searches. It lies between the great raid of December 1944 and those of March 1945, which dominate local accounts.\n\nNo source opened says which tracks, works or streets were hit, or names bomb types or fuzes beyond high explosive and incendiaries.",
+ "disagreements": [],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 524",
+   "page": "524",
+   "supports": "51 B-17s on the Ulm yard, secondary target, visual, mission 847"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-25-10068",
+   "supports": "51 B-17s, 77 t and 78 t"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Eighth Air Force mission of 25 February 1945",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://www.americanairmuseum.com/mission/561?page=0",
+   "supports": "Ulm listed as marshalling yards",
+   "claims": {
+    "date": "1945-02-25",
+    "place": "Ulm",
+    "force": "Eighth AF",
+    "aircraft": "B-17",
+    "target": "marshalling yards"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "398th Combat Mission, 25 February 1945",
+   "publisher": "398th Bomb Group Memorial Association",
+   "origin": "398th Bomb Group mission list",
+   "url": "https://398th.org/Missions/Dates/1945/February/MIS_450225.html",
+   "supports": "this group's target was Munich",
+   "claims": {
+    "date": "1945-02-25",
+    "place": "Munich",
+    "force": "398th Bomb Group",
+    "target": "marshalling yard"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The US chronology and THOR agree on day, place, target and number of aircraft.",
+ "searched": [
+  "bomb group mission 25 February 1945 Ulm marshalling yard secondary target B-17 Friedrichshafen"
+ ],
+ "researched": "2026-12-28"
+}

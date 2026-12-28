@@ -1,0 +1,74 @@
+{
+ "eventIds": [
+  "thor-1944-12-30-8805"
+ ],
+ "date": "1944-12-30",
+ "place": "Oos",
+ "short": "On 30 December 1944 B-26s bombed a fuel dump and barracks at Oos, now part of Baden-Baden, with about 165 t of high explosive and 24 t of incendiaries. According to a city guide quoted by Wikipedia about 300 houses, a third of Oos, were destroyed or badly damaged.",
+ "long": "THOR has B-26s, number not given, on a depot at Oos with 165 t of high explosive and 24 t of incendiaries [2]. The War Department's operational summary of the time is more exact about the target: medium bombers dropped some 150 tons on a fuel dump and barracks at Oos and on the railway yards at Freiburg [1].\n\nThe US chronology reports that the Ninth Air Force's medium bombers were recalled because of the weather that day [3]. The attack therefore probably came from the B-26 units further south; no source opened names the group.\n\nOn the ground the residential area suffered. Wikipedia, citing a Baden-Baden city guide of 1994, says that about a third of the buildings of Oos, some 300 houses, were destroyed or heavily damaged, along with the church of St Dionysius. It adds a further raid on 2 January 1945 that hit the railway station and several barracks [4]. The guide itself could not be checked, and two local articles could not be opened.\n\nThe spread of the damage shows that many bombs missed the military targets. The bombs were high explosive and incendiaries; no source names sizes or fuzes.",
+ "disagreements": [
+  "Tons: about 150 for Oos and Freiburg together in the operational summary, 189 for Oos alone in THOR."
+ ],
+ "suggestions": [
+  {
+   "field": "summary",
+   "to": "B-26 medium bombers attacked a fuel dump and barracks at Oos; much of the village was hit as well.",
+   "why": "The operational summary names the fuel dump and barracks; THOR only says depot.",
+   "sources": [
+    1,
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Operational Summary Dec 44",
+   "publisher": "US War Department, KAMI document",
+   "origin": "War Department operational summary",
+   "kami": "Operational Summary Dec 44, page 5",
+   "page": "5",
+   "supports": "medium bombers on a fuel dump and barracks at Oos and on the Freiburg yards, some 150 tons"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-30-8805",
+   "supports": "B-26s on a depot at Oos, 165 t and 24 t"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 436",
+   "page": "436",
+   "supports": "Ninth Air Force medium bombers recalled because of weather"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bombing of Baden-Baden in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Stadtführer Baden-Baden, 1994, as cited by Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Baden-Baden_in_World_War_II",
+   "supports": "about 300 houses and the church in Oos hit; second raid on 2 January 1945",
+   "claims": {
+    "date": "1944-12-30",
+    "place": "Baden-Baden-Oos"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The operational summary written at the time and THOR agree on day, place and type of target.",
+ "searched": [
+  "Oos Baden-Baden 30. Dezember 1944 Luftangriff Bahnhof Kaserne Tanklager Bomben",
+  "Baden-Oos Bombenangriff 30. Dezember 1944 St. Dionysius Kirche zerstört Häuser Tote"
+ ],
+ "researched": "2026-12-28"
+}
