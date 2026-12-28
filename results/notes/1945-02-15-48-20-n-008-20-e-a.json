@@ -1,0 +1,74 @@
+{
+ "eventIds": [
+  "thor-1945-02-15-9643"
+ ],
+ "date": "1945-02-15",
+ "place": "Black Forest, about 48°20′ N 8°20′ E",
+ "short": "THOR records B-26s bombing a 'tactical' target at the rounded position 48°20′ N, 8°20′ E in the Black Forest on 15 February 1945, with 258 t of high explosive. No source was found that names the place.",
+ "long": "THOR gives only map coordinates, B-26 aircraft without a number, a 'tactical' target and 258 t of high explosive [1]. The coordinates are rounded. Other THOR entries of this kind also use only full, 20 and 40 minutes, so the point probably stands for a square of about 25 by 37 km and not for a spot. The true target can lie many kilometres away.\n\nThe Ninth Air Force's B-26s bombed rail bridges at Sinzig and Mayen and four targets nearby that day, far to the north [2]. THOR also has B-26s on Offenburg, about 32 km from the rounded point [3]. The two entries may belong to the same operation, but nothing found proves it.\n\nSearches for raids of this day on towns in the area, such as Schramberg, Oberndorf, Hausach and Freudenstadt, brought no page that names the date. The mission table of a crewman of the 17th Bombardment Group has other targets in this region on other days, but nothing for 15 February [4].\n\nThe event should therefore not be read as a bombed place. No source names bomb types or fuzes.",
+ "disagreements": [
+  "The Ninth Air Force's report of the day names no target in the Black Forest."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 48.33,
+   "lon": 8.33,
+   "precision": "area",
+   "why": "The position is a rounded grid value, not a site; only the precision should change.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-15-9643",
+   "supports": "B-26s, tactical target, 258 t, rounded coordinates"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 503",
+   "page": "503",
+   "supports": "Ninth Air Force B-26s at Sinzig and Mayen"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-15-9651",
+   "supports": "B-26s on Offenburg the same day"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Delbert F. Kretschmar, 95th Bomb Squadron, 17th Bomb Group",
+   "publisher": "b26.com",
+   "origin": "certificate of combat missions, 1 April 1945",
+   "url": "https://b26.com/marauderman/delbert_f._kretschmar.htm",
+   "supports": "no mission on 15 February 1945 in his table",
+   "claims": {
+    "force": "17th Bomb Group",
+    "aircraft": "B-26"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR records the attack, with a rounded position and no place name.",
+ "searched": [
+  "B-26 Marauder mission 15 February 1945 1st Tactical Air Force 42nd Bombardment Wing Black Forest",
+  "15. Februar 1945 Luftangriff Schwarzwald Marauder Oberndorf Schiltach Hausach Freudenstadt Schramberg"
+ ],
+ "researched": "2026-12-28"
+}

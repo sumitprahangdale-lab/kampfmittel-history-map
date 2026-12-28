@@ -1,0 +1,76 @@
+{
+ "eventIds": [
+  "thor-1941-05-09-2519",
+  "thor-1941-05-09-2520"
+ ],
+ "date": "1941-05-09",
+ "place": "Mannheim and Ludwigshafen",
+ "short": "In the night of 9 to 10 May 1941 RAF Bomber Command attacked Mannheim and Ludwigshafen in clear moonlight. Reports name fires in the docks, railway goods yards and the chemical works. A website counts 146 aircraft and 64 dead; THOR has 174 aircraft.",
+ "long": "A press dispatch from London of 10 May 1941 reports a concentrated attack on both cities in the night before. The weather was excellent and the moon left them fully exposed. Fires were seen among the docks, the railway goods yards and the chemical factory at Ludwigshafen. One pilot counted 27 large fires. Two bombers were missing [2].\n\nTHOR splits the raid: 54 aircraft on the city, and 120 on the I.G. Farben chemical works, together 174, with 185 t of high explosive and 46 t of incendiaries [1]. THOR gives Mannheim as place for the works; the press report puts the chemical factory in Ludwigshafen, across the Rhine.\n\nA website on Bomber Command gives 146 aircraft: 69 Wellingtons, 42 Whitleys, 24 Hampdens and 11 Manchesters, with two lost. From Mannheim's records it quotes 64 dead, 122 injured and 3,533 people bombed out, 2,134 of them in Mannheim and 1,399 in Ludwigshafen [3]. The text read there shows no date, but the target, the types and the two losses match the press report and THOR.\n\nBoth banks of the Rhine should be considered. No source names bomb types or fuzes.",
+ "disagreements": [
+  "Number: 174 aircraft in THOR's two entries, 146 on the Bomber Command website.",
+  "Place: THOR puts the I.G. Farben works in Mannheim, the press report the chemical factory in Ludwigshafen."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1941-05-09-2520",
+   "supports": "120 aircraft on the I.G. Farben works; a second entry has 54 on the city"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Immense Damage, 12 May 1941, page 5",
+   "publisher": "Otago Daily Times, Papers Past",
+   "origin": "press dispatch and Air Ministry communiqué, 10 May 1941",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/ODT19410512.2.56",
+   "supports": "night attack on both cities, places on fire, two losses",
+   "claims": {
+    "date": "1941-05-09",
+    "place": "Mannheim and Ludwigshafen",
+    "force": "RAF Bomber Command",
+    "target": "docks, railway goods yards, chemical factory"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bomber Command missions day by day, entry 0429",
+   "publisher": "history.fredvogels.com",
+   "origin": "Bomber Command war diary as copied there",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/249331-bombercommand0429.html",
+   "supports": "146 aircraft by type, losses, dead and homeless",
+   "claims": {
+    "place": "Mannheim and Ludwigshafen",
+    "force": "RAF Bomber Command",
+    "aircraft": "Wellington, Whitley, Hampden, Manchester",
+    "aircraftCount": 146
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bombing of Mannheim in World War II",
+   "publisher": "Wikipedia",
+   "origin": "The Times, 12 May 1941",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Mannheim_in_World_War_II",
+   "supports": "raid of 9 May 1941, 27 large fires",
+   "claims": {
+    "date": "1941-05-09",
+    "place": "Mannheim",
+    "force": "RAF"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the Air Ministry report of the next day agree on night, target and force.",
+ "searched": [
+  "Mannheim Ludwigshafen raid 9/10 May 1941 Bomber Command I.G. Farben 146 aircraft"
+ ],
+ "researched": "2026-12-28"
+}

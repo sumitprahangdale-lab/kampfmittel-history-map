@@ -1,0 +1,88 @@
+{
+ "eventIds": [
+  "thor-1945-03-24-10975"
+ ],
+ "date": "1945-03-24",
+ "place": "Ihling Kamps, east of Bocholt (not Ihlingen)",
+ "short": "This attack was not at Ihlingen on the Neckar. On 24 March 1945 A-26s of the 416th Bombardment Group bombed flak positions at 'Ihling Kamps' east of Bocholt, in support of the Rhine crossing. Some bombs fell at the edge of Rhede by mistake.",
+ "long": "THOR records A-26s against troops at 'Ihlingen' with 276 t of fragmentation bombs [2], and KAMI has placed this at Ihlingen near Horb. The unit's own mission page shows what is meant. In the early morning of 24 March 1945 the 416th Bombardment Group attacked flak positions in the 'Ihling Kamps' area east of Bocholt in Westphalia. It sent 43 A-26s; 38 attacked the main target at 08:09, with 260-pound fragmentation bombs, from about 11,500 to 12,400 feet [1].\n\nDate, aircraft type, bomb type, kind of target and the unusual name all fit. The day also fits: the US chronology reports Ninth Air Force bombers on flak positions in support of the crossing of the Rhine by British and American armies [3]. No source found puts A-26s near Horb that day.\n\nThe page says that the lead bombardier mistook the target and bombed the edge of Rhede, hitting a railway, roads and buildings. It warns that its target point is calculated from a grid reference and may differ from the place really hit [1].\n\nThe page counts 733 bombs. At 260 pounds each that is about 95 short tons, so THOR's 276 t looks about three times too high.\n\nFor ordnance: the named bomb is a 260-pound fragmentation bomb, in the Bocholt and Rhede area, not on the Neckar.",
+ "disagreements": [
+  "Place: Ihlingen near Horb in KAMI, Ihling Kamps east of Bocholt in the unit's record.",
+  "Tonnage: 276 t in THOR, about 95 short tons from the unit's bomb count.",
+  "Results: the unit's summary says unsatisfactory, one squadron history says excellent."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 51.83658,
+   "lon": 6.66087,
+   "precision": "area",
+   "why": "Target point on the mission page of the 416th Bombardment Group; the page warns that the place really hit may differ, and part of the bombs fell at Rhede.",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "field": "aircraftCount",
+   "to": 38,
+   "why": "Number that attacked the main target according to the unit.",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "field": "summary",
+   "to": "A-26s of the 416th Bombardment Group attacked flak positions at Ihling Kamps east of Bocholt; part of the bombs hit the edge of Rhede.",
+   "why": "The unit record identifies the place.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Mission # 251, March 24, 1945",
+   "publisher": "416th Bombardment Group Archive",
+   "origin": "mission records of the 416th Bombardment Group",
+   "url": "https://416th.com/missions/mission251.html",
+   "supports": "target, time, aircraft, bombs, target point, error at Rhede",
+   "claims": {
+    "date": "1945-03-24",
+    "place": "Ihling Kamps, east of Bocholt",
+    "lat": 51.83658,
+    "lon": 6.66087,
+    "force": "416th Bombardment Group, Ninth AF",
+    "aircraft": "A-26",
+    "aircraftCount": 38,
+    "target": "flak positions"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-24-10975",
+   "supports": "A-26s, troops, 276 t fragmentation, name Ihlingen"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1128",
+   "page": "1128",
+   "supports": "Ninth Air Force bombers on flak positions for the Rhine crossing"
+  }
+ ],
+ "rating": "disputed",
+ "why": "The unit record places the attack near Bocholt, some 400 km from the position KAMI has.",
+ "searched": [
+  "Ninth Air Force A-26 24 March 1945 flak positions fragmentation bombs Operation Varsity Bocholt 416th 409th Bomb Group"
+ ],
+ "researched": "2026-12-28"
+}

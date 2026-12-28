@@ -1,0 +1,83 @@
+{
+ "eventIds": [
+  "thor-1945-02-01-9371",
+  "cart-1945-02-01-2430-2"
+ ],
+ "date": "1945-02-01",
+ "place": "Ludwigshafen",
+ "short": "On 1 February 1945 B-17s bombed the Ludwigshafen marshalling yard through complete cloud cover, using radar. The US chronology counts 70 aircraft, THOR 82 with 202 t of high explosive and 42 t of incendiaries. The crews saw no results.",
+ "long": "In mission 814 the Eighth Air Force sent 463 B-17s to the yards at Mannheim and Ludwigshafen. The expanded US chronology has 70 on Ludwigshafen, 74 on the Mannheim yard and 270 on the bridge at Mannheim [2]. THOR has 82 B-17s on the Ludwigshafen yard with 202 t of high explosive and 42 t of incendiaries [1]. The American Air Museum lists the yard too [4].\n\nThe history of the 457th Bombardment Group describes the attack. The sky was completely covered. The squadrons bombed one after the other from 26,000 feet: the lead squadron with the Micro-H radio aid, the low squadron on the smoke markers of the lead aircraft, and the high squadron by its own sighting. Flak was light and no aircraft of the group was damaged. Results could not be seen [3].\n\nFor the search for ordnance this matters: bombs dropped through cloud from this height can lie well away from the yard. This is an inference, not a report. No local report on the damage was found, and an overview article on Mannheim does not list the day [5]. No source names bomb types or fuzes.",
+ "disagreements": [
+  "Number: 70 B-17s in the US chronology, 82 in THOR."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-01-9371",
+   "supports": "82 B-17s, marshalling yard, 202 t and 42 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 479",
+   "page": "479",
+   "supports": "70 B-17s on Ludwigshafen, mission 814"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Mission No. 181",
+   "publisher": "457th Bomb Group Association",
+   "origin": "mission history of the 457th Bombardment Group",
+   "url": "https://457thbombgroupassoc.org/mission-no-181/",
+   "supports": "height, method, cloud, results not seen",
+   "claims": {
+    "date": "1945-02-01",
+    "place": "Ludwigshafen",
+    "force": "457th Bomb Group",
+    "target": "marshalling yards"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Eighth Air Force mission of 1 February 1945",
+   "publisher": "American Air Museum in Britain",
+   "origin": "Eighth Air Force mission database of the American Air Museum",
+   "url": "https://www.americanairmuseum.com/mission/527",
+   "supports": "Ludwigshafen listed as marshalling yards",
+   "claims": {
+    "date": "1945-02-01",
+    "place": "Ludwigshafen",
+    "force": "Eighth AF",
+    "target": "marshalling yards"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Bombing of Mannheim in World War II",
+   "publisher": "Wikipedia",
+   "origin": "various press reports",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Mannheim_in_World_War_II",
+   "supports": "does not list 1 February 1945",
+   "claims": {
+    "place": "Mannheim"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, the US chronology and a group history agree on day, yard and force.",
+ "searched": [
+  "Eighth Air Force 1 February 1945 Ludwigshafen marshalling yard B-17"
+ ],
+ "researched": "2026-12-28"
+}

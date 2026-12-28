@@ -1,0 +1,62 @@
+{
+ "eventIds": [
+  "thor-1945-04-06-11201"
+ ],
+ "date": "1945-04-06",
+ "place": "Gailenkirchen",
+ "short": "THOR alone records B-26s bombing the town of Gailenkirchen near Schwäbisch Hall on 6 April 1945 with 280 t of high explosive. No local or unit source for it was found, and the Ninth Air Force's report of the day names other targets.",
+ "long": "THOR has B-26s, number unknown, on the 'town' of Gailenkirchen with 280 t of high explosive [1]. On the same day it has another B-26 attack on a dump roughly 15 km further south, given only as map coordinates, with 174 t [3].\n\nThe US chronology says that the Ninth Air Force's 99 bombers went to Göttingen, Northeim and Herzberg that day [2]. An attack near Schwäbisch Hall is not mentioned, so the aircraft may have belonged to another command. That is only an inference.\n\nA short article on the bombing of Schwäbisch Hall lists attacks of 23 and 25 February and 17 April 1945 and does not mention Gailenkirchen or 6 April [4]. Two local history papers on the region that came up in the search could not be opened, so a local report may well exist.\n\nFor so small a place 280 t is a very large figure. In two other THOR entries checked in this run, the tonnage or the number of aircraft was about three times what other records support. The figure here should therefore be used with care. No source names bomb types or fuzes.",
+ "disagreements": [
+  "The Ninth Air Force's target list for the day does not include Gailenkirchen."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-06-11201",
+   "supports": "B-26s on the town, 280 t high explosive"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 101",
+   "page": "101",
+   "supports": "Ninth Air Force bombers on Göttingen, Northeim and Herzberg"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-06-11198",
+   "supports": "B-26 attack on a dump further south the same day"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bombing of Schwäbisch Hall in World War II",
+   "publisher": "Military Wiki",
+   "origin": "uncited wiki article",
+   "url": "https://military-history.fandom.com/wiki/Bombing_of_Schw%C3%A4bisch_Hall_in_World_War_II",
+   "supports": "raids on Schwäbisch Hall on other days",
+   "claims": {
+    "place": "Schwäbisch Hall"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR records the attack.",
+ "searched": [
+  "Gailenkirchen Schwäbisch Hall April 1945 Bombenangriff B-26 Marauder",
+  "Gailenkirchen Fliegerangriff 6. April 1945 Gottwollshausen Kriegsende"
+ ],
+ "researched": "2026-12-28"
+}

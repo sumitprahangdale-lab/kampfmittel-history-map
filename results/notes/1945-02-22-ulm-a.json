@@ -1,0 +1,73 @@
+{
+ "eventIds": [
+  "thor-1945-02-22-9920",
+  "1945-02-22-ulm-city-area"
+ ],
+ "date": "1945-02-22",
+ "place": "Ulm",
+ "short": "On 22 February 1945, the first day of Operation CLARION, B-17s of the Eighth Air Force bombed Ulm as a target of opportunity. The US chronology counts 77 aircraft, THOR 91 with 272 t of high explosive on the marshalling yard. No local report was found.",
+ "long": "Ulm was not a planned main target. The expanded US chronology says that 522 B-17s were sent to yards at Bamberg, Zwickau and Kitzingen, and that 77 of them bombed Ulm as a target of opportunity. Most attacks of the day were visual, from about 10,000 feet; some used H2X radar [2]. The American Air Museum repeats this text and lists Ulm as a marshalling yard [3].\n\nTHOR also has the marshalling yard as target, but 91 B-17s and 272 t of high explosive, and no incendiaries [1]. The two numbers cannot both be right; the sources do not explain the gap.\n\nAn overview article on the bombing of Ulm names the raids of 17 December 1944, 1 March and 19 April 1945, but not this one [4]. That does not disprove the raid; the overview is short. No source opened says which streets or tracks were hit, or names bomb types or fuzes. The exact place inside the town therefore stays open.",
+ "disagreements": [
+  "Number: 77 B-17s in the US chronology, 91 in THOR.",
+  "Target: town as target of opportunity in the chronology summary, marshalling yard in THOR and in the museum's target list.",
+  "An overview article on Ulm does not list this raid."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-22-9920",
+   "supports": "91 B-17s, marshalling yard, 272 t high explosive"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 517",
+   "page": "517",
+   "supports": "77 B-17s on Ulm as target of opportunity, mission 841"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Eighth Air Force mission 841",
+   "publisher": "American Air Museum in Britain",
+   "origin": "USAAF chronology",
+   "url": "https://americanairmuseum.com/mission/555?page=2",
+   "supports": "Ulm listed as marshalling yard; summary repeats 77 B-17s",
+   "claims": {
+    "date": "1945-02-22",
+    "place": "Ulm",
+    "force": "Eighth AF",
+    "aircraft": "B-17",
+    "aircraftCount": 77,
+    "target": "marshalling yards"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bombing of Ulm in World War II",
+   "publisher": "Wikipedia",
+   "origin": "various, partly uncited",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Ulm_in_World_War_II",
+   "supports": "lists other raids on Ulm, not this one",
+   "claims": {
+    "place": "Ulm"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the US chronology agree on day, town and aircraft type; they differ on the number.",
+ "searched": [
+  "Ulm Luftangriff 22. Februar 1945 Bomben Güterbahnhof Ulm Söflingen",
+  "Wittenberge 22 February 1945 B-17 Clarion"
+ ],
+ "researched": "2026-12-28"
+}

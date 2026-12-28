@@ -1,0 +1,61 @@
+{
+ "eventIds": [
+  "thor-1943-12-20-5554"
+ ],
+ "date": "1943-12-20",
+ "place": "Mannheim",
+ "short": "In the night of 20 to 21 December 1943 a small RAF force of Lancasters, with Mosquitos, bombed Mannheim to draw night fighters away from the main raid on Frankfurt. One source counts 54 aircraft and says that most bombs fell outside the city; THOR has 62.",
+ "long": "The British wireless report of 21 December 1943 says that a separate force of Lancasters bombed Mannheim and Ludwigshafen while the main force attacked Frankfurt. The attack was nearly fifty miles south of the main target and split the night fighters. Smoke soon rose to 12,000 feet [2].\n\nA website on Bomber Command gives 44 Lancasters and 10 Mosquitoes for the diversion, none lost, and says that most of the bombing fell outside the city [3]. The text read there shows no date, but the main target Frankfurt and the diversion match the wireless report.\n\nTHOR has 62 Lancasters and light bombers on the city area, with 146 t of high explosive and 96 t of incendiaries [1]. That is eight aircraft more than the website.\n\nIf most bombs missed the city, unexploded ones may lie in the open country and suburbs around Mannheim and Ludwigshafen, but no source opened says where. No source names bomb types or fuzes.",
+ "disagreements": [
+  "Number: 62 aircraft in THOR, 54 on the Bomber Command website.",
+  "Place hit: city area in THOR, mostly outside the city on the website."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1943-12-20-5554",
+   "supports": "62 Lancasters and light bombers, city area, 146 t and 96 t"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Defending Fighters, 22 December 1943, page 3",
+   "publisher": "Wairarapa Times-Age, Papers Past",
+   "origin": "British Official Wireless, 21 December 1943",
+   "url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/WAITA19431222.2.30",
+   "supports": "separate Lancaster force on Mannheim and Ludwigshafen",
+   "claims": {
+    "date": "1943-12-20",
+    "place": "Mannheim and Ludwigshafen",
+    "force": "RAF Bomber Command",
+    "aircraft": "Lancaster"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bomber Command missions day by day, entry 1305",
+   "publisher": "history.fredvogels.com",
+   "origin": "Bomber Command war diary as copied there",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250207-bombercommand1305.html",
+   "supports": "44 Lancasters and 10 Mosquitoes, most bombs outside the city",
+   "claims": {
+    "place": "Mannheim",
+    "force": "RAF Bomber Command",
+    "aircraft": "Lancaster, Mosquito",
+    "aircraftCount": 54
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the British wireless report of the next day agree on night, city and aircraft type.",
+ "searched": [
+  "Mannheim decoy raid 20/21 December 1943 44 Lancasters 10 Mosquitoes"
+ ],
+ "researched": "2026-12-28"
+}

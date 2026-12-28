@@ -1,0 +1,91 @@
+{
+ "eventIds": [
+  "thor-1944-07-19-6791"
+ ],
+ "date": "1944-07-19",
+ "place": "Laupheim",
+ "short": "On 19 July 1944 B-24s of the Eighth Air Force bombed the airfield and an aircraft works at Laupheim. A hangar, barracks, the control building and about ten aircraft were destroyed. The sources disagree on numbers: 135 B-24s in THOR, 45 in an uncited article.",
+ "long": "THOR records 135 B-24s on the airfield, with 159 t of high explosive and 129 t of incendiaries [1]. The American Air Museum lists two primary targets at Laupheim on this day: an aircraft factory with 107 t and the airfield with 114.9 t [3]. Together that is about 222 t, less than THOR's 288 t. The US chronology has mission 482 with 1,082 bombers on targets that included two aircraft factories and four airfields, but does not name Laupheim [2].\n\nThe Wikipedia article on the air base describes the damage: ten aircraft destroyed and four damaged, and a hangar, barracks, the air traffic control and three Fa 223 helicopters lost. An anti-aircraft unit took a direct hit; one soldier was killed and four were injured. It speaks of only 45 B-24s and 115 t [4]. That tonnage matches the airfield part in the museum's list, so the article may describe only one of the two attacks. This is our reading, and the article gives no source for the passage.\n\nThe works and the airfield may lie close together; no source opened says where the works stood. High explosive and incendiaries were both used, but no source names bomb types or fuzes.",
+ "disagreements": [
+  "Number: 135 B-24s in THOR, 45 in Wikipedia.",
+  "Tonnage: 288 t in THOR, about 222 t in the museum's list, 115 t in Wikipedia.",
+  "Target: airfield only in THOR, airfield and aircraft factory in the museum's list."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 48.2203,
+   "lon": 9.91,
+   "precision": "site",
+   "why": "Coordinates of the airfield, which THOR and the museum name as target; the aircraft works may lie elsewhere.",
+   "sources": [
+    1,
+    3,
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-07-19-6791",
+   "supports": "135 B-24s on the airfield, 159 t and 129 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 807",
+   "page": "807",
+   "supports": "mission 482 on two aircraft factories and four airfields; Laupheim not named"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Eighth Air Force mission 482",
+   "publisher": "American Air Museum in Britain",
+   "origin": "Eighth Air Force mission database of the American Air Museum",
+   "url": "https://americanairmuseum.com/mission/189?page=1",
+   "supports": "Laupheim as primary target twice: aircraft factory 107 t, airfield 114.9 t",
+   "claims": {
+    "date": "1944-07-19",
+    "place": "Laupheim",
+    "force": "Eighth AF",
+    "tons": 221.9,
+    "target": "aircraft factory and airfield"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Laupheim Air Base",
+   "publisher": "Wikipedia",
+   "origin": "uncited passage",
+   "url": "https://en.wikipedia.org/wiki/Laupheim_Air_Base",
+   "supports": "damage on the airfield, 45 B-24s, 115 t, coordinates",
+   "claims": {
+    "date": "1944-07-19",
+    "place": "Laupheim",
+    "lat": 48.2203,
+    "lon": 9.91,
+    "force": "Eighth AF",
+    "aircraft": "B-24",
+    "aircraftCount": 45,
+    "tons": 115,
+    "target": "airfield"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the museum's mission list agree on day, town and airfield; numbers differ.",
+ "searched": [
+  "Laupheim Fliegerhorst Luftangriff 19. Juli 1944 B-24 Liberator"
+ ],
+ "researched": "2026-12-28"
+}

@@ -1,0 +1,84 @@
+{
+ "eventIds": [
+  "thor-1944-09-10-7278",
+  "carter-1944-09-10-489-34"
+ ],
+ "date": "1944-09-10",
+ "place": "Heilbronn",
+ "short": "On 10 September 1944 about 100 B-24s bombed the Heilbronn marshalling yard as a substitute target, because cloud covered the first choice. About 280 people died. High-explosive and incendiary bombs also hit the harbour area, the old town, the southern quarter and Böckingen.",
+ "long": "The US chronology says that 388 B-24s were sent out in mission 619 and hit secondary targets: 100 of them the marshalling yard at Heilbronn, 247 Ulm [3]. THOR has 99 B-24s, 198 t of high explosive and 60 t of incendiaries [2]. The American Air Museum gives 254.2 t on the yard [4].\n\nThe Heilbronn city archive's book on 1944/45 uses the American interpretation report of the attack. It explains that cloud over Günzburg and Ulm led to the change of target. Reconnaissance photographs showed parts of two concentrations with at least 300 high-explosive craters, and incendiaries south of the U-shaped harbour basin. The marshalling yard, the inland harbour, a locomotive shed, a wagon repair shop and the goods station were hit. A chapter based on the local newspaper names the old town, the southern quarter and Böckingen as affected, and about 280 dead. The Kilianskirche was badly damaged [1].\n\nThis run read a machine summary of these later pages of the book, not every line, so the page numbers should be checked before they are quoted.\n\nFor ordnance the count of craters shows that the bombs were spread well beyond the tracks. No source opened names bomb types or fuzes.",
+ "disagreements": [
+  "Number: 99 B-24s in THOR, 100 in the US chronology.",
+  "Tonnage: 258 t in THOR, 254.2 t at the American Air Museum."
+ ],
+ "suggestions": [
+  {
+   "field": "summary",
+   "to": "About 100 B-24s hit the Heilbronn marshalling yard as a secondary target; bombs also fell on the harbour, the old town, the southern quarter and Böckingen; about 280 dead.",
+   "why": "The city archive describes the area hit and the victims.",
+   "sources": [
+    1,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Heilbronn 1944/45. Leben und Sterben einer Stadt (H. Bläsi, C. Schrenk), 2nd edition 2014",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "US interpretation report S.A. 2689 and Heilbronn city archive",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/20-blaesi-1944.pdf",
+   "supports": "change of target, craters, places hit, about 280 dead",
+   "claims": {
+    "date": "1944-09-10",
+    "place": "Heilbronn",
+    "target": "marshalling yard"
+   },
+   "page": "23, 25, 61-63"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-10-7278",
+   "supports": "99 B-24s, 198 t and 60 t"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1556",
+   "page": "1556",
+   "supports": "100 B-24s on Heilbronn as secondary target, mission 619"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Eighth Air Force mission of 10 September 1944",
+   "publisher": "American Air Museum in Britain",
+   "origin": "Eighth Air Force mission database of the American Air Museum",
+   "url": "https://americanairmuseum.com/mission/326",
+   "supports": "Heilbronn marshalling yards as secondary target, 254.2 t",
+   "claims": {
+    "date": "1944-09-10",
+    "place": "Heilbronn",
+    "force": "Eighth AF",
+    "tons": 254.2,
+    "target": "marshalling yards"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "City archive, THOR and the US chronology agree on day, target and force.",
+ "searched": [
+  "Eighth Air Force 10 September 1944 Heilbronn marshalling yard B-24",
+  "Neckarsulm Luftangriff 1. März 1945 Stadtarchiv"
+ ],
+ "researched": "2026-12-28"
+}

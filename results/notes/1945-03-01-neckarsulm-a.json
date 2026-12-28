@@ -1,0 +1,103 @@
+{
+ "eventIds": [
+  "thor-1945-03-01-10167",
+  "1945-03-01-neckarsulm-marshalling-yard"
+ ],
+ "date": "1945-03-01",
+ "place": "Neckarsulm",
+ "short": "On 1 March 1945 about 85 B-17s of the Eighth Air Force attacked Neckarsulm. Official lists name the marshalling yard; a crew member wrote of a tank factory and of bombs exploding all over the town. The Heilbronn city archive calls it the great raid on Neckarsulm.",
+ "long": "The US chronology says that 85 B-17s hit the marshalling yard at Neckarsulm in mission 857; most attacks of the day used H2X radar, some were visual [4]. THOR has 84 B-17s, 168 t of high explosive and 84 t of incendiaries [3]. The American Air Museum also lists the yard [6].\n\nThe diary of a radio operator of the 398th Bombardment Group gives a different picture: his crew bombed a tank factory by sight after three runs over the target, and the bombs exploded all over the town, with many fires [1]. A tail gunner of the same group noted big fires in the target area and an altitude of 20,300 feet [2].\n\nA paper of the Heilbronn city archive calls it the great bombing raid on Neckarsulm and mentions a destroyed house and a woman killed in it. It gives no totals for damage or deaths [5].\n\nIncendiaries made up a third of the load in THOR. No source names bomb types or fuzes, and none gives the streets that were hit.",
+ "disagreements": [
+  "Number: 84 B-17s in THOR, 85 in the US chronology.",
+  "Target: marshalling yard in the official lists, a tank factory in a crew member's diary."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Target Neckarsulm, Germany (diary of a radio operator, 1 March 1945)",
+   "publisher": "398th Bomb Group Memorial Association",
+   "origin": "diary of a 603rd Squadron crew member",
+   "url": "https://398th.org/History/Diaries/Veenschoten/Veen_450301.html",
+   "supports": "visual bombing of a tank factory, bombs all over the town",
+   "claims": {
+    "date": "1945-03-01",
+    "place": "Neckarsulm",
+    "force": "398th Bomb Group",
+    "target": "tank factory"
+   },
+   "quote": "The bombs exploded all over the town"
+  },
+  {
+   "n": 2,
+   "tier": "A",
+   "title": "Diary of a tail gunner, 1 March 1945",
+   "publisher": "398th Bomb Group Memorial Association",
+   "origin": "diary of a 601st Squadron crew member",
+   "url": "https://398th.org/History/Diaries/Holloway/Holloway_450301.html",
+   "supports": "altitude and fires in the target area; target first written as Heilbronn",
+   "claims": {
+    "date": "1945-03-01",
+    "place": "Neckarsulm",
+    "force": "398th Bomb Group"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-01-10167",
+   "supports": "84 B-17s, marshalling yard, 168 t and 84 t"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1079",
+   "page": "1079",
+   "supports": "85 B-17s on the Neckarsulm yard, mission 857"
+  },
+  {
+   "n": 5,
+   "tier": "B",
+   "title": "Die Fliegermorde im März 1945 in Neckarsulm und bei Dürrenzimmern (C. Schrenk), 2020",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "court file used by the Heilbronn city archive",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/QF24Heilbronn1933ff/Heilbronn_1933ff_Christhard_Schrenk_Fliegermorde.pdf",
+   "supports": "the great raid of 1 March 1945, a house destroyed, a woman killed",
+   "claims": {
+    "date": "1945-03-01",
+    "place": "Neckarsulm"
+   },
+   "page": "236"
+  },
+  {
+   "n": 6,
+   "tier": "C",
+   "title": "Eighth Air Force mission 857",
+   "publisher": "American Air Museum in Britain",
+   "origin": "Eighth Air Force mission database of the American Air Museum",
+   "url": "https://www.americanairmuseum.com/archive/mission/857?page=6",
+   "supports": "Neckarsulm listed as marshalling yard",
+   "claims": {
+    "date": "1945-03-01",
+    "place": "Neckarsulm",
+    "force": "Eighth AF",
+    "aircraft": "B-17",
+    "target": "marshalling yards"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Crew diaries, two US databases and the city archive agree on day and town.",
+ "searched": [
+  "Neckarsulm Luftangriff 1. März 1945 NSU Bahnhof",
+  "Eighth Air Force mission 857 1 March 1945 Neckarsulm 351st 398th"
+ ],
+ "researched": "2026-12-28"
+}

@@ -1,0 +1,81 @@
+{
+ "eventIds": [
+  "thor-1944-05-27-6459",
+  "carter-1944-05-27-395-19"
+ ],
+ "date": "1944-05-27",
+ "place": "Karlsruhe",
+ "short": "On 27 May 1944 about 98 B-17s were sent against the Karlsruhe marshalling yard. The city chronicle says that the inner city was spared because a thunderstorm blew the target markers away. Bombs hit the suburbs, above all Rintheim, Hagsfeld and Grötzingen.",
+ "long": "The expanded US chronology has 98 B-17s bombing the marshalling yard at Karlsruhe, out of a force of 269 sent there and to Strasbourg; seven of that force were lost [3]. THOR has 99 B-17s and 240 t of high explosive, no incendiaries [2]. The American Air Museum gives 239 t on the yard [4].\n\nThe city chronicle shows where the bombs really fell. A thunderstorm blew away the marking of the target area, and the inner city was spared. The suburbs were hit, above all Rintheim, Hagsfeld and Grötzingen, in the east and north-east. There was also damage at the Mühlburger Tor and around the St. Vincentius hospital. The chronicle gives no number of dead [1].\n\nThis matters for the search for ordnance. The position in KAMI marks the target, but the city's own account puts the main weight of the bombs in the eastern suburbs. A raid on 11 June 1944, which the same chronicle describes, did hit the marshalling yard hard and should not be confused with this one [1]. No source names bomb types or fuzes.",
+ "disagreements": [
+  "Place: the US records name the marshalling yard, the city chronicle the suburbs Rintheim, Hagsfeld and Grötzingen.",
+  "Number: 99 B-17s in THOR, 98 in the US chronology."
+ ],
+ "suggestions": [
+  {
+   "field": "summary",
+   "to": "About 98 B-17s aimed at the Karlsruhe marshalling yard; most bombs fell on the suburbs Rintheim, Hagsfeld and Grötzingen.",
+   "why": "The city chronicle names the districts that were hit.",
+   "sources": [
+    1,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Karlsruher Stadtchronik, 1940 to 1949",
+   "publisher": "City of Karlsruhe",
+   "origin": "Karlsruhe city chronicle",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/epoche.php?suchstring=194",
+   "supports": "inner city spared, suburbs hit",
+   "claims": {
+    "date": "1944-05-27",
+    "place": "Karlsruhe: Rintheim, Hagsfeld, Grötzingen"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-05-27-6459",
+   "supports": "99 B-17s, marshalling yard, 240 t"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1226",
+   "page": "1226",
+   "supports": "98 B-17s on the Karlsruhe yard"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Eighth Air Force mission 373",
+   "publisher": "American Air Museum in Britain",
+   "origin": "Eighth Air Force mission database of the American Air Museum",
+   "url": "https://www.americanairmuseum.com/mission/81?page=3",
+   "supports": "Karlsruhe marshalling yards as primary target, 239 t",
+   "claims": {
+    "date": "1944-05-27",
+    "place": "Karlsruhe",
+    "force": "Eighth AF",
+    "tons": 239,
+    "target": "marshalling yards"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "City chronicle, THOR and the US chronology agree on day and city; the chronicle corrects the place hit.",
+ "searched": [
+  "Karlsruhe 27. Mai 1944 Luftangriff Stadtchronik Rangierbahnhof"
+ ],
+ "researched": "2026-12-28"
+}

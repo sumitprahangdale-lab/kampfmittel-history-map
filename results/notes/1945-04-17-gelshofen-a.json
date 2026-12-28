@@ -1,0 +1,63 @@
+{
+ "eventIds": [
+  "thor-1945-04-17-11409"
+ ],
+ "date": "1945-04-17",
+ "place": "Gelshofen",
+ "short": "THOR alone records a B-26 attack on a dump at Gelshofen, near Wittelshofen in Middle Franconia, on 17 April 1945, with 156 t of high explosive and 135 t of fragmentation bombs. No other source for it was found.",
+ "long": "The only record is THOR: B-26s, number unknown, on a 'dump', 156 t of high explosive and 135 t of fragmentation bombs [1]. KAMI's place list has a Gelshofen near Wittelshofen in Middle Franconia, close to THOR's position.\n\nThe US chronology lists the targets of the Ninth Air Force's bombers that day as Magdeburg, Aalen, Tübingen and Ravensburg. Gelshofen is not among them [2]. The attack may therefore belong to another command, but no unit record was found that says so. THOR has a second B-26 attack on a dump about 20 km away on the same day, given only as map coordinates [3].\n\nA day-by-day chronicle of nearby Wassertrüdingen for 1945 reports no air raid for 17 April. It has fighter-bomber attacks on 18 April, and on 8 April an attack on the station in which an ammunition train blew up [4]. It does not mention a dump at Gelshofen.\n\nWhat was stored there, and where the dump lay, is not known from these sources. The mix of high explosive and fragmentation bombs comes from THOR only; no source names bomb types or fuzes.",
+ "disagreements": [
+  "The Ninth Air Force's target list for the day does not include Gelshofen."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-17-11409",
+   "supports": "B-26s on a dump, 156 t high explosive, 135 t fragmentation"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 127",
+   "page": "127",
+   "supports": "Ninth Air Force bomber targets of the day, without Gelshofen"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-17-11402",
+   "supports": "second dump attacked by B-26s the same day, given by coordinates only"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Wassertrüdingen im Jahr 1945",
+   "publisher": "City of Wassertrüdingen",
+   "origin": "local chronicle by F. Held, 2020",
+   "url": "https://www.wassertruedingen.de/wassertruedingen-im-jahr-1945",
+   "supports": "no air raid on 17 April; raids on 8 and 18 April",
+   "claims": {
+    "place": "Wassertrüdingen"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR records the attack; nothing found confirms place or target.",
+ "searched": [
+  "B-26 Marauder mission 17 April 1945 ammunition dump Gailshofen Gerolfingen",
+  "Munitionsanstalt Luftangriff 17. April 1945 Dinkelsbühl Wassertrüdingen",
+  "Gelshofen Dinkelsbühl Dürrwangen Luftmunitionsanstalt April 1945"
+ ],
+ "researched": "2026-12-28"
+}

@@ -1,0 +1,101 @@
+{
+ "eventIds": [
+  "thor-1945-01-07-9043",
+  "1945-01-07-rastatt-marshalling-yard"
+ ],
+ "date": "1945-01-07",
+ "place": "Rastatt",
+ "short": "On 7 January 1945 almost 100 B-24s of the Eighth Air Force bombed the Rastatt marshalling yard through cloud, using the radio aid Gee-H. THOR has 97 aircraft with 242 t of high explosive and 23 t of incendiaries. No local report was found.",
+ "long": "The expanded US chronology says that 304 B-24s were sent out in mission 785; 99 of them hit the marshalling yard at Rastatt. All attacks of this force used Gee-H, a radio navigation aid [2]. THOR has 97 B-24s, 242 t of high explosive and 23 t of incendiaries [1]. The American Air Museum also lists the Rastatt marshalling yard for this mission [3].\n\nThe same force struck Achern, south of Rastatt. The memorial there gives 12:45 as the time, 31 aircraft and 115.3 t, and says that most bombs fell on the town centre [4]. For Rastatt no such report was found, so it is not known how many bombs missed the yard. Bombing by Gee-H without sight of the ground makes a wide spread possible, but this is an inference, not a report.\n\nKAMI's second record also names a rail bridge as target. None of the sources opened in this run confirms the bridge. No source names bomb types or fuzes.",
+ "disagreements": [
+  "Number: 97 B-24s in THOR, 99 in the US chronology.",
+  "A rail bridge as second target appears only in one KAMI record."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 48.8606,
+   "lon": 8.2156,
+   "precision": "site",
+   "why": "Coordinates of Rastatt station as the nearest named point of the yard; the yard itself extends along the line.",
+   "sources": [
+    2,
+    5
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-07-9043",
+   "supports": "97 B-24s, marshalling yard, 242 t and 23 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 677",
+   "page": "677",
+   "supports": "99 B-24s on the Rastatt yard, Gee-H"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Eighth Air Force mission 785",
+   "publisher": "American Air Museum in Britain",
+   "origin": "Eighth Air Force mission database of the American Air Museum",
+   "url": "https://americanairmuseum.com/archive/mission/785?page=6",
+   "supports": "Rastatt listed as marshalling yard",
+   "claims": {
+    "date": "1945-01-07",
+    "place": "Rastatt",
+    "force": "Eighth AF",
+    "target": "marshalling yards"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Gedenkstele zum Bombenangriff auf Achern am 7. Januar 1945",
+   "publisher": "Schwarzwald Tourismus",
+   "origin": "memorial text, town of Achern",
+   "url": "https://www.schwarzwald-tourismus.info/attraktionen/achern-gedenkstele-b68825568a",
+   "supports": "same force of 304 B-24s, raid on Achern at 12:45",
+   "claims": {
+    "date": "1945-01-07",
+    "place": "Achern",
+    "force": "Eighth AF",
+    "aircraft": "B-24",
+    "aircraftCount": 31,
+    "tons": 115.3
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Bahnhof Rastatt",
+   "publisher": "Wikipedia, read on Wikiwand",
+   "origin": "Wikipedia",
+   "url": "https://wikiwand.com/de/Bahnhof_Rastatt",
+   "supports": "coordinates of the station; no word on air raids",
+   "claims": {
+    "place": "Rastatt station",
+    "lat": 48.8606,
+    "lon": 8.2156
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the US chronology agree on day, yard, aircraft type and nearly on the number.",
+ "searched": [
+  "Rastatt Luftangriff 7. Januar 1945 Bahnhof Bomben Stadtarchiv",
+  "Eighth Air Force mission 785 7 January 1945 B-24 Rastatt Gee-H"
+ ],
+ "researched": "2026-12-28"
+}

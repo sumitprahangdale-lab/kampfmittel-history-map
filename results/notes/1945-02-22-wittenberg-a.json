@@ -1,0 +1,83 @@
+{
+ "eventIds": [
+  "thor-1945-02-22-9931",
+  "thor-1945-02-22-9932"
+ ],
+ "date": "1945-02-22",
+ "place": "Probably Wittenburg or Wittenberge, northern Germany",
+ "short": "KAMI shows this raid near Schwäbisch Hall, but it belongs in northern Germany. The US chronology has 72 B-17s on 'Wittenburg' on 22 February 1945, with Stendal, Salzwedel and Ludwigslust. THOR's two entries have 36 each. Whether Wittenburg in Mecklenburg or Wittenberge on the Elbe was meant is open.",
+ "long": "THOR has two attacks at 'Wittenberg' on this day: 36 B-17s on a road bridge and 36 on a railway junction, each with 108 t of high explosive [1]. KAMI's position is in north-eastern Württemberg.\n\nThe expanded US chronology lists 'Wittenburg (72)' for the third force of mission 841, first in a row with Stendal, Salzwedel, Uelzen, Wittstock, Lüneburg and Ludwigslust [2]. The number equals 36 plus 36. All these towns lie in the north, between the Altmark, the Lüneburg Heath and Mecklenburg. The first force, which did bomb in the south-west, has no target with such a name. The American Air Museum repeats the chronology's list [3].\n\nThe exact town stays open. The chronology's spelling is that of Wittenburg in Mecklenburg. A road bridge and a railway junction could also mean Wittenberge on the Elbe. An article on the end of the war in Wittenberge mentions its Elbe railway bridge, blown up on 12 April 1945, but no raid in February [4]. A search for local reports on Wittenburg brought none for this day.\n\nThe marker in Württemberg should not be used for a desk study. No source names bomb types or fuzes.",
+ "disagreements": [
+  "Place: north-eastern Württemberg in KAMI, 'Wittenburg' among north German towns in the US chronology.",
+  "Wittenburg in Mecklenburg and Wittenberge on the Elbe both fit part of the evidence."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 53.5055,
+   "lon": 11.0885,
+   "precision": "area",
+   "why": "The US chronology writes Wittenburg, and its 72 aircraft equal THOR's 36 plus 36. Position of Wittenburg in Mecklenburg from KAMI's place list; Wittenberge on the Elbe remains possible.",
+   "sources": [
+    1,
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-22-9931",
+   "supports": "36 B-17s on a road bridge, 108 t; a second entry has 36 on a railway junction"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 517",
+   "page": "517",
+   "supports": "72 B-17s on Wittenburg, in a row of north German towns, mission 841"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Eighth Air Force mission 841",
+   "publisher": "American Air Museum in Britain",
+   "origin": "USAAF chronology",
+   "url": "https://www.americanairmuseum.com/archive/mission/841?page=6",
+   "supports": "repeats Wittenburg with 72 aircraft",
+   "claims": {
+    "date": "1945-02-22",
+    "place": "Wittenburg",
+    "force": "Eighth AF",
+    "aircraft": "B-17",
+    "aircraftCount": 72
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Das geschah in den letzten Kriegstagen 1945 in Wittenberge",
+   "publisher": "Nordkurier",
+   "origin": "newspaper article, May 2025",
+   "url": "https://www.nordkurier.de/regional/prignitz/das-geschah-in-den-letzten-kriegstagen-1945-in-wittenberge-3560531",
+   "supports": "Elbe railway bridge blown up on 12 April; no February raid mentioned",
+   "claims": {
+    "place": "Wittenberge"
+   }
+  }
+ ],
+ "rating": "disputed",
+ "why": "The records place the raid in northern Germany, not in Württemberg; the exact town is not proven.",
+ "searched": [
+  "Wittenberge Luftangriff 22. Februar 1945 Bahnhof Elbbrücke Operation Clarion",
+  "Wittenburg Mecklenburg Luftangriff 22. Februar 1945"
+ ],
+ "researched": "2026-12-28"
+}

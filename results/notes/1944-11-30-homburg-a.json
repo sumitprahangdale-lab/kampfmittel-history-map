@@ -1,0 +1,111 @@
+{
+ "eventIds": [
+  "thor-1944-11-30-8316",
+  "cart-1944-11-30-2195-7"
+ ],
+ "date": "1944-11-30",
+ "place": "Homburg (Saar)",
+ "short": "On 30 November 1944 about 104 B-24s bombed the marshalling yard at Homburg in the Saar region, not the Homburg in the south of Baden where KAMI shows it. THOR has 203 t of high explosive and 43 t of incendiaries. One group saw no results.",
+ "long": "KAMI's second record names the target as Homburg/Saar [3], yet KAMI shows the event at 47.93 north, 8.93 east, in southern Baden. The expanded US chronology has 291 B-24s sent in mission 731 to the marshalling yards at Neunkirchen (180) and Homburg (104) [2]. Neunkirchen is the neighbouring town in the Saar region, so the pairing also speaks for Homburg (Saar).\n\nTHOR has 103 B-24s, 203 t of high explosive and 43 t of incendiaries [1]. The 458th Bombardment Group sent 36 aircraft to the Homburg yard. It bombed with Gee-H, dropped 1,569 general-purpose bombs of 100 pounds, and incendiaries, and saw no results [4]. The American Air Museum lists the yard as well, with an oil refinery line whose place on the page is unclear [5].\n\nThe article on Homburg main station says that the station building fell victim to air raids, but gives no dates [6]. No local report for this day was found.\n\nFor ordnance: at least one group used small 100-pound bombs in large numbers, dropped by radio aid without sight of the ground. No source names fuzes.",
+ "disagreements": [
+  "Place: southern Baden in KAMI's position, Homburg (Saar) in the records.",
+  "Number: 103 B-24s in THOR, 104 in the US chronology."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 49.3278,
+   "lon": 7.3369,
+   "precision": "site",
+   "why": "Homburg (Saar) main station; two US chronologies pair the target with Neunkirchen and one names Homburg/Saar. The yard extends beyond the station.",
+   "sources": [
+    2,
+    3,
+    6
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-11-30-8316",
+   "supports": "103 B-24s, marshalling yard, 203 t and 43 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1386",
+   "page": "1386",
+   "supports": "104 B-24s on Homburg, 180 on Neunkirchen, mission 731"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "Center for Air Force History",
+   "origin": "USAAF chronology",
+   "kami": "cart-1944-11-30-2195-7",
+   "page": "557",
+   "supports": "names the target Homburg/Saar"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "458th Bombardment Group, November 1944 missions",
+   "publisher": "458bg.com",
+   "origin": "mission records of the 458th Bombardment Group",
+   "url": "https://458bg.com/?p=3494",
+   "supports": "36 aircraft, 1,569 bombs of 100 pounds, incendiaries, Gee-H, no results seen",
+   "claims": {
+    "date": "1944-11-30",
+    "place": "Homburg",
+    "force": "458th Bombardment Group",
+    "aircraftCount": 36,
+    "target": "marshalling yard"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Eighth Air Force mission 731",
+   "publisher": "American Air Museum in Britain",
+   "origin": "Eighth Air Force mission database of the American Air Museum",
+   "url": "https://americanairmuseum.com/archive/mission/731",
+   "supports": "Homburg listed as marshalling yards",
+   "claims": {
+    "date": "1944-11-30",
+    "place": "Homburg",
+    "force": "Eighth AF",
+    "target": "marshalling yards"
+   }
+  },
+  {
+   "n": 6,
+   "tier": "D",
+   "title": "Homburg (Saar) Hauptbahnhof",
+   "publisher": "Wikipedia, read on Wikiwand",
+   "origin": "Wikipedia",
+   "url": "https://wikiwand.com/de/Homburg_(Saar)_Hauptbahnhof",
+   "supports": "coordinates of the station; undated air raid damage",
+   "claims": {
+    "place": "Homburg (Saar) main station",
+    "lat": 49.3278,
+    "lon": 7.3369
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, the US chronology and a group history agree; the position in KAMI is wrong.",
+ "searched": [
+  "Homburg Saar Luftangriff 30. November 1944 Bahnhof",
+  "Homburg Saar 30 November 1944 B-24 bomb group mission"
+ ],
+ "researched": "2026-12-28"
+}

@@ -1,0 +1,102 @@
+{
+ "eventIds": [
+  "thor-1945-02-23-9946",
+  "thor-1945-02-23-9947",
+  "1945-02-23-crailsheim-marshalling-yard"
+ ],
+ "date": "1945-02-23",
+ "place": "Crailsheim",
+ "short": "On 23 February 1945 B-17s bombed the Crailsheim marshalling yard in two waves. All buildings in the station area were destroyed or damaged; 61 people were killed and 100 injured. The US chronology has 90 aircraft, THOR 69 with 204 t of high explosive.",
+ "long": "The attack belonged to Operation CLARION. The expanded US chronology has two groups of B-17s: 52 from one force on the marshalling yard, and 38 from another that bombed Crailsheim as a target of opportunity [2]. The mission page of the 447th Bombardment Group lists 38 aircraft in three squadrons for Crailsheim, with the marshalling yard as target. That equals the 38 in the chronology, though the page does not link the two [3].\n\nThe article on Crailsheim station also speaks of two waves. It says that all buildings in the station area were destroyed or damaged, the station building burned out and collapsed, and that 61 people died and 100 were injured in the town. More attacks on the railway followed on 1 and 4 April 1945 [5]. The passage carries no footnote, but the article lists a book on the railway in Crailsheim.\n\nTHOR has 66 B-17s with 195 t on the yard and three more with 9 t on an unidentified target [1]. The American Air Museum lists the yard as well [4].\n\nTHOR has high explosive only. No source names bomb types or fuzes.",
+ "disagreements": [
+  "Number: 69 B-17s in THOR's two entries, 90 in the US chronology."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 49.1378,
+   "lon": 10.0644,
+   "precision": "site",
+   "why": "Coordinates of Crailsheim station; the station area was hit and lies at the yard.",
+   "sources": [
+    5
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-23-9946",
+   "supports": "66 B-17s, marshalling yard, 195 t; a second entry has 3 with 9 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 519",
+   "page": "519",
+   "supports": "52 and 38 B-17s on Crailsheim, mission 843"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Mission 217, 23 February 1945, Crailsheim",
+   "publisher": "447th Bomb Group Association",
+   "origin": "formation lists of the 447th Bombardment Group",
+   "url": "https://447bg.com/missions/mission-217/",
+   "supports": "38 aircraft in three squadrons, marshalling yards",
+   "claims": {
+    "date": "1945-02-23",
+    "place": "Crailsheim",
+    "force": "447th Bomb Group",
+    "aircraft": "B-17",
+    "aircraftCount": 38,
+    "target": "marshalling yards"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Eighth Air Force mission 843",
+   "publisher": "American Air Museum in Britain",
+   "origin": "Eighth Air Force mission database of the American Air Museum",
+   "url": "https://americanairmuseum.com/mission/557",
+   "supports": "Crailsheim listed as marshalling yards",
+   "claims": {
+    "date": "1945-02-23",
+    "place": "Crailsheim",
+    "force": "Eighth AF",
+    "target": "marshalling yards"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Crailsheim station",
+   "publisher": "Wikipedia",
+   "origin": "uncited passage, local railway literature listed",
+   "url": "https://en.wikipedia.org/wiki/Crailsheim_station",
+   "supports": "two waves, station area, 61 dead and 100 injured, coordinates",
+   "claims": {
+    "date": "1945-02-23",
+    "place": "Crailsheim station",
+    "lat": 49.1378,
+    "lon": 10.0644,
+    "target": "station and railway junction"
+   },
+   "quote": "Allied bombers attacked Crailsheim in two waves"
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, the US chronology and a group record agree on day, yard and type.",
+ "searched": [
+  "Crailsheim Luftangriff 23. Februar 1945 Bahnhof"
+ ],
+ "researched": "2026-12-28"
+}

@@ -1,0 +1,79 @@
+{
+ "eventIds": [
+  "thor-1945-01-06-9001"
+ ],
+ "date": "1945-01-06",
+ "place": "Annweiler am Trifels",
+ "short": "On 6 January 1945 B-17s of the Eighth Air Force bombed Annweiler as a target of opportunity. The US chronology counts 31 aircraft, THOR three times as many, with 273 t of high explosive. The town had already been badly hit on 29 December 1944.",
+ "long": "The expanded US chronology says that 258 B-17s were sent to the yards at Worms and Kaiserslautern in mission 783. Annweiler was a target of opportunity for 31 of them. Most attacks of the day used Gee-H or H2X radar, some of this force bombed by sight [2]. The American Air Museum also lists Annweiler as a target of opportunity on this day [3].\n\nTHOR has 93 B-17s on the city area with 273 t of high explosive [1]. That is exactly three times 31. The other targets of the same force are close in both sources: Worms 61 and 62, Kaiserslautern 35 and 34. THOR has therefore probably counted this attack three times, which would leave about 91 t. This is a calculation, not a statement in a source.\n\nThe museum in Annweiler keeps a photograph of the destroyed town hall and church nave. Its caption dates that damage to 29 December 1944, not to 6 January [4]. Damage in the town cannot be assigned to this raid from the sources found. No source names bomb types or fuzes.",
+ "disagreements": [
+  "Number: 93 B-17s in THOR, 31 in the US chronology."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 31,
+   "why": "The US chronology has 31; THOR has exactly three times as many, while its other numbers for the same force match.",
+   "sources": [
+    1,
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-06-9001",
+   "supports": "93 B-17s, city area, 273 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 675",
+   "page": "675",
+   "supports": "31 B-17s on Annweiler as target of opportunity, mission 783"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Eighth Air Force mission 783",
+   "publisher": "American Air Museum in Britain",
+   "origin": "Eighth Air Force mission database of the American Air Museum",
+   "url": "https://www.americanairmuseum.com/mission/493?page=4",
+   "supports": "Annweiler listed as target of opportunity",
+   "claims": {
+    "date": "1945-01-06",
+    "place": "Annweiler",
+    "force": "Eighth AF",
+    "target": "target of opportunity"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Annweiler - zerstörtes Rathaus und Kirchenschiff nach dem Bombenhagel",
+   "publisher": "Museum unterm Trifels, museum-digital",
+   "origin": "museum collection, inventory 2009/235",
+   "url": "https://rlp.museum-digital.de/pdf/object/64213.pdf?lang=de",
+   "supports": "damage of the raid of 29 December 1944",
+   "claims": {
+    "date": "1944-12-29",
+    "place": "Annweiler, town hall and church"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the US chronology agree on day, town and aircraft type, but not on the number.",
+ "searched": [
+  "Annweiler Luftangriff 6. Januar 1945 Bomben Trifels",
+  "Eighth Air Force 6 January 1945 Annweiler B-17"
+ ],
+ "researched": "2026-12-28"
+}

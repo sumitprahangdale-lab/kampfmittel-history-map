@@ -1,0 +1,79 @@
+{
+ "eventIds": [
+  "thor-1945-03-22-10823",
+  "thor-1945-03-22-10824"
+ ],
+ "date": "1945-03-22",
+ "place": "Upper Rhine near Speyer, about 49°20′ N 8°20′ E",
+ "short": "THOR records B-26s on a railway bridge (214 t) and a marshalling yard (12 t) at the rounded position 49°20′ N, 8°20′ E on 22 March 1945. No source names the bridge. The Rhine bridges at Speyer and Germersheim were still standing that day.",
+ "long": "THOR gives only rounded coordinates, B-26s without a number, 214 t of high explosive on a railway bridge and 12 t on a marshalling yard [1]. The point is not a site. It lies about 7 km west of Speyer and 12 km north of Germersheim. Entries of this kind seem to use only full, 20 and 40 minutes, so the true target may be anywhere in a wide area.\n\nA study of the Rhine bridges between Karlsruhe and Mannheim shows which bridges still stood. The Wehrmacht blew up the Speyer bridge on 23 March 1945 and the Germersheim railway bridge, the last intact Rhine bridge, shortly after 10 o'clock on 24 March. The study mentions no air attack on either bridge on 22 March [3]. Either bridge would fit THOR's description, but so would a smaller bridge; there is no proof.\n\nTHOR has a second B-26 attack on a bridge the same day, at Neckargemünd near Heidelberg [2]. An accident database has a B-26 lost near Heidelberg on 22 March, without unit or target [4]. This shows that Marauders were active in the region.\n\nNo source names bomb types or fuzes.",
+ "disagreements": [
+  "A study of the Rhine bridges mentions no air attack on Speyer or Germersheim on this day."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 49.33,
+   "lon": 8.33,
+   "precision": "area",
+   "why": "The position is a rounded grid value, not a site; only the precision should change.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-22-10823",
+   "supports": "B-26s on a railway bridge, 214 t; a second entry has 12 t on a marshalling yard"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-22-10870",
+   "supports": "B-26s on a bridge at Neckargemünd the same day"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Vor 75 Jahren: Die Zerstörung der Rheinbrücken zwischen Karlsruhe und Mannheim, part 1 (U. Boeyng)",
+   "publisher": "Badische Heimat, Badische Landesbibliothek",
+   "origin": "study by U. Boeyng, 2020",
+   "url": "https://regionalia.blb-karlsruhe.de/files/20395/BLB_Boeyng_Rheinbruecken_Karlsruhe_Mannheim.pdf",
+   "supports": "Speyer bridge blown up on 23 March, Germersheim on 24 March 1945",
+   "claims": {
+    "place": "Rhine bridges at Speyer and Germersheim"
+   },
+   "page": "357-360"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Accident Martin B-26C Marauder 42-107785",
+   "publisher": "Aviation Safety Network (user entry)",
+   "origin": "user entry without source",
+   "url": "https://aviation-safety.net/wikibase/150026",
+   "supports": "B-26 lost near Heidelberg on this day",
+   "claims": {
+    "date": "1945-03-22",
+    "place": "near Heidelberg",
+    "aircraft": "B-26"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR records the attack, with a rounded position; the bridge is not identified.",
+ "searched": [
+  "B-26 Marauder mission 22 March 1945 railroad bridge Speyer Germersheim Neustadt 1st TACAF",
+  "Germersheim Rheinbrücke Speyer Luftangriff 22. März 1945"
+ ],
+ "researched": "2026-12-28"
+}

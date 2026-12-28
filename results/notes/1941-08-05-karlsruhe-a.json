@@ -1,0 +1,77 @@
+{
+ "eventIds": [
+  "thor-1941-08-05-3178",
+  "thor-1941-08-05-3179"
+ ],
+ "date": "1941-08-05",
+ "place": "Karlsruhe",
+ "short": "In the night of 5 to 6 August 1941 RAF Bomber Command attacked railway targets in Karlsruhe. The city's chronicle counts 27 dead and 9 injured, the first in the city's air war. Bombs fell on the Rhine harbour, the Weststadt and Mühlburg, on the west side.",
+ "long": "The city chronicle has a British raid in the night before 6 August 1941 with 27 dead and 9 injured, and calls them the city's first victims of the air war in the Second World War [1]. A press report sent from London on 6 August names Karlsruhe among the targets of the previous night, with Mannheim and Frankfurt, in a fierce gale. A pilot had the impression that the industrial part of the town was on fire from end to end [3].\n\nA website on Bomber Command describes a night with the same three cities. It gives 97 aircraft for Karlsruhe, 50 Hampdens, 28 Wellingtons, 11 Halifaxes and 8 Stirlings, on railway targets, with three lost. It says that the bombs fell in the Rhine harbour, the Weststadt and 'Mühlberg', which must mean Mühlburg, and gives 34 dead [4].\n\nTHOR splits the raid in two: 19 aircraft on the city and 118 on the railway workshops, together 137, with 224 t of high explosive and 29 t of incendiaries [2]. That is more aircraft than the other source says were sent, so THOR may count some twice.\n\nThe area hit lies in the west of the city. No source names bomb types or fuzes.",
+ "disagreements": [
+  "Number: 137 aircraft in THOR's two entries, 97 on the Bomber Command website.",
+  "Dead: 27 in the city chronicle, 34 on the website.",
+  "Area hit: THOR names city and railway workshops, the website the western districts and the harbour."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Karlsruher Stadtchronik, 1940 to 1949",
+   "publisher": "City of Karlsruhe",
+   "origin": "Karlsruhe city chronicle",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/epoche.php?suchstring=194",
+   "supports": "raid in the night before 6 August 1941, 27 dead, 9 injured",
+   "claims": {
+    "date": "1941-08-05",
+    "place": "Karlsruhe",
+    "force": "RAF"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1941-08-05-3179",
+   "supports": "118 aircraft on the railway workshops; a second entry has 19 on the city"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Flight in Gale, 7 August 1941, page 5",
+   "publisher": "Wairarapa Times-Age, Papers Past",
+   "origin": "press dispatch from London, 6 August 1941",
+   "url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/WAITA19410807.2.31",
+   "supports": "raid of the previous night on Mannheim, Frankfurt and Karlsruhe",
+   "claims": {
+    "date": "1941-08-05",
+    "place": "Karlsruhe",
+    "force": "RAF"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bomber Command missions day by day, entry 0513",
+   "publisher": "history.fredvogels.com",
+   "origin": "Bomber Command war diary as copied there",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/249415-bombercommand0513.html",
+   "supports": "97 aircraft by type, losses, districts hit, 34 dead; date not shown in the text read",
+   "claims": {
+    "place": "Karlsruhe",
+    "force": "RAF Bomber Command",
+    "aircraft": "Hampden, Wellington, Halifax, Stirling",
+    "aircraftCount": 97,
+    "target": "railway targets"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "City chronicle and THOR agree independently on night, city and force.",
+ "searched": [
+  "Karlsruhe Luftangriff 5./6. August 1941 RAF Bomber Command railway workshops"
+ ],
+ "researched": "2026-12-28"
+}

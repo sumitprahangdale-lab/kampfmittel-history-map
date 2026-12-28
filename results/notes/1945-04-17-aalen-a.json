@@ -1,0 +1,87 @@
+{
+ "eventIds": [
+  "thor-1945-04-17-11403",
+  "thor-1945-04-17-11404",
+  "1945-04-17-aalen-depot",
+  "carter-1945-04-17-680-80"
+ ],
+ "date": "1945-04-17",
+ "place": "Aalen",
+ "short": "On 17 April 1945 US medium bombers attacked Aalen twice, by day and at about 18:30. The station area was destroyed; a locomotive shed was wrecked and craters lay near the gasworks. US records name the marshalling yard and an ordnance depot as targets.",
+ "long": "The Ninth Air Force's bombers attacked the marshalling yard and the ordnance depot at Aalen [2]. THOR has A-26s and B-26s on a dump with 201 t of high explosive, and B-26s on railway lines with 4 t [1].\n\nTwo papers in the local yearbooks describe the day. A village report from Fachsenfeld tells of 35 dark twin-engined aircraft at 400 to 500 metres, each dropping two large bombs, and of a second attack in the evening by 36 aircraft. Huge clouds of smoke and dust rose, and people fled to the villages and woods. A US photograph printed there shows the bombing of Aalen station on this day [3]. A diary reports fighter-bombers in the morning and a full alarm at about 18:30, followed by the heavy attack. The old shed of the locomotive depot was destroyed and six locomotives were damaged. A crater blocked the entrance of the air-raid tunnel near the gasworks; people got out through another exit to the Hirschbachstraße [4].\n\nThe article on the station adds that attacks on 8 and 17 April stopped passenger trains; traffic resumed on 9 July [5].\n\nNone of the local sources opened names the ordnance depot or gives a number of dead. The two large bombs per aircraft are an eyewitness impression; no source names bomb types or fuzes.",
+ "disagreements": [
+  "Target: THOR puts nearly all bombs on a dump, while the local sources describe damage at the station.",
+  "Local papers count about 71 aircraft in two attacks; THOR gives no number."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-17-11403",
+   "supports": "A-26s and B-26s on a dump, 201 t; a second entry has 4 t on railway lines"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 127",
+   "page": "127",
+   "supports": "marshalling yard and ordnance depot at Aalen"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Das Ende des Krieges im Kreis Aalen im Spiegel der Ortsberichte (M. Grasmannsdorf)",
+   "publisher": "Geschichtsverein Aalen, Aalener Jahrbuch Online",
+   "origin": "village reports of the Aalen district",
+   "url": "https://www.aalen.de/sixcms.php/media.php/166/Martin%20Grasmannsdorf_Das%20Ende%20des%20Krieges%20im%20Kreis%20Aalen.pdf",
+   "supports": "two attacks by 35 and 36 aircraft; photographs of the station",
+   "claims": {
+    "date": "1945-04-17",
+    "place": "Aalen, station",
+    "aircraft": "twin-engined",
+    "aircraftCount": 71
+   },
+   "page": "3-4"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Aus meinem Tagebuch 1945 (B. Hildebrand)",
+   "publisher": "Aalener Jahrbuch 1984",
+   "origin": "diary of B. Hildebrand",
+   "url": "https://www.aalen.de/sixcms/media.php/166/Aus%20meinem%20Tagebuch%201945.pdf",
+   "supports": "evening attack about 18:30, locomotive shed, gasworks area",
+   "claims": {
+    "date": "1945-04-17",
+    "place": "Aalen, locomotive depot and gasworks area"
+   },
+   "page": "388-389"
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Aalen Hauptbahnhof",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Aalen_station",
+   "supports": "attacks on 8 and 17 April stopped passenger services",
+   "claims": {
+    "date": "1945-04-17",
+    "place": "Aalen station"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "US chronology, THOR and two local reports agree on day and town.",
+ "searched": [
+  "Aalen Luftangriff 17. April 1945 Bahnhof Heeresnebenzeugamt Tote"
+ ],
+ "researched": "2026-12-28"
+}
