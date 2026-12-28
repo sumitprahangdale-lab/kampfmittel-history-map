@@ -1,0 +1,62 @@
+{
+ "date": "1945-04-13",
+ "place": "Magdeburg-Westerhüsen, Elbe bridge site",
+ "lat": 52.059,
+ "lon": 11.68,
+ "locPrecision": "area",
+ "plusMinusM": 2000,
+ "confidence": 92,
+ "missionClass": "ground",
+ "targetType": "bridge",
+ "force": "German artillery and anti-aircraft guns; US 2d Armored Division",
+ "summary": "German guns shelled and wrecked the US pontoon bridge at Westerhüsen; the site was given up in the afternoon.",
+ "short": "On 13 April 1945 German artillery and heavy anti-aircraft guns at Magdeburg shelled the US pontoon bridge at Westerhüsen from morning until early afternoon and wrecked it. American guns fired back. The site was given up.",
+ "long": "From about 05.30 on 13 April 1945 German guns fired on the pontoon bridge that US engineers were building at Westerhüsen. An engineer officer reports that five floats of the bridge were destroyed at first, and that a direct hit struck the eastern end in the early afternoon, sank a power boat and killed the crew of an anti-aircraft gun nearby. American guns fired many counter-battery missions. At about 14.00 the bridge was ordered abandoned [1]. The official US history says the bridge had come within 25 yards of the far bank when the shells wrecked it, and that much of the fire was air bursts from large anti-aircraft guns at Magdeburg [2]. On the east bank there was fighting near Pechau and Randau [1]. Shells may therefore have fallen on both banks and in the river near the site. Neither source gives calibres or fuzes beyond the air bursts. The marked point was worked out from the map references in the report, measured from Schönebeck, and can be up to two kilometres off.",
+ "disagreements": [
+  "The official history puts the destruction around midday, the engineer report puts the decisive hit in the early afternoon."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Elbe Operation, account by Lt. Houcek",
+   "publisher": "17th Armored Engineer Battalion, 17th-engineers.nl",
+   "origin": "17th Armored Engineer Battalion, participant's report",
+   "url": "https://www.17th-engineers.nl/wp-content/uploads/2021/07/Westerhusen-Elbe-Operation-by-LT-Houcek-17th-Armored-Engineer-Battalion.pdf",
+   "page": "5-7",
+   "supports": "shelling, hits on the bridge, abandonment at about 14.00, fighting near Pechau and Randau",
+   "quote": "destroying five floats on the bridge",
+   "claims": {
+    "date": "1945-04-13",
+    "place": "Westerhüsen",
+    "force": "2d Armored Division, 17th Armored Engineer Battalion",
+    "target": "pontoon bridge"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "The Last Offensive, chapter XVII",
+   "publisher": "US Army Center of Military History, on HyperWar",
+   "origin": "US Army official history, C. B. MacDonald",
+   "url": "https://ibiblio.org/hyperwar/USA/USA-E-Last/USA-E-Last-17.html",
+   "page": "397",
+   "supports": "bridge wrecked by shells, air bursts from anti-aircraft guns",
+   "quote": "Then came a deluge of shells that wrecked everything",
+   "claims": {
+    "date": "1945-04-13",
+    "place": "Westerhüsen, south of Magdeburg",
+    "force": "2d Armored Division",
+    "target": "pontoon bridge"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "A participant's report and the official history agree on day, place and course.",
+ "searched": [
+  "2nd Armored Division Elbe bridgehead Westerhüsen 12 April 1945 Magdeburg bridge artillery fire",
+  "Magdeburg April 1945 Strombrücke Autobahnbrücke gesprengt Artilleriebeschuss",
+  "HyperWar The Last Offensive A Bridgehead to Nowhere Westerhuesen"
+ ],
+ "researched": "2026-12-28"
+}

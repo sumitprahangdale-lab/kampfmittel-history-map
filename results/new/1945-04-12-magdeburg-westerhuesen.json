@@ -1,0 +1,73 @@
+{
+ "date": "1945-04-12",
+ "place": "Magdeburg-Westerhüsen, Elbe crossing",
+ "lat": 52.059,
+ "lon": 11.68,
+ "locPrecision": "area",
+ "plusMinusM": 2000,
+ "confidence": 90,
+ "missionClass": "ground",
+ "targetType": "troops",
+ "force": "US 2d Armored Division, Combat Command B",
+ "summary": "Two armored infantry battalions of the 2d Armored Division crossed the Elbe at Westerhüsen in the evening and formed a bridgehead.",
+ "short": "In the evening of 12 April 1945 two battalions of the US 2d Armored Division crossed the Elbe at Westerhüsen, on the southern edge of Magdeburg, and formed a bridgehead on the east bank. The crossing itself met no fire.",
+ "long": "Combat Command B of the US 2d Armored Division chose Westerhüsen, just south of Magdeburg, for its crossing of the Elbe on 12 April 1945. An engineer officer who took part reports that the assault companies went over at about 21.30 in assault boats and amphibious trucks without meeting small-arms fire. A battalion of the 119th Infantry followed in the night and reached the woods on the east bank at daybreak [1]. The official US history confirms the crossing by two armored infantry battalions that night and says no shot came from the far bank [2]. The shelling of the site followed the next day and has its own record. The marked point was worked out from the map references in the engineer report, measured from Schönebeck, and can be up to two kilometres off.",
+ "disagreements": [
+  "A newspaper of 14 April 1945 places the crossing in the early morning; both military sources give the evening of 12 April."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Elbe Operation, account by Lt. Houcek",
+   "publisher": "17th Armored Engineer Battalion, 17th-engineers.nl",
+   "origin": "17th Armored Engineer Battalion, participant's report",
+   "url": "https://www.17th-engineers.nl/wp-content/uploads/2021/07/Westerhusen-Elbe-Operation-by-LT-Houcek-17th-Armored-Engineer-Battalion.pdf",
+   "page": "1-3",
+   "supports": "site, hour and units of the crossing on 12 April",
+   "claims": {
+    "date": "1945-04-12",
+    "place": "Westerhüsen",
+    "force": "2d Armored Division, 41st Armored Infantry, 17th Armored Engineer Battalion"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "The Last Offensive, chapter XVII",
+   "publisher": "US Army Center of Military History, on HyperWar",
+   "origin": "US Army official history, C. B. MacDonald",
+   "url": "https://ibiblio.org/hyperwar/USA/USA-E-Last/USA-E-Last-17.html",
+   "page": "387",
+   "supports": "crossing at Westerhüsen in the night of 12 April",
+   "quote": "Not a shot sounded from the far shore",
+   "claims": {
+    "date": "1945-04-12",
+    "place": "Westerhüsen, south of Magdeburg",
+    "force": "2d Armored Division"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "New Zealand Herald, 14 April 1945: Ninth Army's Feat",
+   "publisher": "Papers Past, National Library of New Zealand",
+   "origin": "Press dispatch, 13 April 1945",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/NZH19450414.2.55.1",
+   "page": "8",
+   "supports": "2nd Armoured Division over the Elbe near Magdeburg",
+   "claims": {
+    "place": "near Magdeburg",
+    "force": "2nd Armoured Division"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "A participant's report and the official history agree on day, place and units.",
+ "searched": [
+  "2nd Armored Division Elbe bridgehead Westerhüsen 12 April 1945 Magdeburg bridge artillery fire",
+  "Magdeburg April 1945 Strombrücke Autobahnbrücke gesprengt Artilleriebeschuss",
+  "HyperWar The Last Offensive A Bridgehead to Nowhere Westerhuesen"
+ ],
+ "researched": "2026-12-28"
+}
