@@ -1,0 +1,73 @@
+{
+ "eventIds": [
+  "thor-1945-03-23-10917",
+  "thor-1945-03-23-10918"
+ ],
+ "date": "1945-03-23",
+ "place": "Heidelberg",
+ "short": "On 23 March 1945, a week before US troops entered, B-26s bombed Heidelberg's railway yard: THOR has 142 t of high explosive and 38 t of incendiaries, plus a small load on troops. A newspaper headline of 1995 names the locomotive depot as the aim.",
+ "long": "THOR has two entries for this day: a marshalling yard at Heidelberg with 142 t of high explosive and 38 t of incendiaries, and troops at Heidelberg with 9 t and 6 t. Both name B-26s without a number [1].\n\nThe US chronology does not name the town. It says that about 800 medium and light bombers of the Ninth Air Force struck seven communications centres and other targets [2]. The 320th Bombardment Group, which attacked Heidelberg on 22 March, flew to Neckarelz on the 23rd [3]. Which unit bombed Heidelberg on this day stays open.\n\nAn article on the air attacks on Heidelberg describes the bombs of 22 March, which hit the zoo beside the old railway bridge over the Neckar. For the next day it only cites a newspaper article, printed on the fiftieth anniversary, whose title says that the second bomb carpet was meant for the locomotive depot (Bahnbetriebswerk) [4]. This fits THOR's railway target, but the newspaper article itself was not read.\n\nThe area of the locomotive depot and the goods yard is therefore the likely place, not proven. No source names bomb sizes or fuzes.",
+ "disagreements": [
+  "The US chronology and the 320th Bombardment Group list do not name Heidelberg for 23 March."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-23-10917",
+   "supports": "B-26s on the yard, 142 t and 38 t; a second entry has troops, 9 t and 6 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1126",
+   "page": "1126",
+   "supports": "about 800 medium and light bombers on seven communications centres; Heidelberg not named"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "320th Bomb Group, 1945 missions",
+   "publisher": "320th Bomb Group Reunion Association",
+   "origin": "mission records of the 320th Bombardment Group",
+   "url": "https://320thbg.org/1945_missions.html",
+   "supports": "Heidelberg bridge and yard on 22 March; Neckarelz bridge on 23 March",
+   "claims": {
+    "date": "1945-03-22",
+    "place": "Heidelberg",
+    "aircraft": "B-26",
+    "target": "railway bridge and marshalling yards"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "J. Lauer, Bombenangriffe auf Heidelberg während des Zweiten Weltkriegs",
+   "publisher": "Badische Landesbibliothek, Regionalia",
+   "origin": "local history article by J. Lauer",
+   "url": "https://regionalia.blb-karlsruhe.de/files/24428/BLB_Lauer_Bombenangriffe_Heidelberg.pdf",
+   "supports": "bombs on the zoo on 22 March; footnote with the 1995 headline on the locomotive depot",
+   "claims": {
+    "date": "1945-03-22",
+    "place": "Heidelberg",
+    "target": "probably the old railway bridge over the Neckar"
+   },
+   "page": "183-186",
+   "quote": "Zweiter Bombenteppich galt Bahnbetriebswerk"
+  }
+ ],
+ "rating": "moderate",
+ "why": "THOR has day and target; the local support is only a newspaper title cited in a footnote.",
+ "searched": [
+  "Heidelberg 23. März 1945 Bombenteppich Bahnbetriebswerk Bombenangriff Marauder Güterbahnhof",
+  "17th Bomb Group B-26 mission list 1945 Heidelberg"
+ ],
+ "researched": "2026-12-28"
+}

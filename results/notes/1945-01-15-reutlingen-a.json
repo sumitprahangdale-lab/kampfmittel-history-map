@@ -1,0 +1,74 @@
+{
+ "eventIds": [
+  "thor-1945-01-15-9179",
+  "1945-01-15-reutlingen-marshalling-yard",
+  "carter-1945-01-15-596-56"
+ ],
+ "date": "1945-01-15",
+ "place": "Reutlingen",
+ "short": "On 15 January 1945 at 12:50, B-24s bombed Reutlingen by sight as a secondary target. Karlstraße, the station and 16 factory buildings were hit; 137 people died. THOR lists 31 t of fragmentation bombs besides high explosive and incendiaries.",
+ "long": "The expanded US chronology has 75 of 120 B-24s on the Reutlingen marshalling yard, a secondary target of mission 794; the attack was visual [1]. THOR has the same 75 aircraft with 93 t of high explosive, 37 t of incendiaries and 31 t of fragmentation bombs [2]. The American Air Museum also lists the yard [4].\n\nThe Reutlinger General-Anzeiger gives the local account: 12:50, 100 aircraft, about 1,400 high-explosive and 6,000 incendiary bombs. Mainly Karlstraße and the station area were hit, with fires in Wilhelmstraße and Hohenzollernstraße. Sixteen factory buildings were hit, among them Gminder in Bismarckstraße, Wandel, Farben Bauer, Stoll and the machine works of the Bruderhaus. 250 buildings were destroyed and 1,300 damaged; 137 people died, 288 were hurt and about 6,000 lost their homes [3].\n\nThe difference between 75 and 100 aircraft may come from an estimate on the ground, or from other B-24s that bombed Tübingen and Urach nearby; no source says so.\n\nFor possible ordnance the mixture matters: THOR's fragmentation bombs are small and were dropped in large numbers. No source names fuzes or reports duds from this day.",
+ "disagreements": [
+  "Aircraft: 75 in the US chronology and THOR, 100 in the local article."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 693",
+   "page": "693",
+   "supports": "75 of 120 B-24s on the Reutlingen yard, visual, mission 794"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-15-9179",
+   "supports": "75 B-24s; 93 t, 37 t, 31 t fragmentation"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Dritte Bombardierung Reutlingens: Zeitzeugen erinnern sich",
+   "publisher": "Reutlinger General-Anzeiger, 8 March 2025",
+   "origin": "local records as summarised by the Reutlinger General-Anzeiger",
+   "url": "https://www.gea.de/reutlingen_artikel,-drittebombardierung-reutlingens-zeitzeugen-erinnern-sich-_arid,7005617.html",
+   "supports": "time, bombs, streets and works hit, dead",
+   "claims": {
+    "date": "1945-01-15",
+    "place": "Reutlingen",
+    "aircraftCount": 100,
+    "target": "Karlstraße and station area"
+   },
+   "quote": "Ziel sind vor allem die Karlstraße und das Bahnhofsgelände"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Eighth Air Force mission of 15 January 1945",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://www.americanairmuseum.com/mission/504",
+   "supports": "Reutlingen listed as marshalling yards",
+   "claims": {
+    "date": "1945-01-15",
+    "place": "Reutlingen",
+    "target": "marshalling yards"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The US chronology, THOR and the local summary agree on day, place and target area.",
+ "searched": [
+  "Reutlingen Luftangriff 15. Januar 1945 1. März 1945 Stadtarchiv Tote Bahnhof",
+  "bomb group B-24 mission 15 January 1945 Reutlingen marshalling yard",
+  "Reutlingen Bombenangriffe Januar Februar März 1945 Oststadt Hauptbahnhof Opfer"
+ ],
+ "researched": "2026-12-28"
+}

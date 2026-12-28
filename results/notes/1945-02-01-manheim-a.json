@@ -1,0 +1,58 @@
+{
+ "eventIds": [
+  "thor-1945-02-01-9373"
+ ],
+ "date": "1945-02-01",
+ "place": "Manheim",
+ "short": "On 1 February 1945 about 74 B-17s bombed the Mannheim marshalling yard, while some 255 to 270 more attacked the Rhine bridge. Local reports time the bombing at 11:29 to 11:41 and 12:32 to 12:39. The RAF attacked the city again that evening.",
+ "long": "'Manheim' is a spelling variant of Mannheim. The expanded US chronology has 74 B-17s on the Mannheim marshalling yard in mission 814 and 270 on the highway and rail bridge as a secondary target. Micro-H and H2X radar were used [1]. THOR has 75 B-17s on the yard with 185 t of high explosive and 39 t of incendiaries [2], and a separate entry for the bridge.\n\nThe attack list in a report for the city of Mannheim joins bridge and yard: 344 aircraft, 816 t and 170 t. It adds local notes: about 800 high-explosive and 15,000 incendiary bombs, from 11:29 to 11:41 and from 12:32 to 12:39. Another local source quoted there has 600 to 700 aircraft and far higher bomb numbers. It calls the attack very heavy [3].\n\nThe same list has 382 RAF aircraft on Mannheim and Ludwigshafen on the same date [3]. Damage of this day can therefore not be split between the two forces.\n\nNo source opened says which tracks or streets were hit, or names fuzes. Bombs aimed by radar can lie well away from the yard; that is an inference, not a report.",
+ "disagreements": [
+  "Aircraft: 74 in the chronology, 75 in THOR; 344 in the city list, which counts yard and bridge together.",
+  "Bombs: about 800 high-explosive bombs in one local note, 2,500 in another."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 479",
+   "page": "479",
+   "supports": "74 B-17s on the yard, 270 on the bridge, Micro-H and H2X"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-01-9373",
+   "supports": "75 B-17s on the yard, 185 t and 39 t"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Luftbildauswertung Kampfmittelvorerkundung Spinelli-Barracks, attack list",
+   "publisher": "Mull & Partner for the city of Mannheim",
+   "origin": "Attack list for Mannheim by Mull & Partner, after Stadtarchiv and US data",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "344 aircraft on bridge and yard, local times and bomb counts, RAF raid the same date",
+   "claims": {
+    "date": "1945-02-01",
+    "place": "Mannheim",
+    "force": "Eighth AF",
+    "aircraftCount": 344,
+    "tons": 986,
+    "target": "railway bridge and marshalling yard"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The US chronology, THOR and the city's attack list with local notes agree on day, force and target.",
+ "searched": [
+  "Mannheim attack list Spinelli Barracks, rows for 1 February 1945"
+ ],
+ "researched": "2026-12-28"
+}
