@@ -1,0 +1,84 @@
+{
+ "eventIds": [
+  "thor-1945-01-13-9114"
+ ],
+ "date": "1945-01-13",
+ "place": "Germersheim",
+ "short": "On 13 January 1945, 71 B-17s bombed the railway bridge over the Rhine at Germersheim with the Gee-H radio aid, 212 t in all. One crew carried six 1,000-pound bombs. The bridge stayed in use until German engineers blew it up on 24 March 1945.",
+ "long": "Day, force and target are certain. The expanded US chronology has 71 B-17s on the rail bridge at Germersheim in mission 791, bombing with Gee-H; other aircraft of the same force hit the bridges at Maximiliansau and Mannheim [1]. THOR has the same 71 aircraft with 212 t of high explosive [2].\n\nTwo crew diaries of the 398th Bombardment Group confirm the target. One says that the aircraft carried six 1,000-pound bombs and that flak was moderate and accurate [3]; the other speaks of light, inaccurate flak [4]. Six such bombs for each of 71 aircraft make 213 tons, which matches THOR.\n\nThe bridge was not destroyed. A history of the Rhine bridges says that it was blown up by German engineers on the morning of 24 March 1945, shortly after 10 o'clock, as the last intact Rhine bridge. It lay east of the fortress; the line reached the station in the north of the town [5]. The article does not describe the air raid.\n\nFor possible ordnance this means heavy 1,000-pound bombs aimed by radio at a narrow target, so misses on both banks are likely; that is an inference. No source names fuzes or says where the bombs fell.",
+ "disagreements": [
+  "Flak: moderate and accurate in one crew diary, light and inaccurate in the other."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 688",
+   "page": "688",
+   "supports": "71 B-17s on the rail bridge, Gee-H, mission 791"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-13-9114",
+   "supports": "71 B-17s, bridge, 212 t"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Diary of a 601st Squadron pilot, 13 January 1945",
+   "publisher": "398th Bomb Group Memorial Association",
+   "origin": "398th Bomb Group crew diaries",
+   "url": "https://398th.org/History/Diaries/Dee/Dee_450113.html",
+   "supports": "bridge as target, bomb load, flak",
+   "claims": {
+    "date": "1945-01-13",
+    "place": "Germersheim",
+    "force": "398th Bomb Group",
+    "target": "bridge"
+   },
+   "quote": "We carried 6X1000 Lb. bombs."
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Diary of a 603rd Squadron pilot, 13 January 1945",
+   "publisher": "398th Bomb Group Memorial Association",
+   "origin": "398th Bomb Group crew diaries",
+   "url": "https://m.398th.org/History/Diaries/Weidig/Weidig_450113.html",
+   "supports": "Germersheim as target, light flak",
+   "claims": {
+    "date": "1945-01-13",
+    "place": "Germersheim",
+    "force": "398th Bomb Group"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "U. Boeyng, Die Zerstörung der Rheinbrücken zwischen Karlsruhe und Mannheim, Teil 1",
+   "publisher": "Badische Heimat 2/3, 2020",
+   "origin": "U. Boeyng, bridge history",
+   "url": "https://regionalia.blb-karlsruhe.de/files/20395/BLB_Boeyng_Rheinbruecken_Karlsruhe_Mannheim.pdf",
+   "supports": "position of the bridge; blown up on 24 March 1945",
+   "claims": {
+    "place": "Germersheim"
+   },
+   "page": "358-360"
+  }
+ ],
+ "rating": "strong",
+ "why": "Chronology, THOR and two crew diaries agree on day, place and target.",
+ "searched": [
+  "Germersheim railroad bridge 13 January 1945 B-17 bomb group mission Gee-H 1000 lb bombs results",
+  "Speyer Luftangriffe Januar 1945 Rheinbrücke Stadtarchiv Speyer"
+ ],
+ "researched": "2026-12-28"
+}

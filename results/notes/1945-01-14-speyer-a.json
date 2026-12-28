@@ -1,0 +1,80 @@
+{
+ "eventIds": [
+  "thor-1945-01-14-9165"
+ ],
+ "date": "1945-01-14",
+ "place": "Speyer",
+ "short": "THOR records B-26s with 184 t of high explosive on the bridge at Speyer on 14 January 1945. No second source for the raid was found. The road and rail bridge over the Rhine stayed usable until German troops blew it up in March 1945.",
+ "long": "THOR is the only source for this attack: B-26s, number not given, on a bridge at Speyer, 184 t of high explosive [1]. For the same day it has B-26s at Rastatt and on a bridge at Rinnthal in the Palatinate, so a day of attacks on crossings and railways behind the front is plausible.\n\nThe expanded US chronology describes only Ninth Air Force medium bombers over the Ardennes area and 'other areas of W Germany' that day; Speyer is not named [2]. The mission list of the 320th Bombardment Group, which flew B-26s in the south, has no mission between 2 and 16 January [3]. Another B-26 unit must have flown the attack.\n\nThe target was very probably the Rhine bridge opened in 1938. It was not destroyed from the air: German troops blew it up on 23 March 1945 [4]; a newspaper article gives 22 March and says that during the war bombs also hit the road to the bridge [5].\n\nBombs meant for the bridge would lie on both banks and along its approaches; that is an inference. No source names bomb sizes or fuzes. A report of the unit concerned is needed.",
+ "disagreements": [
+  "Date of the demolition: 23 March 1945 in the bridge history, 22 March in the newspaper article."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-14-9165",
+   "supports": "B-26s on a bridge at Speyer, 184 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 691",
+   "page": "691",
+   "supports": "Ninth Air Force medium bombers in the Ardennes area; Speyer not named"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "320th Bomb Group, 1945 missions",
+   "publisher": "320th Bomb Group Reunion Association",
+   "origin": "mission records of the 320th Bombardment Group",
+   "url": "https://320thbg.org/1945_missions.html",
+   "supports": "no mission between 2 and 16 January 1945",
+   "claims": {
+    "aircraft": "B-26"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "U. Boeyng, Die Zerstörung der Rheinbrücken zwischen Karlsruhe und Mannheim, Teil 1",
+   "publisher": "Badische Heimat 2/3, 2020",
+   "origin": "U. Boeyng, bridge history",
+   "url": "https://regionalia.blb-karlsruhe.de/files/20395/BLB_Boeyng_Rheinbruecken_Karlsruhe_Mannheim.pdf",
+   "supports": "Speyer bridge opened 1938, blown up 23 March 1945",
+   "claims": {
+    "place": "Speyer"
+   },
+   "page": "357-359"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Der Luftkrieg und die Bodenspuren",
+   "publisher": "Die Rheinpfalz",
+   "origin": "Rheinpfalz article on Speyer",
+   "url": "https://www.rheinpfalz.de/lokal/speyer_artikel,-der-luftkrieg-und-die-bodenspuren-_arid,543668.html",
+   "supports": "bombs on the road to the Rhine bridge, day not given; bridge blown up 22 March 1945",
+   "claims": {
+    "place": "Speyer",
+    "target": "railway, single industrial plants, road to the Rhine bridge"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR records the raid; the other sources only show that the bridge existed and survived.",
+ "searched": [
+  "17th Bombardment Group B-26 Marauder 14 January 1945 Speyer bridge Rhine",
+  "B-26 groupe de bombardement Gascogne Bretagne Maroc janvier 1945 pont de Spire",
+  "Speyer Bombenangriffe Zweiter Weltkrieg Januar 1945 Rheinbrücke"
+ ],
+ "researched": "2026-12-28"
+}

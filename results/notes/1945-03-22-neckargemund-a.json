@@ -1,0 +1,67 @@
+{
+ "eventIds": [
+  "thor-1945-03-22-10870"
+ ],
+ "date": "1945-03-22",
+ "place": "Neckargemund",
+ "short": "THOR records B-26s with 180 t of high explosive on a bridge at Neckargemünd on 22 March 1945. Local sources confirm bombs on the town's bridges and railways from December 1944, but no opened source gives this day. The bridges stood until 29 March 1945.",
+ "long": "THOR alone names Neckargemünd for this day: B-26s, number not given, on a bridge, 180 t of high explosive [1].\n\nThe surroundings fit. The 320th Bombardment Group sent 29 and 27 B-26s against the railway bridge at Heidelberg, a few kilometres down the Neckar, on the same day [3]. The US chronology only speaks of nine communications centres and a marshalling yard east of the Rhine hit by the Ninth Air Force [2]. The unit that flew to Neckargemünd was not found.\n\nThe town's own history says that bombs fell from December 1944 in wide scatter on streets, railway lines and bridges. About a tenth of the housing was destroyed and the church by the Neckar was badly hit. German engineers blew up the bridges on 29 March 1945, two days before the Americans arrived [4]. So the bridges were still standing after this raid.\n\nWhich bridge was meant, road or railway, is not said anywhere. Because the town history speaks of wide scatter, the river banks, the railway and the old town should all be considered. No source names bomb sizes or fuzes.",
+ "disagreements": [],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-22-10870",
+   "supports": "B-26s on a bridge at Neckargemünd, 180 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1124",
+   "page": "1124",
+   "supports": "communications centres east of the Rhine; the place is not named"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "320th Bomb Group, 1945 missions",
+   "publisher": "320th Bomb Group Reunion Association",
+   "origin": "mission records of the 320th Bombardment Group",
+   "url": "https://320thbg.org/1945_missions.html",
+   "supports": "railway bridge at Heidelberg attacked the same day by 29 and 27 B-26s",
+   "claims": {
+    "date": "1945-03-22",
+    "place": "Heidelberg",
+    "aircraft": "B-26",
+    "target": "railway bridge"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Stadtgeschichte Neckargemünds",
+   "publisher": "City of Neckargemünd",
+   "origin": "city history of Neckargemünd",
+   "url": "https://www.neckargemuend.de/start/entdecken/stadtgeschichte+neckargemuends.html",
+   "supports": "bombs on streets, railways and bridges from December 1944; bridges blown up 29 March 1945",
+   "claims": {
+    "place": "Neckargemünd",
+    "target": "streets, railway lines and bridges"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR gives the day; the city history confirms bombing of the bridges without dates in 1945.",
+ "searched": [
+  "Neckargemünd Luftangriff 22. März 1945 Brücke Eisenbahnbrücke Bomben Tote",
+  "Neckargemünd Kriegsende 1945 Bombenangriff März 1945 Brücke gesprengt Stadtgeschichte"
+ ],
+ "researched": "2026-12-28"
+}

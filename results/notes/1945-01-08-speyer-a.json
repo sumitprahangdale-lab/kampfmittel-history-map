@@ -1,0 +1,85 @@
+{
+ "eventIds": [
+  "thor-1945-01-08-9057",
+  "thor-1945-01-08-9058"
+ ],
+ "date": "1945-01-08",
+ "place": "Speyer",
+ "short": "On 8 January 1945 about 65 B-17s bombed the Speyer marshalling yard through cloud, using Gee-H and H2X radar, as a secondary target. THOR has 72 aircraft on the yard and 3 on the town, together about 190 t.",
+ "long": "The expanded US chronology has 65 B-17s on the marshalling yard at Speyer, a secondary target of mission 787, with all bombing done by Gee-H and H2X [1]. THOR has 72 B-17s on the yard with 167 t of high explosive and 14 t of incendiaries, and three more on the city area with 6 t and 3 t [2].\n\nThe 398th Bombardment Group lists the yard at Speyer as its target of the day [3]. The diary of one of its pilots shows how confused the mission was: 29 of 38 planned aircraft started, the radar lead aircraft dropped out, and the crew names Germersheim as target. This crew dropped its bombs in a field near an airfield in France [4]. Some bombs counted for Speyer may therefore have fallen elsewhere; the sources do not settle this.\n\nNo local report for this day was found. An article in the Rheinpfalz gives an attack on the station area on 1 December 1944 but not this one, and says that the damage in Speyer stayed limited overall [5].\n\nBombing by radar through cloud often misses the yard, so the surroundings must be considered; that is an inference. No source names bomb sizes or fuzes.",
+ "disagreements": [
+  "Aircraft: 65 in the chronology, 72 plus 3 in THOR.",
+  "One crew diary names Germersheim as the target, not Speyer."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 679",
+   "page": "679",
+   "supports": "65 B-17s on the yard, secondary target, Gee-H and H2X, mission 787"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-08-9058",
+   "supports": "72 B-17s on the yard, 167 t and 14 t; a second entry has 3 on the city area"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "398th Combat Mission, 8 January 1945",
+   "publisher": "398th Bomb Group Memorial Association",
+   "origin": "398th Bomb Group mission list",
+   "url": "https://398th.org/Missions/Dates/1945/January/MIS_450108.html",
+   "supports": "marshalling yard Speyer as target",
+   "claims": {
+    "date": "1945-01-08",
+    "place": "Speyer",
+    "force": "398th Bomb Group",
+    "target": "marshalling yard"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Diary of a 601st Squadron pilot, 8 January 1945",
+   "publisher": "398th Bomb Group Memorial Association (mirror)",
+   "origin": "398th Bomb Group crew diaries",
+   "url": "https://davejordan.powweb.com/History/Diaries/Dee/Dee_450108.html",
+   "supports": "broken formation, radar aircraft lost, bombs dropped in a field in France",
+   "claims": {
+    "date": "1945-01-08",
+    "place": "Speyer / Germersheim",
+    "force": "398th Bomb Group"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Der Luftkrieg und die Bodenspuren",
+   "publisher": "Die Rheinpfalz",
+   "origin": "Rheinpfalz article on Speyer",
+   "url": "https://www.rheinpfalz.de/lokal/speyer_artikel,-der-luftkrieg-und-die-bodenspuren-_arid,543668.html",
+   "supports": "raids on Speyer in general; this day not mentioned",
+   "claims": {
+    "place": "Speyer",
+    "target": "railway, single industrial plants, road to the Rhine bridge"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Chronology, THOR and the mission list of a participating group agree on day, place and target.",
+ "searched": [
+  "Speyer marshalling yard 8 January 1945 B-17 bomb group mission secondary target",
+  "Speyer Luftangriffe Januar 1945 Bahnhof 8. Januar 1945 Stadtarchiv Speyer"
+ ],
+ "researched": "2026-12-28"
+}

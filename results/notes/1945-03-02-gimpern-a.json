@@ -1,0 +1,102 @@
+{
+ "eventIds": [
+  "thor-1945-03-02-10205"
+ ],
+ "date": "1945-03-02",
+ "place": "Gimpern",
+ "short": "THOR's 'dump at Gimpern' is the army munitions depot (Muna) at Siegelsbach, in the forest next to Obergimpern. On 2 March 1945 at 14:08, 36 B-26s attacked it. Most bombs fell on open ground between the village and the depot.",
+ "long": "THOR has B-26s with 207 t of high explosive on a dump at 'Gimpern' [1]. A local history explains the target: the Heeres-Munitionsanstalt Siegelsbach, built from 1939 in the Munawald, the forest between Siegelsbach, Obergimpern and Wagenbach [3].\n\nIt describes two raids. On 25 February 1945 two waves of 45 and 46 B-26s blew up munitions houses and cut the tracks. On 2 March 1945 at 14:08, 36 aircraft of the same type came back. Most of their bombs fell in the open between village and depot. They damaged the siding and the shunting tracks. No bomb hit the village, but roofs and windows were largely destroyed; no villager was killed [3].\n\nThe 320th Bombardment Group lists the depot as target on 25 February, and on 1 March without dropping bombs. On 2 March it flew elsewhere, so another B-26 unit made this attack [4]. The US chronology only says that the Ninth Air Force hit depots that day [2].\n\nFor ordnance this place needs special care. The author says that unexploded bombs lay in the ground after the war, and powder on the surface. Remaining munitions had been blown up by the Germans in late March 1945 [3]. No source names fuzes. The tonnage in THOR looks high for 36 B-26s.",
+ "disagreements": [
+  "Place name: Gimpern in THOR, Siegelsbach in the local history and in the 320th Bombardment Group list.",
+  "Load: 207 t in THOR is more than 36 B-26s would be expected to carry."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 49.265,
+   "lon": 9.065,
+   "precision": "area",
+   "why": "The depot lay in the forest between Siegelsbach, Obergimpern and Wagenbach. The point is the middle between these three villages in KAMI's place list, not a surveyed position.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "field": "summary",
+   "to": "36 B-26s attacked the army munitions depot (Muna) at Siegelsbach; most bombs fell between the village and the depot.",
+   "why": "The local history identifies THOR's 'dump at Gimpern' and gives time and number.",
+   "sources": [
+    1,
+    3
+   ]
+  },
+  {
+   "field": "aircraftCount",
+   "to": 36,
+   "why": "Number given by the local history; THOR has none.",
+   "sources": [
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-02-10205",
+   "supports": "B-26s on a dump at Gimpern, 207 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1082",
+   "page": "1082",
+   "supports": "Ninth Air Force on depots and bridges; the place is not named"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "R. Petzold, Militärstandort Siegelsbach",
+   "publisher": "Badische Landesbibliothek, Regionalia",
+   "origin": "local history by R. Petzold",
+   "url": "https://regionalia.blb-karlsruhe.de/files/17559/BLB_Petzold_Militaerstandort_Siegelsbach.pdf",
+   "supports": "both raids on the depot, time, number of aircraft, where the bombs fell, duds after the war",
+   "claims": {
+    "date": "1945-03-02",
+    "place": "Siegelsbach",
+    "aircraft": "B-26",
+    "aircraftCount": 36,
+    "target": "munitions depot (Muna)"
+   },
+   "page": "299, 312-314"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "320th Bomb Group, 1945 missions",
+   "publisher": "320th Bomb Group Reunion Association",
+   "origin": "320th Bomb Group mission summaries",
+   "url": "https://320thbg.org/1945_missions.html",
+   "supports": "Siegelsbach ammunition dump on 25 February and 1 March; other target on 2 March",
+   "claims": {
+    "date": "1945-02-25",
+    "place": "Siegelsbach",
+    "aircraft": "B-26",
+    "aircraftCount": 45,
+    "target": "ammunition dump"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the local history agree on day, type of aircraft and target; the place name is explained by the depot's position.",
+ "searched": [
+  "Munitionsanstalt Siegelsbach Bad Rappenau Luftangriff 2. März 1945 Muna B-26"
+ ],
+ "researched": "2026-12-28"
+}

@@ -1,0 +1,69 @@
+{
+ "eventIds": [
+  "thor-1945-03-31-11113"
+ ],
+ "date": "1945-03-31",
+ "place": "49 00 N 009 00 E",
+ "short": "THOR has B-26s with 208 t on a railway target at the rounded position 49°00′ N, 9°00′ E on 31 March 1945. This was very probably the Heilbronn marshalling yard, which the 320th Bombardment Group attacked that day with 53 B-26s.",
+ "long": "THOR gives no place name, only coordinates and a railway target, with 208 t of high explosive [1]. Its coordinates of this kind always fall on steps of 20 minutes, so they mark a square and not a point. If the point is the south-west corner, the square reaches from 49°00′ to 49°20′ N and from 9°00′ to 9°20′ E.\n\nThe mission list of the 320th Bombardment Group fits. On 31 March 1945 it has two missions against the Heilbronn marshalling yards, with 26 and 27 B-26s; one is marked as having a strike photograph [3]. Heilbronn lies inside the square.\n\nThe US chronology reports about 550 Ninth Air Force bombers over Ebrach, Würzburg, Marienburg and Rothenburg that day; none of these lies in the square [2]. THOR's words '8 AF' do not fit either, since the Eighth Air Force had no B-26 targets in the area in that chronology.\n\nThe link between THOR's entry and Heilbronn is KAMI's reading, not the statement of a source. The attack on Heilbronn itself is documented by the unit. THOR's load is larger than 53 B-26s would carry, so a second unit may have taken part. No source opened names bomb sizes, fuzes or results.",
+ "disagreements": [
+  "Force: THOR writes Eighth Air Force, the B-26 unit list belongs to the 320th Bombardment Group."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 49.1403,
+   "lon": 9.22,
+   "precision": "town",
+   "why": "The 320th Bombardment Group attacked the Heilbronn yards that day, and Heilbronn lies in the 20-minute square that THOR's rounded coordinates mark. Town position from KAMI's place list.",
+   "sources": [
+    1,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-31-11113",
+   "supports": "B-26s on a railway target at rounded coordinates, 208 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1142",
+   "page": "1142",
+   "supports": "Ninth Air Force targets of the day, all further north or east"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "320th Bomb Group, 1945 missions",
+   "publisher": "320th Bomb Group Reunion Association",
+   "origin": "mission records of the 320th Bombardment Group",
+   "url": "https://320thbg.org/1945_missions.html",
+   "supports": "two missions on the Heilbronn marshalling yards with 26 and 27 B-26s",
+   "claims": {
+    "date": "1945-03-31",
+    "place": "Heilbronn",
+    "aircraft": "B-26",
+    "aircraftCount": 53,
+    "target": "marshalling yards"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "Day, aircraft type and railway target agree in THOR and the unit list; that both mean the same attack is inferred from the rounded coordinates.",
+ "searched": [
+  "17th Bomb Group B-26 mission list 1945 42nd Bomb Wing",
+  "320th Bomb Group 1945 missions, entries of 31 March 1945"
+ ],
+ "researched": "2026-12-28"
+}

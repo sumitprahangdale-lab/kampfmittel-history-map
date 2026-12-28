@@ -1,0 +1,85 @@
+{
+ "eventIds": [
+  "thor-1945-01-06-9016"
+ ],
+ "date": "1945-01-06",
+ "place": "Ludwigshafen",
+ "short": "On 6 January 1945 about 64 to 70 B-17s bombed the Ludwigshafen marshalling yard as a secondary target, with 205 t of high explosive. Local records report about 1,000 high-explosive bombs on Mannheim's centre across the Rhine from 12:03 to 12:18 the same day.",
+ "long": "The expanded US chronology has 64 B-17s on the marshalling yard at Ludwigshafen, a secondary target of mission 783. Nearly all bombing that day was done with Gee-H and H2X radar [1]. THOR has 70 B-17s with 205 t of high explosive [2]. The American Air Museum lists the yard too [4].\n\nThe attack list in a report for the city of Mannheim repeats 70 aircraft and 205 t for the Ludwigshafen yard. It adds a second row for the same day: Mannheim's city centre. One local source quoted there has about 1,000 high-explosive bombs, 26,000 stick incendiaries and 2,000 liquid incendiaries between 12:03 and 12:18; another speaks of a terror attack by 200 to 300 aircraft [3]. The US records opened name no target in Mannheim for this day. Whether these were bombs meant for Ludwigshafen, or another formation, is open.\n\nTwo things follow for a desk study. Both banks of the Rhine should be considered. And KAMI's marker, at 8.37 degrees east, stands several kilometres west of the town centre. No source names fuzes.",
+ "disagreements": [
+  "Aircraft: 64 in the chronology, 70 in THOR.",
+  "Local sources report heavy bombing of Mannheim's centre the same noon; the US records opened name only Ludwigshafen."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 49.4811,
+   "lon": 8.4353,
+   "precision": "town",
+   "why": "All sources mean Ludwigshafen am Rhein. The present marker lies several kilometres west of the town; this is the town position of KAMI's own place list, not the yard itself.",
+   "sources": [
+    1,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 675",
+   "page": "675",
+   "supports": "64 B-17s on the Ludwigshafen yard, secondary target, mission 783"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-06-9016",
+   "supports": "70 B-17s, 205 t"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Luftbildauswertung Kampfmittelvorerkundung Spinelli-Barracks, attack list",
+   "publisher": "Mull & Partner for the city of Mannheim",
+   "origin": "Attack list for Mannheim by Mull & Partner, after Stadtarchiv and US data",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "70 aircraft on the Ludwigshafen yard; bombs on Mannheim centre 12:03 to 12:18",
+   "claims": {
+    "date": "1945-01-06",
+    "place": "Ludwigshafen; Mannheim centre",
+    "force": "Eighth AF",
+    "aircraftCount": 70,
+    "tons": 205,
+    "target": "marshalling yard"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Eighth Air Force mission of 6 January 1945",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://americanairmuseum.com/mission/493?page=1",
+   "supports": "Ludwigshafen listed as marshalling yards",
+   "claims": {
+    "date": "1945-01-06",
+    "place": "Ludwigshafen",
+    "target": "marshalling yards"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Chronology, THOR and the city's attack list agree on day, place and target.",
+ "searched": [
+  "bomb group mission 6 January 1945 Ludwigshafen marshalling yard B-17 secondary PFF H2X Worms",
+  "Mannheim attack list Spinelli Barracks, rows for 6 January 1945"
+ ],
+ "researched": "2026-12-28"
+}
