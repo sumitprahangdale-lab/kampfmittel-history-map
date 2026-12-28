@@ -1,0 +1,133 @@
+{
+ "name": "Magirus-Werke Ulm, Werk II (Klöckner-Humboldt-Deutz AG)",
+ "what": "Vehicle works in Blaubeurer Straße, with Works III the centre of Magirus war production: tracked tractors and submarine parts.",
+ "period": "1913 to 1991",
+ "today": "Site of the Blautal-Center of 1997; a new mixed quarter, Blau.Quartier, is planned.",
+ "short": "Magirus bought the land on Blaubeurer Straße in 1913. In the war it built the Raupenschlepper Ost tracked tractor and used about 2,000 foreign workers. The raid of 17 December 1944 did great damage. The Blautal-Center opened on the northern part in 1997.",
+ "long": "Magirus bought a large site on Blaubeurer Straße in 1913 and built Works II and III there [2]. The guide of 1944 describes Works II south of the western end of the marshalling yard, cut in two by the Blau [1]. The city's site file confirms the northern part between Blaubeurer Straße and the Blau, in use until 1991 [3].\n\nFrom February 1943 the company built the Raupenschlepper Ost, a tracked tractor, in Ulm, and it made parts for the one-man submarine Biber. About 2,000 foreign workers, mostly from Russia and Holland, worked for it from 1942. From 4 January to 11 March 1945 there was a small subcamp of Dachau with 30 to 40 prisoners [5].\n\nThe raid of 17 December 1944 caused great destruction in Works II and III. The premises were badly damaged again on 25 February 1945. After the raids of 1 and 4 March the factory was almost completely destroyed [5].\n\nThe halls on the northern part were removed by 1996 and the Blautal-Center opened there in 1997 [3]. A new quarter with shops, offices and flats is planned [4].",
+ "attacks": [
+  {
+   "date": "1944-12-17",
+   "text": "RAF raid: great destruction in Works II and III.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "date": "1945-02-25",
+   "text": "Factory premises badly damaged.",
+   "sources": [
+    5
+   ]
+  },
+  {
+   "date": "1945-03-04",
+   "text": "After the raids of 1 and 4 March the factory was almost completely destroyed.",
+   "sources": [
+    5
+   ]
+  }
+ ],
+ "position": {
+  "lat": 48.3997,
+  "lon": 9.96109,
+  "plusMinusM": 400,
+  "confidence": "high",
+  "confidencePct": 88,
+  "basis": "coordinates",
+  "why": "The city's site file says that the northern part of Works II stood at Blaubeurer Straße 95, where the Blautal-Center was built. Wikimedia Commons prints the coordinates of that centre. The plus/minus allows for the part south of the Blau.",
+  "sources": [
+   3,
+   6
+  ]
+ },
+ "disagreements": [
+  "The encyclopedia gives Blaubeurer Straße 179 for Works II, the city's site file Blaubeurer Straße 95 for its northern part."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 685",
+   "supports": "Place beside the yard and on the Blau",
+   "page": "685"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Stadtentwicklung Ulms 1900 bis 1939",
+   "publisher": "Stadtarchiv Ulm",
+   "origin": "Stadtarchiv Ulm, Stadtentwicklung",
+   "url": "https://stadtarchiv.ulm.de/-/media/archiv/downloads/ugin/stadtentwicklung/19001939.pdf",
+   "supports": "Purchase of the site in 1913",
+   "claims": {
+    "place": "Ulm, Blaubeurer Straße"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Überblick zur Auswertung der Archivunterlagen, Blaubeurer Straße 95 (Anlage 11)",
+   "publisher": "Stadt Ulm, Umweltamt",
+   "origin": "Umweltamt Ulm, site file 00374",
+   "url": "https://www.ulm.de/-/media/ulm/sub/sub-i/downloads/bplaene-auslegung/vorhabenbezogener-bebauungsplan-blauquartier---bauabschnitt-ost/anlage-11_auslegung-164-46_bodengutachten---auswertung-archiv.pdf",
+   "supports": "Northern part of Works II at this address until 1991",
+   "claims": {
+    "place": "Ulm, Blaubeurer Straße 95",
+    "target": "Magirus Works II"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "Bebauungsplan Blau.Quartier, Bauabschnitt Ost, draft statement (26 March 2024)",
+   "publisher": "Stadt Ulm",
+   "origin": "Kling Consult for Stadt Ulm",
+   "url": "https://www.ulm.de/-/media/ulm/sub/sub-i/downloads/bplaene-auslegung/vorhabenbezogener-bebauungsplan-blauquartier---bauabschnitt-ost/anlage-4_auslegung-164-46_entwurf-begrndung.pdf",
+   "supports": "Bounds and planned new quarter",
+   "claims": {
+    "place": "Ulm, Blaubeurer Straße and Magirusstraße"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Ulm (Magirus-Deutz AG), Encyclopedia of Camps and Ghettos 1933-1945, vol. I (Sabine Schalm)",
+   "publisher": "United States Holocaust Memorial Museum",
+   "origin": "USHMM Encyclopedia",
+   "url": "https://muse.jhu.edu/document/1661",
+   "supports": "War production, forced labour, camp and bomb damage",
+   "claims": {
+    "date": "1944-12-17",
+    "place": "Ulm, Blaubeurer Straße 179 and Magirusstraße",
+    "target": "Magirus-Deutz Works II and III"
+   },
+   "page": "554-555"
+  },
+  {
+   "n": 6,
+   "tier": "D",
+   "title": "Category: Blautal-Center",
+   "publisher": "Wikimedia Commons (OsmAnd mirror)",
+   "origin": "Wikimedia Commons",
+   "url": "https://download.osmand.net/wiki/Category:Blautal-Center",
+   "supports": "Coordinates of the centre built on the site",
+   "claims": {
+    "place": "Blautal-Center, Ulm",
+    "lat": 48.3997,
+    "lon": 9.96109
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "City files, a scholarly encyclopedia and the guide agree on site, production and damage.",
+ "searched": [
+  "Magirus Ulm Werk I Schillerstraße Werk II Blaubeurer Straße Werk III Neu-Ulm Geschichte Zweiter Weltkrieg Zwangsarbeiter Bombenangriff",
+  "Stadtregal Ulm Magirusstraße ehemaliges Magirus Werk III Fabrikhallen Umnutzung Geschichte Blautalcenter Werk II Blaubeurer Straße",
+  "Blautal-Center Ulm Blaubeurer Straße 95 Koordinaten Einkaufszentrum"
+ ],
+ "researched": "2026-12-28"
+}

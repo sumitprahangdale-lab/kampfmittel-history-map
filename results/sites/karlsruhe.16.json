@@ -1,0 +1,72 @@
+{
+ "name": "Michelin Reifenwerk Karlsruhe (Deutsche Michelin Pneumatik AG)",
+ "what": "Tyre works opened in 1931; idle as a tyre plant in the war and, by later accounts, let to another firm.",
+ "nameToday": "Michelin Reifenwerke, Karlsruhe site",
+ "period": "1931 to 2025",
+ "today": "Michelin industrial site, closed in June 2025, with some empty buildings.",
+ "short": "Michelin opened its first German factory here in 1931. Tyre making had stopped before the war. The halls were let to another firm and almost completely destroyed. Production resumed in 1958 and the site was used until June 2025.",
+ "long": "Michelin opened the Karlsruhe works in 1931 as its first production site in Germany [2]. The British guide of 1944 says that production ended in 1938, that the machines went to France and that the state then used the premises to store food. It reports severe damage in an early raid, quick repair, camouflage and extension, and admits that the real use was unknown [1].\n\nTwo Michelin sheets of about 1958 give another picture: the halls had been let to another firm and were almost completely destroyed in the war. They do not name the tenant or the day [3][4]. The two accounts can both be true if later raids undid the repairs, but no source says so.\n\nRebuilding began in 1957 and tyre production started again on 9 June 1958, on 13.8 hectares with the address Vogesenstraße 4 [3][4]. A city plan of 2026 gives Michelinstraße 4 in Grünwinkel. It bounds the whole works by the B 10 to the north-east, the B 36 to the south-east and Daxlander Straße to the south-west. Production and sales ended in June 2025, and some buildings stand empty [2].",
+ "attacks": [],
+ "positionNote": "Address and bounds are known (Vogesenstraße 4, today Michelinstraße 4, between B 10, B 36 and Daxlander Straße), but no page opened prints coordinates. The KAMI gazetteer gives Grünwinkel only a shared placeholder point for several districts. One look at the address on a map would settle it.",
+ "disagreements": [
+  "The guide says the state used the works to store food; Michelin says the halls were let to another firm.",
+  "The guide reports severe damage that was quickly repaired; Michelin says the halls were almost completely destroyed."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 380",
+   "supports": "Closure in 1938, storage use, early damage and repair",
+   "page": "380"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Bebauungsplan Michelinstraße 4 - Nutzungsartfestsetzung, draft of 25 February 2026",
+   "publisher": "Stadt Karlsruhe",
+   "origin": "City planning office Karlsruhe",
+   "url": "https://web1.karlsruhe.de/ris/oparl/bodies/0001/downloadfiles/00677678.pdf",
+   "supports": "Opening in 1931, address, bounds and present state",
+   "claims": {
+    "place": "Karlsruhe-Grünwinkel, Michelinstraße 4",
+    "target": "Michelin tyre works"
+   },
+   "page": "3-5"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Michelin Reifenwerke Aktiengesellschaft (company sheet, 1958)",
+   "publisher": "Badische Landesbibliothek, digital collection",
+   "origin": "Michelin company",
+   "url": "https://digital.blb-karlsruhe.de/download/pdf/945126.pdf",
+   "supports": "Tenant, destruction, restart in 1958",
+   "claims": {
+    "place": "Karlsruhe, Vogesenstraße 4"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Michelin Reifenwerke Aktiengesellschaft (company sheet, about 1959)",
+   "publisher": "Badische Landesbibliothek, digital collection",
+   "origin": "Michelin company",
+   "url": "https://digital.blb-karlsruhe.de/download/pdf/949606.pdf",
+   "supports": "Same account; size of the site",
+   "claims": {
+    "place": "Karlsruhe, Vogesenstraße 4"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Guide, city plan and company agree on the works; only the wartime use is open.",
+ "searched": [
+  "Michelin Reifenwerk Karlsruhe Vogesenstraße (Bannwaldallee) Geschichte 1931 Zweiter Weltkrieg Heereslager Luftangriff",
+  "Karlsruhe Michelin Gelände Michelinstraße Vogesenstraße Grünwinkel Industriegebiet heute Werk Karlsruhe Koordinaten"
+ ],
+ "researched": "2026-12-28"
+}

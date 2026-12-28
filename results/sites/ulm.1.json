@@ -1,0 +1,108 @@
+{
+ "name": "Eisenbahnknoten Ulm (Hauptbahnhof)",
+ "what": "Railway junction where the Stuttgart, Augsburg, Friedrichshafen, Sigmaringen and Heidenheim lines met; a target from 1944.",
+ "today": "Ulm Hauptbahnhof, still a main line station.",
+ "short": "The lines from Stuttgart, Augsburg, Friedrichshafen, Sigmaringen and Heidenheim met at Ulm. The raid of 17 December 1944 destroyed the station of 1850 and all tracks. A last heavy raid on 19 April 1945 ended railway operation.",
+ "long": "The first trains reached Ulm in 1850, when the station still lay outside the town wall [3]. The guide of 1944 describes how the line from Stuttgart to Augsburg and Munich passes the main station on the western side of the centre and is joined there by the lines from Sigmaringen and Friedrichshafen [1].\n\nThe most detailed account of the raids found is a Wikipedia copy. It dates the first raid on Ulm to 16 March 1944, with damage south of the station and two railway workers killed. On 17 December 1944 some 65 high-explosive and about 3,500 incendiary bombs hit the railway installations and destroyed all tracks, the station of 1850 and its outbuildings. On 25 February 1945 the Wallstraßen bridge was destroyed. The heavy raid of 19 April 1945 on the main station and the yard brought traffic to an end [4].\n\nTHOR confirms the yard at Ulm as the target on 19 April 1945, with 1,014 tons of high explosive and 94 tons of incendiaries [2].",
+ "attacks": [
+  {
+   "date": "1944-03-16",
+   "text": "Damage south of the station; two railway workers killed.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "date": "1944-12-17",
+   "text": "About 65 high-explosive and 3,500 incendiary bombs on the railway installations; station and all tracks destroyed.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "date": "1945-02-25",
+   "text": "Wallstraßen bridge destroyed.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "date": "1945-04-19",
+   "text": "Heavy raid on the main station and the yard ended railway operation.",
+   "sources": [
+    2,
+    4
+   ]
+  }
+ ],
+ "position": {
+  "lat": 48.4,
+  "lon": 9.98333,
+  "plusMinusM": 700,
+  "confidence": "medium",
+  "confidencePct": 76,
+  "basis": "coordinates",
+  "why": "The point is the coordinate of the main station printed in the Wikipedia copy. The guide confirms the station on the western side of the centre as the heart of the junction. The plus/minus covers the tracks to the north and south.",
+  "sources": [
+   1,
+   4
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 683",
+   "supports": "Lines meeting at Ulm and place of the station",
+   "page": "683"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-19-11447",
+   "supports": "Raid on the yard on 19 April 1945"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Stadtentwicklung Ulms 1802 bis 1899",
+   "publisher": "Stadtarchiv Ulm",
+   "origin": "Stadtarchiv Ulm, Stadtentwicklung",
+   "url": "https://stadtarchiv.ulm.de/-/media/archiv/downloads/ugin/stadtentwicklung/18021899.pdf",
+   "supports": "Opening in 1850 outside the wall",
+   "claims": {
+    "place": "Ulm"
+   },
+   "page": "15"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Ulm Hauptbahnhof",
+   "publisher": "Wikiwand (German Wikipedia)",
+   "origin": "Wikipedia",
+   "url": "https://wikiwand.com/de/articles/Ulm_Hbf",
+   "supports": "Yards, raids and coordinates of the station",
+   "claims": {
+    "date": "1944-12-17",
+    "place": "Ulm Hauptbahnhof",
+    "lat": 48.4,
+    "lon": 9.98333,
+    "target": "railway installations"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "THOR and the city archive support the frame; the damage details rest on Wikipedia.",
+ "searched": [
+  "Ulm Rangierbahnhof Söflingen Güterbahnhof Eisenbahnausbesserungswerk Ulm Geschichte Bahnbetriebswerk 1944 1945 zerstört"
+ ],
+ "researched": "2026-12-28"
+}

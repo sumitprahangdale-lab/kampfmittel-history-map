@@ -1,0 +1,56 @@
+{
+ "name": "Städtisches Gaswerk Karlsruhe (Gaswerk Ost)",
+ "what": "Main municipal gasworks, in the Oststadt behind the slaughterhouse; it supplied the city with gas.",
+ "period": "about 1886 to 1965",
+ "short": "The city's main gasworks stood behind the slaughterhouse in the Oststadt from the 1880s until about 1965. It replaced a first works of 1846 on Kaiserallee, which closed in 1917. No record of a hit on the gasworks itself was found.",
+ "long": "The first Karlsruhe gasworks was built in 1846 on Kaiserallee, west of the Mühlburg gate. A new one followed behind the slaughterhouse and cattle yard in the Oststadt, and the old one stayed in use beside it until 1917 [3]. The history of the municipal utility dates the new works to 1886 and says it supplied gas until 1965; these two dates come from a part of the document read only in summary [3].\n\nThe guide of 1944 places the main gasworks inside the built-up area next to the railway shops and mentions a smaller one in Durlach [1]. That fits the works in the Oststadt and not the one on Kaiserallee, which had been closed for a long time.\n\nNo source opened names a hit on the gasworks. The city chronicle says that the marshalling yard, the Südstadt and the Oststadt were badly hit in the American raid of 11 June 1944, without naming the gasworks [2].",
+ "attacks": [],
+ "positionNote": "The works stood behind the slaughterhouse in the Oststadt. No page opened gives its street number or coordinates; the building record of the slaughterhouse could not be read. The KAMI gazetteer has only a shared placeholder point for the Oststadt.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 378",
+   "supports": "Place beside the railway shops, second works in Durlach",
+   "page": "378"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Karlsruher Stadtchronik, 1940 to 1949",
+   "publisher": "Stadt Karlsruhe",
+   "origin": "Karlsruher Stadtchronik",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/epoche.php?suchstring=194",
+   "supports": "Raid on the Oststadt on 11 June 1944",
+   "claims": {
+    "date": "1944-06-11",
+    "place": "Karlsruhe, marshalling yard, Südstadt and Oststadt",
+    "force": "American"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Chronik Stadtleuchten",
+   "publisher": "Stadtwerke Karlsruhe",
+   "origin": "Stadtwerke Karlsruhe",
+   "url": "https://www.stadtwerke-karlsruhe.de/wMedia/docs/service/infomaterial/publikationen/chroniken/Chronik_Stadtleuchten_web.pdf",
+   "supports": "Both gasworks, their places and dates",
+   "claims": {
+    "place": "Karlsruhe Oststadt, behind the slaughterhouse"
+   },
+   "page": "about 24-35"
+  }
+ ],
+ "rating": "moderate",
+ "why": "The utility's own history confirms the works and its place; the war years are missing.",
+ "searched": [
+  "Gaswerk Karlsruhe West Schlachthausstraße Ost Geschichte Gaswerk Kaiserallee Honsellstraße Luftangriff 1944 Standort Stadtwerke",
+  "Gaswerk Ost Karlsruhe Schlachthausstraße 1885 Oststadt ehemaliges Gaswerk Gelände heute Technologiepark Gerwigstraße Durlacher Allee Altlast"
+ ],
+ "researched": "2026-12-28"
+}

@@ -1,0 +1,52 @@
+{
+ "name": "Ambros Nirschl, Uhrenfabrik, Pforzheim",
+ "what": "Small watch factory; the guide says the town's watch makers mainly made military watches, clockwork and fuzes.",
+ "short": "A watch maker listed by the guide in Werner-Siemens-Straße as one example of many small firms that worked for the forces. No other page on the firm was found. Its products in the war and its fate stay open.",
+ "long": "The British guide of 1944 names Ambros Nirschl in Werner-Siemens-Straße as one example of the many watch makers in Pforzheim, most of them small. It says that these works were mainly making watches, clockwork movements and safety fuzes for military needs [1]. This is said of the whole group and does not prove fuze production at this address.\n\nAn article on the town's jewellery and watch industry confirms that some firms were obliged in the war years to make fuze parts or other war equipment, without naming them. It also says that town and industry were almost completely reduced to rubble on 23 February 1945 [2].\n\nThe search found no page that names this firm. Whether the building in Werner-Siemens-Straße was hit is not known.",
+ "attacks": [],
+ "position": {
+  "lat": 48.88472,
+  "lon": 8.68056,
+  "plusMinusM": 900,
+  "confidence": "medium",
+  "confidencePct": 58,
+  "basis": "street",
+  "why": "The guide names Werner-Siemens-Straße. The point is the middle of that long street in the KAMI street table (OpenStreetMap). The house number is not known.",
+  "sources": [
+   1
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 547",
+   "supports": "Street and military work of the watch makers",
+   "page": "547"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Die Pforzheimer Schmuck- und Uhrenindustrie im Wandel der Zeit (Eduard Vinaricky)",
+   "publisher": "Badische Heimat 4/2017",
+   "origin": "Badische Heimat, Vinaricky 2017",
+   "url": "https://regionalia.blb-karlsruhe.de/files/16093/BLB_Vinaricky_Uhrenindustrie.pdf",
+   "supports": "Fuze parts made by some Pforzheim firms; destruction of the industry",
+   "claims": {
+    "date": "1945-02-23",
+    "place": "Pforzheim"
+   },
+   "page": "495-497"
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the guide names the firm.",
+ "searched": [
+  "Weber & Aeschbach Uhrenfabrik Pforzheim Museumstraße Arctos Ambros Nirschl Uhrenfabrik Werner-Siemens-Straße"
+ ],
+ "researched": "2026-12-28"
+}

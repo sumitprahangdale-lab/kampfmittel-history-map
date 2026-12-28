@@ -1,0 +1,149 @@
+{
+ "name": "Messerschmitt AG, Werk Leipheim (Fliegerhorst Leipheim)",
+ "what": "Aircraft assembly at Leipheim air base for the giant Me 321 and Me 323 transports and later the Me 262 jet.",
+ "period": "Air base 1937 to 2008",
+ "today": "Former air base; military use ended in 2008; museum in Albert-Einstein-Straße.",
+ "short": "Messerschmitt built its giant Me 321 gliders and Me 323 transports at Leipheim air base and later the Me 262 jet, which first flew there on 18 July 1942. US heavy bombers struck the airfield several times from April 1944.",
+ "long": "Building of the air base began on 1 April 1936 and the first aircraft came in 1937. Messerschmitt then put up its own hangar on the site [6]. The Me 321 glider and the Me 323 transport were built here, and a Me 262 made its first flight here on 18 July 1942 [6]. From 1944 the jet was built in series [7].\n\nThe guide of 1944 is well informed. It gives an output of ten Me 323 a month in 1943 and some 1,500 workers in June 1943. It says that photographs of late April 1944 showed much bomb damage and, for the first time, Me 262s [1].\n\nThat damage fits the raid of 24 April 1944. A bomb group history says 98 B-24s hit the airfield [5]. THOR has 291 [2], about three times as many, so its loads for this raid may be counted more than once. THOR lists further raids, among them 19 July 1944 [3] and 9 April 1945 [4].\n\nAfter the war the base was a camp for displaced persons, up to 3,150 people, until June 1950. Military flying ended in 1994 and all military use in 2008. A museum tells the story of the base [6].",
+ "attacks": [
+  {
+   "date": "1944-04-24",
+   "text": "US B-24s bombed the airfield; the guide reports much damage in photographs from the end of April.",
+   "sources": [
+    1,
+    2,
+    5
+   ]
+  },
+  {
+   "date": "1944-07-19",
+   "text": "US B-24s on the airfield: 198 t of high explosive and 144 t of fragmentation bombs in THOR.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "date": "1945-04-09",
+   "text": "US B-24s on the airfield: 537 t of high explosive and 78 t of incendiaries in THOR.",
+   "sources": [
+    4
+   ]
+  }
+ ],
+ "position": {
+  "lat": 48.439081,
+  "lon": 10.239558,
+  "plusMinusM": 1500,
+  "confidence": "medium",
+  "confidencePct": 78,
+  "basis": "coordinates",
+  "why": "The coordinates are those of the air base on a map site; the museum page confirms that Messerschmitt built its hangar on the base. The halls are not marked, so the plus/minus is half the length of a large airfield.",
+  "sources": [
+   6,
+   8
+  ]
+ },
+ "disagreements": [
+  "For 24 April 1944 the unit history has 98 B-24s, THOR 291."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 684",
+   "supports": "Output, workforce and damage in April 1944",
+   "page": "684"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-04-24-6322",
+   "supports": "Raid of 24 April 1944"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-07-19-6794",
+   "supports": "Raid of 19 July 1944"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-09-11277",
+   "supports": "Raid of 9 April 1945"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Mission 57, 24 April 1944",
+   "publisher": "445th Bomb Group history site",
+   "origin": "US mission records quoted by 445bg.org",
+   "url": "https://445bg.org/mission-57.html",
+   "supports": "98 B-24s on Leipheim airfield",
+   "claims": {
+    "date": "1944-04-24",
+    "place": "Leipheim",
+    "aircraft": "B-24",
+    "aircraftCount": 98,
+    "target": "airfield"
+   }
+  },
+  {
+   "n": 6,
+   "tier": "C",
+   "title": "Fliegerhorstmuseum Leipheim",
+   "publisher": "aviationmuseum.eu",
+   "origin": "Fliegerhorstmuseum Leipheim",
+   "url": "https://www.aviationmuseum.eu/Blogvorm/fliegerhorstmuseum-leipheim/",
+   "supports": "History of the base and of the aircraft built there",
+   "claims": {
+    "place": "Leipheim air base"
+   }
+  },
+  {
+   "n": 7,
+   "tier": "D",
+   "title": "Leipheim",
+   "publisher": "Wikiwand (Wikipedia)",
+   "origin": "Wikipedia",
+   "url": "https://www.wikiwand.com/en/Leipheim",
+   "supports": "Series production of the Me 262",
+   "claims": {
+    "place": "Leipheim"
+   }
+  },
+  {
+   "n": 8,
+   "tier": "D",
+   "title": "Leipheim Air Base",
+   "publisher": "Virtual Globetrotting",
+   "origin": "Virtual Globetrotting",
+   "url": "https://virtualglobetrotting.com/map/leipheim-air-base/view/bing/",
+   "supports": "Coordinates of the air base",
+   "claims": {
+    "place": "Leipheim Air Base",
+    "lat": 48.439081,
+    "lon": 10.239558
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Guide, THOR, a museum page and a unit history agree on plant and raid.",
+ "searched": [
+  "Messerschmitt Werk Leipheim Fliegerhorst Me 321 Me 323 Gigant Me 262 Produktion Bombardierung 24. April 1944 Geschichte KZ-Außenlager Gelände heute",
+  "Fliegerhorst Leipheim airfield coordinates Messerschmitt assembly halls bombed 24 April 1944 history Leipheim Air Base"
+ ],
+ "researched": "2026-12-28"
+}

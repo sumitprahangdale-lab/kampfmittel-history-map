@@ -1,0 +1,54 @@
+{
+ "name": "Gaswerk Ulm",
+ "what": "Municipal gasworks that made gas from coal for the town; the guide gives only its output in 1931.",
+ "period": "from 1857",
+ "short": "The Ulm gasworks opened in 1857 at the Neutor and made gas first from wood and from 1864 from coal. The guide lists it with its output of 1931. Whether it still stood at this place in 1944, and whether it was hit, was not found.",
+ "long": "The gasworks was built in 1857 at the Neutor, in the area of today's Karlstraße. It made gas from wood at first and from coal from 1864, and it also held a reservoir for the town's water supply [2]. A second paper of the city archive, on the years 1900 to 1939, says that the old goods station lay inside the fortress ring near the gasworks before it was moved to Blaubeurer Straße [3].\n\nThe guide of 1944 says only that the municipal gasworks made 217 million cubic feet of gas in 1931 [1]. It gives no street and no description.\n\nThe pages opened do not say whether the gasworks was moved before the war, whether it was hit, or when it closed. The city archive's paper on sources of energy, which probably answers this, could not be opened. For ordnance work the place therefore stays open.",
+ "attacks": [],
+ "positionNote": "The city archive names the Neutor and the area of Karlstraße for the works of 1857, without a number or coordinates. It is not confirmed that the works was still there in 1944.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 684",
+   "supports": "Output in 1931",
+   "page": "684"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Stadtentwicklung Ulms 1802 bis 1899",
+   "publisher": "Stadtarchiv Ulm",
+   "origin": "Stadtarchiv Ulm, Stadtentwicklung",
+   "url": "https://stadtarchiv.ulm.de/-/media/archiv/downloads/ugin/stadtentwicklung/18021899.pdf",
+   "supports": "Founding, place and coal gas",
+   "claims": {
+    "place": "Ulm, Neutor"
+   },
+   "page": "36, 41"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Stadtentwicklung Ulms 1900 bis 1939",
+   "publisher": "Stadtarchiv Ulm",
+   "origin": "Stadtarchiv Ulm, Stadtentwicklung",
+   "url": "https://stadtarchiv.ulm.de/-/media/archiv/downloads/ugin/stadtentwicklung/19001939.pdf",
+   "supports": "Old goods station near the gasworks",
+   "claims": {
+    "place": "Ulm"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The city archive documents the works, but not its war years.",
+ "searched": [
+  "Ulm Gaswerk Elektrizitätswerk Dampfkraftwerk an der Blau Geschichte Stadtwerke Ulm Weststadt Standort Straße EVS OEW Kraftwerk",
+  "Gaswerk Ulm Geschichte 1857 Gaswerk Weinhofstraße Gasometer abgerissen Weststadt ehemaliges Gaswerkgelände Altlast"
+ ],
+ "researched": "2026-12-28"
+}

@@ -1,0 +1,67 @@
+{
+ "name": "Carl Metz GmbH, Feuerwehrgerätefabrik, Karlsruhe",
+ "what": "Factory for fire-fighting equipment, with Magirus of Ulm one of the two leading German makers.",
+ "short": "One of the two leading German makers of fire-fighting equipment. The British guide says bombs partly destroyed the works. The guide names Liststraße; an address book, probably from after the war, lists the firm in Wattstraße, off Vogesenstraße.",
+ "long": "The guide of 1944 calls Metz one of the two leading German makers of fire-fighting equipment, beside Magirus of Ulm. It says that bombing partly destroyed the Karlsruhe works and doubts that more than a small part of the output had been restored [1]. It gives no day for the damage.\n\nThe firm goes back to Karl Metz of Heidelberg, whose first factory stood in what was then Hirschstraße there [4].\n\nThe guide gives the address as Liststraße [1]. Two editions of the Karlsruhe address book list Carl Metz GmbH, fire equipment factory, at Wattstraße 2 and 3, a private dead-end street that runs north-west from Vogesenstraße [2][3]. The pages do not show their year and seem to be from after the war. So the firm may have moved or changed its entrance, and it is not certain that the Wattstraße address was already in use when the bombs fell.\n\nNo local source on the damage was found. The city's page on the history of the firm could not be opened.",
+ "attacks": [],
+ "positionNote": "Address books give Wattstraße 2 and 3, off Vogesenstraße, but probably for the years after the war; the guide gives Liststraße. No page opened gives coordinates for either street.",
+ "disagreements": [
+  "The guide says Liststraße; the address books say Wattstraße 2 and 3."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 379",
+   "supports": "Rank of the firm, street and bomb damage",
+   "page": "379"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Adreßbuch Karlsruhe, page Wasgaustraße to Weberstraße (edition 1)",
+   "publisher": "Badische Landesbibliothek, digital collection",
+   "origin": "Karlsruhe address book",
+   "url": "https://digital.blb-karlsruhe.de/download/pdf/1045438.pdf",
+   "supports": "Address Wattstraße 2 and 3 and course of the street",
+   "claims": {
+    "place": "Karlsruhe, Wattstraße 2 and 3"
+   },
+   "page": "421"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Adreßbuch Karlsruhe, page Wasgaustraße to Weberstraße (edition 2)",
+   "publisher": "Badische Landesbibliothek, digital collection",
+   "origin": "Karlsruhe address book",
+   "url": "https://digital.blb-karlsruhe.de/download/pdf/972599.pdf",
+   "supports": "Same address",
+   "claims": {
+    "place": "Karlsruhe, Wattstraße 2 and 3"
+   },
+   "page": "410"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Karl Metz marker, Heidelberg",
+   "publisher": "Historical Marker Database",
+   "origin": "Marker inscription Heidelberg",
+   "url": "https://www.hmdb.org/m.asp?m=294357",
+   "supports": "Origin of the firm in Heidelberg",
+   "claims": {
+    "place": "Heidelberg"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide reports the damage; address books confirm the firm but not the wartime street.",
+ "searched": [
+  "Carl Metz Feuerwehrgerätefabrik Karlsruhe Werk Liststraße Wattstraße 1942 Luftangriff zerstört Geschichte Standort"
+ ],
+ "researched": "2026-12-28"
+}

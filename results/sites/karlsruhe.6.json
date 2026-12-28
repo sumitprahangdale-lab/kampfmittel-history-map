@@ -1,0 +1,96 @@
+{
+ "name": "Rangierbahnhof Karlsruhe",
+ "what": "Large marshalling yard beside the main station where freight trains were sorted; a repeated target of US heavy bombers in 1944 and 1945.",
+ "short": "The marshalling yard lies beside the main station on the southern edge of the city. The city chronicle says it was badly hit on 11 June 1944. The US database lists eight heavy raids aimed at the yard between May 1944 and January 1945.",
+ "long": "The guide of 1944 describes large marshalling yards next to the main station on the southern outskirts [1]. The new main station, opened in October 1913, was built between the Südstadt and this yard [5].\n\nThe city chronicle records that the yard, the Südstadt and the Oststadt were badly hit in an American raid on railways on 11 June 1944 [2]. That raid is not among KAMI's THOR records for the yard. THOR does list eight raids with the yard as target: 27 May, 9 August, 5, 8 and 25 September, 19 October and 5 November 1944 and 10 January 1945. The largest load is 1,031 tons of high explosive on 5 November 1944 [3][4]. These are aims and loads, not proof of where the bombs fell, and THOR sometimes counts a raid more than once.\n\nThe freight yard served as a repair shop until 1997, according to a Wikipedia copy [5]. The pages opened do not say how badly the tracks were damaged, or name bomb types.",
+ "attacks": [
+  {
+   "date": "1944-05-27",
+   "text": "US heavy bombers aimed at the yard: 99 B-17s, 240 t of high explosive in THOR.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "date": "1944-06-11",
+   "text": "American raid on railways: the marshalling yard was badly hit.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "date": "1944-11-05",
+   "text": "US heavy bombers aimed at the yard: 332 B-24s, 1,031 t of high explosive in THOR.",
+   "sources": [
+    3
+   ]
+  }
+ ],
+ "positionNote": "Two searches and the pages on the main station and on Weiherfeld-Dammerstock gave no coordinates for the yard. The place is described only as beside the main station.",
+ "disagreements": [
+  "The city chronicle has a raid on the yard on 11 June 1944; KAMI has no THOR record with the yard as target on that day."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 378",
+   "supports": "Place beside the main station",
+   "page": "378"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Karlsruher Stadtchronik, 1940 to 1949",
+   "publisher": "Stadt Karlsruhe",
+   "origin": "Karlsruher Stadtchronik",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/epoche.php?suchstring=194",
+   "supports": "Raid of 11 June 1944 on the marshalling yard",
+   "claims": {
+    "date": "1944-06-11",
+    "place": "Karlsruhe, marshalling yard, Südstadt and Oststadt",
+    "force": "American"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-11-05-8033",
+   "supports": "Largest raid on the yard, 5 November 1944"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-05-27-6459",
+   "supports": "First listed raid on the yard, 27 May 1944"
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Karlsruhe Hauptbahnhof",
+   "publisher": "Wikiwand (Wikipedia)",
+   "origin": "Wikipedia",
+   "url": "https://www.wikiwand.com/en/articles/Karlsruhe_Hauptbahnhof",
+   "supports": "Place beside the station, later use",
+   "claims": {
+    "place": "Karlsruhe Hauptbahnhof"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "City chronicle and US database independently record raids on the yard.",
+ "searched": [
+  "Karlsruhe Rangierbahnhof Güterbahnhof Geschichte Luftangriff 1944 Rangierbahnhof zerstört Bomben Koordinaten",
+  "Karlsruhe Rangierbahnhof Karlsruhe Rbf Südstadt Weiherfeld Dammerstock Rangierbahnhof 1895 Geschichte Lage stillgelegt Ablaufberg wikipedia"
+ ],
+ "researched": "2026-12-28"
+}

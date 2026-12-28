@@ -1,0 +1,113 @@
+{
+ "name": "Magirus-Werke, Werk III (Klöckner-Humboldt-Deutz AG)",
+ "what": "Magirus war plant that the guide placed in Neu-Ulm; later sources put Works III in Magirusstraße in Ulm.",
+ "short": "The guide believed that a third Magirus plant in Neu-Ulm built armoured vehicles. The city archive and a study of the camps place Works III in Ulm itself, in Magirusstraße. Magirus also had three halls and a timber yard in Neu-Ulm, badly damaged in March 1945.",
+ "long": "The British guide of 1944 describes a large new Magirus plant in Neu-Ulm on the right bank of the Danube, said to build half-tracks and, soon, tanks [1]. Later sources correct the place. The city archive says that Works II and III arose on the land at Blaubeurer Straße that Magirus bought in 1913 [2]. An encyclopedia of the camps puts Works III in Magirusstraße, in Ulm [4].\n\nMagirus did have a site across the river: three halls and the timber yard in Neu-Ulm were badly damaged in the raids of 1 and 4 March 1945 [4]. The guide may have mixed up the two.\n\nThe tracked vehicle was the Raupenschlepper Ost, built in Ulm from February 1943, and not a tank. The firm also made parts for the one-man submarine Biber in a large hall. About 2,000 foreign workers were used from 1942 [4].\n\nThe raid of 17 December 1944 did great damage to Works II and III, and by early March 1945 the factory was almost completely destroyed [4]. Anyone looking for ordnance should therefore consider both places: Magirusstraße in Ulm and the halls in Neu-Ulm, whose exact site was not found.",
+ "attacks": [
+  {
+   "date": "1944-12-17",
+   "text": "RAF raid: great destruction in Works II and III.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "date": "1945-03-04",
+   "text": "Raids of 1 and 4 March: three Magirus halls and the timber yard in Neu-Ulm badly damaged.",
+   "sources": [
+    4
+   ]
+  }
+ ],
+ "position": {
+  "lat": 48.396547,
+  "lon": 9.964718,
+  "plusMinusM": 700,
+  "confidence": "low",
+  "confidencePct": 55,
+  "basis": "street",
+  "why": "Two later sources place Works III in Magirusstraße or beside it. The point is the power plant at Magirusstraße 21, a neighbour in the same street, not the works. The guide means a plant in Neu-Ulm, so it may be another site.",
+  "sources": [
+   3,
+   4,
+   5
+  ]
+ },
+ "disagreements": [
+  "The guide places Works III in Neu-Ulm; the encyclopedia names Magirusstraße and the city archive the land at Blaubeurer Straße, both in Ulm.",
+  "The guide expected tank production; the encyclopedia names a tracked tractor."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 685",
+   "supports": "Supposed plant in Neu-Ulm and its products",
+   "page": "685"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Stadtentwicklung Ulms 1900 bis 1939",
+   "publisher": "Stadtarchiv Ulm",
+   "origin": "Stadtarchiv Ulm, Stadtentwicklung",
+   "url": "https://stadtarchiv.ulm.de/-/media/archiv/downloads/ugin/stadtentwicklung/19001939.pdf",
+   "supports": "Works III on the land at Blaubeurer Straße",
+   "claims": {
+    "place": "Ulm, Blaubeurer Straße"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Bebauungsplan Wärmespeicher Heizkraftwerk Magirusstraße, Begründung (25 September 2023)",
+   "publisher": "Stadt Ulm",
+   "origin": "City planning office Ulm",
+   "url": "https://ulm.de/-/media/ulm/sub/sub-i/downloads/bplaene-rechtskraeftig/bebauungsplan-waermespeicher-heizkraftwerk-magirusstrasse/anlage-4---begrndung.pdf",
+   "supports": "Address of the power plant in Magirusstraße",
+   "claims": {
+    "place": "Ulm, Magirusstraße 21"
+   },
+   "page": "3"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Ulm (Magirus-Deutz AG), Encyclopedia of Camps and Ghettos 1933-1945, vol. I (Sabine Schalm)",
+   "publisher": "United States Holocaust Memorial Museum",
+   "origin": "USHMM Encyclopedia",
+   "url": "https://muse.jhu.edu/document/1661",
+   "supports": "Works III in Magirusstraße, halls in Neu-Ulm, production, damage",
+   "claims": {
+    "date": "1944-12-17",
+    "place": "Ulm, Blaubeurer Straße 179 and Magirusstraße",
+    "target": "Magirus-Deutz Works II and III"
+   },
+   "page": "554-555"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Ulm power station",
+   "publisher": "Global Energy Monitor wiki",
+   "origin": "Global Energy Monitor",
+   "url": "https://gem.wiki/Ulm_power_station",
+   "supports": "Coordinates of the plant at Magirusstraße 21",
+   "claims": {
+    "place": "Ulm",
+    "lat": 48.396547,
+    "lon": 9.964718
+   }
+  }
+ ],
+ "rating": "disputed",
+ "why": "Sources contradict each other on the place: Neu-Ulm in the guide, Magirusstraße in Ulm in later works.",
+ "searched": [
+  "Magirus Ulm Werk I Schillerstraße Werk II Blaubeurer Straße Werk III Neu-Ulm Geschichte Zweiter Weltkrieg Zwangsarbeiter Bombenangriff",
+  "Stadtregal Ulm Magirusstraße ehemaliges Magirus Werk III Fabrikhallen Umnutzung Geschichte Blautalcenter Werk II Blaubeurer Straße"
+ ],
+ "researched": "2026-12-28"
+}

@@ -1,0 +1,84 @@
+{
+ "name": "Pflugfabrik Gebrüder Eberhardt, Ulm",
+ "what": "Plough factory, one of the big Ulm firms; the city archive says it made mostly war goods until 1945.",
+ "period": "1854 to 1980",
+ "today": "The villa of the owners belongs to the University of Ulm; the present use of the factory ground was not found.",
+ "short": "The plough factory of the Eberhardt brothers stood in the east of the town from 1880. It made mostly armaments goods until 1945. Allied raids on 1 and 4 March 1945 destroyed the works. It was rebuilt and closed after insolvency in 1980.",
+ "long": "The firm began in 1854 as a workshop in Deinselsgasse. In 1880 the brothers bought land in the east of the town, in what is now the Friedrichsau, and built two three-storey factory buildings and a house [4]. The city archive gives the same date for the move to the Oststadt [3]. Around 1880 it made about 30,000 ploughs a year [4].\n\nThe guide of 1944 names Seestraße in the north-eastern quarter and believed that the firm worked for Magirus [1]. The city archive counts it among the large firms that produced mostly armaments goods until 1945 [2]. The products are not named.\n\nThe raids of 1 and 4 March 1945 destroyed the works, according to a history published by the University of Ulm [4]. That gives two exact days for this site, which is rare for Ulm firms.\n\nIn 1951 the factory again had 1,500 workers and half of its output from before the war. It filed for composition on 10 March 1980 and all staff were dismissed. The villa of 1903 at Heidenheimer Straße 80 now belongs to the university [4].",
+ "attacks": [
+  {
+   "date": "1945-03-01",
+   "text": "Allied raid: with the raid of 4 March it destroyed the Ulm works.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "date": "1945-03-04",
+   "text": "Second raid; the works was destroyed.",
+   "sources": [
+    4
+   ]
+  }
+ ],
+ "positionNote": "The works lay in the Oststadt by the Friedrichsau; the guide names Seestraße, and the villa stands at Heidenheimer Straße 80. No page opened gives coordinates for any of them.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 686",
+   "supports": "Street, quarter and supposed work for Magirus",
+   "page": "686"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Ulm im ersten Nachkriegsjahrzehnt: Wirtschaft und Bevölkerung",
+   "publisher": "Stadtarchiv Ulm",
+   "origin": "Stadtarchiv Ulm, Nachkriegsjahrzehnt",
+   "url": "https://stadtarchiv.ulm.de/-/media/archiv/downloads/ugin/nachkrieg/wirtschaft-bevoelkerung.pdf",
+   "supports": "War production of the large Ulm firms until 1945",
+   "claims": {
+    "place": "Ulm"
+   },
+   "page": "2"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Stadtentwicklung Ulms 1802 bis 1899",
+   "publisher": "Stadtarchiv Ulm",
+   "origin": "Stadtarchiv Ulm, Stadtentwicklung",
+   "url": "https://stadtarchiv.ulm.de/-/media/archiv/downloads/ugin/stadtentwicklung/18021899.pdf",
+   "supports": "Move to the Oststadt in 1880",
+   "claims": {
+    "place": "Ulm Oststadt"
+   },
+   "page": "31-41"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Villa Eberhardt: Information Pflugfabrik",
+   "publisher": "Universität Ulm",
+   "origin": "Universität Ulm, Villa Eberhardt",
+   "url": "https://www.uni-ulm.de/fileadmin/website_uni_ulm/zuv/zuv.dezVI/%C3%B6ffentlich/v-1/Villa_Eberhardt/VillaEberhardt_Information_Pflugfabrik.pdf",
+   "supports": "History, destruction in March 1945 and closure",
+   "claims": {
+    "place": "Ulm, Friedrichsau",
+    "date": "1945-03-04",
+    "target": "Eberhardt plough factory"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "City archive and university history agree on the firm; the destruction rests on the latter.",
+ "searched": [
+  "Ulm Industriegeschichte Kässbohrer Eberhardt Pflugfabrik Schraubenfabrik Steiger & Deschler Gebrüder Braun Dachpappenfabrik Blaubeurer Straße Söflingen Krieg zerstört"
+ ],
+ "researched": "2026-12-28"
+}

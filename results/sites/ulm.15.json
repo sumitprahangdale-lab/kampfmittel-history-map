@@ -1,0 +1,52 @@
+{
+ "name": "Steiger & Deschler, Spinnerei und Weberei, Ulm-Söflingen",
+ "what": "Cotton and rayon spinning and weaving mill south of Magirus Works II; the guide mentions reports of takeovers by Magirus.",
+ "short": "A cotton and rayon mill in Söflinger Straße, just south of Magirus Works II. The guide says that small textile works in Ulm had been taken over by Magirus, according to ground reports. No local source on the mill's war years could be opened.",
+ "long": "The British guide of 1944 places the spinning and weaving mills of Steiger & Deschler in Söflinger Straße, immediately south of the Magirus works in Blaubeurer Straße. It adds that several other small textile works in the town, which made knitwear, shirts and hosiery, had all been taken over by Magirus according to reports from the ground [1]. It is not quite clear whether that included this mill.\n\nMagirus Works II lay between Blaubeurer Straße and the Blau and on the far side of the river [1][2]. That fits a mill between the Blau and Söflinger Straße.\n\nTwo papers on local history that may describe the mill refused access, and no page opened names the firm. No attack on the mill by name was found. Its neighbour Magirus was badly damaged from December 1944 on, so damage here is possible but not proved.",
+ "attacks": [],
+ "position": {
+  "lat": 48.39517,
+  "lon": 9.96882,
+  "plusMinusM": 900,
+  "confidence": "medium",
+  "confidencePct": 58,
+  "basis": "street",
+  "why": "The guide names Söflinger Straße. The point is the middle of that street in the KAMI street table (OpenStreetMap). The mill lay south of Magirus Works II, so probably west of this point; the plus/minus allows for that.",
+  "sources": [
+   1
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 687",
+   "supports": "Products, street and place south of Magirus",
+   "page": "687"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Überblick zur Auswertung der Archivunterlagen, Blaubeurer Straße 95 (Anlage 11)",
+   "publisher": "Stadt Ulm, Umweltamt",
+   "origin": "Umweltamt Ulm, site file 00374",
+   "url": "https://www.ulm.de/-/media/ulm/sub/sub-i/downloads/bplaene-auslegung/vorhabenbezogener-bebauungsplan-blauquartier---bauabschnitt-ost/anlage-11_auslegung-164-46_bodengutachten---auswertung-archiv.pdf",
+   "supports": "Address of the neighbouring Magirus Works II",
+   "claims": {
+    "place": "Ulm, Blaubeurer Straße 95",
+    "target": "Magirus Works II"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the guide describes the mill.",
+ "searched": [
+  "Ulm Industriegeschichte Kässbohrer Eberhardt Pflugfabrik Schraubenfabrik Steiger & Deschler Gebrüder Braun Dachpappenfabrik Blaubeurer Straße Söflingen Krieg zerstört",
+  "Steiger & Deschler Weberei Söflingen Ulm Söflinger Straße Fabrikgebäude Kulturdenkmal Geschichte"
+ ],
+ "researched": "2026-12-28"
+}

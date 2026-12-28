@@ -1,0 +1,108 @@
+{
+ "name": "Magirus-Werke Ulm, Werk I (Klöckner-Humboldt-Deutz AG)",
+ "what": "Oldest large Magirus works, in Schillerstraße; the guide believed it still made mainly fire engines and equipment.",
+ "period": "from 1886",
+ "short": "Magirus moved to Schillerstraße in 1886. The firm became part of Klöckner-Humboldt-Deutz in the 1930s and made mostly war goods. The guide thought Works I still built fire engines. No source found says how this works itself was damaged.",
+ "long": "Magirus moved to Schillerstraße in 1886, after earlier sites in Hirschstraße and on the Promenade [3]. In the mid-1930s the firm became part of Klöckner-Humboldt-Deutz [1][5]. The guide of 1944 places Works I in Schillerstraße, close to the railway bridge over the Danube, and thought that Works I and II still built mainly fire engines [1].\n\nThe city archive counts the firm among those that produced mostly armaments until 1945 [2]. For the company as a whole, an encyclopedia of the camps reports about 2,000 foreign workers from 1942, tracked tractors from February 1943 and parts for one-man submarines. These details concern Works II and III [5].\n\nTHOR names the Magirus works as target on 13 September 1944 and 4 March 1945 but not which one [4]; US chronologies call the September target an ammunition dump. The encyclopedia puts the great damage at Works II and III [5].\n\nA photograph of April 1949 shows Schillerstraße at Galgenbergweg, opposite the former Magirus building [2].",
+ "attacks": [],
+ "position": {
+  "lat": 48.4,
+  "lon": 9.98333,
+  "plusMinusM": 1000,
+  "confidence": "medium",
+  "confidencePct": 60,
+  "basis": "district",
+  "why": "The guide puts the works in Schillerstraße near the railway bridge over the Danube, just south of the main station. The point is the station, from the Wikipedia copy, not the works.",
+  "sources": [
+   1,
+   6
+  ]
+ },
+ "disagreements": [
+  "THOR names the Magirus works as target on 13 September 1944; US chronologies name an ammunition dump at Ulm."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 685",
+   "supports": "Street, place near the bridge and supposed products",
+   "page": "685"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Ulm im ersten Nachkriegsjahrzehnt: Wirtschaft und Bevölkerung",
+   "publisher": "Stadtarchiv Ulm",
+   "origin": "Stadtarchiv Ulm, Nachkriegsjahrzehnt",
+   "url": "https://stadtarchiv.ulm.de/-/media/archiv/downloads/ugin/nachkrieg/wirtschaft-bevoelkerung.pdf",
+   "supports": "War production; former Magirus building in Schillerstraße in 1949",
+   "claims": {
+    "place": "Ulm, Schillerstraße at Galgenbergweg"
+   },
+   "page": "2, 17"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Stadtentwicklung Ulms 1802 bis 1899",
+   "publisher": "Stadtarchiv Ulm",
+   "origin": "Stadtarchiv Ulm, Stadtentwicklung",
+   "url": "https://stadtarchiv.ulm.de/-/media/archiv/downloads/ugin/stadtentwicklung/18021899.pdf",
+   "supports": "Move to Schillerstraße in 1886",
+   "claims": {
+    "place": "Ulm, Schillerstraße"
+   },
+   "page": "31-35"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-04-10303",
+   "supports": "Magirus works as target on 4 March 1945"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Ulm (Magirus-Deutz AG), Encyclopedia of Camps and Ghettos 1933-1945, vol. I (Sabine Schalm)",
+   "publisher": "United States Holocaust Memorial Museum",
+   "origin": "USHMM Encyclopedia",
+   "url": "https://muse.jhu.edu/document/1661",
+   "supports": "War production, forced labour, camp and bomb damage",
+   "claims": {
+    "date": "1944-12-17",
+    "place": "Ulm, Blaubeurer Straße 179 and Magirusstraße",
+    "target": "Magirus-Deutz Works II and III"
+   },
+   "page": "554-555"
+  },
+  {
+   "n": 6,
+   "tier": "D",
+   "title": "Ulm Hauptbahnhof",
+   "publisher": "Wikiwand (German Wikipedia)",
+   "origin": "Wikipedia",
+   "url": "https://wikiwand.com/de/articles/Ulm_Hbf",
+   "supports": "Yards, raids and coordinates of the station",
+   "claims": {
+    "date": "1944-12-17",
+    "place": "Ulm Hauptbahnhof",
+    "lat": 48.4,
+    "lon": 9.98333,
+    "target": "railway installations"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "City archive and guide agree on the street; damage to this works is not documented.",
+ "searched": [
+  "Magirus Ulm Werk I Schillerstraße Werk II Blaubeurer Straße Werk III Neu-Ulm Geschichte Zweiter Weltkrieg Zwangsarbeiter Bombenangriff"
+ ],
+ "researched": "2026-12-28"
+}

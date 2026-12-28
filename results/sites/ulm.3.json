@@ -1,0 +1,55 @@
+{
+ "name": "Eisenbahnwerkstätten Ulm (railway repair shops)",
+ "what": "Railway workshops at the eastern end of the marshalling yard that repaired goods wagons and other rolling stock.",
+ "short": "The guide describes repair shops for goods wagons at the eastern end of the marshalling yard. No local history of the shops was found. A later article mentions a locomotive depot in the wedge between the Stuttgart and Sigmaringen lines.",
+ "long": "The British guide of 1944 is the main source. It places the repair shops at the eastern end of the marshalling yards and believed that they repaired goods wagons and other stock. It also passes on a report that they had been much enlarged and were to build rolling stock from the winter of 1942 to 1943 [1]. No later source opened confirms that.\n\nThe Wikipedia article on the main station places the locomotive depot in the northern wedge between the line to Stuttgart and the line to Sigmaringen [2]. That is close to the place the guide describes, but a locomotive depot is not the same as a wagon repair shop, so the two may be different facilities.\n\nThe same article says that all tracks and the outbuildings of the station were destroyed on 17 December 1944 and that the raid of 19 April 1945 ended traffic [2]. It does not name the workshops, so no attack is listed for this site.",
+ "attacks": [],
+ "position": {
+  "lat": 48.4,
+  "lon": 9.98333,
+  "plusMinusM": 1200,
+  "confidence": "low",
+  "confidencePct": 45,
+  "basis": "district",
+  "why": "The guide puts the shops at the eastern end of the yard, which is the side of the main station. The point is the station itself, from the Wikipedia copy, not the shops.",
+  "sources": [
+   1,
+   2
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 683",
+   "supports": "Place, task and reported extension",
+   "page": "683"
+  },
+  {
+   "n": 2,
+   "tier": "D",
+   "title": "Ulm Hauptbahnhof",
+   "publisher": "Wikiwand (German Wikipedia)",
+   "origin": "Wikipedia",
+   "url": "https://wikiwand.com/de/articles/Ulm_Hbf",
+   "supports": "Yards, raids and coordinates of the station",
+   "claims": {
+    "date": "1944-12-17",
+    "place": "Ulm Hauptbahnhof",
+    "lat": 48.4,
+    "lon": 9.98333,
+    "target": "railway installations"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the guide describes the shops; a wiki names a depot near by.",
+ "searched": [
+  "Ulm Rangierbahnhof Söflingen Güterbahnhof Eisenbahnausbesserungswerk Ulm Geschichte Bahnbetriebswerk 1944 1945 zerstört"
+ ],
+ "researched": "2026-12-28"
+}

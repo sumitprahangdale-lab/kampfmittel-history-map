@@ -1,0 +1,89 @@
+{
+ "name": "Badische Maschinenfabrik und Eisengießerei vorm. G. Sebold und Sebold & Neff AG, Durlach",
+ "what": "Machine works and foundry in Durlach that made foundry, tanning and match-making machines; the guide names no arms production.",
+ "period": "1855 to 1978 (foundry)",
+ "short": "A Durlach engineering works founded in 1855 by Johann Georg Sebold. It built machines for foundries, tanneries and match factories. The company put its war damage at about 30 percent. The foundry made its last casting in 1978.",
+ "long": "Johann Georg Sebold founded the works in Durlach in 1855 and added a foundry in 1872. He sold it in 1880, and in 1885 it became a joint-stock company [4][5]. It made machines for foundries, tanneries and match factories [3][4].\n\nThe British guide of 1944 gives some 800 workers before the war. It places the works east of Durlach station and close to Gritzner-Kayser [1]. It names no arms, and no page opened in this run says what the firm made during the war.\n\nA company handbook printed about 1949 reports that the firm itself estimated its war damage at about 30 percent in 1945 [3]. No source gives the day of the hits. The heaviest high-explosive raid on Karlsruhe, on 4 December 1944, began over Durlach according to the city chronicle, but the chronicle does not name this works [2].\n\nIn 1958 the company bought a former railway repair works, and about 1960 it had some 1,200 staff [4]. The foundry made its last casting on 30 September 1978 [5].",
+ "attacks": [],
+ "position": {
+  "lat": 49.0047,
+  "lon": 8.471,
+  "plusMinusM": 1200,
+  "confidence": "medium",
+  "confidencePct": 62,
+  "basis": "district",
+  "why": "The guide places the works east of Durlach station. The point is Durlach in the KAMI gazetteer. No street was found, so the plus/minus covers the area around the station.",
+  "sources": [
+   1
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 380",
+   "supports": "Products, workforce and place east of the station",
+   "page": "380"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Karlsruher Stadtchronik, 1940 to 1949",
+   "publisher": "Stadt Karlsruhe",
+   "origin": "Karlsruher Stadtchronik",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/epoche.php?suchstring=194",
+   "supports": "Raid of 4 December 1944 began over Durlach",
+   "claims": {
+    "date": "1944-12-04",
+    "place": "Durlach, Weststadt and Mühlburg"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Handbuch der deutschen Aktien-Gesellschaften, about 1949: Badische Maschinenfabrik",
+   "publisher": "Hoppenstedt, digitised by Universitätsbibliothek Mannheim",
+   "origin": "Handbuch der deutschen Aktien-Gesellschaften",
+   "url": "https://digi.bib.uni-mannheim.de/~jkamlah/Handbuch_dt_AG_old/Auflage_25-45/1006345701_194900502/pdf/1006345701_0085.pdf",
+   "supports": "Name, products and war damage",
+   "claims": {
+    "place": "Karlsruhe-Durlach"
+   },
+   "page": "665"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Alteingesessene Karlsruher Firmen (about 1960)",
+   "publisher": "Badische Landesbibliothek, digital collection",
+   "origin": "Alteingesessene Karlsruher Firmen",
+   "url": "https://digital.blb-karlsruhe.de/download/pdf/952805.pdf",
+   "supports": "History, products and staff about 1960",
+   "claims": {
+    "place": "Karlsruhe-Durlach"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "BMD: Gedenkplatte letzter Guss",
+   "publisher": "Pfinzgaumuseum, museum-digital",
+   "origin": "Pfinzgaumuseum",
+   "url": "https://bawue.museum-digital.de/pdf/object/1519.pdf?lang=de",
+   "supports": "Founding, company form and last casting",
+   "claims": {
+    "place": "Durlach"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide, a company handbook and a museum agree on the works; the war years stay thin.",
+ "searched": [
+  "Badische Maschinenfabrik vorm. G. Sebold Durlach Werk Geschichte Straße Fabrikgebäude Zweiter Weltkrieg Kulturdenkmal"
+ ],
+ "researched": "2026-12-28"
+}

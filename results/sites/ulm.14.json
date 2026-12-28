@@ -1,0 +1,67 @@
+{
+ "name": "Gebr. Braun, Dachpappenfabrik, Ulm",
+ "what": "Maker of roofing felt and bitumen products beside Magirus Works II; reported to have been taken over by Magirus.",
+ "short": "A roofing felt and bitumen factory in Blaubeurer Straße, next to Magirus Works II on its north-eastern side. The guide passes on a report that Magirus had taken it over. No local source on the firm or its damage was found.",
+ "long": "The British guide of 1944 is the only source found. It says that Gebr. Braun made roofing felt and bitumen products, that the works lay next to the Magirus plant in Blaubeurer Straße on its north-eastern side, and that Magirus was reported to have taken it over [1].\n\nThe Magirus plant meant here is Works II. Its northern part stood at Blaubeurer Straße 95, between the street and the Blau, where the Blautal-Center was built in the 1990s [2]. The guide also mentions other small factories around the Magirus site, among them saw mills and a fertiliser factory [1].\n\nThe search found no page that names the firm in the war years or after it, and no attack on this works by name. A store of roofing felt and bitumen would have burned easily, but no source reports a fire here. The site should be seen together with the neighbouring Magirus works, which was badly damaged from December 1944 on.",
+ "attacks": [],
+ "position": {
+  "lat": 48.3997,
+  "lon": 9.96109,
+  "plusMinusM": 1000,
+  "confidence": "medium",
+  "confidencePct": 58,
+  "basis": "district",
+  "why": "The guide puts the works next to Magirus Works II on its north-eastern side. The point is Works II (Blautal-Center, coordinates from Wikimedia Commons), not the felt factory.",
+  "sources": [
+   1,
+   2,
+   3
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 686",
+   "supports": "Products, place beside Magirus and reported takeover",
+   "page": "686"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Überblick zur Auswertung der Archivunterlagen, Blaubeurer Straße 95 (Anlage 11)",
+   "publisher": "Stadt Ulm, Umweltamt",
+   "origin": "Umweltamt Ulm, site file 00374",
+   "url": "https://www.ulm.de/-/media/ulm/sub/sub-i/downloads/bplaene-auslegung/vorhabenbezogener-bebauungsplan-blauquartier---bauabschnitt-ost/anlage-11_auslegung-164-46_bodengutachten---auswertung-archiv.pdf",
+   "supports": "Address of the neighbouring Magirus Works II",
+   "claims": {
+    "place": "Ulm, Blaubeurer Straße 95",
+    "target": "Magirus Works II"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Category: Blautal-Center",
+   "publisher": "Wikimedia Commons (OsmAnd mirror)",
+   "origin": "Wikimedia Commons",
+   "url": "https://download.osmand.net/wiki/Category:Blautal-Center",
+   "supports": "Coordinates of the centre built on the site",
+   "claims": {
+    "place": "Blautal-Center, Ulm",
+    "lat": 48.3997,
+    "lon": 9.96109
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the guide describes the firm.",
+ "searched": [
+  "Ulm Industriegeschichte Kässbohrer Eberhardt Pflugfabrik Schraubenfabrik Steiger & Deschler Gebrüder Braun Dachpappenfabrik Blaubeurer Straße Söflingen Krieg zerstört"
+ ],
+ "researched": "2026-12-28"
+}

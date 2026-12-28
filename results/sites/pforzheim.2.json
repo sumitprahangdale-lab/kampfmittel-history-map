@@ -1,0 +1,56 @@
+{
+ "name": "Heimerle & Meule KG, Gold- und Silberscheideanstalt, Pforzheim",
+ "what": "Gold and silver refinery, one of the two largest in Pforzheim according to the guide.",
+ "nameToday": "Heimerle + Meule GmbH",
+ "period": "since 1845",
+ "today": "The company is now at Dennigstraße 16; the present use of the old site was not found.",
+ "short": "A gold and silver refinery founded in Pforzheim in 1845, by its own account the oldest in Germany. The guide lists it in Östliche Karl-Friedrich-Straße. The firm is now in Dennigstraße. Its war years and damage are not described in the pages found.",
+ "long": "The firm says that it was founded in Pforzheim in 1845 and that it is the oldest gold and silver refinery in Germany [3]. The British guide of 1944 names it as a limited partnership in Östliche Karl-Friedrich-Straße and as one of the two largest refineries in the town, beside the Allgemeine Gold- und Silberscheideanstalt [1].\n\nNo page opened says what it made for the war or whether the works was hit. An article on the town's industry reports that some firms in the jewellery and watch trade had to make fuze parts or other war equipment, without naming any. It also says that the raid of 23 February 1945 reduced town and industry almost completely to rubble [2]. Damage to this works is therefore likely but not proved.\n\nToday the company, Heimerle + Meule GmbH, has its address at Dennigstraße 16 [3]. That is not the street of 1944, so the sign must not be moved there.",
+ "attacks": [],
+ "positionNote": "The guide names Östliche Karl-Friedrich-Straße without a number. No page opened gives a number or coordinates; the present address in Dennigstraße is a later site.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 546",
+   "supports": "Street and rank among the refineries",
+   "page": "546"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Die Pforzheimer Schmuck- und Uhrenindustrie im Wandel der Zeit (Eduard Vinaricky)",
+   "publisher": "Badische Heimat 4/2017",
+   "origin": "Badische Heimat, Vinaricky 2017",
+   "url": "https://regionalia.blb-karlsruhe.de/files/16093/BLB_Vinaricky_Uhrenindustrie.pdf",
+   "supports": "Fuze parts made by some Pforzheim firms; destruction of the industry",
+   "claims": {
+    "date": "1945-02-23",
+    "place": "Pforzheim"
+   },
+   "page": "495-497"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Heimerle + Meule GmbH, company profile",
+   "publisher": "Environmental Expert",
+   "origin": "Heimerle + Meule company",
+   "url": "https://www.environmental-expert.com/companies/heimerle-meule-gmbh-47423",
+   "supports": "Founding year and present address",
+   "claims": {
+    "place": "Pforzheim, Dennigstraße 16"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "The firm is certain, but its war years rest on the guide alone.",
+ "searched": [
+  "Heimerle + Meule Pforzheim Geschichte 1845 Östliche Karl-Friedrich-Straße Zweiter Weltkrieg zerstört Dennigstraße"
+ ],
+ "researched": "2026-12-28"
+}

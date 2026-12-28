@@ -1,0 +1,79 @@
+{
+ "name": "Wieland-Werke AG, Werk Ulm",
+ "what": "Brass and copper works that rolled and cast metal; city archive says it made mostly war goods until 1945.",
+ "period": "since 1820",
+ "short": "A metal works founded in Ulm by Philipp Jakob Wieland in 1820. It made mostly armaments goods until 1945, when bombs destroyed most of the Ulm plant. The British guide thought it supplied light alloy parts to the aircraft industry.",
+ "long": "Philipp Jakob Wieland began with a foundry in Rosengasse in 1820. The city archive lists later sites, among them one in front of the Zundeltor from 1859 and Vöhringen from 1864 [3]. The firm became Wieland-Werke AG in 1919 [4].\n\nThe guide of 1944 places the works in Wielandstraße, east of the central area, and names copper and brass rolling mills, bearing alloys and light alloy parts for aircraft. It believed that some 3,000 people worked there [1]. The city archive confirms the war work in general: until 1945 Wieland was one of the large Ulm firms that produced mostly armaments goods, and in May 1945 only a fraction of the staff was left [2].\n\nThe Ulm plant was largely destroyed by bombs in 1945, according to a Wikipedia copy that gives no day [4]. The large raids of 1 and 4 March 1945 would fit, but no source opened links them to this works.",
+ "attacks": [],
+ "position": {
+  "lat": 48.40791,
+  "lon": 10.00671,
+  "plusMinusM": 700,
+  "confidence": "medium",
+  "confidencePct": 55,
+  "basis": "street",
+  "why": "The guide names Wielandstraße, east of the centre. The point is the middle of that street in the KAMI street table (OpenStreetMap). No second source confirms the street for the war years.",
+  "sources": [
+   1
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 684",
+   "supports": "Street, products and workforce",
+   "page": "684"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Ulm im ersten Nachkriegsjahrzehnt: Wirtschaft und Bevölkerung",
+   "publisher": "Stadtarchiv Ulm",
+   "origin": "Stadtarchiv Ulm, Nachkriegsjahrzehnt",
+   "url": "https://stadtarchiv.ulm.de/-/media/archiv/downloads/ugin/nachkrieg/wirtschaft-bevoelkerung.pdf",
+   "supports": "War production of the large Ulm firms until 1945",
+   "claims": {
+    "place": "Ulm"
+   },
+   "page": "2"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Stadtentwicklung Ulms 1802 bis 1899",
+   "publisher": "Stadtarchiv Ulm",
+   "origin": "Stadtarchiv Ulm, Stadtentwicklung",
+   "url": "https://stadtarchiv.ulm.de/-/media/archiv/downloads/ugin/stadtentwicklung/18021899.pdf",
+   "supports": "Sites of the firm from 1820 to 1864",
+   "claims": {
+    "place": "Ulm"
+   },
+   "page": "31-41"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Wieland Group",
+   "publisher": "Wikiwand (Wikipedia)",
+   "origin": "Wikipedia",
+   "url": "https://www.wikiwand.com/en/articles/Wieland_Group",
+   "supports": "Company form and destruction in 1945",
+   "claims": {
+    "place": "Ulm",
+    "target": "Wieland works"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The city archive confirms the works and its war production; damage rests on a weak source.",
+ "searched": [
+  "Wieland-Werke Ulm Olgastraße Werk Geschichte Zweiter Weltkrieg Vöhringen Zwangsarbeiter 1944 zerstört Standort Graf-Arco-Straße",
+  "Wieland-Werke Ulm Werk Oststadt Olgastraße Wielandstraße Mess- und Walzwerk 1945 Bomben zerstört Neubau Donautal Gelände Geschichte Stadtarchiv"
+ ],
+ "researched": "2026-12-28"
+}

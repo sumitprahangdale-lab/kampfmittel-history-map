@@ -1,0 +1,83 @@
+{
+ "name": "Dampfkraftwerk Ulm (Oberschwäbische Elektrizitätswerke)",
+ "what": "Steam power station in the Weststadt near the Blau that fed Ulm and exchanged power with the grid.",
+ "nameToday": "Heizkraftwerk Magirusstraße",
+ "period": "since 1909 or 1910",
+ "today": "District heating plant with biomass units; a large heat store is planned.",
+ "short": "The town's steam power station in the Weststadt dates from 1909 or 1910 and was sold to the Oberschwäbische Elektrizitätswerke in 1918. No raid on it was found by name. A district heating plant still works on the site in Magirusstraße and Einsteinstraße.",
+ "long": "A steam power station was built in the Weststadt before the First World War. The city archive names it at Bleicher Walk from 1909 and says that it was sold in 1918 to the Oberschwäbische Elektrizitätswerke [3]. A city plan of 2023 says that the first steam power station was built in Einsteinstraße in 1910 [2]. We read both as the same plant.\n\nThe guide of 1944 agrees with the owner and places the station on the river Blau. It believed that capacity had grown from 25 to 60 megawatts and describes a 55 kV line to Herbertingen, used mainly to bring power in [1].\n\nNo source opened names damage to the power station. The Magirus works in the same street was badly damaged in the raids of 1944 and 1945, but that says nothing certain about this plant.\n\nThe site stayed in use: it burned coal, gas and oil until the 1990s, and biomass units followed in 2004 and 2013. Its address is Magirusstraße 21 and Einsteinstraße 20 [2].",
+ "attacks": [],
+ "position": {
+  "lat": 48.396547,
+  "lon": 9.964718,
+  "plusMinusM": 300,
+  "confidence": "high",
+  "confidencePct": 84,
+  "basis": "coordinates",
+  "why": "Global Energy Monitor prints these coordinates as exact for the district heating plant in Ulm. The city plan gives the address and says that the first steam plant of 1910 stood in the adjoining Einsteinstraße. The plus/minus allows for old and new buildings.",
+  "sources": [
+   2,
+   4
+  ]
+ },
+ "disagreements": [
+  "The city archive gives 1909 and Bleicher Walk, the city plan 1910 and Einsteinstraße."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 684",
+   "supports": "Owner, river, capacity and grid",
+   "page": "684"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Bebauungsplan Wärmespeicher Heizkraftwerk Magirusstraße, Begründung (25 September 2023)",
+   "publisher": "Stadt Ulm",
+   "origin": "City planning office Ulm",
+   "url": "https://ulm.de/-/media/ulm/sub/sub-i/downloads/bplaene-rechtskraeftig/bebauungsplan-waermespeicher-heizkraftwerk-magirusstrasse/anlage-4---begrndung.pdf",
+   "supports": "Address, first plant of 1910 and later use",
+   "claims": {
+    "place": "Ulm, Magirusstraße 21 and Einsteinstraße 20"
+   },
+   "page": "3-4"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Stadtentwicklung Ulms 1900 bis 1939",
+   "publisher": "Stadtarchiv Ulm",
+   "origin": "Stadtarchiv Ulm, Stadtentwicklung",
+   "url": "https://stadtarchiv.ulm.de/-/media/archiv/downloads/ugin/stadtentwicklung/19001939.pdf",
+   "supports": "Steam plant at Bleicher Walk from 1909, sale in 1918",
+   "claims": {
+    "place": "Ulm, Bleicher Walk"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Ulm power station",
+   "publisher": "Global Energy Monitor wiki",
+   "origin": "Global Energy Monitor",
+   "url": "https://gem.wiki/Ulm_power_station",
+   "supports": "Coordinates marked as exact",
+   "claims": {
+    "place": "Ulm",
+    "lat": 48.396547,
+    "lon": 9.964718
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "City plan, city archive and guide agree on the plant and its owner.",
+ "searched": [
+  "Ulm Gaswerk Elektrizitätswerk Dampfkraftwerk an der Blau Geschichte Stadtwerke Ulm Weststadt Standort Straße EVS OEW Kraftwerk"
+ ],
+ "researched": "2026-12-28"
+}

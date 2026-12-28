@@ -1,0 +1,76 @@
+{
+ "name": "Weber & Aeschbach, Uhrenfabrik (Arctos), Pforzheim",
+ "what": "Watch factory in Museumstraße; the guide says the town's watch makers mainly did military work and fuzes.",
+ "short": "A Pforzheim watch maker known for the brand Arctos. The guide lists it in Museumstraße among many small firms that made watches, clockwork and fuzes for the forces. Museum records show that it still made watches in the 1970s.",
+ "long": "The British guide of 1944 lists Weber & Aeschbach in Museumstraße as one example of the many watch makers in Pforzheim, most of them small. It says that these works were mainly making watches, clockwork and safety fuzes for military needs [1]. That is a statement about the whole group, not proof for this firm.\n\nAn article on the town's industry supports the general picture: some firms were obliged in the war years to make fuze parts or other war equipment. It names no firm [2].\n\nThe raid of 23 February 1945 reduced town and industry almost completely to rubble [2]. No page opened says what happened to the building in Museumstraße.\n\nThe firm survived the war. The German Clock Museum holds an Arctos wristwatch of about 1970 made by Weber und Aeschbach in Pforzheim, and prototypes of quartz watches from 1972 [3][4].",
+ "attacks": [],
+ "position": {
+  "lat": 48.89263,
+  "lon": 8.69718,
+  "plusMinusM": 350,
+  "confidence": "medium",
+  "confidencePct": 66,
+  "basis": "street",
+  "why": "The guide names Museumstraße. The point is the middle of that street in the KAMI street table (OpenStreetMap). No second source confirms the street or gives a number.",
+  "sources": [
+   1
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 547",
+   "supports": "Street and military work of the watch makers",
+   "page": "547"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Die Pforzheimer Schmuck- und Uhrenindustrie im Wandel der Zeit (Eduard Vinaricky)",
+   "publisher": "Badische Heimat 4/2017",
+   "origin": "Badische Heimat, Vinaricky 2017",
+   "url": "https://regionalia.blb-karlsruhe.de/files/16093/BLB_Vinaricky_Uhrenindustrie.pdf",
+   "supports": "Fuze parts made by some Pforzheim firms; destruction of the industry",
+   "claims": {
+    "date": "1945-02-23",
+    "place": "Pforzheim"
+   },
+   "page": "495-497"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Armbanduhr, Arctos, Pforzheim, um 1970",
+   "publisher": "Deutsches Uhrenmuseum Furtwangen, museum-digital",
+   "origin": "Deutsches Uhrenmuseum",
+   "url": "https://bawue.museum-digital.de/pdf/object/59649.pdf?lang=de",
+   "supports": "The firm as maker of Arctos watches about 1970",
+   "claims": {
+    "place": "Pforzheim"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Konvolut zu Quarzarmbanduhren Arctos, Pforzheim, 1972",
+   "publisher": "Deutsches Uhrenmuseum Furtwangen, museum-digital",
+   "origin": "Deutsches Uhrenmuseum",
+   "url": "https://bawue.museum-digital.de/pdf/object/29895.pdf?lang=en",
+   "supports": "Quartz watch prototypes of 1972",
+   "claims": {
+    "place": "Pforzheim"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The firm is confirmed by museum records; street and war work rest on the guide.",
+ "searched": [
+  "Weber & Aeschbach Uhrenfabrik Pforzheim Museumstraße Arctos Ambros Nirschl Uhrenfabrik Werner-Siemens-Straße"
+ ],
+ "researched": "2026-12-28"
+}

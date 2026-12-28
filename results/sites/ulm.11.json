@@ -1,0 +1,68 @@
+{
+ "name": "Ulmer Schraubenfabrik Fervor (Max Sternweiler & K. Rauch)",
+ "what": "Screw factory near Magirus Works II; the guide says it worked only for Magirus in the war.",
+ "short": "A small screw factory in Blaubeurer Straße, close to Magirus Works II. The British guide says it worked only for Magirus. Two searches found no local source on the firm, its owners or its damage.",
+ "long": "Everything known here about the firm comes from the British guide of 1944. It names the Ulmer Schraubenfabrik Fervor of Max Sternweiler and K. Rauch in Blaubeurer Straße, close to Magirus Works II, and says that it was reported to work entirely for Magirus [1].\n\nThe place of Magirus Works II is well documented: its northern part stood at Blaubeurer Straße 95, between the street and the Blau [2]. That is where the shopping centre Blautal-Center was built later. The screw factory must have been in this neighbourhood, but no source gives its number.\n\nSearches for the firm and its owners led to papers of the Ulm city archive on the years 1933 to 1945 that could not be opened. No source names an attack on the factory. Its neighbour Magirus was badly damaged from December 1944 on, so hits near by are likely, but they are not proved for this site.",
+ "attacks": [],
+ "position": {
+  "lat": 48.3997,
+  "lon": 9.96109,
+  "plusMinusM": 1000,
+  "confidence": "medium",
+  "confidencePct": 58,
+  "basis": "district",
+  "why": "The guide puts the factory close to Magirus Works II. The point is that works (Blautal-Center, coordinates from Wikimedia Commons), not the screw factory.",
+  "sources": [
+   1,
+   2,
+   3
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 686",
+   "supports": "Name, owners, street and work for Magirus",
+   "page": "686"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Überblick zur Auswertung der Archivunterlagen, Blaubeurer Straße 95 (Anlage 11)",
+   "publisher": "Stadt Ulm, Umweltamt",
+   "origin": "Umweltamt Ulm, site file 00374",
+   "url": "https://www.ulm.de/-/media/ulm/sub/sub-i/downloads/bplaene-auslegung/vorhabenbezogener-bebauungsplan-blauquartier---bauabschnitt-ost/anlage-11_auslegung-164-46_bodengutachten---auswertung-archiv.pdf",
+   "supports": "Address of the neighbouring Magirus Works II",
+   "claims": {
+    "place": "Ulm, Blaubeurer Straße 95",
+    "target": "Magirus Works II"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Category: Blautal-Center",
+   "publisher": "Wikimedia Commons (OsmAnd mirror)",
+   "origin": "Wikimedia Commons",
+   "url": "https://download.osmand.net/wiki/Category:Blautal-Center",
+   "supports": "Coordinates of the centre built on the site",
+   "claims": {
+    "place": "Blautal-Center, Ulm",
+    "lat": 48.3997,
+    "lon": 9.96109
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the guide describes the firm.",
+ "searched": [
+  "Ulm Industriegeschichte Kässbohrer Eberhardt Pflugfabrik Schraubenfabrik Steiger & Deschler Gebrüder Braun Dachpappenfabrik Blaubeurer Straße Söflingen Krieg zerstört",
+  "\"Ulmer Schraubenfabrik\" Fervor Sternweiler Rauch Ulm Blaubeurer Straße Arisierung"
+ ],
+ "researched": "2026-12-28"
+}

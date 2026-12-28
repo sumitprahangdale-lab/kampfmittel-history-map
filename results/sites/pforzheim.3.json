@@ -1,0 +1,68 @@
+{
+ "name": "Rodi & Wienenberger AG, Pforzheim",
+ "what": "Large factory for watch cases, chains and jewellery in Bleichstraße with some 1,200 workers before the war.",
+ "short": "One of the two largest factories in Pforzheim before the war, a maker of watch cases, chains and jewellery with some 1,200 workers. The city names its building among the grand factories of Bleichstraße. Its war work and damage are not documented in the pages found.",
+ "long": "The British guide of 1944 names Rodi & Wienenberger and Kollmar & Jourdan as the two largest factories in Pforzheim, each with some 1,200 workers before the war. Both made mainly watch cases and chains and much jewellery, and their works stood close together in the southern part of the town [1].\n\nThe city's history panel on Bleichstraße confirms the place: it names the building of Rodi & Wienenberger among the large residential and factory buildings of the street. It describes the neighbour Kollmar & Jourdan at numbers 75 and 77 in more detail; its north-eastern wing was destroyed on 23 February 1945 and rebuilt by 1949 [2].\n\nNeither source says what Rodi & Wienenberger made in the war. An article on the town's industry reports that some firms had to make fuze parts or other war equipment, but it names none [3]. No page opened describes damage to this building. The hit on the neighbour shows that bombs fell very close.",
+ "attacks": [],
+ "position": {
+  "lat": 48.88498,
+  "lon": 8.69663,
+  "plusMinusM": 450,
+  "confidence": "medium",
+  "confidencePct": 76,
+  "basis": "street",
+  "why": "Guide and city both place the factory in Bleichstraße. The point is the middle of that street in the KAMI street table (OpenStreetMap). The house number was not found.",
+  "sources": [
+   1,
+   2
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 547",
+   "supports": "Rank, products, workforce and street",
+   "page": "547"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Historische Stele Bleichstraße",
+   "publisher": "Stadt Pforzheim",
+   "origin": "Stadt Pforzheim, history panels",
+   "url": "https://www.pforzheim.de/en/stadt/stadtgeschichte/historische-stelen/bleichstrasse.html",
+   "supports": "Building in Bleichstraße; damage to the neighbour",
+   "claims": {
+    "date": "1945-02-23",
+    "place": "Pforzheim, Bleichstraße",
+    "target": "Kollmar & Jourdan factory"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Die Pforzheimer Schmuck- und Uhrenindustrie im Wandel der Zeit (Eduard Vinaricky)",
+   "publisher": "Badische Heimat 4/2017",
+   "origin": "Badische Heimat, Vinaricky 2017",
+   "url": "https://regionalia.blb-karlsruhe.de/files/16093/BLB_Vinaricky_Uhrenindustrie.pdf",
+   "supports": "Fuze parts made by some Pforzheim firms; destruction of the industry",
+   "claims": {
+    "date": "1945-02-23",
+    "place": "Pforzheim"
+   },
+   "page": "495-497"
+  }
+ ],
+ "rating": "moderate",
+ "why": "The city and the guide agree on firm and street; the war years are thin.",
+ "searched": [
+  "Rodi & Wienenberger Pforzheim Bleichstraße Fabrik Geschichte Rowi Zünder Rüstung Zweiter Weltkrieg Zwangsarbeiter",
+  "Rodi & Wienenberger AG Pforzheim Bleichstraße Gebäude Kulturdenkmal Architekt Fabrik Adresse"
+ ],
+ "researched": "2026-12-28"
+}

@@ -1,0 +1,118 @@
+{
+ "name": "Rangierbahnhof Ulm",
+ "what": "Marshalling yard in the west of the town on the Sigmaringen line, where freight trains were sorted.",
+ "short": "The marshalling yard was built from 1903 to 1911 on the line to Sigmaringen, west of the main station. The guide says it could handle 2,400 wagons a day. It was a main target in 1945, and the raid of 19 April stopped all traffic.",
+ "long": "The yard was built from 1903 and finished on 12 June 1911 on the Sigmaringen line [6]. The guide of 1944 puts it north-west of the main station, inside the curve of that line, with room for 2,400 wagons in 24 hours, a large goods station beside it and a smaller one half a mile further east [1]. The city archive adds that the goods station had been moved from inside the old fortress ring to Blaubeurer Straße and enlarged [4].\n\nTHOR names the yard as target on several days, among them 1 March 1945, with 927 tons of high explosive and 402 tons of incendiaries [2], and 19 April 1945, with 1,014 and 94 tons [3]. The Wikipedia article on the main station says that the raid of 19 April ended railway operation [6]. The same article reports damage to the railway installations as a whole on 17 December 1944.\n\nThe big Magirus works lay beside the yard according to the guide, so bombs meant for one may have hit the other.",
+ "attacks": [
+  {
+   "date": "1945-03-01",
+   "text": "US heavy raid with the yard as target: 927 t of high explosive and 402 t of incendiaries in THOR.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "date": "1945-04-19",
+   "text": "US medium bombers on the yard: 1,014 t of high explosive and 94 t of incendiaries; traffic ended.",
+   "sources": [
+    3,
+    6
+   ]
+  }
+ ],
+ "position": {
+  "lat": 48.4015,
+  "lon": 9.9711,
+  "plusMinusM": 1000,
+  "confidence": "medium",
+  "confidencePct": 62,
+  "basis": "district",
+  "why": "The guide puts the yard north-west of the main station on the line to Sigmaringen. The next station on that side is Söflingen. The point is midway between the printed coordinates of the two stations, and the plus/minus reaches both.",
+  "sources": [
+   1,
+   5,
+   6
+  ]
+ },
+ "disagreements": [
+  "The Wikipedia copy places the yard in the west of the town in one passage and east of the station in another; the guide says north-west of the station."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 683",
+   "supports": "Place, capacity and goods stations",
+   "page": "683"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-01-10179",
+   "supports": "Raid of 1 March 1945 on the yard"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-19-11447",
+   "supports": "Raid of 19 April 1945 on the yard"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "Stadtentwicklung Ulms 1900 bis 1939",
+   "publisher": "Stadtarchiv Ulm",
+   "origin": "Stadtarchiv Ulm, Stadtentwicklung",
+   "url": "https://stadtarchiv.ulm.de/-/media/archiv/downloads/ugin/stadtentwicklung/19001939.pdf",
+   "supports": "Goods station moved to Blaubeurer Straße",
+   "claims": {
+    "place": "Ulm, Blaubeurer Straße"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Ulm-Söflingen station",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Ulm-S%C3%B6flingen_station",
+   "supports": "Coordinates of the station on the Sigmaringen line",
+   "claims": {
+    "place": "Ulm-Söflingen station",
+    "lat": 48.4029,
+    "lon": 9.9588
+   }
+  },
+  {
+   "n": 6,
+   "tier": "D",
+   "title": "Ulm Hauptbahnhof",
+   "publisher": "Wikiwand (German Wikipedia)",
+   "origin": "Wikipedia",
+   "url": "https://wikiwand.com/de/articles/Ulm_Hbf",
+   "supports": "Yards, raids and coordinates of the station",
+   "claims": {
+    "date": "1944-12-17",
+    "place": "Ulm Hauptbahnhof",
+    "lat": 48.4,
+    "lon": 9.98333,
+    "target": "railway installations"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide, THOR and the city archive support place and raids.",
+ "searched": [
+  "Ulm Rangierbahnhof Söflingen Güterbahnhof Eisenbahnausbesserungswerk Ulm Geschichte Bahnbetriebswerk 1944 1945 zerstört"
+ ],
+ "researched": "2026-12-28"
+}

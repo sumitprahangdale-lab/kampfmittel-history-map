@@ -1,0 +1,91 @@
+{
+ "name": "Karl Kässbohrer Fahrzeugwerke, Ulm",
+ "what": "Vehicle builder known for trailers and bus bodies; the city archive says it made mostly war goods until 1945.",
+ "period": "1893 to 1995",
+ "short": "A family firm founded in 1893 that became a leading German maker of trailers and bus bodies. Its staff grew from 300 to 1,000 between 1934 and 1939. It made mostly armaments goods until 1945. The company was split up in the 1990s.",
+ "long": "Karl Kässbohrer founded the firm in 1893 on the Lautenberg and moved in 1904 to the corner of Karlstraße and Hartmannstraße [3]. In the Weststadt it later took over the coach builder Mattes & Würtz [4]. In 1928 it bought the body maker Neuer & Thieme. The staff grew from 300 in 1934 to 1,000 in 1939 [6].\n\nThe guide of 1944 says only that it was one of the leading German makers of trailers, without a street [1]. The city archive counts Kässbohrer among the large Ulm firms that produced mostly armaments goods until 1945 and had only a fraction of their staff left in May 1945 [2]. No page opened names the products or a hit on this works.\n\nA Wikipedia article places the factory in Peter-Schmid-Straße, without saying from when [6]. A city plan for the corner of Söflinger Straße and Kässbohrerstraße recommends asking the ordnance disposal service before digging, because war damage is mapped there [5]. The plan does not say that this ground belonged to the firm.\n\nThe company was broken up from 1993 to 1995; the bus division went to Daimler [6].",
+ "attacks": [],
+ "positionNote": "Several streets are named for different years: Karlstraße and Hartmannstraße from 1904, the Weststadt later, and Peter-Schmid-Straße. No page opened says which was the main works in 1944 or gives coordinates.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 686",
+   "supports": "Rank as a trailer maker",
+   "page": "686"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Ulm im ersten Nachkriegsjahrzehnt: Wirtschaft und Bevölkerung",
+   "publisher": "Stadtarchiv Ulm",
+   "origin": "Stadtarchiv Ulm, Nachkriegsjahrzehnt",
+   "url": "https://stadtarchiv.ulm.de/-/media/archiv/downloads/ugin/nachkrieg/wirtschaft-bevoelkerung.pdf",
+   "supports": "War production of the large Ulm firms until 1945",
+   "claims": {
+    "place": "Ulm"
+   },
+   "page": "2"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Stadtentwicklung Ulms 1802 bis 1899",
+   "publisher": "Stadtarchiv Ulm",
+   "origin": "Stadtarchiv Ulm, Stadtentwicklung",
+   "url": "https://stadtarchiv.ulm.de/-/media/archiv/downloads/ugin/stadtentwicklung/18021899.pdf",
+   "supports": "Founding and move in 1904",
+   "claims": {
+    "place": "Ulm, Karlstraße and Hartmannstraße"
+   },
+   "page": "31-41"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "Stadtentwicklung Ulms 1900 bis 1939",
+   "publisher": "Stadtarchiv Ulm",
+   "origin": "Stadtarchiv Ulm, Stadtentwicklung",
+   "url": "https://stadtarchiv.ulm.de/-/media/archiv/downloads/ugin/stadtentwicklung/19001939.pdf",
+   "supports": "Takeover of Mattes & Würtz",
+   "claims": {
+    "place": "Ulm Weststadt"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "B",
+   "title": "Bebauungsplan Söflinger Straße - Kässbohrerstraße",
+   "publisher": "Stadt Ulm",
+   "origin": "City planning office Ulm",
+   "url": "https://pflegestuetzpunkt.ulm.de/-/media/ulm/sub/sub-i/downloads/bplaene-rechtskraeftig/bebauungsplan-soeflinger-strasse-kaessbohrerstrasse/bplansoeflinger-strasse-kaessbohrerstrasse.pdf",
+   "supports": "Mapped war damage and ordnance advice for this block",
+   "claims": {
+    "place": "Ulm, Söflinger Straße and Kässbohrerstraße"
+   }
+  },
+  {
+   "n": 6,
+   "tier": "D",
+   "title": "Karl Kässbohrer Fahrzeugwerke",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Karl_K%C3%A4ssbohrer_Fahrzeugwerke",
+   "supports": "Staff, Peter-Schmid-Straße and end of the company",
+   "claims": {
+    "place": "Ulm, Peter-Schmid-Straße"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The city archive confirms the firm and its war production; products and damage stay open.",
+ "searched": [
+  "Ulm Industriegeschichte Kässbohrer Eberhardt Pflugfabrik Schraubenfabrik Steiger & Deschler Gebrüder Braun Dachpappenfabrik Blaubeurer Straße Söflingen Krieg zerstört",
+  "Karl Kässbohrer Fahrzeugwerke Ulm Zweiter Weltkrieg Anhänger Tieflader Panzertransport Werk Peterstraße zerstört Dezember 1944 Geschichte Setra"
+ ],
+ "researched": "2026-12-28"
+}

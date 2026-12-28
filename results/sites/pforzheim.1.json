@@ -1,0 +1,79 @@
+{
+ "name": "Allgemeine Gold- und Silberscheideanstalt AG (Agosi), Pforzheim",
+ "what": "Gold and silver refinery founded by the town's jewellery makers to recover precious metal from their waste.",
+ "nameToday": "Agosi AG",
+ "period": "since 1891",
+ "today": "The company still works in Kanzlerstraße; the present use of Altstädter Kirchenweg 2 was not found.",
+ "short": "A gold and silver refinery founded in 1891 by Pforzheim jewellery makers. The raid of 23 February 1945 destroyed all its plant. The firm rebuilt in Kanzlerstraße, where it still works. Its first works stood at Altstädter Kirchenweg 2.",
+ "long": "Jewellery makers of Pforzheim founded the refinery to recover precious metals from their production waste [4]. The company was entered in the commercial register on 20 January 1891. Its first plant stood at Altstädter Kirchenweg 2, and at the start of the 20th century it expanded to Kanzlerstraße 15 and 17 [3]. The guide of 1944 names Altstädtischer Kirchenweg and calls the firm one of the two largest refineries in the town [1].\n\nThe firm took over a smelter for base metals from 1938. Its own history does not say what it did for the war [3].\n\nThe raid of 23 February 1945 destroyed all the plant [3]. An article on the town's industry says that town and industry were almost completely reduced to rubble that day [2]. The company was rebuilt in Kanzlerstraße [3][4].\n\nIn 2016 it had about 400 staff in Pforzheim. It has belonged to Umicore since 2003 [3].",
+ "attacks": [
+  {
+   "date": "1945-02-23",
+   "text": "RAF raid on Pforzheim: all plant of the company destroyed.",
+   "sources": [
+    3
+   ]
+  }
+ ],
+ "positionNote": "Two addresses are known, Altstädter Kirchenweg 2 and Kanzlerstraße 15/17, but no page opened gives coordinates. The street point in the KAMI table is a different Kirchenweg in Buckenberg and should not be used.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 546",
+   "supports": "Street and rank among the refineries",
+   "page": "546"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Die Pforzheimer Schmuck- und Uhrenindustrie im Wandel der Zeit (Eduard Vinaricky)",
+   "publisher": "Badische Heimat 4/2017",
+   "origin": "Badische Heimat, Vinaricky 2017",
+   "url": "https://regionalia.blb-karlsruhe.de/files/16093/BLB_Vinaricky_Uhrenindustrie.pdf",
+   "supports": "Fuze parts made by some Pforzheim firms; destruction of the industry",
+   "claims": {
+    "date": "1945-02-23",
+    "place": "Pforzheim"
+   },
+   "page": "495-497"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Agosi feiert 125-jähriges Firmenjubiläum (press release, 2016)",
+   "publisher": "Agosi AG",
+   "origin": "Agosi company history",
+   "url": "https://www.agosi.de/wp-content/uploads/2015/11/AG_Pressemitteilung_1251.pdf",
+   "supports": "Addresses, destruction, rebuilding and present firm",
+   "claims": {
+    "date": "1945-02-23",
+    "place": "Pforzheim, Altstädter Kirchenweg 2 and Kanzlerstraße 15/17",
+    "target": "Agosi plant"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Article on 125 years of Agosi, 23 January 2016",
+   "publisher": "Pforzheimer Zeitung",
+   "origin": "Pforzheimer Zeitung",
+   "url": "https://www.agosi.de/wp-content/uploads/2015/11/PZ_23.01.2016.pdf",
+   "supports": "Founding by jewellery makers and rebuilding",
+   "claims": {
+    "place": "Pforzheim, Kanzlerstraße"
+   },
+   "page": "12"
+  }
+ ],
+ "rating": "moderate",
+ "why": "Company history, newspaper and guide agree on the firm and its destruction.",
+ "searched": [
+  "Allgemeine Gold- und Silberscheideanstalt Pforzheim Agosi Altstädter Kirchenweg Geschichte 23. Februar 1945 zerstört Kanzlerstraße"
+ ],
+ "researched": "2026-12-28"
+}
