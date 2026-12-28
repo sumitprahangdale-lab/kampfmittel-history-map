@@ -1,0 +1,90 @@
+{
+ "date": "1940-05-18",
+ "place": "Bremen, docks and oil installations",
+ "lat": 53.0752,
+ "lon": 8.8078,
+ "locPrecision": "town",
+ "plusMinusM": 6000,
+ "confidence": 78,
+ "missionClass": "heavy",
+ "targetType": "oil",
+ "force": "RAF Bomber Command",
+ "summary": "First air raid on Bremen, in the night of 17/18 May 1940: 24 Whitleys sent against oil installations.",
+ "short": "First air raid on Bremen, in the night of 17 to 18 May 1940. RAF Whitleys were sent against oil installations. Fires broke out at the docks and people were killed. The exact points of impact are not known.",
+ "long": "A Bremen school-history study dates the first attack on the city to 18 May 1940 [1]. An aircraft history describes a Whitley of 10 Squadron that set out in the night of 17/18 May 1940 to bomb an oil storage plant near Bremen and was hit by flak [2]. A newspaper of 20 May 1940 printed the British statement that storage tanks at Hamburg and Bremen were attacked, and the German one that 11 civilians were killed and 63 wounded in Friday night's raid on Bremen [3]. A day-by-day account of Bomber Command, which prints no date on its page, describes a raid that fits: 24 Whitleys against oil refineries, six fires, the largest in two warehouses at the docks, 13 killed and 55 injured [4]. Certain is the night. Not certain is where bombs fell apart from the docks, and no source read names bomb types.",
+ "disagreements": [
+  "Casualties: 11 killed and 63 wounded in the German agency report, 13 killed and 55 injured in the Bomber Command account.",
+  "The night began on 17 May; the Bremen study gives 18 May as the day of the attack."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "C",
+   "title": "Alliierte Bombardierungen",
+   "publisher": "Spurensuche Bremen",
+   "origin": "Spurensuche Bremen, from Schwarzwälder and Staatsarchiv Bremen",
+   "url": "https://www.spurensuche-bremen.de/wp-content/uploads/2023/01/Allierte-Bombardierungen.pdf",
+   "supports": "first attack on Bremen on 18 May 1940",
+   "claims": {
+    "date": "1940-05-18",
+    "place": "Bremen"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Whitley P4963, 10 Squadron",
+   "publisher": "Yorkshire Aircraft",
+   "origin": "Yorkshire Aircraft, research on 10 Squadron",
+   "url": "https://www.yorkshire-aircraft.co.uk/aircraft/yorkshire/york40/p4963.html",
+   "supports": "night of 17/18 May 1940, target an oil storage plant near Bremen",
+   "quote": "tasked with bombing an oil storage plant near Bremen",
+   "claims": {
+    "date": "1940-05-18",
+    "place": "near Bremen",
+    "force": "RAF, 10 Squadron",
+    "aircraft": "Whitley",
+    "target": "oil storage plant"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Bombing Attacks, Hokitika Guardian, 20 May 1940",
+   "publisher": "Papers Past, National Library of New Zealand",
+   "origin": "Air Ministry statement and German News Agency, May 1940",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/HOG19400520.2.29",
+   "page": "5",
+   "supports": "attack on storage tanks, casualties in Bremen on Friday night",
+   "quote": "11 civilians were killed and 63 were wounded",
+   "claims": {
+    "place": "Bremen",
+    "force": "RAF",
+    "target": "large depots including storage tanks"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Hamburg, Bremen, Cologne, Belgium",
+   "publisher": "history.fredvogels.com",
+   "origin": "Bomber Command day-by-day account, source not named",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/248984-bombercommand0082.html",
+   "supports": "24 Whitleys, six fires, two warehouses at the docks",
+   "claims": {
+    "place": "Bremen",
+    "force": "RAF Bomber Command",
+    "aircraft": "Whitley",
+    "aircraftCount": 24,
+    "target": "oil refineries"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "Independent secondary sources agree on the night; no original record of the raid was opened.",
+ "searched": [
+  "Bremen Luftangriffe Liste erster Luftangriff 18. Mai 1940 173 Luftangriffe Staatsarchiv",
+  "17/18 May 1940 Whitleys Bremen oil refinery 10 Squadron operations record"
+ ],
+ "researched": "2026-12-28"
+}

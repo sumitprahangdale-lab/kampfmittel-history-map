@@ -1,0 +1,90 @@
+{
+ "date": "1944-10-06",
+ "place": "Bremen, old town and west bank of the Weser",
+ "lat": 53.0752,
+ "lon": 8.8078,
+ "locPrecision": "town",
+ "plusMinusM": 3000,
+ "confidence": 92,
+ "missionClass": "heavy",
+ "targetType": "city",
+ "force": "RAF Bomber Command, No. 5 Group",
+ "aircraft": "Lancaster",
+ "aircraftCount": 237,
+ "summary": "Night raid of No. 5 Group on the centre of Bremen, 6/7 October 1944: 237 aircraft of the group, mostly loaded with 4 lb incendiaries.",
+ "short": "In the evening of 6 October 1944 No. 5 Group of RAF Bomber Command attacked the centre of Bremen on both banks of the Weser. 237 aircraft of the group were sent. Most carried only 4 lb incendiaries.",
+ "long": "The newsletter of No. 5 Group describes the attack of 6/7 October 1944 on Bremen. 237 aircraft of the group were sent. Two aircraft of each squadron carried high explosive, the others full loads of 4 lb incendiaries. Four areas were to be hit: two built-up areas facing each other across the river in the centre, and two larger ones to the south-east and south-west; a marshalling yard about 1,500 yards to the north was the marking point. The old town was devastated and the west bank heavily damaged, but many bombs fell in areas already destroyed [1]. An order book of 44 Squadron holds the bomb aimers' briefing for the same evening, with zero hour at 20.35 [2]. A target photograph of 61 Squadron is captioned Bremen, 6/7.10.44 [3]. An undated page of a day-by-day account fits this raid: 246 Lancasters and 7 Mosquitoes, 1,021 tons including 868 tons of incendiaries, 65 killed [4]. For possible ordnance the 4 lb incendiaries matter most, since the group's own report names them as the main load. Points of impact in single streets are not given.",
+ "disagreements": [
+  "Aircraft: 237 of No. 5 Group in the group newsletter; 246 Lancasters and 7 Mosquitoes of two groups in the day-by-day account."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "V Group News, October 1944",
+   "publisher": "IBCC Digital Archive, University of Lincoln",
+   "origin": "No. 5 Group headquarters, October 1944",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/18506",
+   "supports": "date, force, bomb load, target areas and results",
+   "quote": "A force of 237 aircraft of the Group was despatched",
+   "claims": {
+    "date": "1944-10-06",
+    "place": "Bremen, centre on both river banks",
+    "force": "No. 5 Group RAF",
+    "aircraftCount": 237,
+    "target": "built-up areas in the centre"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "A",
+   "title": "Bomb aimers briefing 6 October 1944 - Bremen",
+   "publisher": "IBCC Digital Archive, University of Lincoln",
+   "origin": "44 Squadron operations order book, John Chatterton",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/7508",
+   "supports": "briefing of the day, zero hour 20.35, marking of the town centre",
+   "claims": {
+    "date": "1944-10-06",
+    "place": "Bremen",
+    "force": "44 Squadron RAF"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "A",
+   "title": "Bremen (target photograph)",
+   "publisher": "IBCC Digital Archive, University of Lincoln",
+   "origin": "61 Squadron, RAF Skellingthorpe",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/7742",
+   "supports": "photograph taken over Bremen in the night of 6/7 October 1944",
+   "claims": {
+    "date": "1944-10-06",
+    "place": "Bremen",
+    "force": "61 Squadron RAF"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bomber Command missions day by day, 1586",
+   "publisher": "history.fredvogels.com",
+   "origin": "Bomber Command day-by-day account, source not named",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250488-bombercommand1586.html",
+   "supports": "246 Lancasters and 7 Mosquitoes, 1,021 tons, damage and casualties",
+   "claims": {
+    "place": "Bremen",
+    "force": "RAF Bomber Command, 1 and 5 Groups",
+    "aircraft": "Lancaster and Mosquito",
+    "aircraftCount": 253,
+    "tons": 1021
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Three original records of different units name Bremen and the same night.",
+ "searched": [
+  "Bremen Bombenangriff 6. Oktober 1944 RAF 246 Lancaster",
+  "Bomber Command October 1944 Bremen 246 Lancasters 1,021 tons"
+ ],
+ "researched": "2026-12-28"
+}

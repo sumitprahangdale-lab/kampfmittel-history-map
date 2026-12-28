@@ -1,0 +1,87 @@
+{
+ "date": "1944-08-18",
+ "place": "Bremen, Walle, Gröpelingen and Findorff",
+ "lat": 53.1022,
+ "lon": 8.7905,
+ "locPrecision": "area",
+ "plusMinusM": 3000,
+ "confidence": 80,
+ "missionClass": "heavy",
+ "targetType": "city",
+ "force": "RAF Bomber Command",
+ "aircraftCount": 289,
+ "summary": "Heaviest night raid on Bremen: 289 aircraft sent in the night of 18/19 August 1944; large parts of Walle, Gröpelingen and Findorff destroyed.",
+ "short": "In the night of 18 to 19 August 1944 RAF Bomber Command destroyed large parts of the western districts Walle, Gröpelingen and Findorff. 289 aircraft were sent to Bremen. More than a thousand people were killed.",
+ "long": "The Bomber Command Museum of Canada, working through the night raid reports of Bomber Command, notes for 18/19 August 1944 a night with 1,037 sorties, of which 289 were sent to Bremen [1]. A documentary play by a Bremen school, based on files of the Staatsarchiv Bremen and on eyewitness accounts, says that large parts of the western districts Walle, Gröpelingen and Findorff were destroyed on 18 August 1944 and counts 1,059 dead [2]. A British dispatch of 20 August 1944 describes complete devastation from the docks to the centre and along the north bank for over two miles [3]. Wikipedia, only a lead here, gives 274 aircraft and 1,120 tons within 34 minutes [4]. The night and the districts are well supported. The number of aircraft that bombed is not settled, and the sources opened do not name bomb types or fuzes. The marked point is in Walle and stands for an area several kilometres long.",
+ "disagreements": [
+  "Aircraft: 289 sent according to the raid report notes, 274 attacking according to Wikipedia.",
+  "The school project speaks of 50,000 destroyed houses; Wikipedia speaks of 8,248 residential buildings and 50,000 homeless."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "C",
+   "title": "Night raid reports, comments",
+   "publisher": "Bomber Command Museum of Canada",
+   "origin": "RAF Bomber Command night raid reports",
+   "url": "https://bombercommandmuseumarchives.ca/nightraidreports/raidreportscomments.pdf",
+   "supports": "289 aircraft sent to Bremen on 18/19 August 1944",
+   "claims": {
+    "date": "1944-08-18",
+    "place": "Bremen",
+    "force": "RAF Bomber Command",
+    "aircraftCount": 289
+   }
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Du hast das Licht brennen lassen (Bremer Westen, Bombennacht 18./19. August 1944)",
+   "publisher": "Körber-Stiftung, history competition",
+   "origin": "Staatsarchiv Bremen and eyewitnesses",
+   "url": "https://koerber-stiftung.de/site/assets/files/41832/2023-0017.pdf",
+   "supports": "date, districts, 1,059 dead",
+   "claims": {
+    "date": "1944-08-18",
+    "place": "Bremen-Walle, Gröpelingen, Findorff"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Bremen's Grim Fate, Dominion, 22 August 1944",
+   "publisher": "Papers Past, National Library of New Zealand",
+   "origin": "British Official Wireless, August 1944",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/DOM19440822.2.53",
+   "page": "5",
+   "supports": "devastation from the docks to the centre after Friday night's attack",
+   "quote": "extends from the docks to the centre of the town",
+   "claims": {
+    "place": "Bremen",
+    "force": "RAF"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bombing of Bremen in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Weser-Kurier, 18 August 2021",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Bremen_in_World_War_II",
+   "supports": "274 aircraft, 1,120 tons, 1,059 dead",
+   "claims": {
+    "date": "1944-08-18",
+    "place": "Bremen, west of the city",
+    "aircraftCount": 274,
+    "tons": 1120
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "Two independent secondary sources agree on night and city; the raid report itself was not opened.",
+ "searched": [
+  "Bremen 18./19. August 1944 Luftangriff Walle Gröpelingen Feuersturm Tote RAF Lancaster",
+  "18/19 August 1944 Bremen IBCC digital archive target photograph"
+ ],
+ "researched": "2026-12-28"
+}

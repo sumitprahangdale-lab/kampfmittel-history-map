@@ -1,0 +1,70 @@
+{
+ "date": "1945-04-26",
+ "place": "Bremen, city centre and docks",
+ "lat": 53.0752,
+ "lon": 8.8078,
+ "locPrecision": "town",
+ "plusMinusM": 5000,
+ "confidence": 80,
+ "missionClass": "ground",
+ "targetType": "city",
+ "force": "British Second Army",
+ "summary": "British troops occupied Bremen on 26 April 1945; the dock area was still held by German troops and under heavy attack.",
+ "short": "Bremen was occupied by British troops on 26 April 1945 and surrendered in the morning. Fighting went on in the dock area, which a report of that day describes as under heavy attack.",
+ "long": "The chronicle of the Bremen Senate gives 26 April 1945 as the day of the occupation by Allied troops [1]. A dispatch of 26 April, printed the next day, says that the ruins of the city were in the hands of the British Second Army. German troops still held the dock area, which was under heavy attack, and civilians had fired on the troops; a group was caught trying to lay mines in a street [2]. A military history site gives the surrender as 10.30 on 26 April, after some fighting [3]. KAMI already has the entry of 30 Corps on 25 April; this record adds the last day of fighting and the docks. The sources do not name streets, guns or bombs, so no smaller area can be given.",
+ "disagreements": [
+  "KAMI's ground record has 30 Corps entering and clearing the city on 25 April; these sources place the occupation and the end of the fighting on 26 April or later."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Kleine Bremer Chronik",
+   "publisher": "Senat der Freien Hansestadt Bremen",
+   "origin": "City of Bremen, chronicle",
+   "url": "https://www.rathaus-bremen.de/sixcms/media.php/13/Bremer%20Chronik.pdf",
+   "supports": "occupation by Allied troops on 26 April 1945",
+   "quote": "Besetzung Bremens durch alliierte Truppen (26. April)",
+   "claims": {
+    "date": "1945-04-26",
+    "place": "Bremen",
+    "force": "Allied troops"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "In British Hands, Evening Star, 27 April 1945",
+   "publisher": "Papers Past, National Library of New Zealand",
+   "origin": "British dispatch from Rugby, 26 April 1945",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/ESD19450427.2.51",
+   "page": "5",
+   "supports": "city in British hands, dock area still held and attacked",
+   "claims": {
+    "date": "1945-04-26",
+    "place": "Bremen, dock area",
+    "force": "British Second Army"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "British fighting at Bremen, 1945",
+   "publisher": "History of War",
+   "origin": "History of War, J. Rickard",
+   "url": "https://www.historyofwar.org/Pictures/pictures_british_fighting_bremen.html",
+   "supports": "surrender at 10.30 on 26 April",
+   "claims": {
+    "date": "1945-04-26",
+    "place": "Bremen",
+    "force": "British infantry and tanks"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The city chronicle and an independent dispatch of the same day agree on the date.",
+ "searched": [
+  "Bremen April 1945 Kriegsende Artilleriebeschuss Weserbrücken gesprengt 26. 27. April Kapitulation"
+ ],
+ "researched": "2026-12-28"
+}
