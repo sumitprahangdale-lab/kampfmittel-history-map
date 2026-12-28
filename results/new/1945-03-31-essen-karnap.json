@@ -1,0 +1,42 @@
+{
+ "date": "1945-03-31",
+ "place": "Essen-Karnap, between Emscher and Rhine-Herne Canal",
+ "lat": 51.5215,
+ "lon": 7.0038,
+ "locPrecision": "area",
+ "plusMinusM": 2000,
+ "confidence": 78,
+ "missionClass": "ground",
+ "targetType": "troops",
+ "force": "US 35th Infantry Division, 320th Infantry",
+ "summary": "The 320th Infantry crossed the Emscher canal and took Karnap and Horst in the factory area between the two canals.",
+ "short": "On 31 March 1945 the US 320th Infantry crossed the Emscher canal, cleared the factory area up to the Rhine-Herne Canal and took Karnap and Horst. The Rhine-Herne Canal then became the front line north of Essen.",
+ "long": "The history of the US XVI Corps says that on 31 March 1945 the 320th Infantry of the 35th Division crossed the Emscher canal to clear the factory area between the two canals, and that it took Karnap and Horst [1]. Karnap is the northernmost district of Essen. The attack south across the Rhine-Herne Canal followed on 7 April [1], so the front stood at the canal for about a week. The passage does not mention artillery, demolitions or losses on 31 March. The marked point is the district of Karnap, not a single place of fighting.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "History of the XVI Corps",
+   "publisher": "US Army XVI Corps, Infantry Journal Press, 1947",
+   "origin": "XVI Corps headquarters records",
+   "url": "https://core.ac.uk/download/234781258.pdf",
+   "page": "54",
+   "supports": "crossing of the Emscher canal and capture of Karnap and Horst on 31 March",
+   "quote": "crossed the Emscher Canal to clear the factory area",
+   "claims": {
+    "date": "1945-03-31",
+    "place": "Karnap and Horst",
+    "force": "320th Infantry, 35th Infantry Division",
+    "target": "factory area between the canals"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One official corps history names unit, day and place.",
+ "searched": [
+  "Essen April 1945 Einmarsch Amerikaner Artilleriebeschuss Rhein-Herne-Kanal Karnap Ruhrbrücken gesprengt",
+  "17th Airborne Division Essen captured April 1945 Ruhr Werden Kettwig bridge 79th Infantry Division Steele"
+ ],
+ "researched": "2026-12-28"
+}

@@ -1,0 +1,72 @@
+{
+ "date": "1945-04-11",
+ "place": "Essen, remaining city and Ruhr bridge at Kettwig",
+ "lat": 51.4566,
+ "lon": 7.0123,
+ "locPrecision": "town",
+ "plusMinusM": 10000,
+ "confidence": 88,
+ "missionClass": "ground",
+ "targetType": "city",
+ "force": "US XVI Corps, 17th Airborne and 79th Infantry Divisions",
+ "summary": "XVI Corps occupied the rest of Essen and took the Ruhr bridge at Kettwig intact.",
+ "short": "On 11 April 1945 the US XVI Corps occupied the rest of Essen. The 79th Infantry Division took the Ruhr bridge at Kettwig intact. The eastern part of the city had been occupied the day before without resistance.",
+ "long": "The history of the US XVI Corps says that parts of the 17th Airborne Division occupied the eastern part of Essen on 10 April 1945 without opposition, and that the rest of the city followed on 11 April. On that day the 79th Infantry Division also took the Ruhr bridge at Kettwig intact [1]. The memorial guide of the Essen city archive likewise dates the entry of the US Army to 11 April [2]. The corps history adds that the enemy blew up or blocked scores of road junctions and underpasses in the city [1]. A private account of the 313th Infantry describes forty to fifty German shells near the Ruhr during the advance on Kettwig, but does not state the day clearly [3]. The marked point is the city centre; Kettwig lies about eight kilometres to the south.",
+ "disagreements": [
+  "A list of the 17th Airborne Division has the 507th Parachute Infantry taking Essen on 10 April; the corps history gives 10 April for the eastern part and 11 April for the rest."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "History of the XVI Corps",
+   "publisher": "US Army XVI Corps, Infantry Journal Press, 1947",
+   "origin": "XVI Corps headquarters records",
+   "url": "https://core.ac.uk/download/234781258.pdf",
+   "page": "65-66",
+   "supports": "rest of Essen occupied, Kettwig bridge taken intact",
+   "quote": "occupied the remainder of Essen",
+   "claims": {
+    "date": "1945-04-11",
+    "place": "Essen and Kettwig",
+    "force": "XVI Corps, 79th Infantry Division"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Denkmalpfad Essen Erinnert",
+   "publisher": "Haus der Essener Geschichte / Stadtarchiv",
+   "origin": "Stadtarchiv Essen",
+   "url": "https://media.essen.de/media/wwwessende/aemter/41/stadtarchiv/Denkmalpfad_Essen_Erinnert_31.03.2026.pdf",
+   "page": "item 3.3",
+   "supports": "entry of the US Army on 11 April 1945",
+   "quote": "bis zum Einmarsch der US-Armee in Essen am 11. April 1945",
+   "claims": {
+    "date": "1945-04-11",
+    "place": "Essen",
+    "force": "US Army"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "79th Infantry Division: Operation Flashpoint and the Ruhr Pocket",
+   "publisher": "Normandy American Heroes",
+   "origin": "Research on 1st Battalion, 313th Infantry",
+   "url": "https://www.normandyamericanheroes.com/blog/79th-infantry-division-operation-flashpoint-ruhr-pocket",
+   "supports": "German shelling during the advance on Kettwig",
+   "claims": {
+    "place": "Kettwig",
+    "force": "1st Battalion, 313th Infantry"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The corps history and the city archive independently give 11 April for the occupation.",
+ "searched": [
+  "Essen April 1945 Einmarsch Amerikaner Artilleriebeschuss Rhein-Herne-Kanal Karnap Ruhrbrücken gesprengt",
+  "17th Airborne Division Essen captured April 1945 Ruhr Werden Kettwig bridge 79th Infantry Division Steele"
+ ],
+ "researched": "2026-12-28"
+}

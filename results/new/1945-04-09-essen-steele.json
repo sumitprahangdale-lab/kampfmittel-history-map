@@ -1,0 +1,56 @@
+{
+ "date": "1945-04-09",
+ "place": "Essen-Steele",
+ "lat": 51.4466,
+ "lon": 7.0752,
+ "locPrecision": "area",
+ "plusMinusM": 2500,
+ "confidence": 75,
+ "missionClass": "ground",
+ "targetType": "troops",
+ "force": "US 79th Infantry Division",
+ "summary": "The 79th Infantry Division pushed to the Ruhr and took Steele, under German artillery fire from south and south-east of Essen.",
+ "short": "On 9 April 1945 the US 79th Infantry Division pushed south to the Ruhr and took Steele in the east of Essen. German artillery fired from south and south-east of the city.",
+ "long": "After crossing the Rhine-Herne Canal on 7 April and cutting the railway between Essen and Gelsenkirchen on 8 April 1945, the US 79th Infantry Division thrust south to the Ruhr on 9 April and took Steele. The history of the US XVI Corps reports small-arms fire from the northern and north-eastern outskirts of Essen and artillery fire from south and south-east of the city [1]. A private account of the 313th Infantry has its first battalion near Steele somewhat later, during the move towards Kettwig [2]; this may be a second passage of the same place. Calibres, points of impact and losses are not given. The marked point is the district Steele and Kray, not a place of impact.",
+ "disagreements": [
+  "The private account of the 313th Infantry places a battalion near Steele after its relief at Bochum, apparently on 11 April; the corps history has Steele taken on 9 April."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "History of the XVI Corps",
+   "publisher": "US Army XVI Corps, Infantry Journal Press, 1947",
+   "origin": "XVI Corps headquarters records",
+   "url": "https://core.ac.uk/download/234781258.pdf",
+   "page": "62-63",
+   "supports": "capture of Steele on 9 April and German artillery fire",
+   "quote": "thrust rapidly south to the Ruhr River",
+   "claims": {
+    "date": "1945-04-09",
+    "place": "Steele, Essen",
+    "force": "79th Infantry Division"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "D",
+   "title": "79th Infantry Division: Operation Flashpoint and the Ruhr Pocket",
+   "publisher": "Normandy American Heroes",
+   "origin": "Research on 1st Battalion, 313th Infantry",
+   "url": "https://www.normandyamericanheroes.com/blog/79th-infantry-division-operation-flashpoint-ruhr-pocket",
+   "supports": "battalion moving west near Steele",
+   "claims": {
+    "place": "vicinity of Steele",
+    "force": "1st Battalion, 313th Infantry"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One official corps history gives day, place and artillery fire.",
+ "searched": [
+  "Essen April 1945 Einmarsch Amerikaner Artilleriebeschuss Rhein-Herne-Kanal Karnap Ruhrbrücken gesprengt",
+  "17th Airborne Division Essen captured April 1945 Ruhr Werden Kettwig bridge 79th Infantry Division Steele"
+ ],
+ "researched": "2026-12-28"
+}
