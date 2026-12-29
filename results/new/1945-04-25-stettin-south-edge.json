@@ -1,0 +1,56 @@
+{
+ "date": "1945-04-25",
+ "place": "Stettin, southern edge (Pomorzany, Ustowo, Scheune)",
+ "lat": 53.4289,
+ "lon": 14.553,
+ "locPrecision": "area",
+ "plusMinusM": 8000,
+ "confidence": 66,
+ "missionClass": "ground",
+ "targetType": "city",
+ "force": "Red Army, 65th Army and 2nd Shock Army",
+ "summary": "Soviet 193rd Rifle Division took Ustowo, Pomorzany and Scheune after a general attack south of Stettin with over half an hour of artillery fire.",
+ "short": "On 25 April 1945 a general Soviet attack south of Stettin began at 11:00 after more than half an hour of artillery fire. The 193rd Rifle Division took Ustowo, Pomorzany and Scheune on the edge of the city. The German garrison withdrew that night.",
+ "long": "A Polish study dates the general attack south of Stettin to 25 April 1945, from 11:00, after more than half an hour of artillery preparation [2]. The 193rd Rifle Division took Ustowo, Pomorzany and Scheune on the south-western edge of the city [2]. In the night of 25 to 26 April the garrison began to withdraw along Falkenwalder Straße, and Soviet artillery struck the retreating units [2]. Railway sappers were charged with blowing up bridges over the Oder; the study does not confirm that they did. The Institute of National Remembrance dates the fighting for the city to 14/15 to 26 April and names the 65th Army under Batov, without details for this day [1]. The map uses the town point with a wide margin, because the places lie several kilometres to the south.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Kurier Historyczny IPN 1 (11), 7 July 2023 (S. Ligarski)",
+   "publisher": "Instytut Pamięci Narodowej, Szczecin",
+   "origin": "IPN Szczecin, Ligarski",
+   "url": "https://ipn.gov.pl/download/1/900130/KurierHistorycznyIPNnr1-2023.pdf",
+   "page": "I",
+   "supports": "fighting for the city lasted until 26 April 1945; 65th Army under Batov",
+   "claims": {
+    "place": "Szczecin",
+    "force": "65th Army, 2nd Belorussian Front"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Przygotowania niemieckie w celu obrony miasta oraz działania bojowe przed bitwą o Szczecin (D. Wybranowski, 2022)",
+   "publisher": "Acta Universitatis Lodziensis, Folia Historica 111, Łódź University Press",
+   "origin": "Wybranowski 2022",
+   "url": "https://czasopisma.uni.lodz.pl/historica/article/download/16428/16088/39680",
+   "page": "368-370",
+   "supports": "general attack from 11:00, three southern districts taken, withdrawal under artillery fire",
+   "quote": "To jej siły zajęły osiedla Ustowo",
+   "claims": {
+    "date": "1945-04-25",
+    "place": "Ustowo, Pomorzany, Scheune",
+    "force": "193rd Rifle Division"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The day and districts rest on one scholarly study; an official institute confirms the fighting for the city in the days up to 26 April.",
+ "searched": [
+  "Szczecin Stettin naloty 1940 1945 lista bombardowania radzieckie lotnictwo",
+  "zdobycie Szczecina 26 kwietnia 1945 Dąbie 20 marca 1945 walki uliczne",
+  "Altdamm bridgehead 20 March 1945 captured Stettin 26 April 1945"
+ ],
+ "researched": "2026-12-29"
+}

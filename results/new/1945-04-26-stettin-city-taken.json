@@ -1,0 +1,71 @@
+{
+ "date": "1945-04-26",
+ "place": "Stettin (Szczecin)",
+ "lat": 53.4289,
+ "lon": 14.553,
+ "locPrecision": "town",
+ "plusMinusM": 4000,
+ "confidence": 80,
+ "missionClass": "ground",
+ "targetType": "city",
+ "force": "Red Army, 65th Army and 2nd Shock Army",
+ "summary": "Soviet troops occupied Stettin on 26 April 1945 without street fighting after the German garrison had withdrawn.",
+ "short": "Soviet troops occupied Stettin on 26 April 1945. The German garrison had withdrawn during the night under artillery fire, so there was no street fighting in the main city on the left bank.",
+ "long": "The State Archive in Szczecin and the Institute of National Remembrance agree on 26 April 1945 as the end of the fighting and the day the Red Army took the city [1][2]. A Polish study adds that parts of the 65th Army and the 2nd Shock Army began to occupy the whole city that day, and that the left bank was taken without street fighting because the garrison had left [3]. During the withdrawal in the night of 25 to 26 April Soviet artillery hit the retreating units, and flak guns near Skolwin in the north had to be blown up [3]. The city was almost empty and badly damaged [1].",
+ "disagreements": [
+  "The state archive says towns of the region were taken in battle or simply occupied; the study says there was no street fighting in the main city."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Interview with Bartosz Sitarz, GS24, 26 April 2025",
+   "publisher": "Archiwum Państwowe w Szczecinie (State Archive in Szczecin)",
+   "origin": "State Archive in Szczecin",
+   "url": "https://szczecin.ap.gov.pl/media/media-o-nas/2025/30%20kwietnia%20-%20GS24.pdf",
+   "supports": "Red Army took the city on 26 April 1945",
+   "claims": {
+    "date": "1945-04-26",
+    "place": "Szczecin",
+    "force": "Red Army"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Kurier Historyczny IPN 1 (11), 7 July 2023 (S. Ligarski)",
+   "publisher": "Instytut Pamięci Narodowej, Szczecin",
+   "origin": "IPN Szczecin, Ligarski",
+   "url": "https://ipn.gov.pl/download/1/900130/KurierHistorycznyIPNnr1-2023.pdf",
+   "page": "I",
+   "supports": "fighting for the city lasted until 26 April 1945; 65th Army under Batov",
+   "claims": {
+    "place": "Szczecin",
+    "force": "65th Army, 2nd Belorussian Front"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Przygotowania niemieckie w celu obrony miasta oraz działania bojowe przed bitwą o Szczecin (D. Wybranowski, 2022)",
+   "publisher": "Acta Universitatis Lodziensis, Folia Historica 111, Łódź University Press",
+   "origin": "Wybranowski 2022",
+   "url": "https://czasopisma.uni.lodz.pl/historica/article/download/16428/16088/39680",
+   "page": "337, 369-370",
+   "supports": "occupation on 26 April without street fighting, withdrawal the night before",
+   "claims": {
+    "date": "1945-04-26",
+    "place": "Szczecin",
+    "force": "65th Army and 2nd Shock Army"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Two independent B sources and a scholarly study agree on day and city.",
+ "searched": [
+  "Szczecin Stettin naloty 1940 1945 lista bombardowania radzieckie lotnictwo",
+  "zdobycie Szczecina 26 kwietnia 1945 Dąbie 20 marca 1945 walki uliczne",
+  "Altdamm bridgehead 20 March 1945 captured Stettin 26 April 1945"
+ ],
+ "researched": "2026-12-29"
+}

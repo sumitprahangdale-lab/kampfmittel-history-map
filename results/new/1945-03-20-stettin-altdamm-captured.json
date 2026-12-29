@@ -1,0 +1,59 @@
+{
+ "date": "1945-03-20",
+ "place": "Altdamm (Szczecin-Dąbie) and Regalica bridges",
+ "lat": 53.417,
+ "lon": 14.667,
+ "locPrecision": "area",
+ "plusMinusM": 5000,
+ "confidence": 74,
+ "missionClass": "ground",
+ "targetType": "city",
+ "force": "Red Army, 1st Belorussian Front",
+ "summary": "Soviet troops took Altdamm; German units withdrew over the Oder and Regalica bridges under artillery fire and a steel bridge collapsed into the Regalica.",
+ "short": "On 20 March 1945 Soviet troops finally took Altdamm. The last German units withdrew across the Regalica and Oder bridges under artillery fire. After the last vehicles had crossed, a large steel bridge fell into the Regalica.",
+ "long": "A Polish study states that leading Soviet units reached the Regalica on 19 March 1945 and that Altdamm was finally taken on 20 March at the cost of thousands of dead [1]. Hitler had allowed the withdrawal in the night of 19 to 20 March. German and Walloon units crossed the Regalica and Oder bridges under Soviet artillery fire, and after the last vehicles a huge steel bridge collapsed into the Regalica [1]. The study does not say whether the bridge was blown up; this detail comes from the memoir of a Walloon SS officer. A Reuters report from London dated 20 March still describes fighting for the bridgehead and Soviet air attacks on ferry crossings [2], which fits an end of the fighting on that day.",
+ "disagreements": [
+  "The Reuters report dated 20 March still has the Germans holding a bridgehead at Altdamm."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "C",
+   "title": "Przygotowania niemieckie w celu obrony miasta oraz działania bojowe przed bitwą o Szczecin (D. Wybranowski, 2022)",
+   "publisher": "Acta Universitatis Lodziensis, Folia Historica 111, Łódź University Press",
+   "origin": "Wybranowski 2022",
+   "url": "https://czasopisma.uni.lodz.pl/historica/article/download/16428/16088/39680",
+   "page": "351, 354-356",
+   "supports": "capture on 20 March, withdrawal under artillery fire, collapse of the bridge",
+   "quote": "20 marca Dąbie zostało ostatecznie przez nią zajęte",
+   "claims": {
+    "date": "1945-03-20",
+    "place": "Dąbie (Altdamm)",
+    "force": "Red Army"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Port of Stettin, Otago Daily Times, 21 March 1945",
+   "publisher": "Papers Past, National Library of New Zealand",
+   "origin": "Reuters report from Moscow, March 1945",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/ODT19450321.2.81",
+   "page": "5",
+   "supports": "fighting for the bridgehead at Altdamm, air attacks on ferry crossings",
+   "claims": {
+    "place": "Altdamm",
+    "force": "Red Army and Red Air Force",
+    "target": "ferry crossings"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The study gives day and place; the Reuters report independently confirms the fighting at Altdamm around that day, but not the capture.",
+ "searched": [
+  "Szczecin Stettin naloty 1940 1945 lista bombardowania radzieckie lotnictwo",
+  "zdobycie Szczecina 26 kwietnia 1945 Dąbie 20 marca 1945 walki uliczne",
+  "Altdamm bridgehead 20 March 1945 captured Stettin 26 April 1945"
+ ],
+ "researched": "2026-12-29"
+}

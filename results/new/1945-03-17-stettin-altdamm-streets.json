@@ -1,0 +1,58 @@
+{
+ "date": "1945-03-17",
+ "place": "Altdamm (Szczecin-Dąbie)",
+ "lat": 53.417,
+ "lon": 14.667,
+ "locPrecision": "area",
+ "plusMinusM": 4000,
+ "confidence": 74,
+ "missionClass": "ground",
+ "targetType": "city",
+ "force": "Red Army, 1st Belorussian Front; German defenders",
+ "summary": "Street fighting in Altdamm; Soviet troops in the town and at the station.",
+ "short": "On 17 March 1945 a German army report spoke of heavy fighting along the railway south of Altdamm, with Soviet troops in the town and at the station and street fighting in Altdamm. SS troops still fought around the station on 18 March.",
+ "long": "A study in a Polish university journal cites the German army report of 17 March 1945: heavy fighting along the railway line south of Altdamm, enemy troops in the town and at the station, street fighting [1]. On 18 March the Soviet attack was renewed with tanks, the defenders were split in two, and men of the SS regiment Danmark still fought around the station [1]. A Reuters report from London dated 17 March says Altdamm was virtually outflanked and the inner defences were broken into to some depth [2]. The main assault on the bridgehead had begun on 9 to 10 March with more than half an hour of artillery preparation and waves of bombers and ground-attack aircraft [1]. Artillery and small arms ammunition of both sides must have been used here, but the sources name no quantities for the town.",
+ "disagreements": [
+  "The Reuters report of 17 March calls Altdamm outflanked, not entered; the German report already has Soviet troops in the town."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "C",
+   "title": "Przygotowania niemieckie w celu obrony miasta oraz działania bojowe przed bitwą o Szczecin (D. Wybranowski, 2022)",
+   "publisher": "Acta Universitatis Lodziensis, Folia Historica 111, Łódź University Press",
+   "origin": "Wybranowski 2022",
+   "url": "https://czasopisma.uni.lodz.pl/historica/article/download/16428/16088/39680",
+   "page": "350, 354",
+   "supports": "street fighting in Altdamm on 17 March, fight for the station on 18 March",
+   "quote": "Walki uliczne w Altdamm",
+   "claims": {
+    "date": "1945-03-17",
+    "place": "Altdamm"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Furious Battling, Otago Daily Times, 19 March 1945",
+   "publisher": "Papers Past, National Library of New Zealand",
+   "origin": "Reuters report from Moscow, March 1945",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/ODT19450319.2.57",
+   "page": "5",
+   "supports": "Altdamm virtually outflanked, inner defences broken into",
+   "claims": {
+    "date": "1945-03-17",
+    "place": "Altdamm",
+    "force": "Soviet troops"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "Two independent C sources: a study using German army reports and a Reuters report of the same day; only the study states street fighting.",
+ "searched": [
+  "Szczecin Stettin naloty 1940 1945 lista bombardowania radzieckie lotnictwo",
+  "zdobycie Szczecina 26 kwietnia 1945 Dąbie 20 marca 1945 walki uliczne",
+  "Altdamm bridgehead 20 March 1945 captured Stettin 26 April 1945"
+ ],
+ "researched": "2026-12-29"
+}
