@@ -1,0 +1,57 @@
+{
+ "name": "Maschinenbau-Gesellschaft Heilbronn GmbH (MGH)",
+ "what": "Maker of engines, steam rollers and farm machinery, which did mostly repairs, spare parts and industrial machinery from 1937.",
+ "period": "at the old site until 1982",
+ "today": "Listed assembly hall of 1904, used as the Olga youth centre",
+ "short": "An old engineering works that built locomotives, steam rollers and small two-stroke engines. From 1937 it did mainly repairs and machine parts. Wikipedia reports much war damage without a date. The assembly hall of 1904 at Olgastraße 45 is listed and houses a youth centre.",
+ "long": "The works built steam locomotives and road rollers and, from 1927 to 1936, 40,000 small two-stroke engines for motorcycles. In the 1930s it briefly made three-wheeled vans. After money trouble it became a limited company in 1937 and turned to repairs, spare parts and machinery for industry [2]. The British guide of 1944 describes older products: farm machinery, steam ploughs, tractor engines and steam rollers [1].\n\nAccording to Wikipedia the war brought much damage in the works and some repair orders. The article gives no date for it. Two bridges close to the works were lost, one in the raid of 4 December 1944 and one blown up on 2 April 1945 [2].\n\nProduction went on from 1950 with presses and other machines for sheet metal. In 1982 the firm left its old site at Olgastraße 45 for the Böllinger Höfe [2].\n\nThe guide places the works in Badstraße [1], Wikipedia at Olgastraße 45 [2]. Both can be true if the grounds touched both streets, but no page opened says so.",
+ "attacks": [],
+ "positionNote": "Two streets are named: Badstraße in the guide, Olgastraße 45 on Wikipedia. The listed hall at Olgastraße 45 still stands and is the best point to geocode. No page opened prints its coordinates.",
+ "disagreements": [
+  "Address: Badstraße in the guide, Olgastraße 45 on Wikipedia."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 347",
+   "page": "347",
+   "supports": "Products and street Badstraße"
+  },
+  {
+   "n": 2,
+   "tier": "D",
+   "title": "Maschinenbau-Gesellschaft Heilbronn",
+   "publisher": "Wikipedia (German)",
+   "origin": "Wikipedia, Maschinenbau-Gesellschaft Heilbronn",
+   "url": "https://de.wikipedia.org/wiki/Maschinenbau-Gesellschaft_Heilbronn",
+   "claims": {
+    "place": "Heilbronn, Olgastraße 45"
+   },
+   "supports": "History, products, damage, old seat and present use"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Baudenkmäler in Heilbronn (Wikipedia copy)",
+   "publisher": "de-academic.com",
+   "origin": "Wikipedia, Baudenkmäler in Heilbronn",
+   "url": "https://de-academic.com/dic.nsf/dewiki/145663",
+   "claims": {
+    "place": "Heilbronn, Olgastraße 45"
+   },
+   "supports": "Hall of 1904, now a youth centre (machine summary of the page)"
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide and Wikipedia agree on the firm, but the damage rests on Wikipedia.",
+ "searched": [
+  "Stadtarchiv Heilbronn Industrie Firmen Fabriken 1944 zerstört Weipert Maschinenbau-Gesellschaft Badstraße Salzstraße Weisser Knorr Standort",
+  "Heilbronn Unternehmen Knorr Kali-Chemie Salzwerk Maschinenbau-Gesellschaft Kanalhafen Hauptbahnhof Rangierbahnhof",
+  "Kulturdenkmale Heilbronn Maschinenfabrik Olgastraße 45 Montagehalle Knorr Weipertstraße Innovationsfabrik Liste"
+ ],
+ "researched": "2026-12-29"
+}

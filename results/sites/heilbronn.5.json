@@ -1,0 +1,94 @@
+{
+ "name": "Karl Schmidt GmbH, Neckarsulm",
+ "what": "Light-metal works that made pistons and plain bearings for vehicles and engines of the armed forces.",
+ "period": "in Neckarsulm since 1917",
+ "nameToday": "Kolbenschmidt (formerly Rheinmetall Automotive)",
+ "short": "A leading maker of aluminium pistons and bearings, in Neckarsulm since 1917. Prisoners of war and forced labourers worked here in the war. Parts of production were moved out from 1943. The company says that the raid of 1 March 1945 destroyed 80 percent of the works.",
+ "long": "Karl Schmidt, son of the NSU founder, started the firm in Heilbronn in 1910 and moved it to Neckarsulm in 1917. The Metallgesellschaft took a majority in 1924. Finished pistons were made from 1934, and the furnace branch was sold in 1937 [5]. The British guide of 1944 still lists furnaces among its products [1].\n\nIn the war the works supplied pistons and plain bearings for military vehicles. Women, prisoners of war and forced labourers replaced the men who had been called up. From 1943 parts of the works were moved to Heilbronn, Böckingen and the Kochendorf salt mine because of the air raids. Both the main works and the moved shops were badly hit [3]. Tunnels at the Hungerberg and the goods station served NSU and Karl Schmidt as shelters [4].\n\nThe company history says that the raid of 1 March 1945 destroyed 80 percent of the plant [3]. THOR lists 84 B-17s with 168 tons of high explosive and 84 tons of incendiaries for that day, with the marshalling yard as target [2].\n\nThe works was held for reparations until February 1948 and then rebuilt. As Kolbenschmidt it had about 1,100 workers here in 1951. It stands next to the former NSU, now Audi works [5].",
+ "attacks": [
+  {
+   "date": "1945-03-01",
+   "text": "American raid on Neckarsulm: 80 percent of the works destroyed, according to the company.",
+   "sources": [
+    2,
+    3
+   ]
+  }
+ ],
+ "positionNote": "No page opened prints an address or coordinates. German Wikipedia says that the works is a direct neighbour of the former NSU, now Audi works. Shops moved out in 1943 stood at Heilbronn, Böckingen and Kochendorf.",
+ "disagreements": [
+  "Products: the guide lists gas and oil furnaces in 1944; Wikipedia says that this branch was sold in 1937.",
+  "Extent of damage: 80 percent in the company history, almost completely destroyed in Wikipedia."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 346",
+   "page": "346",
+   "supports": "Products as seen in 1944"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-01-10167",
+   "supports": "84 B-17s, Neckarsulm marshalling yard, 168 t and 84 t"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Difficult years (company history of Karl Schmidt and Pierburg)",
+   "publisher": "MS Motorservice / Kolbenschmidt",
+   "origin": "Kolbenschmidt company history",
+   "url": "https://www.ms-motorservice.com/en/company/history/difficult-years/",
+   "claims": {
+    "date": "1945-03-01",
+    "place": "Neckarsulm",
+    "target": "Karl Schmidt works"
+   },
+   "supports": "War production, forced labour, moves of 1943, destruction on 1 March 1945"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Stadtgeschichte Neckarsulm",
+   "publisher": "pro Region Heilbronn-Franken (host of the PDF)",
+   "origin": "Neckarsulm town history",
+   "url": "https://www.pro-region.de/media/downloads/pdf/pro_region_1/03_die_region/staedte_und_gemeinden_1/neckarsulm_1/Geschichte_Neckarsulm.pdf",
+   "claims": {
+    "date": "1945-03-01",
+    "place": "Neckarsulm",
+    "aircraft": "American bombers",
+    "target": "town centre"
+   },
+   "supports": "Armaments from 1940, shelter tunnels, raid of 1 March 1945"
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Rheinmetall Automotive",
+   "publisher": "Wikipedia (German)",
+   "origin": "Wikipedia, Rheinmetall Automotive",
+   "url": "https://de.wikipedia.org/wiki/KSPG",
+   "claims": {
+    "place": "Neckarsulm",
+    "target": "Karl Schmidt works"
+   },
+   "supports": "Founding, products, reparations, neighbour of the NSU works"
+  }
+ ],
+ "rating": "strong",
+ "why": "Company history, town history and THOR agree on the works and the raid.",
+ "searched": [
+  "Neckarsulm Karl Schmidt GmbH Kolbenschmidt NSU Werke Luftangriff 1. März 1945 Werk zerstört Standort",
+  "NSU Werke Neckarsulm Kettenkrad Zwangsarbeiter Luftangriff 1. März 1945 Schäden Werk",
+  "Audi Werk Neckarsulm NSU-Straße Adresse Koordinaten; Kolbenschmidt Karl-Schmidt-Straße Adresse"
+ ],
+ "researched": "2026-12-29"
+}

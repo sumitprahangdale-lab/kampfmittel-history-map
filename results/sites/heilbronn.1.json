@@ -1,0 +1,46 @@
+{
+ "name": "Heilbronner Neckarhafen (Kanalhafen und Osthafen)",
+ "what": "River port of Heilbronn, from 1935 the end of the Neckar canal for large ships, with its own harbour railway.",
+ "period": "canal harbour since 1935",
+ "today": "Still a working river port",
+ "short": "The canal harbour opened on 28 July 1935 as the end of the Neckar waterway. Its railway handled 80,000 loaded wagons in 1943. About a fifth of the harbour installations were destroyed in the war, and roughly 1,000 of 14,000 metres of track needed repair or replacement in 1945.",
+ "long": "The canal harbour was built from 1931 to 1935 and opened on 28 July 1935. Until 1956 it was the end point for large ships on the Neckar. Its east quay measured about 2,260 metres from 1940. A second basin, today's Osthafen, had been dug to about two thirds in 1922/23 and was finished only in 1956. A further large basin was never built [2]. The guide's two large new docks in the north [1] are therefore only partly right.\n\nThe harbour railway carried 22,145 wagons in its first year and 80,000 loaded wagons in 1943 [2].\n\nThe yard raids also reached the area; KAMI's note on 1 March 1945 has details. After the war the harbour office reported that most of the loading gear had survived, while about 1,000 metres of the 14 kilometres of track had to be replaced or repaired because of bombs. A letter of February 1952 to the finance ministry put the destroyed share of the harbour installations at about 20 percent. Fighting in spring 1945 added to the damage. The first coal ship from the Ruhr was unloaded on 13 March 1946 [2].",
+ "attacks": [],
+ "positionNote": "The book describes the canal harbour from the Bretterweg and the Peter-Bruckmann-Brücke northwards and the Osthafen in the Eisbiegel, north of the industrial area. No page opened prints coordinates.",
+ "disagreements": [
+  "Docks: the guide says that two large new docks had been built in the north; the city archive's book says that one basin was only partly dug before 1956 and another never built."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 346",
+   "page": "346",
+   "supports": "British view of the docks in 1944"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Roland Rösch: Die Heilbronner Industriebahn im Kleinäulein und im Hafen (2007)",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "Rösch 2007, council minutes",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/29-kr53-roesch-industriebahn.pdf",
+   "claims": {
+    "place": "Heilbronn, Kanalhafen and Osthafen",
+    "target": "harbour"
+   },
+   "supports": "Building, quay, traffic, damage and restart of harbour and harbour railway",
+   "page": "96-118"
+  }
+ ],
+ "rating": "strong",
+ "why": "The city archive's book is detailed and corrects the guide on the new docks.",
+ "searched": [
+  "Stadtarchiv Heilbronn Industrie Firmen Fabriken 1944 zerstört Weipert Maschinenbau-Gesellschaft Badstraße Salzstraße Weisser Knorr Standort",
+  "Heilbronn Unternehmen Knorr Kali-Chemie Salzwerk Maschinenbau-Gesellschaft Kanalhafen Hauptbahnhof Rangierbahnhof"
+ ],
+ "researched": "2026-12-29"
+}

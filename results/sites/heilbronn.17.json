@@ -1,0 +1,82 @@
+{
+ "name": "C. H. Knorr AG, Nahrungsmittelfabrik, Heilbronn",
+ "what": "Food factory that made soups, seasoning and flour, with up to 3,000 workers in 1938.",
+ "today": "Knorr works of Unilever (state of 2025)",
+ "nameToday": "Knorr, Unilever Deutschland",
+ "short": "The main works of the Knorr food firm, with 3,000 workers in 1938. Bombs hit it for the first time on 10 September 1944, and the raid of 4 December destroyed half of it. It was fought over in April 1945 and produced again from May.",
+ "long": "The British guide of 1944 calls Knorr a well-known maker of packaged foods whose main works was at Heilbronn, with oatmeal, soup cubes and macaroni among its products [1].\n\nThe rest of this account comes from the German Wikipedia article, which draws on the company chronicle of 1959 and a book of 1988. The works stood at Knorrstraße, named after the firm in 1899. The workforce peaked at 3,000 in 1938. In the war it made food under rationing. The article does not mention arms work or forced labour [3].\n\nBombs struck the factory for the first time on 10 September 1944. THOR gives 99 B-24s for that day, aimed at the marshalling yard [2]. The RAF raid of 4 December 1944 destroyed half of the works. The oat mill ran again from 12 January 1945 but stopped in mid-March. From 6 to 8 April 1945 the grounds were fought over in the battle for the town. Production resumed in May 1945 [3].\n\nThe firm later passed to the American Maizena group and then to Unilever. An agreement of 2020 was to keep the site going until 2030 [3]. The bombing and the ground fighting both matter for a desk study, but no source opened names the types of ammunition.",
+ "attacks": [
+  {
+   "date": "1944-09-10",
+   "text": "American raid on the marshalling yard: factory hit by bombs for the first time.",
+   "sources": [
+    2,
+    3
+   ]
+  },
+  {
+   "date": "1944-12-04",
+   "text": "RAF night raid: half of the works destroyed.",
+   "sources": [
+    3
+   ]
+  }
+ ],
+ "position": {
+  "lat": 49.1319,
+  "lon": 9.21349,
+  "plusMinusM": 350,
+  "confidence": "low",
+  "confidencePct": 66,
+  "basis": "coordinates",
+  "why": "German Wikipedia prints these coordinates in its article on the firm and names Knorrstraße for the main works. No better source for the position was opened. The plus/minus allows for a large works.",
+  "sources": [
+   3
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 348",
+   "page": "348",
+   "supports": "Products and main works at Heilbronn"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-10-7278",
+   "supports": "99 B-24s on Heilbronn on 10 September 1944"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Knorr (Lebensmittelhersteller)",
+   "publisher": "Wikipedia (German)",
+   "origin": "Wikipedia, Knorr",
+   "url": "https://de.wikipedia.org/wiki/Knorr_(Lebensmittelhersteller)",
+   "claims": {
+    "date": "1944-12-04",
+    "place": "Heilbronn",
+    "lat": 49.1319,
+    "lon": 9.21349,
+    "target": "Knorr works"
+   },
+   "supports": "Site, workforce, damage, fighting and later history"
+  }
+ ],
+ "rating": "moderate",
+ "why": "Raids and firm are certain; the damage details come from Wikipedia and its company sources.",
+ "searched": [
+  "Stadtarchiv Heilbronn Industrie Firmen Fabriken 1944 zerstört Weipert Maschinenbau-Gesellschaft Badstraße Salzstraße Weisser Knorr Standort",
+  "Heilbronn Unternehmen Knorr Kali-Chemie Salzwerk Maschinenbau-Gesellschaft Kanalhafen Hauptbahnhof Rangierbahnhof"
+ ],
+ "researched": "2026-12-29"
+}

@@ -1,0 +1,146 @@
+{
+ "name": "Rangierbahnhof Heilbronn (Böckingen)",
+ "what": "Marshalling yard in the Böckingen district; the guide gives it 2,000 wagons a day in 1939.",
+ "short": "The marshalling yard lay in Böckingen, beside the engine depot of 1893. It was the target of several raids, the largest on 10 September 1944, 20 January and 1 March 1945. After the war the city wanted it moved, but the railway refused because of the cost.",
+ "long": "The British guide gives the yard a capacity of 2,000 wagons in 24 hours in 1939 [1]. The city archive's book calls it the yard of Böckingen. The railway was already asking for city land for it around 1890 [6]. An engine depot was opened there in 1893; Wikipedia says that the workshops were moved to the area of the future marshalling yard at that time [7][8].\n\nTHOR lists raids on the yard by 99 B-24s with 258 tons on 10 September 1944 [2], by 29 Lancasters with 169 tons on 4 December 1944 [3], by 175 B-17s with 510 tons on 20 January 1945 [4] and by 131 B-17s with 392 tons on 1 March 1945 [5]. Several small night raids by light bombers in autumn 1944 are also in the database. KAMI's notes on these raids describe the damage and show that many bombs fell outside the yard. The engine depot was almost completely destroyed on 4 December 1944 [7].\n\nIn 1948 a plan proposed moving the yard, and the railway refused in 1949 because of a cost of 40 to 50 million marks [6]. The depot housed a railway museum from 2000 to 2020 [8]. The present state of the yard was not found.",
+ "attacks": [
+  {
+   "date": "1944-09-10",
+   "text": "99 B-24s against the marshalling yard, 198 tons of high explosive and 60 of incendiaries.",
+   "sources": [
+    2
+   ]
+  },
+  {
+   "date": "1944-12-04",
+   "text": "29 Lancasters recorded against the yard, 169 tons of high explosive, during the great raid on the town.",
+   "sources": [
+    3
+   ]
+  },
+  {
+   "date": "1945-01-20",
+   "text": "175 B-17s against the yard, 510 tons of high explosive.",
+   "sources": [
+    4
+   ]
+  },
+  {
+   "date": "1945-03-01",
+   "text": "131 B-17s against the yard, 261 tons of high explosive and 131 of incendiaries.",
+   "sources": [
+    5
+   ]
+  }
+ ],
+ "position": {
+  "lat": 49.13978,
+  "lon": 9.19268,
+  "plusMinusM": 1000,
+  "confidence": "low",
+  "confidencePct": 62,
+  "basis": "coordinates",
+  "why": "The coordinates are those of the engine depot of 1893, now a former museum, which Wikipedia places in the area of the marshalling yard. The city archive confirms only that the yard was in Böckingen. The plus/minus allows for the unknown length of the yard.",
+  "sources": [
+   6,
+   7,
+   8
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 346",
+   "page": "346",
+   "supports": "Capacity in 1939"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-10-7278",
+   "supports": "99 B-24s, 198 t and 60 t"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-04-8365",
+   "supports": "29 Lancasters, 169 t"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-20-9237",
+   "supports": "175 B-17s, 510 t"
+  },
+  {
+   "n": 5,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-01-10158",
+   "supports": "131 B-17s, 261 t and 131 t"
+  },
+  {
+   "n": 6,
+   "tier": "B",
+   "title": "Roland Rösch: Die Heilbronner Industriebahn im Kleinäulein und im Hafen (2007)",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "Rösch 2007, council minutes",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/29-kr53-roesch-industriebahn.pdf",
+   "claims": {
+    "place": "Heilbronn-Böckingen"
+   },
+   "supports": "Yard at Böckingen, land around 1890, plans of 1948/49",
+   "page": "101-124"
+  },
+  {
+   "n": 7,
+   "tier": "D",
+   "title": "Heilbronn Hauptbahnhof",
+   "publisher": "Wikipedia (German)",
+   "origin": "Wikipedia, Heilbronn Hauptbahnhof",
+   "url": "https://de.wikipedia.org/wiki/Heilbronn_Hbf",
+   "claims": {
+    "date": "1944-12-04",
+    "place": "Heilbronn",
+    "target": "station and engine depot"
+   },
+   "supports": "Depot moved to the area of the later yard; damage of 4 December 1944"
+  },
+  {
+   "n": 8,
+   "tier": "D",
+   "title": "Süddeutsches Eisenbahnmuseum Heilbronn",
+   "publisher": "Wikipedia (German)",
+   "origin": "Wikipedia, Süddeutsches Eisenbahnmuseum",
+   "url": "https://de.wikipedia.org/wiki/S%C3%BCddeutsches_Eisenbahnmuseum_Heilbronn",
+   "claims": {
+    "place": "Heilbronn-Böckingen",
+    "lat": 49.13978,
+    "lon": 9.19268
+   },
+   "supports": "Depot of 1893 and its coordinates"
+  }
+ ],
+ "rating": "strong",
+ "why": "City archive and guide agree on the yard and THOR documents the raids.",
+ "searched": [
+  "Heilbronn Hauptbahnhof Rangierbahnhof Böckingen Geschichte 1944 zerstört Gleise Lage Koordinaten Süddeutsches Eisenbahnmuseum Bahnbetriebswerk"
+ ],
+ "researched": "2026-12-29"
+}

@@ -1,0 +1,104 @@
+{
+ "name": "Friedrich Mauthe GmbH, Uhrenfabrik, Schwenningen",
+ "what": "Large clock and watch factory in the centre of Schwenningen, listed by the guide beside Kienzle.",
+ "period": "factory from 1881 to 1975",
+ "today": "City-Rondell shopping centre, Kronenstraße 21",
+ "short": "A large clock factory in the centre of Schwenningen, with its main building of 1881. It went bankrupt in 1975. The ruin of the factory became the City-Rondell shopping centre, opened on 4 November 1981 at Kronenstraße 21. Its own war work was not found.",
+ "long": "The Mauthe sons took over their father's clock business in 1876 and put up a large factory with steam engines in 1881. Pocket watches made by the American system followed from 1885. The grandsons, in charge from 1904, added a chimney 63 metres high [3].\n\nThe British guide of 1944 lists the firm directly after Kienzle but says nothing of its own about it [1]. The town was a centre of arms production by clockmakers. A local newspaper lists percussion and time fuzes, sea mines, ammunition for dropping and tank radios among the goods made there and gives about 2,000 forced labourers and working weeks of up to 77 hours [4]. It does not name Mauthe, so fuze work at this factory is possible but not proved.\n\nTHOR lists 22 B-17s with 64 tons of high explosive on the Schwenningen marshalling yard on 22 February 1945 [2]. No source opened says whether the factory was hit.\n\nThe firm failed in 1975 [5]. Its land was sold in parts and the main building went in 1979. Investors turned what was left of the factory into the City-Rondell shopping centre for 40 million marks. It opened on 4 November 1981 and shows an exhibition on Mauthe since 2020 [3]. The centre stands at Kronenstraße 21 [6].",
+ "attacks": [],
+ "position": {
+  "lat": 48.06312,
+  "lon": 8.53429,
+  "plusMinusM": 200,
+  "confidence": "medium",
+  "confidencePct": 80,
+  "basis": "coordinates",
+  "why": "The newspaper says that the City-Rondell was made from the Mauthe factory. The tourism page gives its address, Kronenstraße 21, and these coordinates in its map link. The old grounds were larger than the shopping centre, hence the plus/minus.",
+  "sources": [
+   3,
+   6
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 616",
+   "page": "616",
+   "supports": "Mauthe listed after Kienzle"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-22-9911",
+   "supports": "22 B-17s, Schwenningen marshalling yard, 64 t"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "City-Rondell in Schwenningen öffnet vor genau 40 Jahren (2021)",
+   "publisher": "Schwäbische Zeitung",
+   "origin": "Schwäbische Zeitung",
+   "url": "https://www.schwaebische.de/regional/tuttlingen/villingen-schwenningen/city-rondell-in-schwenningen-oeffnet-vor-genau-40-jahren-110120",
+   "claims": {
+    "place": "Schwenningen"
+   },
+   "supports": "Factory of 1881, sale, conversion into the City-Rondell"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Zwangsarbeiter im Zweiten Weltkrieg: 77 Wochenstunden",
+   "publisher": "Schwarzwälder Bote",
+   "origin": "Schwarzwälder Bote",
+   "url": "https://www.schwarzwaelder-bote.de/inhalt.zwangsarbeiter-im-zweiten-weltkrieg-77-wochenstunden-fuer-die-schwenninger-bedeutete-arbeit-terror.beb3e02e-4499-4acb-938b-76b6e04e0efe.html",
+   "claims": {
+    "place": "Schwenningen"
+   },
+   "supports": "Arms production and forced labour in the town"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Der Konkurs der Villinger Firma Kaiser-Uhren (Annemarie Conradt-Mach)",
+   "publisher": "Badische Landesbibliothek, regionalia",
+   "origin": "Conradt-Mach, Kaiser-Uhren",
+   "url": "https://regionalia.blb-karlsruhe.de/files/16817/BLB_Conradt-Mach_Kaiser_Uhren.pdf",
+   "claims": {
+    "place": "Schwenningen"
+   },
+   "supports": "Bankruptcy of Mauthe in 1975",
+   "page": "93"
+  },
+  {
+   "n": 6,
+   "tier": "C",
+   "title": "City Rondell",
+   "publisher": "Neckartal-Radweg / Baden-Württemberg tourism",
+   "origin": "Tourism database",
+   "url": "https://www.neckartalradweg-bw.de/en/poi/detail/city-rondell-b2b13ccf6b",
+   "claims": {
+    "place": "Villingen-Schwenningen, Kronenstraße 21",
+    "lat": 48.06312,
+    "lon": 8.53429
+   },
+   "supports": "Address and map point of the City-Rondell"
+  }
+ ],
+ "rating": "moderate",
+ "why": "Newspaper and tourism database fix the site; the war years rest on general sources.",
+ "searched": [
+  "Schwenningen Kienzle Uhrenfabrik Mauthe Uhrenfabrik Standort Rüstungsproduktion Zünder Luftangriff",
+  "Zwangsarbeit Schwenningen am Neckar Kienzle Mauthe Rüstungsindustrie Zeitzünder Lager Stadtarchiv",
+  "Mauthe-Areal Schwenningen ehemalige Uhrenfabrik Mauthe Park Abriss Geschichte",
+  "City-Rondell Schwenningen Adresse ehemalige Uhrenfabrik Mauthe"
+ ],
+ "researched": "2026-12-29"
+}

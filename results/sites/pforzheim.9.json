@@ -1,0 +1,67 @@
+{
+ "name": "Wilhelm Wolff AG, Metallwarenfabrik, Pforzheim",
+ "what": "Jewellery and metal goods factory in Hohenzollernstraße in the north of the town, with about 300 workers before the war.",
+ "short": "A metal goods and jewellery factory in the northern part of Pforzheim. Guide and city archive both point to Hohenzollernstraße, the archive to a Wolff factory building at number 81. The guide believed that such works made precision and fuze parts. Damage was not found.",
+ "long": "The British guide of 1944 lists Wilhelm Wolff AG in Hohenzollernstraße and says that, unlike the other firms of its group, this factory stood in the northern quarter of the town. The five firms had an average of 300 workers each before the war. The guide believed that these works were making precision parts, aircraft and armament components and fuzes [1].\n\nThe city archive's finding aid, read as a machine summary, has a folder on the metal goods factory Wolff KG and Wilhelm Wolff. Elsewhere it mentions a Wolff factory building at Hohenzollernstraße 81 that later served the city gallery for a time. It does not say directly that this was the building of Wilhelm Wolff, but name and street agree with the guide [2].\n\nAn article on the town's industry supports the general picture: some firms were obliged in the war years to make fuze parts or other war equipment, but it names none. It also says that the raid of 23 February 1945 reduced town and industry almost completely to rubble [3]. No page opened says whether this building, away from the centre, was hit.",
+ "attacks": [],
+ "position": {
+  "lat": 48.89797,
+  "lon": 8.69767,
+  "plusMinusM": 500,
+  "confidence": "medium",
+  "confidencePct": 76,
+  "basis": "street",
+  "why": "The guide names Hohenzollernstraße in the north of the town and the city archive a Wolff factory building at number 81. No page gives coordinates, so the point is the middle of the street in the KAMI street table (OpenStreetMap).",
+  "sources": [
+   1,
+   2
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 547",
+   "page": "547",
+   "supports": "Street, northern quarter, group workforce and supposed war work"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Findbuch S2, newspaper clippings (2015)",
+   "publisher": "Stadtarchiv Pforzheim",
+   "origin": "Stadtarchiv Pforzheim",
+   "url": "https://www.pforzheim.de/fileadmin/user_upload/archiv/findmittel/findbuch_s2_v1.pdf",
+   "claims": {
+    "place": "Pforzheim, Hohenzollernstraße 81"
+   },
+   "supports": "Wolff metal goods factory; Wolff factory building at Hohenzollernstraße 81"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Die Pforzheimer Schmuck- und Uhrenindustrie im Wandel der Zeit (Eduard Vinaricky)",
+   "publisher": "Badische Heimat 4/2017",
+   "origin": "Badische Heimat, Vinaricky 2017",
+   "url": "https://regionalia.blb-karlsruhe.de/files/16093/BLB_Vinaricky_Uhrenindustrie.pdf",
+   "claims": {
+    "date": "1945-02-23",
+    "place": "Pforzheim"
+   },
+   "supports": "Fuze parts made by some firms, none named; town and industry almost completely destroyed",
+   "page": "495-497"
+  }
+ ],
+ "rating": "moderate",
+ "why": "Guide and city archive agree on name and street; war work rests on the guide.",
+ "searched": [
+  "Pforzheim Schmuckfabriken Standorte Kollmar & Jourdan Bleichstraße Andreas Daub Luisenstraße Fessler Moritz Hausch Durlacher Straße Kulturdenkmal",
+  "\"Eugen Fessler\" \"Hohmann-Moser\" \"Moritz Hausch\" Pforzheim Schmuckfabrik Karl-Friedrich-Straße",
+  "Wilhelm Wolff Pforzheim Bijouteriefabrik Hohenzollernstraße \"Andreas Daub\" Luisenstraße Geschichte"
+ ],
+ "researched": "2026-12-29"
+}

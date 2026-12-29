@@ -1,0 +1,80 @@
+{
+ "name": "Gelatinefabrik Koepff & Söhne, Heilbronn",
+ "what": "Gelatine factory in Salzstraße; the guide calls it a leading maker of gelatine for photographic film and plates.",
+ "period": "until 2005",
+ "today": "Works demolished after closure in late 2005",
+ "short": "A gelatine factory at Salzstraße 67, known for photographic gelatine. The guide of 1944 counts it among the leading German makers. The works closed at the end of 2005 and was pulled down. No page read says what happened to it in the war.",
+ "long": "The city archive's railway history places the gelatine factory at Salzstraße 67. In July 1898 it asked for a narrow-gauge track across the street, and in 1904 it got its own siding [2]. Teaching material of the archive says that the Koepff brothers took over the earlier firm F. A. Wolff & Söhne [3]. Wikipedia mentions the purchase of a competitor in Heilbronn in 1887 and photographic gelatine from 1884 [4].\n\nThe British guide of 1944 names the firm as one of the leading German makers of gelatine for films and plates [1]. Such gelatine mattered for aerial photography, but no page opened describes deliveries to the forces.\n\nAccording to the teaching material, read as a machine summary, Bayer bought the works in 1964 and it was run under Agfa. It passed to DGF Stoess in 2000 and closed in late 2005. The buildings were later demolished [3].\n\nNo page opened reports forced labour or bomb damage here. Neighbouring works in the same industrial area were heavily hit on 4 December 1944 [3], so damage is possible but not documented.",
+ "attacks": [],
+ "position": {
+  "lat": 49.1601,
+  "lon": 9.21653,
+  "plusMinusM": 800,
+  "confidence": "medium",
+  "confidencePct": 77,
+  "basis": "street",
+  "why": "The city archive gives Salzstraße 67 twice. No page gives coordinates, so the point is the middle of the long Salzstraße in the KAMI street table (OpenStreetMap).",
+  "sources": [
+   2,
+   3
+  ]
+ },
+ "disagreements": [
+  "Takeover: 1887 from A. & C. Wolff in Wikipedia, 1898 from F. A. Wolff & Söhne in the archive's teaching material."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 348",
+   "page": "348",
+   "supports": "Rank as maker of photographic gelatine"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Roland Rösch: Die Heilbronner Industriebahn im Kleinäulein und im Hafen (2007)",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "Rösch 2007, council minutes",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/29-kr53-roesch-industriebahn.pdf",
+   "claims": {
+    "place": "Heilbronn, Salzstraße 67"
+   },
+   "supports": "Address Salzstraße 67, tracks of 1898 and 1904",
+   "page": "43-48"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Eisenbahn im Kleinäulein, teaching material on the firms",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "Stadtarchiv Heilbronn, teaching material",
+   "url": "https://stadtarchiv.heilbronn.de/stadtgeschichte/unterrichtsmaterial/neuzeit/industriebahn/unterrichtsmaterialien/gruppenarbeit.html",
+   "claims": {
+    "place": "Heilbronn, Salzstraße 67"
+   },
+   "supports": "Takeover, later owners, closure and demolition (machine summary of the page)"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Gelita",
+   "publisher": "Wikipedia (English)",
+   "origin": "Wikipedia, Gelita",
+   "url": "https://en.wikipedia.org/wiki/Gelita",
+   "claims": {
+    "place": "Heilbronn"
+   },
+   "supports": "Company history of the Koepff brothers"
+  }
+ ],
+ "rating": "moderate",
+ "why": "The city archive documents site and end of the works; the war years are missing.",
+ "searched": [
+  "Koepff Gelatinefabrik Heilbronn Salzstraße Deutsche Gelatine-Fabriken Geschichte Zweiter Weltkrieg zerstört"
+ ],
+ "researched": "2026-12-29"
+}

@@ -1,0 +1,57 @@
+{
+ "name": "Moritz Hausch AG, Uhrgehäusefabrik, Pforzheim",
+ "what": "Watch case and jewellery factory in Durlacher Straße; the guide counts it among works with about 300 workers.",
+ "short": "A maker of watch cases and jewellery. An archive title places it at Durlacher Straße 49. The British guide believed that such works were making precision and fuze parts. State files show that the firm still existed between 1948 and 1958. Damage to the building was not found.",
+ "long": "The British guide of 1944 lists the firm in Durlachstraße, among five makers of jewellery and fine metal goods with an average of 300 workers each before the war. The guide believed that these works were making precision parts, aircraft and armament components and fuzes [1]. That is said of the whole group and does not prove fuze work here.\n\nThe state archive in Karlsruhe calls Moritz Hausch AG a watch case factory and keeps a file on it from 1948 to 1958 about support for trade and industry. The title of a related file on the same page names a jewellery factory Moritz Hausch AG at Durlacherstraße 49 [2]. The firm therefore outlived the war.\n\nAn article on the town's industry supports the general picture: some firms were obliged in the war years to make fuze parts or other war equipment, but it names none. It also says that the raid of 23 February 1945 reduced town and industry almost completely to rubble [3]. No page opened says whether this building was hit.",
+ "attacks": [],
+ "positionNote": "The address Durlacher Straße 49 stands in a file title listed by the state archive. No page opened gives coordinates for it, and the street is not in the KAMI street table. Geocode the number after checking that the street was not renumbered.",
+ "disagreements": [
+  "Name: the guide writes Moriz Hausch and Durlachstraße; the state archive writes Moritz Hausch and Durlacherstraße 49."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 547",
+   "page": "547",
+   "supports": "Street, group workforce and supposed war work"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Hausch Moritz AG, Uhrengehäusefabrik, Pforzheim (archive record)",
+   "publisher": "Generallandesarchiv Karlsruhe, Deutsche Digitale Bibliothek",
+   "origin": "Generallandesarchiv Karlsruhe",
+   "url": "https://www.deutsche-digitale-bibliothek.de/item/X5RBSJAYRG3IKQMZVWNMNFWLEBX2MV3N",
+   "claims": {
+    "place": "Pforzheim, Durlacher Straße 49"
+   },
+   "supports": "Products, existence 1948 to 1958, and address in the title of a related file"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Die Pforzheimer Schmuck- und Uhrenindustrie im Wandel der Zeit (Eduard Vinaricky)",
+   "publisher": "Badische Heimat 4/2017",
+   "origin": "Badische Heimat, Vinaricky 2017",
+   "url": "https://regionalia.blb-karlsruhe.de/files/16093/BLB_Vinaricky_Uhrenindustrie.pdf",
+   "claims": {
+    "date": "1945-02-23",
+    "place": "Pforzheim"
+   },
+   "supports": "Fuze parts made by some firms, none named; town and industry almost completely destroyed",
+   "page": "495-497"
+  }
+ ],
+ "rating": "moderate",
+ "why": "Guide and state archive agree on firm and street; war work rests on the guide.",
+ "searched": [
+  "Pforzheim Schmuckfabriken Standorte Kollmar & Jourdan Bleichstraße Andreas Daub Luisenstraße Fessler Moritz Hausch Durlacher Straße Kulturdenkmal",
+  "\"Eugen Fessler\" \"Hohmann-Moser\" \"Moritz Hausch\" Pforzheim Schmuckfabrik Karl-Friedrich-Straße",
+  "Wilhelm Wolff Pforzheim Bijouteriefabrik Hohenzollernstraße \"Andreas Daub\" Luisenstraße Geschichte"
+ ],
+ "researched": "2026-12-29"
+}

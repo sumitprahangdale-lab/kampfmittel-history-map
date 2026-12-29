@@ -1,0 +1,81 @@
+{
+ "name": "Salzwerk Heilbronn AG",
+ "what": "Salt mine and saltworks of Heilbronn, with rock salt since 1885 and its own railway and harbour.",
+ "period": "since 1883",
+ "today": "Salt mine of Südwestdeutsche Salzwerke AG",
+ "nameToday": "Südwestdeutsche Salzwerke AG",
+ "short": "The Heilbronn salt mine has produced rock salt since 1885 and supplied the chemical industry until 1945. The company balance for 1945 was marked by war damage. The mine still works. The camp and arms works of 1944 were at Kochendorf, not here.",
+ "long": "The company was founded in 1883 and mining began in December 1885. An open salt mill, a saltworks and its own harbour on the Neckar followed in 1886/87 [4]. A works railway linked it with Neckarsulm from 1886, and from 1896 it was joined to the city's industrial railway [2]. The guide of 1944 counts some 500 workers in 1939 and calls it a company of the city [1].\n\nIn the 1930s it supplied salt to the soda works at Ludwigshafen, and deliveries went on until the defeat of 1945 [3].\n\nThe company's own history says that war damage dominated the balance for 1945, and that clearing rubble was an item at the first general meeting after the war in June 1948. It gives no date of a raid [4].\n\nFrom September 1944 the salt mine at Kochendorf was used for arms production by the concentration camp there [5]. Kochendorf lies in today's Bad Friedrichshall and is not the Heilbronn site.\n\nIn 1971 the firm became part of Südwestdeutsche Salzwerke AG, which still mines salt in Heilbronn [4][5].",
+ "attacks": [],
+ "positionNote": "The company's address today is Salzgrund 67. No page opened says that the shaft and mill of 1944 stood there, and none prints coordinates. The city railway history places the works north of the industrial area on the line to Neckarsulm.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 348",
+   "page": "348",
+   "supports": "Workforce in 1939"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Roland Rösch: Die Heilbronner Industriebahn im Kleinäulein und im Hafen (2007)",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "Rösch 2007, council minutes",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/29-kr53-roesch-industriebahn.pdf",
+   "claims": {
+    "place": "Heilbronn"
+   },
+   "supports": "Railway links of the works",
+   "page": "22-40"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Kathrin Enzel: Geschäftsbeziehungen zwischen BASF und dem Salzwerk Heilbronn (heilbronnica, 2000)",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "Enzel 2000",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/heilbronnica/07-enzel-saline-22-qf11-heilbronnica-1.pdf",
+   "claims": {
+    "place": "Heilbronn"
+   },
+   "supports": "Deliveries to the chemical industry until 1945",
+   "page": "145-154"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Timeline of Südwestdeutsche Salzwerke AG",
+   "publisher": "Südwestdeutsche Salzwerke AG",
+   "origin": "Südwestdeutsche Salzwerke company",
+   "url": "https://www.salzwerke.de/en/company/tradition-and-history/timeline-1.html",
+   "claims": {
+    "place": "Heilbronn"
+   },
+   "supports": "Founding, harbour, war damage, merger"
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Südwestdeutsche Salzwerke",
+   "publisher": "Wikipedia (German)",
+   "origin": "Wikipedia, Südwestdeutsche Salzwerke",
+   "url": "https://de.wikipedia.org/wiki/S%C3%BCdwestdeutsche_Salzwerke",
+   "claims": {
+    "place": "Heilbronn"
+   },
+   "supports": "Kochendorf camp, merger and present owners"
+  }
+ ],
+ "rating": "strong",
+ "why": "City archive publications and the company agree on the works.",
+ "searched": [
+  "Stadtarchiv Heilbronn Industrie Firmen Fabriken 1944 zerstört Weipert Maschinenbau-Gesellschaft Badstraße Salzstraße Weisser Knorr Standort",
+  "Heilbronn Unternehmen Knorr Kali-Chemie Salzwerk Maschinenbau-Gesellschaft Kanalhafen Hauptbahnhof Rangierbahnhof"
+ ],
+ "researched": "2026-12-29"
+}

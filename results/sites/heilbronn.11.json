@@ -1,0 +1,64 @@
+{
+ "name": "Eugen Weisser & Co. KG, Werkzeugmaschinenfabrik, Heilbronn",
+ "what": "Machine tool factory in Salzstraße that made lathes, planing and boring machines.",
+ "short": "A maker of lathes and other machine tools in Salzstraße. A letterhead of 1952 shows works at numbers 79 to 83 and 128 to 130, with Goliath lathes on offer at the Hannover fair. Its war work and any damage were not found.",
+ "long": "The British guide of 1944 lists Eugen Weisser & Co. KG in Salzstraße as a maker of lathes, planing and boring machines, cylinder borers and other machine tools [1].\n\nThe city archive holds a letterhead of 1952 with a view of the works. Its title gives the addresses Salzstraße 79/81/83 and 128/130. Two brochures for the firm's Goliath high-speed lathes come with it, one of them for the Hannover machine tool fair of 1952 [2]. The firm therefore worked again at this street seven years after the war.\n\nThe history of the industrial railway does not mention Weisser in the pages read. It names another firm, Kirsch und Mausser, at Salzstraße 79-81 in the 1920s [3]. Weisser may have come to these numbers later, so its site in 1944 is not proved to the house number.\n\nNo page opened says what the firm did in the war, whether it used forced labour or whether it was hit.",
+ "attacks": [],
+ "position": {
+  "lat": 49.1601,
+  "lon": 9.21653,
+  "plusMinusM": 800,
+  "confidence": "medium",
+  "confidencePct": 74,
+  "basis": "street",
+  "why": "Guide and city archive name Salzstraße; the numbers 79-83 and 128-130 are of 1952. No page gives coordinates, so the point is the middle of the long street in the KAMI street table (OpenStreetMap).",
+  "sources": [
+   1,
+   2
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 347",
+   "page": "347",
+   "supports": "Street and products"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Letterhead and lathe brochures of Eugen Weisser & Co., 1952",
+   "publisher": "Stadtarchiv Heilbronn, Deutsche Digitale Bibliothek",
+   "origin": "Stadtarchiv Heilbronn, letterheads",
+   "url": "https://www.deutsche-digitale-bibliothek.de/item/BBNAPXJSJ5FCFXDMN2LI7GA7JV7IZYUV",
+   "claims": {
+    "place": "Heilbronn, Salzstraße 79/81/83 and 128/130"
+   },
+   "supports": "Addresses and products in 1952"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Roland Rösch: Die Heilbronner Industriebahn im Kleinäulein und im Hafen (2007)",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "Rösch 2007, council minutes",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/29-kr53-roesch-industriebahn.pdf",
+   "claims": {
+    "place": "Heilbronn, Salzstraße 79-81"
+   },
+   "supports": "Earlier user of Salzstraße 79-81",
+   "page": "80-81"
+  }
+ ],
+ "rating": "moderate",
+ "why": "Guide and city archive agree on firm, trade and street.",
+ "searched": [
+  "Eugen Weisser & Co Heilbronn Werkzeugmaschinenfabrik Salzstraße Drehbänke Geschichte"
+ ],
+ "researched": "2026-12-29"
+}

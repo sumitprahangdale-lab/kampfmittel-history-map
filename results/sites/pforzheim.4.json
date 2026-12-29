@@ -1,0 +1,80 @@
+{
+ "name": "Kollmar & Jourdan AG, Uhrkettenfabrik, Pforzheim",
+ "what": "Watch chain and jewellery factory in Bleichstraße, at times the largest chain factory in the world, with more than 1,000 workers.",
+ "period": "1885 to 1977",
+ "today": "Technical Museum of the Jewellery and Watch Industry, Pforzheim Galerie and a school",
+ "nameToday": "Kollmar-&-Jourdan-Haus",
+ "short": "A watch chain and jewellery factory founded in 1885, in a four-wing building of 1901 to 1910 at Bleichstraße. The raid of 23 February 1945 almost destroyed its north-east wing. The firm closed in 1977. The building now holds the town's technical museum of jewellery and watchmaking.",
+ "long": "The firm was founded in 1885. Between 1901 and 1910 it built a factory with four wings between Bleichstraße, Hans-Meid-Straße, Kallhardtstraße and Schießhausstraße. An office building at the corner, Bleichstraße 77, followed in 1922. The city's history panel calls it at times the biggest chain factory in the world, with more than 1,000 workers [2].\n\nThe British guide of 1944 names it as one of the two largest factories in Pforzheim, with some 1,200 workers before the war, making watch cases, chains and jewellery [1]. No page opened says what this firm made in the war. An article on the industry reports that some firms had to make fuze parts or other war equipment, without naming them [3].\n\nThe raid of 23 February 1945 almost destroyed the north-east wing at Hans-Meid-Straße and Kallhardtstraße. The rest was rebuilt by 1949 with flat roofs in place of the old roofs, corner towers and gables. The firm was wound up in 1977 [2].",
+ "attacks": [
+  {
+   "date": "1945-02-23",
+   "text": "RAF raid on Pforzheim: north-east wing of the factory almost destroyed.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "position": {
+  "lat": 48.88498,
+  "lon": 8.69663,
+  "plusMinusM": 450,
+  "confidence": "medium",
+  "confidencePct": 79,
+  "basis": "street",
+  "why": "City and guide both name Bleichstraße; the city gives number 77 and the four streets around the block. No page gives coordinates, so the point is the middle of Bleichstraße in the KAMI street table (OpenStreetMap).",
+  "sources": [
+   1,
+   2
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 547",
+   "page": "547",
+   "supports": "Rank, products and workforce before the war"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Historische Stele Bleichstraße",
+   "publisher": "Stadt Pforzheim",
+   "origin": "Stadt Pforzheim, history panels",
+   "url": "https://www.pforzheim.de/en/stadt/stadtgeschichte/historische-stelen/bleichstrasse.html",
+   "claims": {
+    "date": "1945-02-23",
+    "place": "Pforzheim, Bleichstraße 77",
+    "target": "Kollmar & Jourdan factory"
+   },
+   "supports": "Building, streets, damage, rebuilding and present use"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Die Pforzheimer Schmuck- und Uhrenindustrie im Wandel der Zeit (Eduard Vinaricky)",
+   "publisher": "Badische Heimat 4/2017",
+   "origin": "Badische Heimat, Vinaricky 2017",
+   "url": "https://regionalia.blb-karlsruhe.de/files/16093/BLB_Vinaricky_Uhrenindustrie.pdf",
+   "claims": {
+    "date": "1945-02-23",
+    "place": "Pforzheim"
+   },
+   "supports": "Fuze parts made by some firms, none named; town and industry almost completely destroyed",
+   "page": "495-497"
+  }
+ ],
+ "rating": "strong",
+ "why": "City and guide agree on firm, street and size; the city describes the damage.",
+ "searched": [
+  "Pforzheim Schmuckfabriken Standorte Kollmar & Jourdan Bleichstraße Andreas Daub Luisenstraße Fessler Moritz Hausch Durlacher Straße Kulturdenkmal",
+  "\"Eugen Fessler\" \"Hohmann-Moser\" \"Moritz Hausch\" Pforzheim Schmuckfabrik Karl-Friedrich-Straße",
+  "Wilhelm Wolff Pforzheim Bijouteriefabrik Hohenzollernstraße \"Andreas Daub\" Luisenstraße Geschichte"
+ ],
+ "researched": "2026-12-29"
+}

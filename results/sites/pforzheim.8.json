@@ -1,0 +1,82 @@
+{
+ "name": "Andreas Daub, Doublé- und Uhrkettenfabrik, Pforzheim",
+ "what": "Factory for watch chains, rolled gold and jewellery in Luisenstraße; the guide counts it among works with about 300 workers.",
+ "period": "since 1872",
+ "today": "The firm still exists at another address; the present use of the Luisenstraße site was not found.",
+ "nameToday": "Andreas Daub GmbH + Co. KG",
+ "short": "A family firm founded in 1872, known for watch chains and rolled-gold jewellery. Guide and city archive both place it in Luisenstraße. The guide believed that such works were making precision and fuze parts. The firm still exists; its own profile says nothing about the war.",
+ "long": "Andreas Daub, a goldsmith, founded the firm in 1872. It became known for watch chains, Art Nouveau jewellery and, by its own account, the first rolled-gold jewellery made in Germany. It says that it has always produced in Pforzheim and has more than 80 employees today [3].\n\nThe British guide of 1944 lists it in Luisenstraße, among five makers of jewellery and fine metal goods with an average of 300 workers each before the war. The guide believed that these works were making precision parts, aircraft and armament components and fuzes [1]. That is said of the whole group. The city archive has a folder on the firm and the Daub site in Luisenstraße, according to a machine summary of its finding aid [2].\n\nAn article on the town's industry supports the general picture: some firms were obliged in the war years to make fuze parts or other war equipment, but it names none. It also says that the raid of 23 February 1945 reduced town and industry almost completely to rubble [4]. The firm's profile does not mention the war or the raid [3], so damage to the works is likely but not proved.",
+ "attacks": [],
+ "position": {
+  "lat": 48.89403,
+  "lon": 8.69428,
+  "plusMinusM": 400,
+  "confidence": "medium",
+  "confidencePct": 74,
+  "basis": "street",
+  "why": "Guide and city archive both name Luisenstraße. The point is the middle of that street in the KAMI street table (OpenStreetMap). The number is not known. The guide says the works stood south of the railway line, which should be checked on a map of the time.",
+  "sources": [
+   1,
+   2
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 547",
+   "page": "547",
+   "supports": "Street, group workforce and supposed war work"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Findbuch S2, newspaper clippings (2015)",
+   "publisher": "Stadtarchiv Pforzheim",
+   "origin": "Stadtarchiv Pforzheim",
+   "url": "https://www.pforzheim.de/fileadmin/user_upload/archiv/findmittel/findbuch_s2_v1.pdf",
+   "claims": {
+    "place": "Pforzheim, Luisenstraße"
+   },
+   "supports": "Daub site in Luisenstraße, folder 315"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Andreas Daub, company profile",
+   "publisher": "Watches Jewellery Germany (trade association BVSU)",
+   "origin": "Andreas Daub company",
+   "url": "https://watches-jewellery-germany.com/en/marken/andreas-daub/",
+   "claims": {
+    "place": "Pforzheim"
+   },
+   "supports": "Founding, products and present firm"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Die Pforzheimer Schmuck- und Uhrenindustrie im Wandel der Zeit (Eduard Vinaricky)",
+   "publisher": "Badische Heimat 4/2017",
+   "origin": "Badische Heimat, Vinaricky 2017",
+   "url": "https://regionalia.blb-karlsruhe.de/files/16093/BLB_Vinaricky_Uhrenindustrie.pdf",
+   "claims": {
+    "date": "1945-02-23",
+    "place": "Pforzheim"
+   },
+   "supports": "Fuze parts made by some firms, none named; town and industry almost completely destroyed",
+   "page": "495-497"
+  }
+ ],
+ "rating": "moderate",
+ "why": "Guide and city archive agree on firm and street; the war years are thin.",
+ "searched": [
+  "Pforzheim Schmuckfabriken Standorte Kollmar & Jourdan Bleichstraße Andreas Daub Luisenstraße Fessler Moritz Hausch Durlacher Straße Kulturdenkmal",
+  "\"Eugen Fessler\" \"Hohmann-Moser\" \"Moritz Hausch\" Pforzheim Schmuckfabrik Karl-Friedrich-Straße",
+  "Wilhelm Wolff Pforzheim Bijouteriefabrik Hohenzollernstraße \"Andreas Daub\" Luisenstraße Geschichte"
+ ],
+ "researched": "2026-12-29"
+}

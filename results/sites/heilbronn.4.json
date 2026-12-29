@@ -1,0 +1,66 @@
+{
+ "name": "Städtisches Gaswerk Heilbronn",
+ "what": "City gasworks of about 1900 beside Weipertstraße, supplied with coal by rail and through the harbour.",
+ "period": "from 1899",
+ "short": "The city gasworks was built from 1899 beside Weipertstraße in the northern industrial area and linked to the industrial railway. It also supplied Neckarsulm. In March 1946 the first coal ship from the Ruhr after the war carried 326 tons for it. Damage was not found.",
+ "long": "The city built this gasworks from 1899 between Weipertstraße and the industrial station. A street planned beside it is today's Gaswerkstraße. It had a siding for coal and a second link in Weipertstraße for coke and tar; two more tracks were added in 1922 [2]. Teaching material of the city archive gives the address Untere Dammstraße 2 [3].\n\nThe British guide says that it made 240 million cubic feet of gas in 1936, of which 27 million went to Neckarsulm [1]. The works had no quay of its own. Its coal was unloaded at the canal harbour or the old Neckar and brought in by rail [2].\n\nThe city archive's book says that bombs and the fighting of spring 1945 badly damaged the railway of this industrial area, but that the area was not completely destroyed like the town centre [2]. It does not say what happened to the gasworks itself. The first ship with Ruhr coal after the war, unloaded on 13 March 1946, carried 326 tons for the gasworks [2]. A history blog has an article on the works, but it could not be opened in this run.",
+ "attacks": [],
+ "position": {
+  "lat": 49.15102,
+  "lon": 9.21541,
+  "plusMinusM": 500,
+  "confidence": "medium",
+  "confidencePct": 76,
+  "basis": "street",
+  "why": "The city archive's book places the works between Weipertstraße and the industrial station, with links in Weipertstraße. The point is the middle of Weipertstraße in the KAMI street table (OpenStreetMap). No page gives coordinates.",
+  "sources": [
+   2
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 346",
+   "page": "346",
+   "supports": "Output in 1936 and supply to Neckarsulm"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Roland Rösch: Die Heilbronner Industriebahn im Kleinäulein und im Hafen (2007)",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "Rösch 2007, council minutes",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/29-kr53-roesch-industriebahn.pdf",
+   "claims": {
+    "place": "Heilbronn, between Weipertstraße and Industriebahnhof"
+   },
+   "supports": "Site, tracks, coal supply and ship of 1946",
+   "page": "46-47, 100, 116, 122"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Eisenbahn im Kleinäulein, teaching material on the firms",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "Stadtarchiv Heilbronn, teaching material",
+   "url": "https://stadtarchiv.heilbronn.de/stadtgeschichte/unterrichtsmaterial/neuzeit/industriebahn/unterrichtsmaterialien/gruppenarbeit.html",
+   "claims": {
+    "place": "Heilbronn, Untere Dammstraße 2"
+   },
+   "supports": "Address Untere Dammstraße 2 (machine summary of the page)"
+  }
+ ],
+ "rating": "moderate",
+ "why": "The city archive documents the site well; damage is not described.",
+ "searched": [
+  "Stadtarchiv Heilbronn Industrie Firmen Fabriken 1944 zerstört Weipert Maschinenbau-Gesellschaft Badstraße Salzstraße Weisser Knorr Standort",
+  "Heilbronn Unternehmen Knorr Kali-Chemie Salzwerk Maschinenbau-Gesellschaft Kanalhafen Hauptbahnhof Rangierbahnhof",
+  "\"Kali-Chemie\" Heilbronn Werk Soda Neckar Hafen (found a blog article on the gasworks)"
+ ],
+ "researched": "2026-12-29"
+}

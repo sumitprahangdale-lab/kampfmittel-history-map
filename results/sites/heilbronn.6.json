@@ -1,0 +1,108 @@
+{
+ "name": "NSU Werke AG, Neckarsulm",
+ "what": "Large vehicle works that made motorcycles, the Kettenkrad half-track and parts for aircraft and submarines.",
+ "period": "in Neckarsulm since 1880",
+ "nameToday": "AUDI AG, Standort Neckarsulm",
+ "short": "The motorcycle works of Neckarsulm made the Kettenkrad half-track and parts for aircraft and submarines in the war. A handbook reports minor raid damage in 1944 and heavy damage in March 1945, with toolmaking shop, offices and canteen destroyed. Today Audi builds cars in Neckarsulm.",
+ "long": "The firm began in 1873 with knitting machines, moved to Neckarsulm in 1880 and grew through bicycles and motorcycles [4]. From 1938 it was called NSU Werke AG [5]. The British guide reports some 4,000 workers in 1942, making motorcycles and light military transport [1]. The town history says that NSU turned more and more to armaments from 1940 and supplied parts for aircraft and submarines and the Kettenkrad HK 101 [6].\n\nTHOR lists an attack by 60 B-17s on 24 April 1944 with the NSU works as target and 88 tons of incendiaries [2]. A share handbook of about 1949 says that raids in 1944 did only slight damage to the works. In March 1945 it was badly hit: toolmaking shop, administration building and canteen were completely destroyed [5]. That fits the American raid of 1 March 1945, which wrecked much of the town centre [6]; THOR gives the marshalling yard as its target [3].\n\nFor the raids shelter tunnels were dug at the Hungerberg and the goods station [6]. The town was occupied in mid-April 1945 and work resumed on a small scale from late July. There were 843 employees at the end of 1945 and 3,200 in July 1948 [5]. NSU was merged into Audi NSU Auto Union in 1969 [4]. No page opened describes forced labour here.",
+ "attacks": [
+  {
+   "date": "1944-04-24",
+   "text": "60 B-17s against the NSU works, 88 tons of incendiaries (THOR). The handbook calls the damage of 1944 slight.",
+   "sources": [
+    2,
+    5
+   ]
+  },
+  {
+   "date": "1945-03",
+   "text": "Air raid in March 1945: toolmaking shop, administration building and canteen destroyed. Probably the raid of 1 March.",
+   "sources": [
+    5
+   ]
+  }
+ ],
+ "positionNote": "No page opened prints an address or coordinates of the NSU works. German Wikipedia calls the Karl Schmidt works a direct neighbour of the former NSU, now Audi works. A town plan or address book is needed.",
+ "disagreements": [
+  "Damage: Audi writes that large parts of the works lay in ruins at the end of the war and also that it was partly destroyed; the handbook names three buildings as completely destroyed.",
+  "Occupation of the town: 13 April 1945 in the town history, 14 April in the handbook."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 346",
+   "page": "346",
+   "supports": "Products and 4,000 workers in 1942"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-04-24-6325",
+   "supports": "60 B-17s, NSU works, 88 t of incendiaries"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-01-10167",
+   "supports": "84 B-17s, Neckarsulm marshalling yard, 168 t and 84 t"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "The traditional NSU brand and the Audi Neckarsulm site",
+   "publisher": "AUDI AG",
+   "origin": "Audi company history",
+   "url": "https://www.audi.com/en/press-releases/the-traditional-nsu-brand-and-the-audi-neckarsulm-site-150-years-of-innovation-and-transformation-15197",
+   "claims": {
+    "place": "Neckarsulm"
+   },
+   "supports": "Move to Neckarsulm, war damage in general, merger into Audi"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Handbuch der deutschen Aktiengesellschaften, entry NSU Werke AG (about 1949)",
+   "publisher": "Universitätsbibliothek Mannheim (scan)",
+   "origin": "Handbuch der deutschen Aktiengesellschaften",
+   "url": "https://digi.bib.uni-mannheim.de/~jkamlah/Handbuch_dt_AG_old/Auflage_25-45/1006345701_194900502/pdf/1006345701_0024.pdf",
+   "claims": {
+    "place": "Neckarsulm",
+    "target": "NSU works"
+   },
+   "supports": "Damage in 1944 and March 1945, workforce after the war"
+  },
+  {
+   "n": 6,
+   "tier": "C",
+   "title": "Stadtgeschichte Neckarsulm",
+   "publisher": "pro Region Heilbronn-Franken (host of the PDF)",
+   "origin": "Neckarsulm town history",
+   "url": "https://www.pro-region.de/media/downloads/pdf/pro_region_1/03_die_region/staedte_und_gemeinden_1/neckarsulm_1/Geschichte_Neckarsulm.pdf",
+   "claims": {
+    "date": "1945-03-01",
+    "place": "Neckarsulm",
+    "aircraft": "American bombers",
+    "target": "town centre"
+   },
+   "supports": "War products, tunnels, raid of 1 March 1945"
+  }
+ ],
+ "rating": "strong",
+ "why": "Handbook, company, town history and THOR agree on the works and the raids.",
+ "searched": [
+  "Neckarsulm Karl Schmidt GmbH Kolbenschmidt NSU Werke Luftangriff 1. März 1945 Werk zerstört Standort",
+  "NSU Werke Neckarsulm Kettenkrad Zwangsarbeiter Luftangriff 1. März 1945 Schäden Werk",
+  "Audi Werk Neckarsulm NSU-Straße Adresse Koordinaten; Kolbenschmidt Karl-Schmidt-Straße Adresse"
+ ],
+ "researched": "2026-12-29"
+}

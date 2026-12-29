@@ -1,0 +1,103 @@
+{
+ "name": "Kienzle Uhrenfabriken AG, Schwenningen",
+ "what": "Large clock and watch factory that made clocks for the forces, including cockpit clocks for aircraft.",
+ "period": "since 1822",
+ "today": "A factory building of 1923 is recorded at Friedrich-Ebert-Straße 32",
+ "short": "One of the largest clock makers of Schwenningen. In the war it made cockpit clocks for aircraft and watches for the forces. A factory building of 1923 stands at Friedrich-Ebert-Straße 32, opposite the station. The marshalling yard was bombed on 22 February 1945.",
+ "long": "The firm goes back to a clock maker of 1822 [6]. The British guide believes that some 1,500 people worked in its factory and at least as many in outside workshops. It lists clocks, watches and precision instruments for aircraft, vehicles and the navy [1].\n\nWikipedia names eight-day cockpit clocks for Messerschmitt and Heinkel aircraft, watches for army and air force, and forced labourers from Poland and other occupied countries [6]. The town was a centre of arms production by clockmakers. A local newspaper lists percussion and time fuzes, sea mines, ammunition for dropping and tank radios among the goods made there and gives about 2,000 forced labourers and working weeks of up to 77 hours [4]. The clock museum speaks of more than 3,350 forced labourers identified so far [5]. Neither gives a figure for Kienzle, and no page opened proves fuze work at this firm.\n\nThe state's building research database records a three-storey Kienzle factory building of 1923 at Friedrich-Ebert-Straße 32, directly opposite Schwenningen station [3]. It may have been only one part of the works.\n\nTHOR lists 22 B-17s with 64 tons of high explosive on the Schwenningen marshalling yard on 22 February 1945 [2]. No source opened says whether Kienzle was hit, but the building stood right beside the railway.",
+ "attacks": [],
+ "position": {
+  "lat": 48.0603,
+  "lon": 8.5353,
+  "plusMinusM": 250,
+  "confidence": "medium",
+  "confidencePct": 79,
+  "basis": "coordinates",
+  "why": "The state building research database prints these coordinates and the address Friedrich-Ebert-Straße 32 for a Kienzle factory building of 1923. The plus/minus allows for further buildings of the works that the page does not describe.",
+  "sources": [
+   3
+  ]
+ },
+ "disagreements": [
+  "Forced labourers in the town: about 2,000 in the newspaper, more than 3,350 identified according to the museum."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 616",
+   "page": "616",
+   "supports": "Workforce and products"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-22-9911",
+   "supports": "22 B-17s, Schwenningen marshalling yard, 64 t"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Ehem. Fabrikgebäude der Firma Kienzle",
+   "publisher": "Datenbank Bauforschung/Restaurierung (bauforschung-bw.de)",
+   "origin": "Bauforschung Baden-Württemberg",
+   "url": "https://www.bauforschung-bw.de/objekt/id/111117700811/ehem-fabrikgebaeude-der-firma-kienzle-in-78054-villingen-schwenningen/",
+   "claims": {
+    "place": "Schwenningen, Friedrich-Ebert-Straße 32",
+    "lat": 48.0603,
+    "lon": 8.5353
+   },
+   "supports": "Address, coordinates, building date, position opposite the station"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Zwangsarbeiter im Zweiten Weltkrieg: 77 Wochenstunden",
+   "publisher": "Schwarzwälder Bote",
+   "origin": "Schwarzwälder Bote",
+   "url": "https://www.schwarzwaelder-bote.de/inhalt.zwangsarbeiter-im-zweiten-weltkrieg-77-wochenstunden-fuer-die-schwenninger-bedeutete-arbeit-terror.beb3e02e-4499-4acb-938b-76b6e04e0efe.html",
+   "claims": {
+    "place": "Schwenningen"
+   },
+   "supports": "Arms production and forced labour in the town"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Press release: tour on Nazi forced labour in Schwenningen (2024)",
+   "publisher": "Uhrenindustriemuseum Villingen-Schwenningen",
+   "origin": "Uhrenindustriemuseum",
+   "url": "https://www.uhrenindustriemuseum.de/fileadmin/Buerk-Areal/PM_Stadtrundfahrt_Zwangsarbeit_Schwenningen__v2_.pdf",
+   "claims": {
+    "place": "Schwenningen"
+   },
+   "supports": "Number of forced labourers identified in the town"
+  },
+  {
+   "n": 6,
+   "tier": "D",
+   "title": "Kienzle Uhren",
+   "publisher": "Wikipedia (English)",
+   "origin": "Wikipedia, Kienzle Uhren",
+   "url": "https://en.wikipedia.org/wiki/Kienzle_Uhren",
+   "claims": {
+    "place": "Schwenningen"
+   },
+   "supports": "Founding, aircraft clocks, forced labour at Kienzle"
+  }
+ ],
+ "rating": "moderate",
+ "why": "The building database fixes the site and the guide the products; the details of war work rest on Wikipedia.",
+ "searched": [
+  "Schwenningen Kienzle Uhrenfabrik Mauthe Uhrenfabrik Standort Rüstungsproduktion Zünder Luftangriff",
+  "Zwangsarbeit Schwenningen am Neckar Kienzle Mauthe Rüstungsindustrie Zeitzünder Lager Stadtarchiv",
+  "Kienzle Uhrenfabriken Schwenningen Friedrich-Ebert-Straße ehemaliges Kienzle-Areal Fabrik Gebäude heute"
+ ],
+ "researched": "2026-12-29"
+}

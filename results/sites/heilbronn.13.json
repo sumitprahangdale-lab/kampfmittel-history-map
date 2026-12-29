@@ -1,0 +1,39 @@
+{
+ "name": "Klipper Asbestos Co., Heilbronn (name in the guide)",
+ "what": "Maker of gaskets and spark plug washers, reported by the British guide as a Bosch firm in Heilbronn.",
+ "short": "The British guide reports a factory of the Klipper Asbestos Co., a Bosch firm, for gaskets and spark plug washers. No page confirms that name. A similar firm, the Kupfer-Asbest-Co. of Gustav Bach, did exist in Heilbronn and had a Bosch manager among its founders.",
+ "long": "The British guide of 1944 only says that the Klipper Asbestos Co., a maker of gaskets and washers for spark plugs, was reported to have a factory in Heilbronn and that it belonged to the Bosch concern [1].\n\nNo page opened knows a firm of that name in the town. The city archive's online exhibition describes a firm with the same line of work: the Kupfer-Asbest-Co. Gustav Bach. It was founded just before the First World War to secure the supply of engine gaskets. Its founders were Albert Hirth, the Bosch manager Gustav Klein and the engineer Gustav Bach. It later made direction indicators and inverters as well and still exists [2].\n\nThe guide may mean this firm, because trade, material and Bosch link agree. That is KAMI's reading and no source says so. The archive's page mentions neither the name Klipper nor any ownership by Bosch, and it is silent about the war years and about damage.",
+ "attacks": [],
+ "positionNote": "Neither the guide nor the city archive's page gives an address.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 347",
+   "page": "347",
+   "supports": "Report of a Klipper factory in Heilbronn"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Kupfer-Asbest-Co Gustav Bach",
+   "publisher": "Stadtarchiv Heilbronn, online exhibition",
+   "origin": "Stadtarchiv Heilbronn, exhibition",
+   "url": "https://www.stadtgeschichte-heilbronn.de/ausstellung/weimarer-republik/fortschrittsstadt/automobile-aus-heilbronn/kupfer-asbest-co-gustav-bach.html",
+   "claims": {
+    "place": "Heilbronn"
+   },
+   "supports": "A similar gasket maker with a Bosch manager among its founders"
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the guide names Klipper; the link to the Kupfer-Asbest-Co. is a guess.",
+ "searched": [
+  "Klipper Asbest Heilbronn Dichtungen Fabrik Asbestwerk Bosch Zündkerzen Dichtungsringe Straße Stadtarchiv"
+ ],
+ "researched": "2026-12-29"
+}

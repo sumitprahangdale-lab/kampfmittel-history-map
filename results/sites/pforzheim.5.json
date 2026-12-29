@@ -1,0 +1,55 @@
+{
+ "name": "Hohmann Moser AG, Pforzheim",
+ "what": "Jewellery and fine metal works in Westliche Karl-Friedrich-Straße with about 300 workers before the war.",
+ "short": "One of several middle-sized jewellery and metal works named by the British guide, in Westliche Karl-Friedrich-Straße. The guide believed that they were making precision and fuze parts. No other page on this firm was found, so its war work and fate stay open.",
+ "long": "The British guide of 1944 lists Hohmann Moser AG in Westliche Karl-Friedrich-Straße. It counts the firm among five makers of jewellery and fine metal goods with an average of 300 workers each before the war. The guide believed that these works were making precision parts, aircraft and armament components and fuzes [1]. This is said of the whole group and was a belief, not proof for this address.\n\nAn article on the town's industry supports the general picture: some firms were obliged in the war years to make fuze parts or other war equipment, but it names none. It also says that the raid of 23 February 1945 reduced town and industry almost completely to rubble [3].\n\nThe city archive's list of newspaper folders, read partly as a machine summary, showed no Hohmann Moser. It has a metal goods factory Hohmann & Katz, and nothing opened links the two [2].",
+ "attacks": [],
+ "positionNote": "The guide names Westliche Karl-Friedrich-Straße without a number and says the works stood south of the railway line in the central area. No page opened gives a number or coordinates, and the street is not in the KAMI street table.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 547",
+   "page": "547",
+   "supports": "Street, group workforce and supposed war work"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Findbuch S2, newspaper clippings (2015)",
+   "publisher": "Stadtarchiv Pforzheim",
+   "origin": "Stadtarchiv Pforzheim",
+   "url": "https://www.pforzheim.de/fileadmin/user_upload/archiv/findmittel/findbuch_s2_v1.pdf",
+   "claims": {
+    "place": "Pforzheim"
+   },
+   "supports": "No folder for this firm; Hohmann & Katz is a separate entry"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Die Pforzheimer Schmuck- und Uhrenindustrie im Wandel der Zeit (Eduard Vinaricky)",
+   "publisher": "Badische Heimat 4/2017",
+   "origin": "Badische Heimat, Vinaricky 2017",
+   "url": "https://regionalia.blb-karlsruhe.de/files/16093/BLB_Vinaricky_Uhrenindustrie.pdf",
+   "claims": {
+    "date": "1945-02-23",
+    "place": "Pforzheim"
+   },
+   "supports": "Fuze parts made by some firms, none named; town and industry almost completely destroyed",
+   "page": "495-497"
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the guide names the firm.",
+ "searched": [
+  "Pforzheim Schmuckfabriken Standorte Kollmar & Jourdan Bleichstraße Andreas Daub Luisenstraße Fessler Moritz Hausch Durlacher Straße Kulturdenkmal",
+  "\"Eugen Fessler\" \"Hohmann-Moser\" \"Moritz Hausch\" Pforzheim Schmuckfabrik Karl-Friedrich-Straße",
+  "Wilhelm Wolff Pforzheim Bijouteriefabrik Hohenzollernstraße \"Andreas Daub\" Luisenstraße Geschichte"
+ ],
+ "researched": "2026-12-29"
+}

@@ -1,0 +1,82 @@
+{
+ "name": "Heilbronn Hauptbahnhof (Eisenbahnknoten)",
+ "what": "Main station and junction where the north-south line met the lines to Crailsheim, Eppingen and Karlsruhe.",
+ "period": "since 1848",
+ "today": "Heilbronn main station, building of 1958",
+ "nameToday": "Heilbronn Hbf",
+ "short": "The main station lies on an island between the old Neckar and the canal, about one kilometre west of the centre. On 4 December 1944 the station building burned out and the engine depot was almost completely destroyed. A new building opened in 1958.",
+ "long": "The first station opened in 1848/49; the one at the present site followed in 1874. It lies about one kilometre west of the centre on an island between the old arm of the Neckar and the canal. The goods station is across the canal to the south-west [4]. The British guide describes the junction: the north-south line meets the branch from Crailsheim in the town, and a line to Eppingen and Karlsruhe leaves just west of the station [1].\n\nThe rail installations were first hit on 10 September 1944, according to Wikipedia with limited damage [4]. THOR gives 99 B-24s and 258 tons for that raid [2]. In the RAF raid of 4 December 1944 the station building was destroyed and burned out, and the engine depot was destroyed almost completely. Street fighting in 1945 did more damage [4]. The city archive's book confirms in general that bombs and the fighting of spring 1945 badly damaged the railways of the industrial area [3].\n\nA simple rebuilt station was used from 1948, the ruins were removed in 1956 and the present building dates from 1958 [4]. The details of the damage rest on Wikipedia and should be checked in the city archive.",
+ "attacks": [
+  {
+   "date": "1944-09-10",
+   "text": "American raid on the marshalling yard: rail installations hit for the first time.",
+   "sources": [
+    2,
+    4
+   ]
+  },
+  {
+   "date": "1944-12-04",
+   "text": "RAF night raid: station building burned out, engine depot almost completely destroyed.",
+   "sources": [
+    4
+   ]
+  }
+ ],
+ "positionNote": "The Wikipedia article, as opened, printed no coordinates. It places the station about 1 km west of the centre, between the old Neckar and the canal.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 346",
+   "page": "346",
+   "supports": "Description of the junction"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-10-7278",
+   "supports": "99 B-24s, marshalling yard, 198 t and 60 t"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Roland Rösch: Die Heilbronner Industriebahn im Kleinäulein und im Hafen (2007)",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "Rösch 2007, council minutes",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/29-kr53-roesch-industriebahn.pdf",
+   "claims": {
+    "place": "Heilbronn"
+   },
+   "supports": "Damage to the railways of the industrial area",
+   "page": "100"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Heilbronn Hauptbahnhof",
+   "publisher": "Wikipedia (German)",
+   "origin": "Wikipedia, Heilbronn Hauptbahnhof",
+   "url": "https://de.wikipedia.org/wiki/Heilbronn_Hbf",
+   "claims": {
+    "date": "1944-12-04",
+    "place": "Heilbronn",
+    "target": "station and engine depot"
+   },
+   "supports": "Site, dates, damage and rebuilding"
+  }
+ ],
+ "rating": "moderate",
+ "why": "Place and raids are certain; the damage details come from Wikipedia only.",
+ "searched": [
+  "Heilbronn Hauptbahnhof Rangierbahnhof Böckingen Geschichte 1944 zerstört Gleise Lage Koordinaten"
+ ],
+ "researched": "2026-12-29"
+}

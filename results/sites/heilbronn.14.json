@@ -1,0 +1,40 @@
+{
+ "name": "Kali-Chemie AG, Werk Heilbronn",
+ "what": "Soda works that, according to the British guide, made soda ash and ammonium carbonate from the local brine.",
+ "short": "The British guide describes a large chemical works of Kali-Chemie at Heilbronn that made about 200 tons of soda ash a day in 1941, with quays on the Neckar and a brine well in Böckingen. No German page on this works was found in this run.",
+ "long": "The British guide of 1944 calls this one of the larger works of the Kali-Chemie group. It made soda ash and ammonium carbonate from the salt and brine around Heilbronn. It had its own brine well in Böckingen on the left bank, a goods yard and quays on the Neckar. The guide estimates 200 tons of soda ash a day in 1941, five percent of the German total [1].\n\nThis could not be confirmed. The German Wikipedia article on Solvay, which later took over Kali-Chemie, says that the group was formed in 1927/28 and had several plants, but it does not mention one in Heilbronn. The nearest plant it names is at Bad Wimpfen, and Kali-Chemie took a share in it only in 1960 [2]. That is a different place and must not be mixed up with this entry. The guide's detail makes an invention unlikely, but neither the firm's exact name at Heilbronn nor its site is confirmed.",
+ "attacks": [],
+ "positionNote": "Two searches found no page on this works. The guide says that it had a goods yard and quays on the Neckar, which does not name a site.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 347",
+   "page": "347",
+   "supports": "Products, output, brine well, quays"
+  },
+  {
+   "n": 2,
+   "tier": "D",
+   "title": "Solvay GmbH",
+   "publisher": "Wikipedia (German)",
+   "origin": "Wikipedia, Solvay GmbH",
+   "url": "https://de.wikipedia.org/wiki/Solvay_GmbH",
+   "claims": {
+    "place": "Bad Wimpfen"
+   },
+   "supports": "History of Kali-Chemie without a Heilbronn works"
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the guide describes the works.",
+ "searched": [
+  "Kaliwerk Kali-Chemie Heilbronn Sodafabrik Salzstraße Geschichte Zweiter Weltkrieg zerstört Neckar Saline",
+  "\"Kali-Chemie\" Heilbronn Werk Soda Ammoniaksoda Neckar Hafen Solvay ehemaliges Werk"
+ ],
+ "researched": "2026-12-29"
+}

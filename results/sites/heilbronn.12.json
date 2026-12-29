@@ -1,0 +1,55 @@
+{
+ "name": "Julius Wolff & Co. GmbH, Kranbau, Heilbronn",
+ "what": "Crane works, known as Kranen-Wolff, that made cranes, lifts and winches with about 200 workers in 1938.",
+ "period": "since 1854",
+ "today": "Wolffkran still produces in Heilbronn; the old site was not found.",
+ "nameToday": "WOLFFKRAN",
+ "short": "The crane maker known today as Wolffkran. It grew from an iron foundry of 1854 and turned mainly to cranes in 1938. In 1941 it lost plots in Heilbronn-Sontheim and was moved under Nazi pressure on the owner's family. War damage was not found.",
+ "long": "The firm goes back to an iron foundry of 1854 and carried the name of Julius Wolff. It made general machinery, steam engines and castings, and showed a mobile tower crane at the Leipzig fair in 1913. From 1938 cranes were its main business [3]. The British guide counts some 200 workers in 1938 and lists cranes, lifts, winding gear and rollers [1]. The city archive's railway history confirms Julius Wolff, later Kranen-Wolff, as the supplier of a turntable for Weipertstraße [2].\n\nWikipedia reports that in 1941 the firm lost land in Heilbronn-Sontheim and was moved. The background was Nazi persecution: the owner's son-in-law was classed as of mixed descent under the racial laws. Claims for restitution followed after the war [3]. The site before and after this move is not named, so the place of the works in 1944 is open.\n\nMAN bought into the firm in 1953. The Wolffkran group still makes cranes in Heilbronn [3]. No page opened describes war work or damage. The fertiliser and gelatine makers called Wolff in the same town were other firms.",
+ "attacks": [],
+ "positionNote": "No page opened gives an address. The firm lost land in Sontheim and was moved in 1941, so its present works must not be taken as the site of 1944.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 347",
+   "page": "347",
+   "supports": "Workforce in 1938 and products"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Roland Rösch: Die Heilbronner Industriebahn im Kleinäulein und im Hafen (2007)",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "Rösch 2007, council minutes",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/29-kr53-roesch-industriebahn.pdf",
+   "claims": {
+    "place": "Heilbronn"
+   },
+   "supports": "Julius Wolff, later Kranen-Wolff, as supplier",
+   "page": "52"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Wolffkran",
+   "publisher": "Wikipedia (German)",
+   "origin": "Wikipedia, Wolffkran",
+   "url": "https://de.wikipedia.org/wiki/MAN-Wolffkran",
+   "claims": {
+    "place": "Heilbronn"
+   },
+   "supports": "Founding, move of 1941, MAN and today"
+  }
+ ],
+ "rating": "moderate",
+ "why": "Guide and city archive confirm the firm; the war years rest on Wikipedia.",
+ "searched": [
+  "Kranen-Wolff Julius Wolff & Co Heilbronn Kranbau Fabrik Straße Geschichte Aufzüge Winden"
+ ],
+ "researched": "2026-12-29"
+}

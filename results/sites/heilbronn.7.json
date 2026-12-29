@@ -1,0 +1,107 @@
+{
+ "name": "Ferdinand C. Weipert, Werkzeugmaschinenfabrik und Eisengießerei, Heilbronn",
+ "what": "Machine tool factory and foundry for precision lathes, classed as an armaments firm, with about 500 workers before the war.",
+ "period": "1911 to 1974",
+ "today": "Innovationsfabrik Heilbronn in a former works building",
+ "short": "Ferdinand Weipert founded this lathe factory in 1911 after leaving the family firm. It counted as an armaments firm in the war and was badly damaged in the raid of 4 December 1944. It was rebuilt and went bankrupt in 1974. The Innovationsfabrik uses a Weipert building today.",
+ "long": "Ferdinand Carl Weipert left J. Weipert & Söhne in 1911 and founded his own factory for precision lathes, later with a foundry [4]. The city archive's railway history gives the address Weipertstraße 10 and a siding approved in 1911 [2]. Teaching material of the archive gives Weipertstraße 8-30 for the later works [3].\n\nThe British guide counts some 400 workers in 1938 making lathes, planing machines and machine tools [1]; two later sources speak of about 500 before the war [3][4]. Both say that the firm belonged to the armaments firms of the Third Reich. The raid of 4 December 1944 did heavy damage to the works [3][4].\n\nIt was rebuilt after the war and went on making lathes. Losses began in 1972, and in 1974 the firm went bankrupt with about 460 jobs lost [3][4]. A copy of a Wikipedia monument list says that the building of the Innovationsfabrik Heilbronn belonged to the Weipert machine works that gave the street its name [5]. No page opened describes forced labour in this works.",
+ "attacks": [
+  {
+   "date": "1944-12-04",
+   "text": "RAF night raid: heavy damage to the production buildings.",
+   "sources": [
+    3,
+    4
+   ]
+  }
+ ],
+ "position": {
+  "lat": 49.15102,
+  "lon": 9.21541,
+  "plusMinusM": 400,
+  "confidence": "medium",
+  "confidencePct": 80,
+  "basis": "street",
+  "why": "The city archive gives Weipertstraße 10 and 8-30, the guide the same street. No page gives coordinates, so the point is the middle of Weipertstraße in the KAMI street table (OpenStreetMap).",
+  "sources": [
+   1,
+   2,
+   3
+  ]
+ },
+ "disagreements": [
+  "Workforce before the war: some 400 in the guide, about 500 in the later sources."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 347",
+   "page": "347",
+   "supports": "Workforce in 1938, products, street"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Roland Rösch: Die Heilbronner Industriebahn im Kleinäulein und im Hafen (2007)",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "Rösch 2007, council minutes",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/29-kr53-roesch-industriebahn.pdf",
+   "claims": {
+    "place": "Heilbronn, Weipertstraße 10"
+   },
+   "supports": "Address Weipertstraße 10 and siding of 1911",
+   "page": "49"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Eisenbahn im Kleinäulein, teaching material on the firms",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "Stadtarchiv Heilbronn, teaching material",
+   "url": "https://stadtarchiv.heilbronn.de/stadtgeschichte/unterrichtsmaterial/neuzeit/industriebahn/unterrichtsmaterialien/gruppenarbeit.html",
+   "claims": {
+    "date": "1944-12-04",
+    "place": "Heilbronn, Weipertstraße 8-30",
+    "target": "F.C. Weipert works"
+   },
+   "supports": "Address Weipertstraße 8-30, armaments firm, damage, bankruptcy (machine summary of the page)"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Ferdinand C. Weipert Werkzeugmaschinenfabrik und Eisengießerei",
+   "publisher": "Historische Landtechnik, Sammlung Klaus Dreyer",
+   "origin": "Historische Landtechnik",
+   "url": "https://landtechnik-historisch.de/historische-landmaschinen-von-a-bis-z/w/weipert-ferdinand-carl/",
+   "claims": {
+    "date": "1944-12-04",
+    "place": "Heilbronn",
+    "target": "Weipert machine tool works"
+   },
+   "supports": "Founding, products, workforce, damage, bankruptcy"
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Baudenkmäler in Heilbronn (Wikipedia copy)",
+   "publisher": "de-academic.com",
+   "origin": "Wikipedia, Baudenkmäler in Heilbronn",
+   "url": "https://de-academic.com/dic.nsf/dewiki/145663",
+   "claims": {
+    "place": "Heilbronn"
+   },
+   "supports": "Innovationsfabrik in a former Weipert building"
+  }
+ ],
+ "rating": "strong",
+ "why": "City archive, a collection on farm machinery and the guide agree on firm, street and raid.",
+ "searched": [
+  "Weipert Heilbronn Maschinenfabrik Drehbänke Weipertstraße Geschichte Kulturdenkmal Fabrik",
+  "Ferdinand C. Weipert Heilbronn Werkzeugmaschinenfabrik Weipertstraße 10 J. Weipert & Söhne Demontage 1945"
+ ],
+ "researched": "2026-12-29"
+}

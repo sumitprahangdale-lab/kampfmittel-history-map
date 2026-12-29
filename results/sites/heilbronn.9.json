@@ -1,0 +1,64 @@
+{
+ "name": "Krayl & Gross, Pflugfabrik, Heilbronn",
+ "what": "Plough factory in Salzstraße; the guide groups it with makers of farm machinery.",
+ "short": "A plough factory in Salzstraße. The city archive shows that the firm planned to move there from 1918, to a plot of about 6,000 square metres. A court file shows that it still existed after 1948. War work and damage were not found.",
+ "long": "The state archive in Ludwigsburg calls Krayl & Gross a plough factory and keeps its commercial register file for 1948 to 1978 [3]. The British guide of 1944 lists the firm in Salzstraße together with J. Weipert & Söhne, as makers of threshing machines, chaff and beet cutters, wine presses and ploughshares [1].\n\nThe city archive's railway history explains how it came to this street. In late 1918 the firm wished to move to the industrial area and was to get a plot of about 6,000 square metres on Salzstraße. The plan was dropped because of the times and taken up again in spring 1921. In September 1921 the city council argued about its siding [2]. The pages read do not say when it was built, but the guide's address suggests that the move took place.\n\nNo page opened says what the firm did in the war or whether its works was hit. The firm lived on after 1945 [3].",
+ "attacks": [],
+ "position": {
+  "lat": 49.1601,
+  "lon": 9.21653,
+  "plusMinusM": 800,
+  "confidence": "medium",
+  "confidencePct": 70,
+  "basis": "street",
+  "why": "The guide names Salzstraße and the city archive a plot planned there. No number is known, so the point is the middle of the long street in the KAMI street table (OpenStreetMap).",
+  "sources": [
+   1,
+   2
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 347",
+   "page": "347",
+   "supports": "Street and products of the group"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Roland Rösch: Die Heilbronner Industriebahn im Kleinäulein und im Hafen (2007)",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "Rösch 2007, council minutes",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/29-kr53-roesch-industriebahn.pdf",
+   "claims": {
+    "place": "Heilbronn, Salzstraße"
+   },
+   "supports": "Planned move to Salzstraße, 1918 to 1921",
+   "page": "74"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Krayl & Gross, Pflugfabrik, Heilbronn (register file 1948-1978)",
+   "publisher": "Staatsarchiv Ludwigsburg, Deutsche Digitale Bibliothek",
+   "origin": "Staatsarchiv Ludwigsburg",
+   "url": "https://www.deutsche-digitale-bibliothek.de/item/6JT2ZJ5SR2QMVK4BRI4CWZXOFZU5RUKT?lang=en",
+   "claims": {
+    "place": "Heilbronn"
+   },
+   "supports": "Plough factory, register file 1948 to 1978"
+  }
+ ],
+ "rating": "moderate",
+ "why": "Guide and two archives agree on the firm; the street is supported by the guide and the plan of 1918.",
+ "searched": [
+  "Krayl & Gross Heilbronn Metallwarenfabrik Salzstraße Briefbogen Stadtarchiv Firma Geschichte"
+ ],
+ "researched": "2026-12-29"
+}
