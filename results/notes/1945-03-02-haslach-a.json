@@ -1,0 +1,50 @@
+{
+ "eventIds": [
+  "thor-1945-03-02-10206"
+ ],
+ "date": "1945-03-02",
+ "place": "Haslach",
+ "short": "THOR has B-26s with 168 t on a marshalling yard at Haslach on 2 March 1945. No second source for this raid was found. The US chronologies name no places for the Ninth Air Force that day, and a local study of nearby Lahr does not mention Haslach.",
+ "long": "Only THOR records this attack: B-26s, a marshalling yard, 168 t of high explosive, number of aircraft unknown [1]. The US chronology for 2 March 1945 speaks of bridges, depots, city areas and targets of opportunity for the Ninth Air Force and names no towns [2]. Haslach is not mentioned.\n\nA study of the air raids on the nearby town of Lahr does not mention Haslach. It says that there was daily air activity in March 1945, but no more attacks on Lahr [3].\n\nMission lists of the B-26 groups based in eastern France could settle the matter, but the list we wanted could not be opened in this run. THOR's tonnage should be read with care, since other THOR entries checked tonight are two or three times too high. Bomb types and exact places hit are unknown.",
+ "disagreements": [],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-02-10206",
+   "supports": "B-26s, marshalling yard, 168 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1082",
+   "supports": "Ninth Air Force targets of the day by kind; no towns named"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Fliegerangriffe im Zweiten Weltkrieg auf die Stadt Lahr (Norbert Klein)",
+   "publisher": "Badische Landesbibliothek, regionalia",
+   "origin": "Norbert Klein, local study",
+   "url": "https://regionalia.blb-karlsruhe.de/files/24205/BLB_Klein_Fliegerangriffe_Lahr.pdf",
+   "supports": "Daily air activity in March 1945 without further attacks on Lahr; Haslach not mentioned",
+   "claims": {
+    "place": "Lahr"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR names the place.",
+ "searched": [
+  "Haslach im Kinzigtal Luftangriff März 1945 Bahnhof Bomben B-26 Marauder",
+  "320th Bomb Group B-26 1945 missions list Haslach Ramsbach Renchen marshalling yard ammunition dump"
+ ],
+ "researched": "2026-12-29"
+}

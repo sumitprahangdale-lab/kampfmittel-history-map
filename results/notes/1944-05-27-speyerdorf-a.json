@@ -1,0 +1,113 @@
+{
+ "eventIds": [
+  "thor-1944-05-27-6466",
+  "cart-1944-05-27-1500-7"
+ ],
+ "date": "1944-05-27",
+ "place": "Speyerdorf",
+ "short": "On 27 May 1944, 18 B-17s bombed the airfield at Lachen-Speyerdorf near Neustadt, a side target of the raid on Ludwigshafen and Mannheim. A museum database has 42.5 tons on an airfield. THOR's 54 aircraft and 129 t are three times as much.",
+ "long": "The US chronology says that 18 of the 344 B-17s sent to the yards of Ludwigshafen and Mannheim hit 'Lachen/Apeyerdorf' [2]. The shorter chronology spells it Lachen/Speyerdorf and has an airfield among the kinds of target [3]. The American Air Museum lists 42.5 tons of high explosive on an airfield for this mission, without a name [4]. It is the only airfield there, so it very likely means this one.\n\nTHOR has 54 B-17s and 129 t on the airfield [1]. Both figures are about three times those of the other sources, so THOR probably counted the attack three times. With 18 aircraft and 42.5 tons, each would have carried a little under two and a half tons, a normal load.\n\nThe records of one group on the same mission show ten 500-pound general-purpose bombs per aircraft for Mannheim [5]. Whether the 18 at Speyerdorf carried the same is not stated. KAMI's point lies about 4 km north of the village. No local report was found.",
+ "disagreements": [
+  "Aircraft: THOR 54, US chronology 18.",
+  "Tonnage: THOR 129 t, American Air Museum 42.5 tons."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 18,
+   "why": "The chronology has 18; THOR has three times as many aircraft and tons.",
+   "sources": [
+    2,
+    4
+   ]
+  },
+  {
+   "field": "location",
+   "lat": 49.3364,
+   "lon": 8.2014,
+   "precision": "town",
+   "why": "KAMI's point is about 4 km north of the village the airfield was named after.",
+   "sources": [
+    2,
+    6
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-05-27-6466",
+   "supports": "54 B-17s, airfield, 129 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1226",
+   "supports": "18 B-17s on 'Lachen/Apeyerdorf', mission 373"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 395",
+   "supports": "Lachen/Speyerdorf among the targets, airfield among the kinds of target"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission 373",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission entry",
+   "url": "https://www.americanairmuseum.com/mission/81?page=3",
+   "supports": "42.5 tons on an unnamed airfield",
+   "claims": {
+    "date": "1944-05-27",
+    "force": "Eighth AF",
+    "aircraft": "B-17",
+    "tons": 42.5,
+    "target": "airfield"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "92nd Bomb Group mission report, 27 May 1944",
+   "publisher": "92nd Bomb Group memorial association",
+   "origin": "92nd Bomb Group operations report",
+   "url": "https://www.92ndbg.org/wp-content/uploads/2022/11/Reel-B0179-27-May-1944-Mission-Report.pdf",
+   "supports": "Bomb load of another group on the same mission",
+   "claims": {
+    "date": "1944-05-27",
+    "place": "Mannheim",
+    "force": "Eighth AF",
+    "aircraft": "B-17",
+    "aircraftCount": 18
+   }
+  },
+  {
+   "n": 6,
+   "tier": "C",
+   "title": "KAMI place-name gazetteer",
+   "publisher": "KAMI",
+   "origin": "place-name gazetteer",
+   "kami": "data/gaz_de.json",
+   "supports": "Position of Speyerdorf, 49.3364, 8.2014"
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the US chronologies agree on day, place and type of aircraft.",
+ "searched": [
+  "8th Air Force mission 373 27 May 1944 Lachen-Speyerdorf airfield B-17 bomb group mission report",
+  "Flugplatz Lachen-Speyerdorf Neustadt Luftangriff 27. Mai 1944 Bomben Geschichte Fliegerhorst"
+ ],
+ "researched": "2026-12-29"
+}

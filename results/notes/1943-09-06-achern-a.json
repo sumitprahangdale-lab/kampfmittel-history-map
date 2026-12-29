@@ -1,0 +1,71 @@
+{
+ "eventIds": [
+  "thor-1943-09-06-5222"
+ ],
+ "date": "1943-09-06",
+ "place": "Achern",
+ "short": "THOR has B-17s with 150 t on an unidentified target at Achern on 6 September 1943, the day of the failed US raid on Stuttgart. Many bombers then attacked chance targets over a wide area. No source opened names Achern among them.",
+ "long": "On 6 September 1943 cloud broke up the American raid on Stuttgart, and the formations attacked targets of opportunity over a wide area. The US chronology says so without naming the places [2]. The American Air Museum has 348.9 tons for the 151 B-17s which bombed such targets and does not name Achern either [3].\n\nTHOR alone has the town: B-17s, an unidentified target, 150 t [1]. That tonnage is doubtful. THOR has the same round 150 t on this day for Stuttgart and for Strausberg near Berlin, far away from the route of the mission.\n\nThe town's memorial for the bombing describes only the raid of 7 January 1945, when most of the bombs fell on the centre [4]. It does not mention an earlier attack. Bombs dropped near Achern in September 1943 are possible, but neither the amount nor the place can be relied on.",
+ "disagreements": [
+  "THOR has a raid on Achern; the memorial page mentions only 7 January 1945."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1943-09-06-5222",
+   "supports": "B-17s, unidentified target at Achern, 150 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1514",
+   "supports": "Mission 91: clouds, targets of opportunity in a wide area, no place names"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "VIII Bomber Command 91",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission entry",
+   "url": "https://americanairmuseum.com/mission/1712?page=1",
+   "supports": "348.9 tons on targets of opportunity; Achern not named",
+   "claims": {
+    "date": "1943-09-06",
+    "force": "VIII Bomber Command",
+    "aircraft": "B-17",
+    "tons": 348.9,
+    "target": "targets of opportunity"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "7. Januar 1945, 12:45 Uhr (memorial stele)",
+   "publisher": "Schwarzwald Tourismus",
+   "origin": "memorial in Achern",
+   "url": "https://www.schwarzwald-tourismus.info/attraktionen/achern-gedenkstele-115d259bbe",
+   "supports": "Describes only the raid of 7 January 1945",
+   "claims": {
+    "date": "1945-01-07",
+    "place": "Achern",
+    "aircraft": "B-24",
+    "aircraftCount": 31,
+    "tons": 115.3
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR names Achern, with a doubtful tonnage.",
+ "searched": [
+  "Achern 6. September 1943 Luftangriff B-17 Bomben Stuttgart mission target of opportunity Achern Stadtarchiv"
+ ],
+ "researched": "2026-12-29"
+}

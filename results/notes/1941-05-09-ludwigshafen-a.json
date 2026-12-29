@@ -1,0 +1,89 @@
+{
+ "eventIds": [
+  "thor-1941-05-09-2518"
+ ],
+ "date": "1941-05-09",
+ "place": "Ludwigshafen",
+ "short": "RAF night raid of 9 to 10 May 1941 on Ludwigshafen and Mannheim. THOR has 120 aircraft on the chemical works, but it lists the same force again under Mannheim. A local attack list has 60 aircraft with 58 tons of high explosive for the works, exactly half.",
+ "long": "Day and target are certain. The Air Ministry reported a main attack on industrial targets in Mannheim and Ludwigshafen, with large fires in the docks and industrial quarters and two aircraft lost [2]. A copy of the Bomber Command diary counts 146 aircraft for both cities together, 64 dead and 3,533 people bombed out, 1,399 of them in Ludwigshafen [4].\n\nTHOR has 120 aircraft with 116 t of high explosive and 40 t of incendiaries on industry in Ludwigshafen [1]. The attack list in a survey for the city of Mannheim has 60 aircraft with 58 and 20 short tons on the Ludwigshafen chemical works [3]. Every figure is exactly half. THOR also files 120 aircraft on the I.G. Farben works under Mannheim. It is therefore likely that the same 60 aircraft were counted twice and that the two KAMI entries for the works are one attack.\n\nThe same list notes one mine, 300 high-explosive bombs and 6,000 incendiaries for Mannheim that night, not for Ludwigshafen. No bomb types for Ludwigshafen were found.",
+ "disagreements": [
+  "Aircraft on the works: THOR 120, attack list 60.",
+  "Tonnage: THOR 116 t and 40 t, attack list 58 and 20 short tons.",
+  "THOR lists the attack on the works under Ludwigshafen and again under Mannheim."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 60,
+   "why": "The attack list has 60; THOR has exactly double in every figure, and more aircraft in all than the 146 known to have been sent.",
+   "sources": [
+    3,
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1941-05-09-2518",
+   "supports": "120 aircraft, industry, 116 t and 40 t"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Immense Damage, Otago Daily Times, 12 May 1941, p. 5",
+   "publisher": "Papers Past, National Library of New Zealand",
+   "origin": "Air Ministry communiqué",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/ODT19410512.2.56",
+   "supports": "Main attack on industry in Mannheim and Ludwigshafen, fires, two aircraft lost",
+   "claims": {
+    "date": "1941-05-09",
+    "place": "Mannheim and Ludwigshafen",
+    "force": "RAF Bomber Command",
+    "target": "industrial targets"
+   },
+   "quote": "Extensive fires were left burning among the docks and industrial quarters."
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for Mannheim",
+   "publisher": "Stadt Mannheim / Luftbilddatenbank Dr. Carls",
+   "origin": "Luftbilddatenbank attack list (citing Stadtarchiv Mannheim)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "Chemical works Ludwigshafen: 60 aircraft, 78 short tons",
+   "claims": {
+    "date": "1941-05-09",
+    "place": "Ludwigshafen",
+    "aircraftCount": 60,
+    "tons": 78,
+    "target": "chemical works"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bomber Command missions day by day (private copy)",
+   "publisher": "Fred Vogels",
+   "origin": "Bomber Command War Diaries",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/249331-bombercommand0429.html",
+   "supports": "146 aircraft by type on both cities, dead and homeless (the page prints no date; matched by its content)",
+   "claims": {
+    "place": "Mannheim/Ludwigshafen",
+    "force": "RAF Bomber Command",
+    "aircraft": "Wellington, Whitley, Hampden, Manchester",
+    "aircraftCount": 146
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, the Air Ministry report and a local attack list agree on night and target.",
+ "searched": [
+  "Ludwigshafen Mannheim 9/10 May 1941 Bomber Command 146 aircraft Hampdens Wellingtons Whitleys raid IG Farben damage"
+ ],
+ "researched": "2026-12-29"
+}

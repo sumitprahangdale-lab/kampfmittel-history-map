@@ -1,0 +1,40 @@
+{
+ "eventIds": [
+  "thor-1944-12-26-8699",
+  "thor-1944-12-26-8700"
+ ],
+ "date": "1944-12-26",
+ "place": "Rastatt",
+ "short": "THOR has two B-26 attacks at Rastatt on 26 December 1944: 122 t of high explosive on a bridge and 21 t of fragmentation bombs on troops. No other source for them was found; the US chronologies do not name Rastatt that day.",
+ "long": "Both entries come from THOR alone: B-26s on a bridge with 122 t of high explosive, and B-26s on troops with 21 t of fragmentation bombs [1]. The number of aircraft is missing.\n\nThe US chronology for that day describes the Ninth Air Force over the Ardennes, attacking road junctions, rail bridges and a railhead, and does not mention Rastatt [2]. That does not contradict THOR, because the B-26 groups which supported the southern front do not appear in that paragraph.\n\nWhich bridge was meant is not said. Searches for local reports and for mission lists of the B-26 groups gave nothing for this date. If THOR is right, small fragmentation bombs were used here besides high explosive. Fuzes and duds are not mentioned anywhere.",
+ "disagreements": [],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-26-8699, thor-1944-12-26-8700",
+   "supports": "B-26s: bridge with 122 t high explosive, troops with 21 t fragmentation"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 428",
+   "supports": "Ninth Air Force targets of the day; Rastatt not named"
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR names the place.",
+ "searched": [
+  "Rastatt 26. Dezember 1944 Luftangriff Eisenbahnbrücke Murg B-26 Marauder 42nd Bomb Wing First Tactical Air Force",
+  "17th Bomb Group B-26 Rastatt railroad bridge 26 December 1944 mission",
+  "Rastatt Zweiter Weltkrieg Luftangriffe Winter 1944/45 Murgbrücke Bahnhof Weihnachten 1944"
+ ],
+ "researched": "2026-12-29"
+}

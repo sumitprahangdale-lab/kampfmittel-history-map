@@ -1,0 +1,82 @@
+{
+ "eventIds": [
+  "thor-1940-12-16-1867",
+  "thor-1940-12-16-1868"
+ ],
+ "date": "1940-12-16",
+ "place": "Mannheim",
+ "short": "Operation ABIGAIL RACHEL, the RAF raid on the centre of Mannheim in the night of 16 December 1940. 134 aircraft were sent and about 100 bombed. 240 buildings were damaged or destroyed, 34 people died. A local attack list notes 125 high-explosive bombs and 3,000 incendiaries.",
+ "long": "This was a planned area attack. The commander's order was to do the greatest damage in the centre of the town. Of 200 bombers planned, 134 were sent. 240 buildings were damaged or destroyed, among them a school and two hospitals; 34 people were killed and 81 injured in Mannheim [3]. Wikipedia, which cites the German official history, says that most of the roughly 100 aircraft that bombed missed the city centre [4].\n\nTHOR has 101 aircraft with 93 t of high explosive and 31 t of incendiaries, and one Wellington on an industrial target [1]. The attack list in a survey for the city also has 101 aircraft and 31 tons of incendiaries, but only 65 tons of high explosive. It notes from the city archive's book 125 high-explosive bombs and 3,000 stick incendiaries counted [2]. Wikipedia has 14,000 incendiaries dropped, so many probably fell outside the city or were not counted.\n\nThe scattered bombing means that bombs may lie well away from the centre. No source opened names fuzes or duds.",
+ "disagreements": [
+  "High explosive: THOR 93 t, attack list 65 short tons, Wikipedia 100 tonnes.",
+  "Incendiaries: 3,000 counted in the city, 14,000 dropped according to Wikipedia.",
+  "Aircraft: 101 bombed (THOR), 134 sent."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-12-16-1867, thor-1940-12-16-1868",
+   "supports": "101 aircraft on the city, 93 t and 31 t; one Wellington on industry"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for Mannheim",
+   "publisher": "Stadt Mannheim / Luftbilddatenbank Dr. Carls",
+   "origin": "Luftbilddatenbank attack list (citing Stadtarchiv Mannheim)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "101 aircraft, 96 short tons, 125 high-explosive bombs and 3,000 incendiaries counted",
+   "claims": {
+    "date": "1940-12-16",
+    "place": "Mannheim",
+    "aircraftCount": 101,
+    "tons": 96,
+    "target": "city area"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Bombardment of Mannheim, 16-17 December 1940",
+   "publisher": "TracesOfWar (Pieter Schlebaum)",
+   "origin": "RAF operations record books",
+   "url": "https://tracesofwar.com/articles/4411/Bombardment-of-Mannheim-16-17-December-1940.htm",
+   "supports": "Purpose, 134 aircraft, 240 buildings, 34 dead, 81 injured",
+   "claims": {
+    "date": "1940-12-16",
+    "place": "Mannheim",
+    "force": "RAF Bomber Command",
+    "aircraftCount": 134,
+    "target": "centre of the town"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bombing of Mannheim in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia (citing Boog et al. 2001)",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Mannheim_in_World_War_II",
+   "supports": "134 sent, about 100 bombed, most missed the centre, 14,000 incendiaries",
+   "claims": {
+    "date": "1940-12-16",
+    "place": "Mannheim",
+    "force": "RAF Bomber Command",
+    "aircraftCount": 134,
+    "tons": 100,
+    "target": "city centre"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, a local attack list and an article based on squadron records agree on night, place and purpose.",
+ "searched": [
+  "Mannheim 16. Dezember 1940 Operation Abigail Rachel Luftangriff Schloss Tote 134 aircraft official history"
+ ],
+ "researched": "2026-12-29"
+}

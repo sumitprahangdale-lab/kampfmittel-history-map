@@ -1,0 +1,79 @@
+{
+ "eventIds": [
+  "thor-1945-01-03-8927",
+  "thor-1945-01-03-8928"
+ ],
+ "date": "1945-01-03",
+ "place": "Homburg",
+ "short": "On 3 January 1945 B-24s bombed the marshalling yard at Homburg in the Saar, not the Homburg near Tuttlingen where KAMI shows it. The US chronology and THOR both have 41 aircraft on the yard. One group dropped 466 bombs of 250 pounds and 48 incendiaries by radar through cloud.",
+ "long": "The target is clear. The 458th Bombardment Group describes the yard as five miles east of Neunkirchen and about two miles from Homburg [3]. The US chronology lists Homburg with Zweibrücken, Neunkirchen, Landau and Pirmasens, all in the same area [2]. KAMI's point near Tuttlingen is therefore wrong by about 190 km. Earlier KAMI notes found the same mistake for other Homburg raids.\n\nTHOR and the chronology both have 41 B-24s on the yard [1][2]. THOR adds 95 t of high explosive and 18 t of incendiaries, and three more B-24s on the town with 12 t.\n\nThe 458th sent 26 aircraft. They dropped 466 general-purpose bombs of 250 pounds and 48 M-17 incendiaries on a radar run. Heavy cloud prevented photographs, and the result was never confirmed [3]. Bombing by radar means that part of the load may have missed the yard. The page says nothing about fuzes or duds.",
+ "disagreements": [
+  "Place: KAMI's point is Homburg near Tuttlingen, the sources mean Homburg in the Saar."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 49.3167,
+   "lon": 7.3333,
+   "precision": "town",
+   "why": "The bomb group places the yard east of Neunkirchen, two miles from Homburg.",
+   "sources": [
+    2,
+    3,
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-03-8927, thor-1945-01-03-8928",
+   "supports": "41 B-24s on the yard, 95 t and 18 t; 3 on the town"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 669",
+   "supports": "41 B-24s on Homburg, with other yards in the Saar and Palatinate"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "January 1945, mission narratives",
+   "publisher": "458th Bombardment Group",
+   "origin": "458th Bomb Group records",
+   "url": "https://458bg.com/january-1945",
+   "supports": "Place of the yard, 26 aircraft, bombs, radar run, no photographs",
+   "claims": {
+    "date": "1945-01-03",
+    "place": "Homburg (near Neunkirchen)",
+    "force": "Eighth AF",
+    "aircraftCount": 26,
+    "target": "marshalling yard"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "KAMI place-name gazetteer",
+   "publisher": "KAMI",
+   "origin": "place-name gazetteer",
+   "kami": "data/gaz_de.json",
+   "supports": "Position of Homburg (Saar): 49.3167, 7.3333"
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the US chronology agree on number and target; a bomb group describes the place.",
+ "searched": [
+  "3 January 1945 B-24 Homburg marshalling yard Saar bomb group mission 8th Air Force mission 780",
+  "458th Bomb Group 3 January 1945 Homburg marshalling yard B-24 mission results"
+ ],
+ "researched": "2026-12-29"
+}

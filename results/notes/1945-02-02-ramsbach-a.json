@@ -1,0 +1,50 @@
+{
+ "eventIds": [
+  "thor-1945-02-02-9394"
+ ],
+ "date": "1945-02-02",
+ "place": "Ramsbach",
+ "short": "THOR records B-26s with 156 t of high explosive on a depot at Ramsbach in the Rench valley on 2 February 1945. The US chronology reports medium bombers east of the Rhine that day without naming the place. No local report was found.",
+ "long": "The attack is in THOR: B-26s, a depot, 156 t of high explosive, number of aircraft unknown [1]. The US chronology has more than 350 medium and light bombers of the Ninth Air Force over bridges and defended places east of the Rhine that day, but names neither Ramsbach nor a depot [2].\n\nAn earlier KAMI note on Offenburg for the same day says that the mission list of the 320th Bombardment Group names dumps at Ramsbach and at Zell am Harmersbach. That page could not be opened in this run, so it is not counted here as a source. If it is confirmed, the rating can go up to strong.\n\nA study of the raids on Lahr mentions neither the place nor the date [3]. What was stored in the depot, where exactly it lay and what the bombs hit are unknown. A depot that may have held ammunition deserves a further look in a local archive.",
+ "disagreements": [],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-02-9394",
+   "supports": "B-26s, depot, 156 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 481",
+   "supports": "350 medium and light bombers east of the Rhine; Ramsbach not named"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Fliegerangriffe im Zweiten Weltkrieg auf die Stadt Lahr (Norbert Klein)",
+   "publisher": "Badische Landesbibliothek, regionalia",
+   "origin": "Norbert Klein, local study",
+   "url": "https://regionalia.blb-karlsruhe.de/files/24205/BLB_Klein_Fliegerangriffe_Lahr.pdf",
+   "supports": "Raids on Lahr; Ramsbach not mentioned",
+   "claims": {
+    "place": "Lahr"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR names the place among the sources opened in this run.",
+ "searched": [
+  "Ramsbach Oppenau Renchtal Luftangriff 2. Februar 1945 Munitionslager Bomben Marauder",
+  "320th Bomb Group B-26 1945 missions list Haslach Ramsbach Renchen marshalling yard ammunition dump"
+ ],
+ "researched": "2026-12-29"
+}

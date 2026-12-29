@@ -1,0 +1,79 @@
+{
+ "eventIds": [
+  "thor-1945-03-12-10516"
+ ],
+ "date": "1945-03-12",
+ "place": "Lorch",
+ "short": "This raid hit Lorch on the Rhine, not Lorch in the Rems valley. On 12 March 1945 at 11:04 a force of 41 A-26s and two B-26s bombed the marshalling yard through solid cloud with 500-pound bombs. KAMI's point is about 190 km off.",
+ "long": "The mission page of the 416th Bombardment Group settles the place. On the morning of 12 March 1945 the group sent 41 A-26s and two B-26 pathfinders to the marshalling yard at Lorch. Its target coordinates are 50.0398 north, 7.8154 east, which is Lorch in the Rheingau. A squadron history adds that the yard was on the line to the Remagen bridgehead [1]. The US chronology fits: the Ninth Air Force attacked eight yards that day to stop rail traffic to the Ruhr and to Remagen [3].\n\nTHOR has the right day, aircraft and target, but the coordinates of Lorch in Württemberg [2]. For the Rems valley there is no sign of this raid.\n\nThe group dropped 304 demolition bombs of 500 pounds from about 13,000 feet by radar. Cloud was complete, and no results were seen. That is about 76 short tons, half of THOR's 154. The coordinates are those of the target; the page itself warns that the place actually hit may differ, so bombs may lie some way from the yard.",
+ "disagreements": [
+  "Place: THOR's coordinates are Lorch in Württemberg, the bomb group's are Lorch on the Rhine.",
+  "Tonnage: THOR 154 t, the group 304 bombs of 500 pounds, about 76 short tons."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 50.0398,
+   "lon": 7.8154,
+   "precision": "site",
+   "why": "Target coordinates of the marshalling yard on the bomb group's mission page.",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "field": "aircraftCount",
+   "to": 43,
+   "why": "Aircraft sent according to the bomb group.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Mission #231, Lorch, Germany",
+   "publisher": "416th Bomb Group (L) archive",
+   "origin": "416th Bomb Group records",
+   "url": "https://www.416th.com/missions/mission231.html",
+   "supports": "Target with coordinates, aircraft, bombs, time, weather",
+   "claims": {
+    "date": "1945-03-12",
+    "place": "Lorch",
+    "lat": 50.0398,
+    "lon": 7.81544,
+    "force": "Ninth AF",
+    "aircraft": "A-26, B-26",
+    "aircraftCount": 43,
+    "target": "marshalling yard"
+   },
+   "quote": "Bombing results Unobserved due to 10/10s clouds."
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-12-10516",
+   "supports": "A-26s, marshalling yard at Lorch, 154 t"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 645",
+   "supports": "Eight yards attacked to block rail movement to the Ruhr and Remagen"
+  }
+ ],
+ "rating": "strong",
+ "why": "The records of the bomb group and THOR agree on day, target and aircraft; the group gives coordinates.",
+ "searched": [
+  "Lorch Remstal Luftangriff März 1945 Bahnhof Bomben A-26 Ninth Air Force 12 March 1945 Lorch marshalling yard"
+ ],
+ "researched": "2026-12-29"
+}

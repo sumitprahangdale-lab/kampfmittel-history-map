@@ -1,0 +1,94 @@
+{
+ "eventIds": [
+  "thor-1944-03-02-5937",
+  "carter-1944-03-02-322-03"
+ ],
+ "date": "1944-03-02",
+ "place": "Mannheim",
+ "short": "On 2 March 1944 B-17s sent to Frankfurt bombed Mannheim and Ludwigshafen as targets of opportunity because radar and cloud spoiled the main attack. US sources have 49 aircraft on Ludwigshafen; a local list has 32 on Mannheim with 62 tons, half of THOR's tonnage.",
+ "long": "The raid was meant for the marshalling yard at Frankfurt. The radar aircraft failed, and many crews looked for other targets. One US chronology counts 133 bombers over chance targets, Mannheim/Ludwigshafen among them [3]; the other has 49 B-17s on Ludwigshafen and does not name Mannheim [2]. The American Air Museum also has 49 aircraft on the industrial areas of Ludwigshafen [5].\n\nTHOR has 76 t of high explosive and 48 t of incendiaries on the city area of Mannheim, without a number of aircraft [1]. The attack list in a survey for the city has 32 aircraft with 38 and 24 short tons, exactly half [4]. THOR probably counted the load twice. The notes in the same list differ again: one has 20 aircraft with 10 high-explosive and 280 liquid incendiary bombs, another four and 110. These lower figures may be what was counted on the city's own ground.\n\nThe 49 aircraft of the US sources may well be the ones that hit both cities; no source says how they were divided. Places hit and casualties were not found.",
+ "disagreements": [
+  "Tonnage: THOR 76 t and 48 t, attack list 38 and 24 short tons.",
+  "Aircraft: attack list 32, a note in it 20; US sources 49 for Ludwigshafen.",
+  "The longer US chronology names only Ludwigshafen."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 32,
+   "why": "The local attack list has 32 aircraft for Mannheim; KAMI has no number.",
+   "sources": [
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-03-02-5937",
+   "supports": "B-17s, city area, 76 t and 48 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1031",
+   "supports": "49 B-17s on Ludwigshafen, failure of radar aircraft; Mannheim not named"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 322",
+   "supports": "133 bombers on targets of opportunity including Mannheim/Ludwigshafen"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for Mannheim",
+   "publisher": "Stadt Mannheim / Luftbilddatenbank Dr. Carls",
+   "origin": "Luftbilddatenbank attack list (citing Stadtarchiv Mannheim)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "32 aircraft, 62 short tons; notes with bomb numbers",
+   "claims": {
+    "date": "1944-03-02",
+    "place": "Mannheim",
+    "force": "Eighth AF",
+    "aircraftCount": 32,
+    "tons": 62,
+    "target": "city area"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "8th Air Force 244",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission entry",
+   "url": "https://americanairmuseum.com/mission/804?page=5",
+   "supports": "49 aircraft on the industrial areas of Ludwigshafen; Mannheim not named",
+   "claims": {
+    "date": "1944-03-02",
+    "place": "Ludwigshafen",
+    "force": "Eighth AF",
+    "aircraft": "B-17",
+    "aircraftCount": 49,
+    "target": "industrial areas"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, the US chronology and a local attack list agree on day and place.",
+ "searched": [
+  "2 March 1944 Eighth Air Force mission 244 Frankfurt targets of opportunity Mannheim Ludwigshafen B-17 bomb group"
+ ],
+ "researched": "2026-12-29"
+}

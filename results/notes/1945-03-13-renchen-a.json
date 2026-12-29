@@ -1,0 +1,51 @@
+{
+ "eventIds": [
+  "thor-1945-03-13-10550"
+ ],
+ "date": "1945-03-13",
+ "place": "Renchen",
+ "short": "THOR has A-26s with 148 t of high explosive on a marshalling yard at Renchen on 13 March 1945. The US chronology reports attacks on three yards and rail sidings that day without naming them. No second source for Renchen was found.",
+ "long": "Only THOR names Renchen: A-26s, a marshalling yard, 148 t of high explosive, number of aircraft unknown [1]. The US chronology for the day has more than 450 medium and light bombers of the Ninth Air Force on three marshalling yards, two airfields, rail sidings and targets of opportunity, without place names [2].\n\nThere is a reason for doubt. The other A-26 and B-26 targets which THOR lists for the day lie in Westphalia, Hesse and the Saar, far from the Rench valley. The day before, THOR put an A-26 raid on Lorch in Württemberg although it belonged to Lorch on the Rhine. A mix-up of places is possible here too, but no source shows one, so no other position is suggested.\n\nThe page on the memorial in Achern, about 6 km from Renchen, deals only with 7 January 1945 [3]. The attack on Renchen is possible but not proven.",
+ "disagreements": [],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-13-10550",
+   "supports": "A-26s, marshalling yard, 148 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1104",
+   "supports": "Three yards, two airfields and rail sidings attacked; no names"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "7. Januar 1945, 12:45 Uhr (memorial stele)",
+   "publisher": "Schwarzwald Tourismus",
+   "origin": "memorial in Achern",
+   "url": "https://www.schwarzwald-tourismus.info/attraktionen/achern-gedenkstele-115d259bbe",
+   "supports": "Describes only the raid on Achern of 7 January 1945",
+   "claims": {
+    "date": "1945-01-07",
+    "place": "Achern"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR names the place.",
+ "searched": [
+  "Renchen Luftangriff März 1945 Bahnhof Bomben zerstört Kriegsende Achern Renchtal Stadtgeschichte",
+  "320th Bomb Group B-26 1945 missions list Haslach Ramsbach Renchen marshalling yard ammunition dump"
+ ],
+ "researched": "2026-12-29"
+}

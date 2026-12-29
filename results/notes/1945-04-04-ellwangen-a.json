@@ -1,0 +1,85 @@
+{
+ "eventIds": [
+  "thor-1945-04-04-11171",
+  "1945-04-04-ellwangen-city-area",
+  "carter-1945-04-04-667-76"
+ ],
+ "date": "1945-04-04",
+ "place": "Ellwangen",
+ "short": "US sources record medium bombers on the town of Ellwangen on 4 April 1945, THOR with 120 t. Local accounts do not fit: the town came through the war largely unharmed, with only small air raids before 23 April. Where these bombs fell is open.",
+ "long": "THOR has B-26s with 120 t of high explosive on the town [1]. The US chronology names the town 'Ellswangen' among the targets of medium and light bombers of the Ninth Air Force, next to Crailsheim, Ebrach and Backnang [2]. The date is therefore well supported. A bomb group's page confirms the attack on the Crailsheim barracks the same morning, but not one on Ellwangen [3].\n\nThe local side reads differently. A newspaper article of 2025 says that there were smaller air raids before 23 April 1945, but that the town stayed largely unharmed; the Marienbrunnen fountain was set up in thanks [5]. A study of the end of the war in the Aalen district knows only a planned bombing, which a thunderstorm prevented on 21 April [4]. Neither mentions 4 April.\n\nBombs outside the town, a smaller raid than THOR says, or a mix-up are all possible. No source decides it, so an attack on the area should not be ruled out.",
+ "disagreements": [
+  "Effect: THOR has 120 t on the town, local accounts call it largely unharmed.",
+  "Force: THOR writes 8 AF, the chronology Ninth Air Force."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-04-11171",
+   "supports": "B-26s on the town, 120 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 667",
+   "supports": "Town of 'Ellswangen' among the targets of 330 medium and light bombers"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Mission #261, Crailsheim barracks",
+   "publisher": "416th Bomb Group (L) archive",
+   "origin": "416th Bomb Group records",
+   "url": "https://416th.com/missions/mission261.html",
+   "supports": "Attack on Crailsheim the same morning; Ellwangen only as a map sheet name",
+   "claims": {
+    "date": "1945-04-04",
+    "place": "Crailsheim",
+    "force": "Ninth AF",
+    "aircraft": "A-26, B-26",
+    "aircraftCount": 41,
+    "target": "barracks"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Das Ende des Krieges im Kreis Aalen im Spiegel der Ortsberichte (M. Grasmannsdorf)",
+   "publisher": "Stadt Aalen, Aalener Jahrbuch",
+   "origin": "local reports of the Aalen district",
+   "url": "https://www.aalen.de/sixcms.php/media.php/166/Martin%20Grasmannsdorf_Das%20Ende%20des%20Krieges%20im%20Kreis%20Aalen.pdf",
+   "supports": "Planned bombing of Ellwangen prevented by a thunderstorm; no raid on 4 April",
+   "claims": {
+    "date": "1945-04-21",
+    "place": "Ellwangen"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Diese Stadt wurde von den Bomben verschont",
+   "publisher": "Schwäbische Zeitung",
+   "origin": "newspaper report on local history",
+   "url": "https://www.schwaebische.de/regional/ostalb/ellwangen/diese-stadt-wurde-von-den-bomben-verschont-so-drueckte-sie-ihren-dank-aus-3561898",
+   "supports": "Only small air raids before 23 April; town largely unharmed",
+   "claims": {
+    "place": "Ellwangen"
+   }
+  }
+ ],
+ "rating": "disputed",
+ "why": "US records report bombs on the town, local accounts say it was largely spared.",
+ "searched": [
+  "Ellwangen Luftangriff April 1945 Bomben Marauder Kriegsende Stadt Bahnhof 4. April 1945",
+  "B-26 bomb group mission 4 April 1945 Ellwangen Germany Crailsheim 9th Bombardment Division"
+ ],
+ "researched": "2026-12-29"
+}

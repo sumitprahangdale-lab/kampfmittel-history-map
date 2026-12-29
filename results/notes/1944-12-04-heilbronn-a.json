@@ -1,0 +1,114 @@
+{
+ "eventIds": [
+  "thor-1944-12-04-8365"
+ ],
+ "date": "1944-12-04",
+ "place": "Heilbronn",
+ "short": "The great RAF night raid on Heilbronn, 4 December 1944. KAMI's 29 Lancasters are only a part: 5 Group sent 292 aircraft against the town and the marshalling yards. An area of 2,000 by 1,500 yards was wiped out; the yards had limited damage. A copied Bomber Command diary gives just over 7,000 dead.",
+ "long": "The newsletter of No. 5 Group describes the attack a few weeks later: 292 aircraft took off against two targets, the town and the marshalling yards. Two bases and 106 Squadron had the town, No. 56 Base the yards. The town was marked accurately and wiped out over 2,000 by 1,500 yards, with severe damage on the west side. At the yards the yellow marker fell about 100 yards south of the marking point, and roughly half of the crews meant for the yards bombed the town instead. Later photographs showed only limited damage to the yards [1]. A squadron order of the day confirms date and target and has green markers on the town centre [2].\n\nTHOR's entry of 29 Lancasters with 169 t on the yard therefore looks like the yard part alone [3]. That is our reading; no source says so directly. A copy of the Bomber Command diary gives 282 Lancasters and 10 Mosquitos, 1,254 tons, 82 percent of the built-up area destroyed and just over 7,000 dead [4]. Wikipedia writes that one of the first aircraft dropped ten bombs with long-delay fuzes [5]. No original record opened here confirms that detail, so it is a lead and not a fact.",
+ "disagreements": [
+  "Aircraft: THOR 29, 5 Group newsletter 292.",
+  "Tonnage: THOR 169 t (yard only), diary copy 1,254 tons for the whole raid.",
+  "Target: THOR only the marshalling yard, the newsletter town and yards.",
+  "Destroyed share: 82 percent of the built-up area (diary copy), 62 percent (Wikipedia)."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 292,
+   "why": "The 5 Group newsletter gives 292 aircraft for the whole raid on town and yards.",
+   "sources": [
+    1
+   ]
+  },
+  {
+   "field": "targetType",
+   "to": "city area",
+   "why": "The town was the main aiming area; many crews meant for the yards also bombed the town.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "V Group News, December 1944 (No. 29)",
+   "publisher": "IBCC Digital Archive",
+   "origin": "No. 5 Group RAF newsletter",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/18664",
+   "supports": "Force, two aiming areas, marking, results in town and yards",
+   "claims": {
+    "date": "1944-12-04",
+    "place": "Heilbronn",
+    "force": "RAF Bomber Command, 5 Group",
+    "aircraftCount": 292,
+    "target": "town and marshalling yards"
+   },
+   "quote": "Subsequent reconnaissance has revealed only limited damage to the yards."
+  },
+  {
+   "n": 2,
+   "tier": "A",
+   "title": "Bomb aimers briefing 4 December 1944 - Heilbronn",
+   "publisher": "IBCC Digital Archive",
+   "origin": "44 Squadron operations order book",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/7366",
+   "supports": "Date, target, marking plan with green markers on the town centre",
+   "claims": {
+    "date": "1944-12-04",
+    "place": "Heilbronn",
+    "target": "centre of town (marking)"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-04-8365",
+   "supports": "29 Lancasters, marshalling yard, 169 t"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bomber Command missions day by day (private copy)",
+   "publisher": "Fred Vogels",
+   "origin": "Bomber Command War Diaries",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250546-bombercommand1644.html",
+   "supports": "Aircraft by type, tonnage, share destroyed, dead (the page prints no date; matched by its content)",
+   "claims": {
+    "place": "Heilbronn",
+    "force": "RAF Bomber Command, 5 Group",
+    "aircraft": "Lancaster, Mosquito",
+    "aircraftCount": 292,
+    "tons": 1254
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Bombings of Heilbronn in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombings_of_Heilbronn_in_World_War_II",
+   "supports": "Times, claim of ten bombs with long-delay fuzes",
+   "claims": {
+    "date": "1944-12-04",
+    "place": "Heilbronn",
+    "force": "RAF Bomber Command, 5 Group",
+    "aircraft": "Lancaster, Mosquito",
+    "aircraftCount": 292,
+    "tons": 1200
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "A 5 Group newsletter, a squadron order and THOR agree on day and place.",
+ "searched": [
+  "Heilbronn 4. Dezember 1944 Luftangriff Lancaster Mosquito 5 Group 1.254 Tonnen Rangierbahnhof Bomber Command campaign diary"
+ ],
+ "researched": "2026-12-29"
+}

@@ -1,0 +1,76 @@
+{
+ "eventIds": [
+  "thor-1945-02-01-9381",
+  "1945-02-01-pforzheim-city-area",
+  "carter-1945-02-01-611-68"
+ ],
+ "date": "1945-02-01",
+ "place": "Pforzheim",
+ "short": "On 1 February 1945 eleven B-17s of the force sent to Mannheim and Ludwigshafen bombed Pforzheim as a target of opportunity. THOR's 33 aircraft are exactly three times as many and probably an error. No report on where the bombs fell was found.",
+ "long": "The US chronology for mission 814 is clear: 463 B-17s were sent to the yards at Mannheim and Ludwigshafen, and 11 of them bombed Pforzheim as a target of opportunity [2]. The mission was flown on radar. The shorter chronology also names the town of Pforzheim [3], and the American Air Museum lists it as an industrial complex for the same mission [4].\n\nTHOR has 33 B-17s with 84 t of high explosive and 15 t of incendiaries on an unidentified target [1]. That is exactly three times the 11 aircraft of the chronology. The same factor appears for Reutlingen on 4 March 1945 and Speyerdorf on 27 May 1944. If it holds for the load as well, about 28 t of high explosive and 5 t of incendiaries fell here, a normal amount for eleven B-17s. This is our calculation and is not found in a source.\n\nNo local account of the day was found. The raid is easily overlooked beside the destruction of the city three weeks later. Bomb types and places hit are unknown.",
+ "disagreements": [
+  "Aircraft: THOR 33, US chronology 11.",
+  "Target: THOR unidentified, American Air Museum industrial complex, chronology the town."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 11,
+   "why": "The chronology has 11; THOR has exactly three times that.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-01-9381",
+   "supports": "33 B-17s, 84 t and 15 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 479",
+   "supports": "11 B-17s on Pforzheim, mission 814"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 611",
+   "supports": "Town of Pforzheim among the targets"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission 814",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission entry",
+   "url": "https://www.americanairmuseum.com/mission/527",
+   "supports": "Pforzheim listed as industrial complex",
+   "claims": {
+    "date": "1945-02-01",
+    "place": "Pforzheim",
+    "force": "Eighth AF",
+    "aircraft": "B-17",
+    "target": "industrial complex"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the US chronologies agree on day, place and type of aircraft.",
+ "searched": [
+  "1 February 1945 B-17 bomb group mission Mannheim secondary Pforzheim bombed target of opportunity mission 814"
+ ],
+ "researched": "2026-12-29"
+}

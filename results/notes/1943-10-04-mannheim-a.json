@@ -1,0 +1,73 @@
+{
+ "eventIds": [
+  "thor-1943-10-04-5296"
+ ],
+ "date": "1943-10-04",
+ "place": "Mannheim",
+ "short": "In the night of 4 October 1943 the RAF sent a small diversion of 66 Lancasters against Ludwigshafen; bombing was scattered. THOR has 58 Lancasters on Mannheim as well, a local attack list only four aircraft. Mannheim was probably hit by a few of them, not by a raid of its own.",
+ "long": "The main target of the night was Frankfurt. A copy of the Bomber Command diary describes 66 Lancasters on a diversion to Ludwigshafen, with scattered marking and bombing and no loss, and does not mention Mannheim [3].\n\nTHOR has two entries: 114 Lancasters on Ludwigshafen and 58 on Mannheim with 31 t of high explosive and 119 t of incendiaries [1]. Together that is far more than the 66 sent. The attack list in a survey for the city of Mannheim has 57 aircraft with 255 short tons on the works in Ludwigshafen, and only four aircraft with 6 short tons on Mannheim [2]. These 61 fit the 66 of the diary. For Ludwigshafen THOR's figures are exactly double those of the list.\n\nSo some bombs on Mannheim are likely, because the attack was scattered and the two cities face each other across the river. The size in KAMI is very probably too large. Bomb types, places hit and casualties were not found.",
+ "disagreements": [
+  "Aircraft on Mannheim: THOR 58, attack list 4.",
+  "Tonnage on Mannheim: THOR 150 t, attack list 6 short tons.",
+  "Target: the diary copy names only Ludwigshafen."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 4,
+   "why": "The attack list has 4 aircraft; with 57 on Ludwigshafen this fits the 66 Lancasters sent.",
+   "sources": [
+    2,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1943-10-04-5296",
+   "supports": "58 Lancasters on Mannheim, 31 t and 119 t"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for Mannheim",
+   "publisher": "Stadt Mannheim / Luftbilddatenbank Dr. Carls",
+   "origin": "Luftbilddatenbank attack list (citing Stadtarchiv Mannheim)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "Mannheim 4 aircraft, 6 short tons; Ludwigshafen 57 aircraft, 255 short tons",
+   "claims": {
+    "date": "1943-10-04",
+    "place": "Mannheim",
+    "aircraftCount": 4,
+    "tons": 6,
+    "target": "city area"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bomber Command missions day by day (private copy)",
+   "publisher": "Fred Vogels",
+   "origin": "Bomber Command War Diaries",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250142-bombercommand1240.html",
+   "supports": "Diversion to Ludwigshafen, scattered bombing (the page prints no date; matched by the Kassel and Frankfurt raids beside it)",
+   "claims": {
+    "place": "Ludwigshafen",
+    "force": "RAF Bomber Command, 1 and 8 Groups",
+    "aircraft": "Lancaster",
+    "aircraftCount": 66
+   }
+  }
+ ],
+ "rating": "disputed",
+ "why": "THOR and the local attack list differ greatly on the size of the attack.",
+ "searched": [
+  "4/5 October 1943 Ludwigshafen diversion raid 66 Lancasters Bomber Command Frankfurt Mannheim"
+ ],
+ "researched": "2026-12-29"
+}

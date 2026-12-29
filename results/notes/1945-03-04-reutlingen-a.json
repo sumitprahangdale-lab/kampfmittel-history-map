@@ -1,0 +1,68 @@
+{
+ "eventIds": [
+  "thor-1945-03-04-10296",
+  "thor-1945-03-04-10297",
+  "1945-03-04-reutlingen-city-area"
+ ],
+ "date": "1945-03-04",
+ "place": "Reutlingen",
+ "short": "On 4 March 1945 twelve B-17s bombed Reutlingen as a target of opportunity in bad weather. THOR's 36 B-17s are exactly three times as many and probably an error. Its extra six B-24s are not named elsewhere. No local report of damage was found.",
+ "long": "The Eighth Air Force sent 1,028 bombers to south-west Germany on 4 March 1945, and bad weather made more than 300 turn back. The US chronology lists Reutlingen with 12 B-17s as a target of opportunity of the force sent to Schwabmünchen and Ulm, which bombed by radio beam (Gee-H) [2]. The American Air Museum's page for this mission also names Reutlingen as a target of opportunity [3].\n\nTHOR has 36 B-17s with 72 t of high explosive and 36 t of incendiaries, and six B-24s with 15 t of incendiaries [1]. The B-17 figure is exactly three times that of the chronology. The same factor turned up tonight for Pforzheim on 1 February 1945 and for Speyerdorf on 27 May 1944, so THOR probably counted the raid three times. For the six B-24s the chronology has no Reutlingen entry, only 36 B-24s on unnamed other targets.\n\nWhere the bombs fell is not known. The raids of 15 January and 1 March 1945 are much better documented.",
+ "disagreements": [
+  "B-17s: THOR 36, US chronology 12.",
+  "Six B-24s appear only in THOR."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 12,
+   "why": "The chronology has 12 B-17s; THOR has exactly three times that.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-04-10296, thor-1945-03-04-10297",
+   "supports": "36 B-17s, 72 t and 36 t; 6 B-24s, 15 t incendiaries"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1086",
+   "supports": "12 B-17s on Reutlingen, Gee-H, bad weather"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "8th Air Force mission 863",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission entry",
+   "url": "https://www.americanairmuseum.com/archive/mission/863?page=3",
+   "supports": "Reutlingen as target of opportunity",
+   "claims": {
+    "date": "1945-03-04",
+    "place": "Reutlingen",
+    "force": "Eighth AF",
+    "aircraft": "B-17",
+    "target": "target of opportunity"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The US chronology and THOR agree on day, place and type of aircraft.",
+ "searched": [
+  "Reutlingen Luftangriff 4. März 1945 Bomben Tote Stadtarchiv B-17 B-24",
+  "Bombardierung Reutlingen 1945 dritter Luftangriff 15. Januar 22. Februar 1. März 4. März"
+ ],
+ "researched": "2026-12-29"
+}

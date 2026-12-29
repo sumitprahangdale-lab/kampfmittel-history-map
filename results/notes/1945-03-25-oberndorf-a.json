@@ -1,0 +1,70 @@
+{
+ "eventIds": [
+  "thor-1945-03-25-11029"
+ ],
+ "date": "1945-03-25",
+ "place": "Oberndorf",
+ "short": "THOR has B-26s with 140 t on a 'harbour' at Oberndorf on 25 March 1945. Oberndorf am Neckar has no harbour, and the other medium bomber targets that day lay in Hesse and the Westerwald. Another Oberndorf may be meant. No second source was found.",
+ "long": "Only THOR records this raid: B-26s, 140 t of high explosive, kind of target 'harbour' [1]. A harbour at Oberndorf am Neckar makes no sense. THOR uses the same word for other inland places such as Euskirchen, Hillesheim and Flammersfeld. The US chronology has attacks of the Ninth Air Force on four communications centres that day [2], so 'harbour' may be a wrong reading of the code for such a centre. That is our guess.\n\nThe place is doubtful too. The other medium bomber targets in THOR for the day, for example Limburg, Fulda, Friedberg and Altenkirchen, lie 230 km or more to the north, in front of the American armies breaking out at the Rhine. A bomb group page confirms Fulda for that afternoon [3]. There are several places named Oberndorf in Hesse. No source says which one was meant, so no new position is suggested.\n\nWikipedia's article on Oberndorf am Neckar has nothing about air raids in 1945 [4]. For now this raid should not be used as evidence for bombs at Oberndorf am Neckar, nor as proof that there were none.",
+ "disagreements": [],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-25-11029",
+   "supports": "B-26s, 'harbour' at Oberndorf, 140 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1131",
+   "supports": "Four communications centres, three yards and flak positions attacked; no names"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Mission #254, Fulda marshalling yards",
+   "publisher": "416th Bomb Group (L) archive",
+   "origin": "416th Bomb Group records",
+   "url": "https://416th.com/missions/mission254.html",
+   "supports": "Target of another Ninth Air Force group that day",
+   "claims": {
+    "date": "1945-03-25",
+    "place": "Fulda",
+    "lat": 50.54365,
+    "lon": 9.68976,
+    "force": "Ninth AF",
+    "aircraft": "A-26",
+    "aircraftCount": 37,
+    "target": "marshalling yards"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Oberndorf am Neckar",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Oberndorf_am_Neckar",
+   "supports": "No air raids mentioned",
+   "claims": {
+    "place": "Oberndorf am Neckar"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR names the place, and kind of target and position are doubtful.",
+ "searched": [
+  "Oberndorf am Neckar Luftangriff März 1945 Mauserwerke Bomben B-26 25 March 1945",
+  "B-26 bomb group mission 25 March 1945 flak positions Oberndorf Germany Ninth Air Force",
+  "Oberndorf am Neckar 1945 Fliegerangriffe Mauser Werk Stadt Bombenangriffe Tote Chronik Kriegsende"
+ ],
+ "researched": "2026-12-29"
+}

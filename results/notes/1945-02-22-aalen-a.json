@@ -1,0 +1,86 @@
+{
+ "eventIds": [
+  "thor-1945-02-22-9804",
+  "thor-1945-02-22-9805",
+  "1945-02-22-aalen-marshalling-yard"
+ ],
+ "date": "1945-02-22",
+ "place": "Aalen",
+ "short": "On 22 February 1945, the first day of Operation CLARION, B-17s bombed the railway at Aalen. The 447th Bombardment Group lists 38 aircraft for this mission; THOR has 36 in two entries with 107 t. Local histories opened do not mention this raid, only the heavy one of 17 April.",
+ "long": "The 447th Bombardment Group lists Aalen as its mission 216, marshalling yards, part of Operation CLARION, with 38 B-17s in three squadron formations. Several lost their formation or turned back [3]. The US chronology has 24 B-17s on the Aalen yard as a target of opportunity [2]. THOR has 12 on railway lines and 24 on an unidentified target, together 36 with 107 t [1]. That fits three squadrons of about twelve. The unidentified target is probably part of the same attack; that is our reading.\n\nTwo local studies describe the railway in Aalen in the last months of the war. They report daily fighter-bomber attacks from early 1945 and the destruction of the station and repair works on 17 April, but no raid on 22 February [4][5]. The damage may have been small or outside the town.\n\nThe group's page gives neither bomb load nor results. Bomb types and places hit are unknown.",
+ "disagreements": [
+  "Aircraft: US chronology 24, THOR 12 and 24, bomb group 38 listed.",
+  "Local studies do not mention this raid."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-22-9804, thor-1945-02-22-9805",
+   "supports": "12 B-17s on railway lines, 35 t; 24 on an unidentified target, 72 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 517",
+   "supports": "24 B-17s on the Aalen yard, mission 841"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Mission 216 (22 Feb 1945) Aalen, Germany",
+   "publisher": "447th Bomb Group Association",
+   "origin": "447th Bomb Group records",
+   "url": "https://447bg.com/missions/mission-216/",
+   "supports": "Target, operation, formations, list of 38 aircraft",
+   "claims": {
+    "date": "1945-02-22",
+    "place": "Aalen",
+    "force": "Eighth AF",
+    "aircraft": "B-17",
+    "aircraftCount": 38,
+    "target": "marshalling yards"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Eisenbahnknoten Aalen (Roland Schurig), Aalener Jahrbuch 2000",
+   "publisher": "Stadt Aalen",
+   "origin": "Roland Schurig, local history",
+   "url": "https://www.aalen.de/sixcms/media.php/166/Eisenbahnknoten%20Aalen.pdf",
+   "supports": "Fighter-bomber attacks from early 1945, raid of 17 April; 22 February not mentioned",
+   "claims": {
+    "date": "1945-04-17",
+    "place": "Aalen",
+    "aircraftCount": 32
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Das Ende des Krieges im Kreis Aalen (M. Grasmannsdorf)",
+   "publisher": "Stadt Aalen, Aalener Jahrbuch",
+   "origin": "local reports of the Aalen district",
+   "url": "https://www.aalen.de/sixcms.php/media.php/166/Martin%20Grasmannsdorf_Das%20Ende%20des%20Krieges%20im%20Kreis%20Aalen.pdf",
+   "supports": "Raids of 17 April; 22 February not mentioned",
+   "claims": {
+    "date": "1945-04-17",
+    "place": "Aalen"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, the US chronology and the bomb group agree on day and place.",
+ "searched": [
+  "Aalen 22. Februar 1945 Operation Clarion B-17 Bahnhof Luftangriff bomb group mission Aalen rail"
+ ],
+ "researched": "2026-12-29"
+}

@@ -1,0 +1,68 @@
+{
+ "eventIds": [
+  "thor-1944-08-09-7023",
+  "thor-1944-08-09-7024"
+ ],
+ "date": "1944-08-09",
+ "place": "Ulm",
+ "short": "On 9 August 1944 bad weather broke up a US raid on south-west Germany, and B-17s bombed Ulm instead. The US chronology has 30 aircraft; a museum database has 71.3 tons on an industrial complex. THOR has 49 aircraft with 116 t in two entries.",
+ "long": "The Eighth Air Force had other targets that day. The weather led to many recalls, and most units looked for something else to bomb. The US chronology has 30 B-17s on Ulm [2]. The American Air Museum lists Ulm as a secondary target, an industrial complex, with 71.3 tons [3]. That fits 30 aircraft with a little under two and a half tons each.\n\nTHOR has two entries: 11 B-17s on the marshalling yard with 28 t, and 38 on an unidentified target with 88 t [1]. Together these are 49 aircraft and 116 t, clearly more than the other sources. Part of the force may have been counted twice, as in other THOR entries checked tonight, but here the figures do not divide evenly, so this stays open.\n\nNo page opened names the works or the streets hit. Bomb types are unknown. The railway yard is named by THOR only.",
+ "disagreements": [
+  "Aircraft: THOR 11 and 38, US chronology 30.",
+  "Tonnage: THOR 116 t, American Air Museum 71.3 tons.",
+  "Target: THOR marshalling yard and unidentified target, American Air Museum industrial complex."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 30,
+   "why": "The chronology has 30, which fits the 71.3 tons of the American Air Museum.",
+   "sources": [
+    2,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-08-09-7023, thor-1944-08-09-7024",
+   "supports": "11 B-17s on the yard, 28 t; 38 on an unidentified target, 88 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 217",
+   "supports": "30 B-17s on Ulm; bad weather"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "8th Air Force mission 533",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission entry",
+   "url": "https://americanairmuseum.com/mission/240?page=3",
+   "supports": "Ulm as secondary target, industrial complex, 71.3 tons; weather and recalls",
+   "claims": {
+    "date": "1944-08-09",
+    "place": "Ulm",
+    "force": "Eighth AF",
+    "tons": 71.3,
+    "target": "industrial complex"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the US chronology agree on day, place and type of aircraft.",
+ "searched": [
+  "9 August 1944 B-17 bomb group mission Ulm marshalling yard bombed Eighth Air Force mission 533 Ulm Luftangriff 9. August 1944"
+ ],
+ "researched": "2026-12-29"
+}

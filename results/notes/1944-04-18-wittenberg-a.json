@@ -1,0 +1,86 @@
+{
+ "eventIds": [
+  "thor-1944-04-18-6281"
+ ],
+ "date": "1944-04-18",
+ "place": "Wittenberg",
+ "short": "This raid belongs to Wittenberge on the Elbe, about 460 km north-east of KAMI's point near Schwäbisch Hall. On 18 April 1944 B-17s and B-24s sent to the Berlin area bombed it. THOR has 92 aircraft on a textile plant with 56 t of high explosive and 92 t of incendiaries.",
+ "long": "THOR has the place as Wittenberg with a point in Württemberg [1]. The US chronologies name Wittenberge the same day, once with the B-17s that went to Oranienburg and Perleberg and once with the B-24s that went to Brandenburg, Rathenow and Cuxhaven [2][3]. THOR's mix of B-17s and B-24s fits that exactly. Perleberg is about 11 km from Wittenberge. All other targets of the day lie in northern Germany as well, so the map point is wrong.\n\nA bomb group's page repeats the target list with Wittenberge for both forces [4]. The weather was poor, and several units bombed targets of opportunity.\n\nThe textile plant in Wittenberge is named only by THOR. Which works it was, and what the bombs did there, was not found. The number of aircraft on Wittenberge is also only in THOR and should be used with care, because other THOR entries checked tonight count the same aircraft two or three times.",
+ "disagreements": [
+  "Place: THOR 'Wittenberg' with a point in Württemberg, the US chronologies Wittenberge."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 53.0043,
+   "lon": 11.7472,
+   "precision": "town",
+   "why": "Both US chronologies name Wittenberge, with targets close to it.",
+   "sources": [
+    2,
+    3,
+    5
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-04-18-6281",
+   "supports": "92 B-24s and B-17s, textile plant, 56 t and 92 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 64-65",
+   "supports": "Wittenberge for the B-17s and for the B-24s of mission 306"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 360",
+   "supports": "Wittenberge among the targets of more than 750 bombers"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Mission 53",
+   "publisher": "445th Bomb Group",
+   "origin": "USAAF combat chronology (copied)",
+   "url": "https://445bg.org/mission-53.html",
+   "supports": "Target list of the day with Wittenberge for B-17s and B-24s",
+   "claims": {
+    "date": "1944-04-18",
+    "place": "Wittenberge",
+    "force": "Eighth AF",
+    "aircraft": "B-17, B-24"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "KAMI place-name gazetteer",
+   "publisher": "KAMI",
+   "origin": "place-name gazetteer",
+   "kami": "data/gaz_de.json",
+   "supports": "Position of Wittenberge, Prignitz: 53.0043, 11.7472"
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the US chronologies agree on day and mix of aircraft; the chronologies name Wittenberge.",
+ "searched": [
+  "18 April 1944 Eighth Air Force mission 306 Wittenberge textile plant B-17 B-24 Perleberg Oranienburg bomb group",
+  "Wittenberge 18. April 1944 Luftangriff Zellwolle Werk Kurmärkische Zellwolle Bomben Tote"
+ ],
+ "researched": "2026-12-29"
+}
