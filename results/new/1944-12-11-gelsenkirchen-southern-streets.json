@@ -1,0 +1,41 @@
+{
+ "date": "1944-12-11",
+ "place": "Gelsenkirchen, southern districts",
+ "lat": 51.5175,
+ "lon": 7.0857,
+ "locPrecision": "area",
+ "plusMinusM": 4000,
+ "confidence": 76,
+ "missionClass": "heavy",
+ "targetType": "city",
+ "force": "Allied aircraft, air force not named by the source",
+ "summary": "Late-morning attack at 11:15 on many streets in the south of the city; 12 dead.",
+ "short": "At 11:15 on 11 December 1944 bombs fell on the city. Named streets include Almastraße, Grenzstraße, Heßlerstraße, Hohenzollernstraße, Möntingstraße, Ückendorfer Straße and Wanner Straße. Twelve people were killed.",
+ "long": "The city chronicle dates this attack to 11 December 1944, 11:15 [1]. It names Almastraße, Festweg, Grenzstraße, Heßlerstraße, Hohenzollernstraße, Karl-Kuhn-Straße, Möntingstraße, Münchener Straße, Ückendorfer Straße, Wanner Straße and two streets with names of the Nazi period. Twelve people were killed and a larger number injured [1]. Number and type of bombs and the attacking force are not given. The position on the map is a district or town point, not a crater position.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Stadtchronik 1944 (Chronik der Stadt Gelsenkirchen, Wilhelm Niemöller, 1959)",
+   "publisher": "Stadt Gelsenkirchen, Institut für Stadtgeschichte",
+   "origin": "City chronicle of Gelsenkirchen 1944",
+   "url": "https://www.gelsenkirchen.de/de/bildung/Ausserschulische_Bildung/Institut_fuer_Stadtgeschichte/_doc/Stadtchronik_1944_WZ.pdf",
+   "page": "119",
+   "supports": "time, streets and dead",
+   "quote": "12 Personen wurden dabei getötet",
+   "claims": {
+    "date": "1944-12-11",
+    "place": "Gelsenkirchen"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One tier B source, the city chronicle, gives the exact day; no second source was opened.",
+ "searched": [
+  "Gelsenkirchen Luftangriffe Zweiter Weltkrieg Chronik Stadtgeschichte",
+  "Gelsenkirchen Stadtchronik 1945 Artilleriebeschuss Jagdbomber Tiefflieger",
+  "27 September 1944 Bomber Command Bottrop Sterkrade cloud Buer Gelsenkirchen"
+ ],
+ "researched": "2026-12-29"
+}

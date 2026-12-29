@@ -1,0 +1,43 @@
+{
+ "date": "1944-06-13",
+ "place": "Gelsenkirchen-Horst",
+ "lat": 51.5309,
+ "lon": 7.0328,
+ "locPrecision": "area",
+ "plusMinusM": 3000,
+ "confidence": 65,
+ "missionClass": "other",
+ "targetType": "city",
+ "force": "Royal Air Force bombs from the night raid of 12/13 June 1944",
+ "summary": "Delayed-action bombs from the night raid of 12/13 June killed two workers on the following morning.",
+ "short": "On the morning after the heavy night raid of 12/13 June 1944, delayed-action bombs exploded in the raid area around Horst and the Gelsenberg works. An office worker and a construction worker were killed. The exact spots are not given.",
+ "long": "The city chronicle describes the raid of about 01:00 to 01:30 on 13 June 1944 on the Gelsenberg oil works and Horst. It says that on the morning after the raid a female office worker was killed by the explosion of a time-fuzed bomb, and a construction worker died at his workplace for the same reason [1]. Neither place is named, so the district of the raid is used. The chronicle also reports a man killed in the afternoon when an unexploded bomb was blown up in front of the shelter at Horst-Süd station; the day of that item is not stated. A bomb disposal squad was sent on 18 June to Schloßstraße, An der Friedweide and Am Weidwall, where eleven men and their guard died; the day of their death is not stated either [1]. Bombs with time fuzes were therefore certainly dropped in this area. The position on the map is a district or town point, not a crater position.",
+ "disagreements": [
+  "The raid itself is listed in KAMI under 12 June 1944, the night on which it began."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Stadtchronik 1944 (Chronik der Stadt Gelsenkirchen, Wilhelm Niemöller, 1959)",
+   "publisher": "Stadt Gelsenkirchen, Institut für Stadtgeschichte",
+   "origin": "City chronicle of Gelsenkirchen 1944",
+   "url": "https://www.gelsenkirchen.de/de/bildung/Ausserschulische_Bildung/Institut_fuer_Stadtgeschichte/_doc/Stadtchronik_1944_WZ.pdf",
+   "page": "38",
+   "supports": "time-fuzed bombs exploding on the morning after the raid, two dead",
+   "quote": "durch die Explosion einer Zeitzünderbombe ums Leben",
+   "claims": {
+    "date": "1944-06-13",
+    "place": "Gelsenkirchen"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One tier B source, the city chronicle, gives the exact day; no second source was opened.",
+ "searched": [
+  "Gelsenkirchen Luftangriffe Zweiter Weltkrieg Chronik Stadtgeschichte",
+  "Gelsenkirchen Stadtchronik 1945 Artilleriebeschuss Jagdbomber Tiefflieger",
+  "27 September 1944 Bomber Command Bottrop Sterkrade cloud Buer Gelsenkirchen"
+ ],
+ "researched": "2026-12-29"
+}

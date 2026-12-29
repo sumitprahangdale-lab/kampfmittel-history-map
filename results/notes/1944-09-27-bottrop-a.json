@@ -1,0 +1,48 @@
+{
+ "eventIds": [
+  "thor-1944-09-27-7497",
+  "thor-1944-09-27-7498"
+ ],
+ "date": "1944-09-27",
+ "place": "Bottrop",
+ "short": "KAMI lists the RAF daylight raid on Bottrop and the Welheim oil plant on 27 September 1944. The same morning 1,351 high-explosive bombs fell on neighbouring Gelsenkirchen (Buer, Horst, Heßler); the city chronicle counts 223 as unexploded.",
+ "long": "KAMI holds two records of RAF Lancasters attacking Bottrop and the Welheim oil plant on this day [2]. The city chronicle gives 27 September 1944, 10:18 to 11:18, and names Buer, Horst and Heßler [1]. It counts 1,351 high-explosive bombs, of which 223 did not explode, 103 destroyed houses, 34 dead (five of them on the grounds of Gelsenberg Benzin AG) and 52 injured [1]. Places named as hit include Grimmstraße, Grothusstraße, Hagebuttenstraße, Horster Straße, Kapellenstraße, Luggendelle, Schloßstraße, Melanchthonstraße and Üchtingstraße, the Emscher bridge at Eggemannstraße, the sewage works at Uferstraße, the slaughterhouse, and the Nordstern, Hugo and Graf Bismarck collieries. For possible ordnance the high count of unexploded bombs matters: the chronicle does not say how many were cleared. The attacking force is not named. The chronicle does not link these bombs to the Bottrop raid, but day and direction fit; this link is an inference. Gelsenkirchen should therefore be treated as hit on this day as well.",
+ "disagreements": [
+  "KAMI places the whole raid at Bottrop; the Gelsenkirchen chronicle records heavy bombing of Buer, Horst and Heßler on the same morning.",
+  "KAMI records 656 t for Bottrop; the chronicle counts bombs, not tons, for Gelsenkirchen."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Stadtchronik 1944 (Chronik der Stadt Gelsenkirchen, Wilhelm Niemöller, 1959)",
+   "publisher": "Stadt Gelsenkirchen, Institut für Stadtgeschichte",
+   "origin": "City chronicle of Gelsenkirchen 1944",
+   "url": "https://www.gelsenkirchen.de/de/bildung/Ausserschulische_Bildung/Institut_fuer_Stadtgeschichte/_doc/Stadtchronik_1944_WZ.pdf",
+   "page": "75-76",
+   "supports": "time, districts, bomb and dud count, dead, streets",
+   "quote": "Es fielen 1 351 Sprengbomben; davon waren 223 Blindgänger",
+   "claims": {
+    "date": "1944-09-27",
+    "place": "Gelsenkirchen-Buer, Horst and Heßler"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-27-7497",
+   "supports": "RAF raid on Bottrop on 27 September 1944"
+  }
+ ],
+ "rating": "moderate",
+ "why": "Two origins agree on the day, but only the city chronicle covers Gelsenkirchen.",
+ "searched": [
+  "Gelsenkirchen Luftangriffe Zweiter Weltkrieg Chronik Stadtgeschichte",
+  "Gelsenkirchen Stadtchronik 1945 Artilleriebeschuss Jagdbomber Tiefflieger",
+  "27 September 1944 Bomber Command Bottrop Sterkrade cloud Buer Gelsenkirchen"
+ ],
+ "researched": "2026-12-29"
+}

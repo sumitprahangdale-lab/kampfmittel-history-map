@@ -1,0 +1,50 @@
+{
+ "date": "1944-10-23",
+ "place": "Gelsenkirchen, between Horst-Süd station and Nordstern colliery",
+ "lat": 51.5309,
+ "lon": 7.0328,
+ "locPrecision": "area",
+ "plusMinusM": 2500,
+ "confidence": 74,
+ "missionClass": "heavy",
+ "targetType": "city",
+ "force": "Allied aircraft, air force not named by the source",
+ "summary": "During the large evening raid on Essen bombs also hit neighbouring parts of Gelsenkirchen; two duds fell between Horst-Süd station and the Nordstern colliery.",
+ "short": "During the large raid on Essen from 19:10 to 22:25 on 23 October 1944 neighbouring districts of Gelsenkirchen were hit too. Two unexploded bombs came down between Horst-Süd station and the Nordstern colliery. Power to Scholven was cut.",
+ "long": "The city chronicle dates the large raid on Essen to 23 October 1944, 19:10 to 22:25, and says that adjoining districts of Gelsenkirchen were affected [1]. Two unexploded bombs fell between Horst-Süd station and the Nordstern colliery. The power supply of Oberscholven and Mittelscholven was cut and a tram section was interrupted [1]. Deaths are listed for 23 October without a clear link to this raid. The chronicle does not say whether the two unexploded bombs were removed. A separate midday raid of the same week is not used here because its date is illegible in the scan. The position on the map is a district or town point, not a crater position. KAMI lists the RAF raid on Essen on this day [2].",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Stadtchronik 1944 (Chronik der Stadt Gelsenkirchen, Wilhelm Niemöller, 1959)",
+   "publisher": "Stadt Gelsenkirchen, Institut für Stadtgeschichte",
+   "origin": "City chronicle of Gelsenkirchen 1944",
+   "url": "https://www.gelsenkirchen.de/de/bildung/Ausserschulische_Bildung/Institut_fuer_Stadtgeschichte/_doc/Stadtchronik_1944_WZ.pdf",
+   "page": "83-84",
+   "supports": "raid on Essen also hit Gelsenkirchen; two duds near Horst-Süd",
+   "quote": "Zwischen Bahnhof Horst-Süd und Zeche Nordstern gingen zwei Blindgänger nieder",
+   "claims": {
+    "date": "1944-10-23",
+    "place": "Gelsenkirchen, Horst-Süd station to Nordstern colliery"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-10-23-7860",
+   "supports": "RAF raid on Essen on the same day"
+  }
+ ],
+ "rating": "moderate",
+ "why": "One tier B source, the city chronicle, gives the exact day; no second source was opened.",
+ "searched": [
+  "Gelsenkirchen Luftangriffe Zweiter Weltkrieg Chronik Stadtgeschichte",
+  "Gelsenkirchen Stadtchronik 1945 Artilleriebeschuss Jagdbomber Tiefflieger",
+  "27 September 1944 Bomber Command Bottrop Sterkrade cloud Buer Gelsenkirchen"
+ ],
+ "researched": "2026-12-29"
+}

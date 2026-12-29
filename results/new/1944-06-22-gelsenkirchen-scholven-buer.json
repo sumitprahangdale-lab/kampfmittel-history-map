@@ -1,0 +1,43 @@
+{
+ "date": "1944-06-22",
+ "place": "Gelsenkirchen-Buer and other districts",
+ "lat": 51.5781,
+ "lon": 7.0561,
+ "locPrecision": "area",
+ "plusMinusM": 9000,
+ "confidence": 58,
+ "missionClass": "other",
+ "targetType": "city",
+ "force": "Allied aircraft, air force not named by the source",
+ "summary": "Bombs fell on the city on 22 June 1944; the chronicle names Buer, Scholven and Ulrichstraße for 19, 20 and 22 June together.",
+ "short": "Bombs fell on Gelsenkirchen on 22 June 1944. For 19, 20 and 22 June together the city chronicle names Ulrichstraße in the south, Freiheit, Glückaufstraße and Feldhauser Straße in Buer, and Scholven, where two bombs hit the Scholven-Chemie works.",
+ "long": "The city chronicle states that bombs fell on the city area on 19, 20 and 22 June 1944 [1]. It does not divide the damage between the three days. Named for all three together are Ulrichstraße in the south of the city, Freiheit, Glückaufstraße and Feldhauser Straße in Buer, and Scholven, where power lines were cut. Two bombs hit the Scholven-Chemie works and injured 33 workers. Ten dead are named for the three days [1]. The day 22 June is certain for the city as a whole, but not for any single street. The chronicle also mentions two men killed while defusing a long-delay bomb near Feldhauser Straße, without a day. The position on the map is a district or town point, not a crater position.",
+ "disagreements": [
+  "The chronicle treats 19, 20 and 22 June 1944 together and does not say which place was hit on which day."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Stadtchronik 1944 (Chronik der Stadt Gelsenkirchen, Wilhelm Niemöller, 1959)",
+   "publisher": "Stadt Gelsenkirchen, Institut für Stadtgeschichte",
+   "origin": "City chronicle of Gelsenkirchen 1944",
+   "url": "https://www.gelsenkirchen.de/de/bildung/Ausserschulische_Bildung/Institut_fuer_Stadtgeschichte/_doc/Stadtchronik_1944_WZ.pdf",
+   "page": "45-46",
+   "supports": "bombs on the city area on 22 June 1944",
+   "quote": "Am 19., 20. und 22. Juni fielen wiederum Bomben auf das Stadtgebiet",
+   "claims": {
+    "date": "1944-06-22",
+    "place": "Gelsenkirchen"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One tier B source, the city chronicle, gives the exact day; no second source was opened. The place within the city is open.",
+ "searched": [
+  "Gelsenkirchen Luftangriffe Zweiter Weltkrieg Chronik Stadtgeschichte",
+  "Gelsenkirchen Stadtchronik 1945 Artilleriebeschuss Jagdbomber Tiefflieger",
+  "27 September 1944 Bomber Command Bottrop Sterkrade cloud Buer Gelsenkirchen"
+ ],
+ "researched": "2026-12-29"
+}

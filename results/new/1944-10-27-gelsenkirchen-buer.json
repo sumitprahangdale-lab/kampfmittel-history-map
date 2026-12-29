@@ -1,0 +1,41 @@
+{
+ "date": "1944-10-27",
+ "place": "Gelsenkirchen-Buer",
+ "lat": 51.5781,
+ "lon": 7.0561,
+ "locPrecision": "area",
+ "plusMinusM": 3000,
+ "confidence": 72,
+ "missionClass": "other",
+ "targetType": "city",
+ "force": "Allied aircraft, air force not named by the source",
+ "summary": "Attack at about 04:00 on Buer; 15 dead, several of them living in Oehmkenstraße.",
+ "short": "Early on 27 October 1944, at about 04:00, bombs fell on the district of Buer and killed 15 people. The chronicle gives home addresses of victims in Oehmkenstraße 49 to 56.",
+ "long": "The city chronicle records a further air attack on Buer early on 27 October 1944, at about 04:00, with 15 dead [1]. It does not name the streets that were hit. Several victims lived at Oehmkenstraße 49, 54 and 56, which makes that street a likely place, but the chronicle does not say so. Number and type of bombs and the attacking force are not given [1]. The position on the map is a district or town point, not a crater position.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Stadtchronik 1944 (Chronik der Stadt Gelsenkirchen, Wilhelm Niemöller, 1959)",
+   "publisher": "Stadt Gelsenkirchen, Institut für Stadtgeschichte",
+   "origin": "City chronicle of Gelsenkirchen 1944",
+   "url": "https://www.gelsenkirchen.de/de/bildung/Ausserschulische_Bildung/Institut_fuer_Stadtgeschichte/_doc/Stadtchronik_1944_WZ.pdf",
+   "page": "85",
+   "supports": "time, district and number of dead",
+   "quote": "Ein weiterer Luftangriff fand gegen 4 Uhr auf den Stadtteil Buer statt",
+   "claims": {
+    "date": "1944-10-27",
+    "place": "Gelsenkirchen-Buer"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One tier B source, the city chronicle, gives the exact day; no second source was opened.",
+ "searched": [
+  "Gelsenkirchen Luftangriffe Zweiter Weltkrieg Chronik Stadtgeschichte",
+  "Gelsenkirchen Stadtchronik 1945 Artilleriebeschuss Jagdbomber Tiefflieger",
+  "27 September 1944 Bomber Command Bottrop Sterkrade cloud Buer Gelsenkirchen"
+ ],
+ "researched": "2026-12-29"
+}

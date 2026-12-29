@@ -1,0 +1,50 @@
+{
+ "date": "1944-09-30",
+ "place": "Gelsenkirchen-Buer and Horst",
+ "lat": 51.5781,
+ "lon": 7.0561,
+ "locPrecision": "area",
+ "plusMinusM": 6500,
+ "confidence": 75,
+ "missionClass": "heavy",
+ "targetType": "city",
+ "force": "Allied aircraft, air force not named by the source",
+ "summary": "Attack at about 13:00 with 28 high-explosive bombs on Buer and Horst; five did not explode, seven dead.",
+ "short": "At about 13:00 on 30 September 1944, 28 high-explosive bombs fell on Buer and Horst. Five did not explode. Ten houses were destroyed, seven people were killed and three injured.",
+ "long": "The city chronicle records a further attack on Buer and Horst on 30 September 1944 at about 13:00 [1]. It counts 28 high-explosive bombs, five of which did not explode, ten destroyed houses, seven dead and three injured [1]. No streets are named as hit; only the home addresses of the dead are given. The chronicle does not name the attacking force. KAMI has a separate record for Wanne-Eickel on the same day. The position on the map is a district or town point, not a crater position. KAMI also lists RAF raids on neighbouring Bottrop on this day [2]; a link is likely but not stated.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Stadtchronik 1944 (Chronik der Stadt Gelsenkirchen, Wilhelm Niemöller, 1959)",
+   "publisher": "Stadt Gelsenkirchen, Institut für Stadtgeschichte",
+   "origin": "City chronicle of Gelsenkirchen 1944",
+   "url": "https://www.gelsenkirchen.de/de/bildung/Ausserschulische_Bildung/Institut_fuer_Stadtgeschichte/_doc/Stadtchronik_1944_WZ.pdf",
+   "page": "77",
+   "supports": "time, districts, bomb and dud count, dead",
+   "quote": "Es fielen 28 Sprengbomben, von denen fünf Blindgänger waren",
+   "claims": {
+    "date": "1944-09-30",
+    "place": "Gelsenkirchen-Buer and Horst"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-30-7555",
+   "supports": "RAF raid on Bottrop on the same day"
+  }
+ ],
+ "rating": "moderate",
+ "why": "One tier B source, the city chronicle, gives the exact day; no second source was opened.",
+ "searched": [
+  "Gelsenkirchen Luftangriffe Zweiter Weltkrieg Chronik Stadtgeschichte",
+  "Gelsenkirchen Stadtchronik 1945 Artilleriebeschuss Jagdbomber Tiefflieger",
+  "27 September 1944 Bomber Command Bottrop Sterkrade cloud Buer Gelsenkirchen"
+ ],
+ "researched": "2026-12-29"
+}

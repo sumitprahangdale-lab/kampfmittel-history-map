@@ -1,0 +1,43 @@
+{
+ "date": "1944-11-21",
+ "place": "Gelsenkirchen, old town districts",
+ "lat": 51.5175,
+ "lon": 7.0857,
+ "locPrecision": "area",
+ "plusMinusM": 3500,
+ "confidence": 70,
+ "missionClass": "other",
+ "targetType": "city",
+ "force": "Allied aircraft, air force not named by the source",
+ "summary": "Evening attack at 18:27 with light damage in Alt-Gelsenkirchen.",
+ "short": "At 18:27 on 21 November 1944 an air attack caused light damage in Alt-Gelsenkirchen, the southern part of the city. No streets are named.",
+ "long": "The city chronicle records an air attack on 21 November 1944 at 18:27 with light material damage in Alt-Gelsenkirchen, the former separate city in the south [1]. No street is named as hit, and bombs and attacking force are not given. The chronicle contradicts itself on deaths: one page names a woman from Grenzstraße as killed, the next says that nobody died [1]. The position on the map is a district or town point, not a crater position.",
+ "disagreements": [
+  "The chronicle names one dead woman on page 111 and says on page 112 that nobody was killed."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Stadtchronik 1944 (Chronik der Stadt Gelsenkirchen, Wilhelm Niemöller, 1959)",
+   "publisher": "Stadt Gelsenkirchen, Institut für Stadtgeschichte",
+   "origin": "City chronicle of Gelsenkirchen 1944",
+   "url": "https://www.gelsenkirchen.de/de/bildung/Ausserschulische_Bildung/Institut_fuer_Stadtgeschichte/_doc/Stadtchronik_1944_WZ.pdf",
+   "page": "111-112",
+   "supports": "time and part of the city",
+   "quote": "Am 21. November, 18.27 Uhr, erfolgte wiederum ein Luftangriff",
+   "claims": {
+    "date": "1944-11-21",
+    "place": "Alt-Gelsenkirchen"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One tier B source, the city chronicle, gives the exact day; no second source was opened.",
+ "searched": [
+  "Gelsenkirchen Luftangriffe Zweiter Weltkrieg Chronik Stadtgeschichte",
+  "Gelsenkirchen Stadtchronik 1945 Artilleriebeschuss Jagdbomber Tiefflieger",
+  "27 September 1944 Bomber Command Bottrop Sterkrade cloud Buer Gelsenkirchen"
+ ],
+ "researched": "2026-12-29"
+}

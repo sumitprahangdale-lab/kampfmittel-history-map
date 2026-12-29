@@ -1,0 +1,42 @@
+{
+ "date": "1944-09-16",
+ "place": "Gelsenkirchen-Bulmke",
+ "lat": 51.5175,
+ "lon": 7.0857,
+ "locPrecision": "area",
+ "plusMinusM": 3500,
+ "confidence": 72,
+ "missionClass": "other",
+ "targetType": "city",
+ "force": "Allied aircraft, air force not named by the source",
+ "summary": "Single bombs in the afternoon; the Protestant Pauluskirche in Bulmke burned.",
+ "short": "On the afternoon of 16 September 1944 single bombs fell on Gelsenkirchen. The Protestant Pauluskirche in the district of Bulmke burned. No deaths are stated.",
+ "long": "The city chronicle records single bombs on the city area on the afternoon of 16 September 1944 [1]. The only place it names is Bulmke, where the Protestant Pauluskirche burned. It gives no number or type of bombs, no attacking force and no deaths. The fire suggests incendiary bombs, but the chronicle does not say so. Bulmke lies east of the city centre; the point used here is the town point of Gelsenkirchen, with a wide margin. The position on the map is a district or town point, not a crater position.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Stadtchronik 1944 (Chronik der Stadt Gelsenkirchen, Wilhelm Niemöller, 1959)",
+   "publisher": "Stadt Gelsenkirchen, Institut für Stadtgeschichte",
+   "origin": "City chronicle of Gelsenkirchen 1944",
+   "url": "https://www.gelsenkirchen.de/de/bildung/Ausserschulische_Bildung/Institut_fuer_Stadtgeschichte/_doc/Stadtchronik_1944_WZ.pdf",
+   "page": "71",
+   "supports": "single bombs in the afternoon, church in Bulmke burned",
+   "quote": "Am 16. September nachmittags fielen einzelne Bomben",
+   "claims": {
+    "date": "1944-09-16",
+    "place": "Gelsenkirchen-Bulmke",
+    "target": "Pauluskirche"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One tier B source, the city chronicle, gives the exact day; no second source was opened.",
+ "searched": [
+  "Gelsenkirchen Luftangriffe Zweiter Weltkrieg Chronik Stadtgeschichte",
+  "Gelsenkirchen Stadtchronik 1945 Artilleriebeschuss Jagdbomber Tiefflieger",
+  "27 September 1944 Bomber Command Bottrop Sterkrade cloud Buer Gelsenkirchen"
+ ],
+ "researched": "2026-12-29"
+}
