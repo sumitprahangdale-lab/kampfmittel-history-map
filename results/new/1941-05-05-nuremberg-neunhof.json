@@ -1,0 +1,43 @@
+{
+ "date": "1941-05-05",
+ "place": "Nuremberg-Neunhof",
+ "lat": 49.5167,
+ "lon": 11.05,
+ "locPrecision": "area",
+ "plusMinusM": 2500,
+ "confidence": 60,
+ "missionClass": "other",
+ "targetType": "other",
+ "force": "RAF Bomber Command",
+ "summary": "Night attack recorded at Neunhof north of Nuremberg, 5/6 May 1941; no bomb figures.",
+ "short": "An attack list for Nuremberg records the RAF at Neunhof, north of the city, in the night of 5/6 May 1941. Numbers of aircraft and bombs and damage are not given.",
+ "long": "The attack list of a professional ordnance survey for a railway line in Nuremberg has an entry for the night of 5/6 May 1941: Royal Air Force, place Nuremberg-Neunhof [1]. It cites the local literature by Dill and Hetz (2014) for this. Number of aircraft, type and number of bombs, and damage are left blank. The entry may stand for a few bombs dropped away from the city, but the source does not say so. The point is the district point of Neunhof in the north of the city.",
+ "disagreements": [
+  "The night runs over two days; the date used is the evening."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Kampfmittelvorerkundung Nürnberg-Reichelsdorf, Strecke 5320 (attack list, annex II)",
+   "publisher": "Luftbilddatenbank Dr. Carls GmbH for Deutsche Bahn, on the website of the government of Middle Franconia",
+   "origin": "Dill/Hetz 2014",
+   "url": "https://www.regierung.mittelfranken.bayern.de/mam/service/planfeststellung/pls-entengraben-neu/15_01_kampfmittelvorerkundung.pdf",
+   "page": "19",
+   "supports": "attack at Neunhof in the night of 5/6 May 1941",
+   "claims": {
+    "date": "1941-05-05",
+    "place": "Nürnberg Neunhof",
+    "force": "RAF"
+   }
+  }
+ ],
+ "why": "One tier B source, a professional attack list resting on local literature, gives day and place; no second source was opened.",
+ "searched": [
+  "Nürnberg Luftangriffe Liste Stadtarchiv Nürnberg Luftkrieg Jagdbomber Tiefflieger 1945",
+  "Fürth Luftangriffe 1940 bis 1945 Flugplatz Atzenhof",
+  "Nürnberg April 1945 Jagdbomber Artilleriebeschuss Fürth Brücken gesprengt"
+ ],
+ "rating": "moderate",
+ "researched": "2026-12-29"
+}

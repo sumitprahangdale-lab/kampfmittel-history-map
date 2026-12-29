@@ -1,0 +1,43 @@
+{
+ "date": "1945-04-10",
+ "place": "Nuremberg, Austraße and marshalling yard",
+ "lat": 49.4478,
+ "lon": 11.0683,
+ "locPrecision": "area",
+ "plusMinusM": 4000,
+ "confidence": 68,
+ "missionClass": "fighter",
+ "targetType": "marshalling yard",
+ "force": "USAAF, unit not stated",
+ "summary": "USAAF aircraft attacked the Nuremberg marshalling yard; strafing in Austraße.",
+ "short": "On 10 April 1945 a unit of the USAAF attacked in Nuremberg. The attack list gives the marshalling yard as target and strafing in Austraße. No bombs are recorded.",
+ "long": "The attack list of a professional ordnance survey records an attack by a unit of the US Army Air Forces on 10 April 1945, with the Nuremberg marshalling yard as target [1]. It cites Dill and Hetz (2014) for the attack and Schramm (1998), page 190, for aircraft gun fire in Austraße. Number and type of aircraft are not given and no bombs are listed. Austraße lies west of the old town and the marshalling yard in the south, so the town point with a wide margin is used. The RAF raid on the same yard followed on 11 April.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Kampfmittelvorerkundung Nürnberg-Reichelsdorf, Strecke 5320 (attack list, annex II)",
+   "publisher": "Luftbilddatenbank Dr. Carls GmbH for Deutsche Bahn, on the website of the government of Middle Franconia",
+   "origin": "Schramm 1998 and Dill/Hetz 2014",
+   "url": "https://www.regierung.mittelfranken.bayern.de/mam/service/planfeststellung/pls-entengraben-neu/15_01_kampfmittelvorerkundung.pdf",
+   "page": "31",
+   "supports": "attack by a USAAF unit, strafing in Austraße",
+   "claims": {
+    "date": "1945-04-10",
+    "place": "Nürnberg, Austraße",
+    "force": "USAAF",
+    "target": "Rangierbahnhof"
+   },
+   "quote": "Bordwaffenbeschuss in der Austraße"
+  }
+ ],
+ "why": "One tier B source, a professional attack list resting on local literature, gives day and place; no second source was opened.",
+ "searched": [
+  "Nürnberg Luftangriffe Liste Stadtarchiv Nürnberg Luftkrieg Jagdbomber Tiefflieger 1945",
+  "Fürth Luftangriffe 1940 bis 1945 Flugplatz Atzenhof",
+  "Nürnberg April 1945 Jagdbomber Artilleriebeschuss Fürth Brücken gesprengt"
+ ],
+ "rating": "moderate",
+ "researched": "2026-12-29"
+}

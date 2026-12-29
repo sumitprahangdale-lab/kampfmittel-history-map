@@ -1,0 +1,42 @@
+{
+ "date": "1945-04-08",
+ "place": "Nuremberg-Zollhaus, flak battery 1/285",
+ "lat": 49.4167,
+ "lon": 11.1333,
+ "locPrecision": "area",
+ "plusMinusM": 2500,
+ "confidence": 68,
+ "missionClass": "fighter",
+ "targetType": "flak",
+ "force": "Allied aircraft, type not stated",
+ "summary": "Aircraft strafed flak battery 1/285 at Nuremberg-Zollhaus.",
+ "short": "On 8 April 1945 aircraft attacked the flak battery 1/285 at Nuremberg-Zollhaus in the south-east of the city with their guns. No bombs are recorded.",
+ "long": "The attack list of a professional ordnance survey records an attack with aircraft guns on 8 April 1945 on the flak position 1/285 at Nuremberg-Zollhaus [1]. It cites Schramm (1998), page 190. The type and number of aircraft are not given and no bombs are listed. A flak position is itself a place where gun ammunition may have been left, but the source does not discuss this. The map point is that of the neighbouring district of Langwasser, because no coordinates for the battery were found.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Kampfmittelvorerkundung Nürnberg-Reichelsdorf, Strecke 5320 (attack list, annex II)",
+   "publisher": "Luftbilddatenbank Dr. Carls GmbH for Deutsche Bahn, on the website of the government of Middle Franconia",
+   "origin": "Schramm 1998",
+   "url": "https://www.regierung.mittelfranken.bayern.de/mam/service/planfeststellung/pls-entengraben-neu/15_01_kampfmittelvorerkundung.pdf",
+   "page": "31",
+   "supports": "strafing of flak position 1/285 at Zollhaus",
+   "claims": {
+    "date": "1945-04-08",
+    "place": "Nürnberg-Zollhaus",
+    "target": "flak position 1/285"
+   },
+   "quote": "Bordwaffenbeschuss der Flakstellung 1/285 bei Nürnberg-Zollhaus"
+  }
+ ],
+ "why": "One tier B source, a professional attack list resting on local literature, gives day and place; no second source was opened.",
+ "searched": [
+  "Nürnberg Luftangriffe Liste Stadtarchiv Nürnberg Luftkrieg Jagdbomber Tiefflieger 1945",
+  "Fürth Luftangriffe 1940 bis 1945 Flugplatz Atzenhof",
+  "Nürnberg April 1945 Jagdbomber Artilleriebeschuss Fürth Brücken gesprengt"
+ ],
+ "rating": "moderate",
+ "researched": "2026-12-29"
+}
