@@ -1,0 +1,42 @@
+{
+ "date": "1945-02-28",
+ "place": "Braunschweig, Sandweg and Goslarsche Straße",
+ "lat": 52.269,
+ "lon": 10.526,
+ "locPrecision": "area",
+ "plusMinusM": 3000,
+ "confidence": 60,
+ "missionClass": "fighter",
+ "targetType": "city",
+ "force": "Allied aircraft, air force not named by the source",
+ "summary": "Night low-level attack with aircraft guns, reportedly on Sandweg and Goslarsche Straße.",
+ "short": "In the night of 28 February 1945 low-flying aircraft attacked Braunschweig with their guns, reportedly hitting Sandweg and Goslarsche Straße. No bombs are recorded.",
+ "long": "In the official chronicle of the city of Braunschweig this is the 40th air raid, a low-level attack at night on 28 February 1945 [1]. Shots from aircraft guns are said to have hit Sandweg and Goslarsche Straße. The chronicle itself marks the two streets as hearsay; the attack as such is stated without reservation. No bombs, damage or dead are mentioned. The map uses the town point with a wide margin, because no coordinates of the street were found. The chronicle says that it rests largely on press reports of the time, so figures for this late phase can be incomplete. The attacking force and the type of bomb are not named.",
+ "disagreements": [
+  "The chronicle marks the two street names as reported, not certain."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Stadtchronik Braunschweig, year 1945",
+   "publisher": "Stadt Braunschweig",
+   "origin": "City chronicle of Braunschweig",
+   "url": "https://www.braunschweig.de/leben/stadtportraet/geschichte/stadtchronik.php?year=1945",
+   "supports": "night low-level attack with aircraft guns",
+   "quote": "Schüsse mit Bordwaffen angeblich auf dem Sandweg",
+   "claims": {
+    "date": "1945-02-28",
+    "place": "Braunschweig, Sandweg and Goslarsche Straße"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One tier B source, the city chronicle, gives day and place; no second source was opened.",
+ "searched": [
+  "Braunschweig Luftangriffe Chronik Stadtarchiv erster Bombenangriff Liste aller Luftangriffe",
+  "Braunschweig Bombenkrieg Luftangriff 1940 1941 Bomben auf Lehndorf Rühme Waggum Querum",
+  "Braunschweig Mascherode Bomben März 1945 Tiefflieger Güldenstraße 2. Februar 1945"
+ ],
+ "researched": "2026-12-29"
+}

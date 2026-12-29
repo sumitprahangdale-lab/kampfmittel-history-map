@@ -1,0 +1,40 @@
+{
+ "date": "1945-02-02",
+ "place": "Braunschweig, Güldenstraße",
+ "lat": 52.269,
+ "lon": 10.526,
+ "locPrecision": "area",
+ "plusMinusM": 2000,
+ "confidence": 77,
+ "missionClass": "other",
+ "targetType": "city",
+ "force": "Allied aircraft, air force not named by the source",
+ "summary": "Three bombs in Güldenstraße at 02:45; 14 dead.",
+ "short": "At 02:45 on 2 February 1945 three bombs fell in Güldenstraße in Braunschweig. Fourteen people died.",
+ "long": "In the official chronicle of the city of Braunschweig this is the 37th air raid, at 02:45 on 2 February 1945 [1]. Three bombs fell in Güldenstraße. Fourteen people died according to the list of the dead, and they were buried on 6 February. The map uses the town point with a wide margin, because no coordinates of the street were found. The chronicle says that it rests largely on press reports of the time, so figures for this late phase can be incomplete. The attacking force and the type of bomb are not named.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Stadtchronik Braunschweig, year 1945",
+   "publisher": "Stadt Braunschweig",
+   "origin": "City chronicle of Braunschweig",
+   "url": "https://www.braunschweig.de/leben/stadtportraet/geschichte/stadtchronik.php?year=1945",
+   "supports": "time, street and dead",
+   "quote": "Drei Bomben in der Güldenstraße",
+   "claims": {
+    "date": "1945-02-02",
+    "place": "Braunschweig, Güldenstraße"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One tier B source, the city chronicle, gives day and place; no second source was opened.",
+ "searched": [
+  "Braunschweig Luftangriffe Chronik Stadtarchiv erster Bombenangriff Liste aller Luftangriffe",
+  "Braunschweig Bombenkrieg Luftangriff 1940 1941 Bomben auf Lehndorf Rühme Waggum Querum",
+  "Braunschweig Mascherode Bomben März 1945 Tiefflieger Güldenstraße 2. Februar 1945"
+ ],
+ "researched": "2026-12-29"
+}

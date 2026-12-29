@@ -1,0 +1,40 @@
+{
+ "date": "1945-03-29",
+ "place": "Braunschweig-Mascherode, tunnel",
+ "lat": 52.2348,
+ "lon": 10.5646,
+ "locPrecision": "area",
+ "plusMinusM": 2000,
+ "confidence": 76,
+ "missionClass": "other",
+ "targetType": "other",
+ "force": "Allied aircraft, air force not named by the source",
+ "summary": "A single aircraft dropped a bomb at the tunnel in Mascherode.",
+ "short": "On 29 March 1945 a single aircraft dropped a bomb at the tunnel (Stollen) in Mascherode, south-east of Braunschweig. No damage or deaths are recorded.",
+ "long": "In the official chronicle of the city of Braunschweig this is the 49th air raid, on 29 March 1945 [1]. A single aircraft made a bomb drop at the tunnel in Mascherode in the south-east. The chronicle does not explain which tunnel is meant and gives no time, damage or dead. The map uses the district point of Mascherode. The chronicle says that it rests largely on press reports of the time, so figures for this late phase can be incomplete. The attacking force and the type of bomb are not named.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Stadtchronik Braunschweig, year 1945",
+   "publisher": "Stadt Braunschweig",
+   "origin": "City chronicle of Braunschweig",
+   "url": "https://www.braunschweig.de/leben/stadtportraet/geschichte/stadtchronik.php?year=1945",
+   "supports": "day, single aircraft, place",
+   "quote": "Bombenabwurf durch Einzelflugzeug am Stollen in Mascherode",
+   "claims": {
+    "date": "1945-03-29",
+    "place": "Braunschweig-Mascherode, Stollen"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One tier B source, the city chronicle, gives day and place; no second source was opened.",
+ "searched": [
+  "Braunschweig Luftangriffe Chronik Stadtarchiv erster Bombenangriff Liste aller Luftangriffe",
+  "Braunschweig Bombenkrieg Luftangriff 1940 1941 Bomben auf Lehndorf Rühme Waggum Querum",
+  "Braunschweig Mascherode Bomben März 1945 Tiefflieger Güldenstraße 2. Februar 1945"
+ ],
+ "researched": "2026-12-29"
+}

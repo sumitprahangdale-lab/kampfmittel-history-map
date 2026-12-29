@@ -1,0 +1,42 @@
+{
+ "date": "1941-02-11",
+ "place": "Braunschweig, Westbahnhof and MIAG works",
+ "lat": 52.269,
+ "lon": 10.526,
+ "locPrecision": "area",
+ "plusMinusM": 3500,
+ "confidence": 76,
+ "missionClass": "other",
+ "targetType": "industry",
+ "force": "Allied aircraft, air force not named by the source",
+ "summary": "Third air raid on Braunschweig: three high-explosive bombs at the Westbahnhof, about 100 incendiaries burned out a MIAG shed.",
+ "short": "In the evening of 11 February 1941 three high-explosive bombs fell at the Westbahnhof and badly hit a house. About 100 incendiary bombs burned out a shed of the MIAG works; more fell in Frankfurter Straße. Two people died.",
+ "long": "In the official chronicle of the city of Braunschweig this is the third air raid on the city, with the alarm from 20:45 to 23:30 on the night of 11 to 12 February 1941 [1]. Three high-explosive bombs fell at the Westbahnhof; the tracks were not hit, but a house was badly damaged. About 100 incendiary bombs fell into a MIAG shed, which burned out completely, and others on a dairy cooperative and Frankfurter Straße. A Polish man was killed, and a man died of his injuries the next day. The map uses the town point with a wide margin, because no coordinates of the street were found. The chronicle says that it rests largely on press reports of the time, so figures for this late phase can be incomplete. The attacking force and the type of bomb are not named.",
+ "disagreements": [
+  "The night runs over two days; the date used is the evening."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Stadtchronik Braunschweig, year 1941",
+   "publisher": "Stadt Braunschweig",
+   "origin": "City chronicle of Braunschweig",
+   "url": "https://www.braunschweig.de/leben/stadtportraet/geschichte/stadtchronik.php?year=1941",
+   "supports": "third raid, alarm times, places hit, dead",
+   "quote": "Drei Sprengbomben am Westbahnhof",
+   "claims": {
+    "date": "1941-02-11",
+    "place": "Braunschweig, Westbahnhof, MIAG, Frankfurter Straße"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One tier B source, the city chronicle, gives day and place; no second source was opened.",
+ "searched": [
+  "Braunschweig Luftangriffe Chronik Stadtarchiv erster Bombenangriff Liste aller Luftangriffe",
+  "Braunschweig Bombenkrieg Luftangriff 1940 1941 Bomben auf Lehndorf Rühme Waggum Querum",
+  "Braunschweig Mascherode Bomben März 1945 Tiefflieger Güldenstraße 2. Februar 1945"
+ ],
+ "researched": "2026-12-29"
+}

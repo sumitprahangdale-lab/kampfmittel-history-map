@@ -1,0 +1,42 @@
+{
+ "date": "1945-03-12",
+ "place": "Braunschweig, Brodweg",
+ "lat": 52.269,
+ "lon": 10.526,
+ "locPrecision": "area",
+ "plusMinusM": 4000,
+ "confidence": 72,
+ "missionClass": "other",
+ "targetType": "city",
+ "force": "Allied aircraft, air force not named by the source",
+ "summary": "One bomb fell at Brodweg in the night of 12/13 March 1945.",
+ "short": "In the night of 12 to 13 March 1945 one bomb fell at Brodweg in Braunschweig. No damage or deaths are recorded.",
+ "long": "In the official chronicle of the city of Braunschweig this is the 44th air raid, in the night of 12 to 13 March 1945 [1]. A single bomb was dropped at Brodweg. The chronicle gives no time, damage or dead and does not say whether the bomb exploded. The map uses the town point with a wide margin, because no coordinates of the street were found. The chronicle says that it rests largely on press reports of the time, so figures for this late phase can be incomplete. The attacking force and the type of bomb are not named.",
+ "disagreements": [
+  "The night runs over two days; the date used is the evening."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Stadtchronik Braunschweig, year 1945",
+   "publisher": "Stadt Braunschweig",
+   "origin": "City chronicle of Braunschweig",
+   "url": "https://www.braunschweig.de/leben/stadtportraet/geschichte/stadtchronik.php?year=1945",
+   "supports": "night raid, one bomb, street",
+   "quote": "Ein Bombenabwurf am Brodweg",
+   "claims": {
+    "date": "1945-03-12",
+    "place": "Braunschweig, Brodweg"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One tier B source, the city chronicle, gives day and place; no second source was opened.",
+ "searched": [
+  "Braunschweig Luftangriffe Chronik Stadtarchiv erster Bombenangriff Liste aller Luftangriffe",
+  "Braunschweig Bombenkrieg Luftangriff 1940 1941 Bomben auf Lehndorf Rühme Waggum Querum",
+  "Braunschweig Mascherode Bomben März 1945 Tiefflieger Güldenstraße 2. Februar 1945"
+ ],
+ "researched": "2026-12-29"
+}
