@@ -1,0 +1,99 @@
+{
+ "eventIds": [
+  "thor-1944-12-28-8746"
+ ],
+ "date": "1944-12-28",
+ "place": "Homburg (Saar)",
+ "short": "On 28 December 1944 B-24s bombed the marshalling yard at Homburg in the Saar region for the second day running. KAMI shows it in southern Baden by mistake. THOR has 38 aircraft with 88 t of high explosive and 17 t of incendiaries.",
+ "long": "KAMI shows this event in southern Baden. The US chronology has 361 B-24s sent on this day against marshalling yards at Kaiserslautern (123), Homburg (28) and Neunkirchen (18) and against bridges; Bierbach (32) and Zweibrücken (20) were hit as well [2]. These places lie in the Saar region and the Palatinate, around Homburg (Saar). The American Air Museum also lists Homburg for this mission, number 766, together with Bierbach, Kaiserslautern, Neunkirchen and Zweibrücken [3].\n\nTHOR has 38 B-24s with 88 t of high explosive and 17 t of incendiaries [1], ten aircraft more than the chronology.\n\nHow it was done is known from a group that bombed Kaiserslautern in the same operation. The 392nd Bombardment Group released by the radio aid GH because low cloud covered the target, with 250-pound general-purpose bombs and 500-pound M17 incendiary clusters. Its bombs fell about 2,000 feet south of the aiming point [4]. This need not hold for Homburg, but the cloud and the method speak for wide scatter there too; this is our reading.\n\nThe article on Homburg main station mentions its destruction in an air raid without a date [5]. No local report for this day was found, and no source names fuzes.",
+ "disagreements": [
+  "Place: southern Baden in KAMI's position, Homburg (Saar) according to the other targets of the mission.",
+  "Number: 38 B-24s in THOR, 28 in the US chronology."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 49.3278,
+   "lon": 7.3369,
+   "precision": "site",
+   "why": "Homburg (Saar) main station; two US sources list the target with Neunkirchen, Kaiserslautern and Zweibrücken. The yard extends beyond the station.",
+   "sources": [
+    2,
+    3,
+    5
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-28-8746",
+   "supports": "38 B-24s on the marshalling yard, 88 t and 17 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 432",
+   "page": "432",
+   "supports": "28 B-24s on Homburg, with Kaiserslautern and Neunkirchen"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Eighth Air Force mission 766",
+   "publisher": "American Air Museum in Britain",
+   "origin": "Eighth Air Force mission database of the American Air Museum",
+   "url": "https://americanairmuseum.com/mission/476?page=6",
+   "supports": "Homburg among the targets, with Bierbach, Neunkirchen and Zweibrücken",
+   "claims": {
+    "date": "1944-12-28",
+    "place": "Homburg",
+    "force": "Eighth AF"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "392nd Bomb Group, mission 216, Kaiserslautern",
+   "publisher": "392nd Bomb Group Memorial Association (b24.net)",
+   "origin": "mission records of the 392nd Bombardment Group",
+   "url": "https://b24.net/MM122844.htm",
+   "supports": "method, weather and bomb types in the same operation, at Kaiserslautern",
+   "claims": {
+    "date": "1944-12-28",
+    "place": "Kaiserslautern",
+    "force": "392nd Bombardment Group",
+    "aircraft": "B-24",
+    "target": "marshalling yards"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Homburg (Saar) Hauptbahnhof",
+   "publisher": "Wikipedia, read on Wikiwand",
+   "origin": "Wikipedia",
+   "url": "https://wikiwand.com/de/Homburg_(Saar)_Hauptbahnhof",
+   "supports": "coordinates of the station; station building destroyed in an undated air raid",
+   "claims": {
+    "place": "Homburg (Saar) main station",
+    "lat": 49.3278,
+    "lon": 7.3369
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, the US chronology and the museum's mission list agree on day and target; the position in KAMI is wrong.",
+ "searched": [
+  "Homburg Saar Luftangriffe 23. Mai 1944 27. Dezember 1944 28. Dezember 1944 Bahnhof Bomben Stadtgeschichte Erbach",
+  "8th Air Force 764 27 December 1944 Homburg marshalling yard B-24 bomb group Neunkirchen Kaiserslautern mission"
+ ],
+ "researched": "2026-12-29"
+}

@@ -1,0 +1,88 @@
+{
+ "eventIds": [
+  "thor-1945-04-09-11279"
+ ],
+ "date": "1945-04-09",
+ "place": "Munderkingen",
+ "short": "THOR has B-26s on troops at Munderkingen on 9 April 1945 with 114 t of high explosive. No other source was found. On the same day 137 B-26s bombed the ammunition works at Kleinengstingen, about 30 km to the north-west.",
+ "long": "The attack rests on THOR alone: B-26s, troops as target, 114 t of high explosive, no number of aircraft [1]. The mission list of the 320th Bombardment Group has three missions on this day, all to the ammunition dump west of \"Kleinenstingen\", and none to Munderkingen [2]. The caption of a US Air Force photograph has 137 B-26s of the 17th and 320th groups with 240 tons at the same dump on 9 April [3].\n\nThe local sources opened do not help. The article on Munderkingen mentions no air raid, only the Danube bridge blown by German engineers on 22 April 1945 [5]. A newspaper report on neighbouring Untermarchtal confirms the blowing of the bridges and speaks only in general of low-flying aircraft [4].\n\nTwo readings are possible. Another unit bombed Munderkingen, or the entry belongs to the large attack on the ammunition works and carries the wrong place. Nothing found decides this. A raid with 114 t would have left clear traces in a small town, so a local chronicle or the parish and town archives should be able to settle it. Until then the event is neither confirmed nor ruled out.",
+ "disagreements": [],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-09-11279",
+   "supports": "B-26s on troops at Munderkingen, 114 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "B-26 320th Bomb Group 1945 Missions",
+   "publisher": "320th B.G. Reunion Association",
+   "origin": "mission records of the 320th Bombardment Group",
+   "url": "https://www.320thbg.org/1945_missions.html",
+   "supports": "three missions to Kleinengstingen on this day, none to Munderkingen",
+   "claims": {
+    "date": "1945-04-09",
+    "place": "Kleinengstingen",
+    "force": "320th Bombardment Group",
+    "target": "ammunition dump"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Photograph 342-FH-3A20659-81049AC, Klein Engstingen West ammunition dump",
+   "publisher": "US National Archives, RG 342, on Fold3",
+   "origin": "US Air Force photograph caption",
+   "url": "https://www.fold3.com/document/161303861/",
+   "supports": "137 B-26s of the 17th and 320th groups with 240 tons",
+   "claims": {
+    "date": "1945-04-09",
+    "place": "Kleinengstingen",
+    "force": "17th and 320th Bombardment Groups",
+    "aircraft": "B-26",
+    "aircraftCount": 137,
+    "tons": 240,
+    "target": "ammunition dump"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "So sah das Kriegsende in Untermarchtal aus",
+   "publisher": "Schwäbische Zeitung",
+   "origin": "local press report on Untermarchtal",
+   "url": "https://www.schwaebische.de/regional/ulm-alb-donau/untermarchtal/so-sah-das-kriegsende-in-untermarchtal-aus-186339",
+   "supports": "bridges at Untermarchtal and Munderkingen blown on 22 April; no dated air raid",
+   "claims": {
+    "place": "Untermarchtal"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Munderkingen",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Munderkingen",
+   "supports": "no air raid mentioned; bridge blown on 22 April 1945",
+   "claims": {
+    "place": "Munderkingen",
+    "lat": 48.2353,
+    "lon": 9.6439
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR names Munderkingen; local and unit sources opened are silent.",
+ "searched": [
+  "Munderkingen Luftangriff April 1945 Bomben Donaubrücke Kriegsende Munderkingen",
+  "17th Bomb Group B-26 April 1945 Munderkingen ammunition dump OR troops OR oil 42nd Bomb Wing First Tactical Air Force missions April 9 1945"
+ ],
+ "researched": "2026-12-29"
+}

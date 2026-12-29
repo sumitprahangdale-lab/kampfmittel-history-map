@@ -1,0 +1,76 @@
+{
+ "eventIds": [
+  "thor-1941-05-12-2558",
+  "thor-1941-05-12-2559"
+ ],
+ "date": "1941-05-12",
+ "place": "Mannheim and Ludwigshafen",
+ "short": "In the night of 12 to 13 May 1941 the RAF attacked Mannheim and the chemical works at Ludwigshafen in haze. Mannheim counted 20 high-explosive and 300 stick incendiary bombs. Most of the bombers did not find the two cities.",
+ "long": "THOR has two entries under Mannheim: 15 aircraft on the city with 35 t of high explosive, and 58 Hampdens on the I.G. Farben works with 54 t [1]. The works belong to the neighbouring city: KAMI's THOR data has the same load of 54 t and 4 t a second time under Ludwigshafen, for 50 Hampdens [2]. The second Mannheim entry is therefore very probably a duplicate.\n\nThe attack list for the Mannheim region has 35 aircraft on the city with 55 short tons and 25 aircraft on the chemical works at Ludwigshafen with 29 short tons. A German record quoted there speaks of 20 high-explosive and 300 stick incendiary bombs on anti-aircraft positions, railway and industrial installations [3].\n\nA private copy of a Bomber Command diary describes a raid that fits, but its page shows no date: 105 aircraft, 65 for Mannheim and 40 for Ludwigshafen, haze over the target, and a local report that no more than 10 aircraft bombed the two cities. Five people died. Cologne was hit by some of the others [4].\n\nSo only a small part of the load recorded for this night fell on Mannheim. The bombs may lie far from the city. No source names bomb types, fuzes or duds.",
+ "disagreements": [
+  "Aircraft on Mannheim city: 15 in THOR, 35 in the Mannheim list.",
+  "Aircraft on the chemical works: 58 and 50 in THOR's two entries, 25 in the Mannheim list.",
+  "Place of the I.G. Farben entry: Mannheim in THOR, Ludwigshafen in the Mannheim list and in THOR's second entry."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1941-05-12-2558, thor-1941-05-12-2559",
+   "supports": "15 aircraft on the city, 58 Hampdens on the I.G. Farben works"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "THOR entry for 12 May 1941, Ludwigshafen",
+   "supports": "50 Hampdens on industry with the same 54 t and 4 t"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim (list by Mull & Partner, 2012)",
+   "origin": "Mannheim attack list (Mull & Partner, from several German and Allied sources)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "page": "annex, attack list",
+   "supports": "35 aircraft on Mannheim, 25 on the chemical works at Ludwigshafen; German bomb count",
+   "claims": {
+    "date": "1941-05-12",
+    "place": "Mannheim",
+    "force": "RAF",
+    "aircraftCount": 35,
+    "tons": 55,
+    "target": "city area"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bomber Command missions day by day, entry 0434",
+   "publisher": "history.fredvogels.com",
+   "origin": "undated private copy of a Bomber Command diary",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/249336-bombercommand0434.html",
+   "supports": "105 aircraft by type, haze, at most 10 bombed the two cities, five dead",
+   "claims": {
+    "place": "Mannheim and Ludwigshafen",
+    "force": "RAF Bomber Command",
+    "aircraft": "Wellington, Hampden, Whitley, Manchester",
+    "aircraftCount": 105
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the regional attack list with a German record agree on night, city and works.",
+ "searched": [
+  "Bomber Command 12/13 May 1941 Mannheim Ludwigshafen 105 aircraft raid report bombs damage",
+  "Mannheim Luftbildauswertung Kampfmittelvorerkundung Spinelli Barracks Angriffsliste Mannheim 1941 1942 Luftangriffe Liste"
+ ],
+ "researched": "2026-12-29"
+}

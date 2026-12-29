@@ -1,0 +1,85 @@
+{
+ "eventIds": [
+  "thor-1945-01-07-9022",
+  "1945-01-07-achern-rail"
+ ],
+ "date": "1945-01-07",
+ "place": "Achern",
+ "short": "On Sunday 7 January 1945 at 12:45, 31 B-24s bombed Achern. The railway was the target, but most bombs fell on the town centre. More than 45 people died. Of 656 houses 108 were destroyed and only 164 stayed undamaged.",
+ "long": "Day, number and target are certain. The US chronology has 31 B-24s on the rail and communications centre at Achern, one of several rail targets of 304 B-24s that day, all bombed with the radio aid Gee-H [2]. THOR also has 31 [1], and the American Air Museum lists Achern as a communications centre [4].\n\nThe town's memorial stele on the Rathausplatz tells what happened on the ground. The attack began at 12:45 and lasted less than ten minutes; after four minutes many houses were burning. The targets were stations, tracks and communication centres, but most of the bombs fell on the inner town. The registers of deaths have more than 45 people, among them whole families. Of 656 houses 108 were completely destroyed and 164 stayed undamaged [3].\n\nOnly the load differs: 71 t of high explosive and 17 t of incendiaries in THOR [1], 115.3 t on the stele [3].\n\nFor desk studies this matters: the place to look at is the old town centre as much as the railway. Bombs were dropped by radio aid on a small town in a few minutes. High explosive and incendiaries were both used. No source names bomb types, fuzes or duds.",
+ "disagreements": [
+  "Load: 88 t in THOR, 115.3 t on the memorial stele.",
+  "Place hit: railway in THOR, mostly the inner town according to the stele."
+ ],
+ "suggestions": [
+  {
+   "field": "summary",
+   "to": "31 B-24s sent against the railway at Achern; most bombs fell on the town centre, more than 45 dead, 108 of 656 houses destroyed.",
+   "why": "The town's memorial describes where the bombs fell.",
+   "sources": [
+    2,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-07-9022",
+   "supports": "31 B-24s on the railroad at Achern, 71 t and 17 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 677",
+   "page": "677",
+   "supports": "31 B-24s on the rail and communications center, Gee-H"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Achern Gedenkstele, 7. Januar 1945, 12:45 Uhr",
+   "publisher": "Schwarzwald Tourismus",
+   "origin": "memorial stele of the town of Achern, from the register of deaths",
+   "url": "https://www.schwarzwald-tourismus.info/attraktionen/achern-gedenkstele-115d259bbe",
+   "supports": "time, dead, houses destroyed, most bombs on the inner town",
+   "claims": {
+    "date": "1945-01-07",
+    "place": "Achern, inner town",
+    "force": "Eighth AF",
+    "aircraft": "B-24",
+    "aircraftCount": 31,
+    "tons": 115.3,
+    "target": "station, tracks and communication centre"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Eighth Air Force mission of 7 January 1945",
+   "publisher": "American Air Museum in Britain",
+   "origin": "Eighth Air Force mission database of the American Air Museum",
+   "url": "https://www.americanairmuseum.com/mission/495?page=5",
+   "supports": "Achern listed as communications center",
+   "claims": {
+    "date": "1945-01-07",
+    "place": "Achern",
+    "force": "Eighth AF",
+    "target": "communications center"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "US records and the town's own memorial agree on day, number and place.",
+ "searched": [
+  "Achern Luftangriff 7. Januar 1945 Bahnhof B-24 Bomben Tote"
+ ],
+ "researched": "2026-12-29"
+}

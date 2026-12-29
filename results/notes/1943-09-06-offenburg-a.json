@@ -1,0 +1,88 @@
+{
+ "eventIds": [
+  "thor-1943-09-06-5225"
+ ],
+ "date": "1943-09-06",
+ "place": "Offenburg",
+ "short": "On 6 September 1943 the mission against Stuttgart broke up in cloud and B-17s bombed many other places. THOR has 78 t of high explosive and 27 t of incendiaries on the marshalling yard at Offenburg. No other source opened confirms Offenburg.",
+ "long": "THOR names the marshalling yard at Offenburg but gives no number of aircraft [1]. The other US sources explain how an attack there could come about. The factories in and around Stuttgart were hidden by cloud, the formations lost each other and attacked targets of opportunity over a wide area. The US chronology has 151 B-17s of the 1st Bombardment Division on such targets between 09:51 and 10:17 [2]. The American Air Museum has the same 151 aircraft with 349 tons [4]. Neither lists the places, so Offenburg is neither confirmed nor ruled out.\n\nTHOR has a second attack of the same day near by, at Achern [3]. This fits formations looking for a target in the upper Rhine valley.\n\nOn the German side nothing was found. A history of the air raids on nearby Lahr, read in part, does not mention this day [5]. The Offenburg newspaper of 25 and 26 September 1943, also read in part, writes about raids on other cities but not on Offenburg [6]. Neither proves that nothing happened.\n\nFor ordnance: a mixed load of high explosive and incendiaries, if THOR is right. The local newspaper of 7 to 10 September 1943 or the city archive should be able to settle it.",
+ "disagreements": [],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1943-09-06-5225",
+   "supports": "B-17s on the marshalling yard, 78 t and 27 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1514",
+   "page": "1514",
+   "supports": "151 B-17s on various targets of opportunity, 09:51 to 10:17"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "THOR entry for 6 September 1943, Achern",
+   "supports": "B-17s on an unidentified target at Achern, 150 t"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "VIII Bomber Command mission 91",
+   "publisher": "American Air Museum in Britain",
+   "origin": "Eighth Air Force mission database of the American Air Museum",
+   "url": "https://americanairmuseum.com/mission/1712?page=1",
+   "supports": "151 aircraft on targets of opportunity, 348.9 tons; Offenburg not listed",
+   "claims": {
+    "date": "1943-09-06",
+    "place": "Stuttgart",
+    "force": "VIII Bomber Command",
+    "aircraft": "B-17"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Fliegerangriffe im Zweiten Weltkrieg auf die Stadt Lahr (Norbert Klein)",
+   "publisher": "Badische Landesbibliothek, regionalia",
+   "origin": "local history by N. Klein",
+   "url": "https://regionalia.blb-karlsruhe.de/files/24205/BLB_Klein_Fliegerangriffe_Lahr.pdf",
+   "supports": "read in part; nothing on Offenburg for 6 September 1943",
+   "claims": {
+    "place": "Lahr"
+   }
+  },
+  {
+   "n": 6,
+   "tier": "C",
+   "title": "Offenburger Tageblatt, 25/26 September 1943",
+   "publisher": "Badische Landesbibliothek",
+   "origin": "wartime newspaper",
+   "url": "https://digital.blb-karlsruhe.de/blbz/download/pdf/6440407",
+   "supports": "read in part; raids on Mannheim, Ludwigshafen, Darmstadt and Aachen, nothing on Offenburg",
+   "claims": {
+    "place": "Mannheim, Ludwigshafen, Darmstadt and Aachen"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR names Offenburg; the other sources make it possible but do not name it.",
+ "searched": [
+  "Offenburg Luftangriff 6. September 1943 Bahnhof B-17 Bomben Tote Stadtarchiv Offenburg",
+  "American Air Museum VIII Bomber Command 91 6 September 1943 Stuttgart Offenburg marshalling yard targets of opportunity B-17",
+  "Offenburg Fliegerangriff September 1943 Reichsbahnausbesserungswerk Rangierbahnhof amerikanische Bomber erste Bomben Offenburg Geschichte Luftkrieg"
+ ],
+ "researched": "2026-12-29"
+}

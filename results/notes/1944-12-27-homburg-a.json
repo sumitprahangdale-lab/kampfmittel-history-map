@@ -1,0 +1,77 @@
+{
+ "eventIds": [
+  "thor-1944-12-27-8720"
+ ],
+ "date": "1944-12-27",
+ "place": "Homburg (Saar)",
+ "short": "On 27 December 1944 about 45 B-24s bombed the marshalling yard at Homburg in the Saar region, not the Homburg in the south of Baden where KAMI shows it. THOR has 85 t of high explosive and 24 t of incendiaries.",
+ "long": "KAMI shows this event at 47.93 north, 8.93 east, in southern Baden. The US chronology shows that this is the wrong Homburg. On this day 182 B-24s were sent against marshalling yards at Neunkirchen (57), Homburg (46) and Kaiserslautern (33) and a rail bridge at Kaiserslautern (19), with St Wendel and Enkenbach hit on the way [2]. These places lie in the Saar region and the neighbouring Palatinate, around Homburg (Saar). The attacks supported the front during the battle of the Bulge.\n\nTHOR has 45 B-24s with 85 t of high explosive and 24 t of incendiaries [1], which agrees with the chronology's 46.\n\nThe article on Homburg main station says that the station building was destroyed in an air raid but gives no date [4]. No local report for this day was found, and the museum's page for the mission was not found either. Homburg was attacked again on the next day [3], so the damage of the two raids can hardly be told apart.\n\nFor ordnance: a mixed load of high explosive and incendiaries on and around the yard. No source names bomb types or fuzes.",
+ "disagreements": [
+  "Place: southern Baden in KAMI's position, Homburg (Saar) according to the other targets of the same mission.",
+  "Number: 45 B-24s in THOR, 46 in the US chronology."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 49.3278,
+   "lon": 7.3369,
+   "precision": "site",
+   "why": "Homburg (Saar) main station; the chronology lists the target with Neunkirchen, Kaiserslautern and St Wendel. The yard extends beyond the station.",
+   "sources": [
+    2,
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-27-8720",
+   "supports": "45 B-24s on the marshalling yard, 85 t and 24 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 429",
+   "page": "429",
+   "supports": "46 B-24s on Homburg, together with Neunkirchen, Kaiserslautern, St Wendel"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-28-8746",
+   "supports": "second attack on the next day"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Homburg (Saar) Hauptbahnhof",
+   "publisher": "Wikipedia, read on Wikiwand",
+   "origin": "Wikipedia",
+   "url": "https://wikiwand.com/de/Homburg_(Saar)_Hauptbahnhof",
+   "supports": "coordinates of the station; station building destroyed in an undated air raid",
+   "claims": {
+    "place": "Homburg (Saar) main station",
+    "lat": 49.3278,
+    "lon": 7.3369
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "THOR and the US chronology agree on day, target and number, but no unit or local source was found.",
+ "searched": [
+  "Homburg Saar Luftangriffe 23. Mai 1944 27. Dezember 1944 28. Dezember 1944 Bahnhof Bomben Stadtgeschichte Erbach",
+  "8th Air Force 764 27 December 1944 Homburg marshalling yard B-24 bomb group Neunkirchen Kaiserslautern mission"
+ ],
+ "researched": "2026-12-29"
+}

@@ -1,0 +1,78 @@
+{
+ "eventIds": [
+  "thor-1944-08-05-6985"
+ ],
+ "date": "1944-08-05",
+ "place": "Helmstedt (Lower Saxony)",
+ "short": "The target was the airfield at Helmstedt in Lower Saxony, not Helmstadt near Sinsheim. On 5 August 1944 14 B-17s from the force sent to Magdeburg bombed it as a secondary target. KAMI's point is about 350 km off.",
+ "long": "THOR writes Helmstadt and places the attack in Baden, with 48 B-17s and 117 t of high explosive on an airfield [1]. The US chronology puts the whole mission of this day in the region of Magdeburg, Brunswick and Hannover. Of 215 B-17s, 93 hit Magdeburg/Neustadt, 87 hit Magdeburg/Krupp and 14 hit Helmstedt airfield [2]. The American Air Museum also has Helmstedt airfield as a secondary target, with 36 tons [3].\n\nHelmstedt lies between Brunswick and Magdeburg and so fits the route. For Helmstadt near Sinsheim none of the sources shows an attack on this day, and the event should be moved. THOR made the same mistake for 20 February 1944.\n\nThe numbers do not agree. THOR's 48 aircraft and 117 t are about three times the figures of the other two sources. The lower figures fit together: 14 aircraft with 36 tons.\n\nFor ordnance: only high explosive is recorded. No source names bomb types or fuzes, or says how many bombs fell outside the airfield. The exact position of the airfield was not looked up; the suggested point is the town.",
+ "disagreements": [
+  "Place: Helmstadt in Baden in THOR, Helmstedt in Lower Saxony in the other sources.",
+  "Number: 48 B-17s in THOR, 14 in the chronology.",
+  "Load: 117 t in THOR, 36 tons in the museum's list."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 52.2294,
+   "lon": 11.009,
+   "precision": "town",
+   "why": "Chronology and museum name Helmstedt; the point is the town in KAMI's gazetteer, not the airfield.",
+   "sources": [
+    2,
+    3
+   ]
+  },
+  {
+   "field": "aircraftCount",
+   "to": 14,
+   "why": "Number in the US chronology for this target.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-08-05-6985",
+   "supports": "48 B-17s on the airfield at Helmstadt, 117 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 208",
+   "page": "208",
+   "supports": "14 B-17s hit Helmstedt airfield"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Eighth Air Force mission 519",
+   "publisher": "American Air Museum in Britain",
+   "origin": "Eighth Air Force mission database of the American Air Museum",
+   "url": "https://www.americanairmuseum.com/mission/226?page=0",
+   "supports": "Helmstedt airfield as secondary target, 36 tons",
+   "claims": {
+    "date": "1944-08-05",
+    "place": "Helmstedt",
+    "force": "Eighth AF",
+    "tons": 36,
+    "target": "airfield"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The US chronology and the museum's mission list both name Helmstedt airfield on this day.",
+ "searched": [
+  "Eighth Air Force mission 312 or 517 5 August 1944 Helmstedt airfield B-17 bomb group target of opportunity Magdeburg"
+ ],
+ "researched": "2026-12-29"
+}

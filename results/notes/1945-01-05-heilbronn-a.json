@@ -1,0 +1,101 @@
+{
+ "eventIds": [
+  "thor-1945-01-05-8966",
+  "thor-1945-01-05-8967",
+  "1945-01-05-heilbronn-city-area"
+ ],
+ "date": "1945-01-05",
+ "place": "Heilbronn",
+ "short": "On 5 January 1945 29 B-17s bombed Heilbronn as a target of opportunity, a month after the city had been destroyed. THOR has most of them on the marshalling yard, with 51 t of high explosive and 14 t of incendiaries. No local report was found.",
+ "long": "Four US records have the attack. The US chronology counts 29 B-17s that hit Heilbronn as a target of opportunity, out of 370 sent mainly to the marshalling yards at Hanau and Frankfurt; bombing was partly visual, partly by radar [2]. KAMI's record from another chronicle has the same 29 [3]. The American Air Museum lists Heilbronn among the targets of opportunity of the day [4]. THOR splits the attack: 21 B-17s on the marshalling yard with 45 t and 11 t, and 3 on the city with 6 t and 3 t [1]. Together that is 24 aircraft, five fewer than in the chronology.\n\nOn the German side nothing was found for this day. The article on the bombing of Heilbronn speaks only of several raids up to the end of the war after that of 4 December 1944 [6]. The city archive's large online study of the raids could be read only in part [5]. According to its list of contents it has a chapter on the raids from December 1944 to April 1945, which should cover this day.\n\nFor ordnance: high explosive and incendiaries on the yard and on a city already in ruins, where duds could easily go unnoticed; the last point is our reading. No source names bomb types or fuzes.",
+ "disagreements": [
+  "Number: 24 B-17s in THOR's two entries, 29 in the US chronology."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 29,
+   "why": "Number for the whole attack in the US chronology.",
+   "sources": [
+    2,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-05-8966, thor-1945-01-05-8967",
+   "supports": "21 B-17s on the yard, 3 on the city"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 673",
+   "page": "673",
+   "supports": "29 B-17s on Heilbronn as target of opportunity"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "USAAF Combat Operations, January 1945",
+   "publisher": "Aircrew Remembered",
+   "origin": "USAAF chronology",
+   "kami": "1945-01-05-heilbronn-city-area",
+   "supports": "29 B-17s, mission 781"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Eighth Air Force mission of 5 January 1945",
+   "publisher": "American Air Museum in Britain",
+   "origin": "Eighth Air Force mission database of the American Air Museum",
+   "url": "https://americanairmuseum.com/mission/491?page=0",
+   "supports": "Heilbronn listed as target of opportunity",
+   "claims": {
+    "date": "1945-01-05",
+    "place": "Heilbronn",
+    "force": "Eighth AF",
+    "target": "targets of opportunity"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Angriffsziel Heilbronn (Hubert Bläsi), in: Heilbronn 1944/45",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "study by H. Bläsi from Allied sources",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/20-blaesi-1944.pdf",
+   "supports": "read in part; contents list has a chapter on raids from December 1944 to April 1945",
+   "claims": {
+    "place": "Heilbronn"
+   }
+  },
+  {
+   "n": 6,
+   "tier": "D",
+   "title": "Bombings of Heilbronn in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombings_of_Heilbronn_in_World_War_II",
+   "supports": "several undated raids up to the end of the war",
+   "claims": {
+    "place": "Heilbronn"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, the US chronology and the museum's mission list agree on day and city.",
+ "searched": [
+  "Heilbronn Luftangriff 5. Januar 1945 Güterbahnhof Bomben Tote Stadtarchiv Heilbronn Chronik",
+  "8th Air Force 781 5 January 1945 Heilbronn target of opportunity marshalling yard B-17 bomb group Hanau Frankfurt"
+ ],
+ "researched": "2026-12-29"
+}

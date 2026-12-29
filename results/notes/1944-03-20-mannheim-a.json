@@ -1,0 +1,97 @@
+{
+ "eventIds": [
+  "thor-1944-03-20-6079",
+  "carter-1944-03-20-336-07"
+ ],
+ "date": "1944-03-20",
+ "place": "Mannheim",
+ "short": "On 20 March 1944 54 B-17s bombed Mannheim as a target of opportunity after cloud and failing radar had broken up the mission to Frankfurt. German records count about 500 to 600 high-explosive and 500 liquid incendiary bombs. Damage was light.",
+ "long": "The Eighth Air Force had set out for Frankfurt and other targets. High cloud and faults in the blind-bombing equipment made nearly 300 bombers turn back [3]. The US chronology counts 54 B-17s on Mannheim, 51 on Frankfurt and 19 on Bingen [3]. The American Air Museum has the same 54 aircraft, all of the 1st Bomb Division, with 94 tons on an industrial area [4]. THOR's load of 64 t and 28 t fits this [1], and the shorter chronology has the Mannheim area among the targets of opportunity [2].\n\nThe attack list for the Mannheim region quotes two German records. One has 500 to 600 high-explosive and 500 liquid incendiary bombs on Mannheim, no special loss of industrial output and light damage to houses. The other calls the attack medium-heavy, with 600 high-explosive, 500 stick incendiary and 500 phosphorus bombs [5].\n\nThe bombs were aimed through cloud at a target that had not been planned, so they may lie well away from factories and railways. No source says in which parts of the city they fell. For ordnance: high explosive, stick and liquid incendiaries were all counted. No fuzes or duds are named.",
+ "disagreements": [
+  "Load: 92 t in THOR, 94 tons in the museum's list, 81 short tons in the Mannheim list, whose own columns add up to 138.",
+  "Aircraft: 54 in the US sources, 150 to 200 in a German estimate in the Mannheim list."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 54,
+   "why": "Same number in the US chronology and the museum's mission data.",
+   "sources": [
+    3,
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-03-20-6079",
+   "supports": "B-17s on the city area, 64 t and 28 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "Center for Air Force History",
+   "origin": "USAAF chronology",
+   "kami": "carter-1944-03-20-336-07",
+   "page": "336",
+   "supports": "Mannheim area among the targets of opportunity"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1058",
+   "page": "1058",
+   "supports": "54 B-17s hit Mannheim"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission 269",
+   "publisher": "American Air Museum in Britain",
+   "origin": "Eighth Air Force mission database of the American Air Museum",
+   "url": "https://www.americanairmuseum.com/mission/829?page=0",
+   "supports": "54 aircraft bombed Mannheim, 94.12 tons, 1st Bomb Division",
+   "claims": {
+    "date": "1944-03-20",
+    "place": "Mannheim",
+    "force": "Eighth AF",
+    "aircraft": "B-17",
+    "aircraftCount": 54,
+    "tons": 94.12,
+    "target": "industrial area"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim (list by Mull & Partner, 2012)",
+   "origin": "Mannheim attack list (Mull & Partner, from several German and Allied sources)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "page": "annex, attack list",
+   "supports": "two German bomb counts, light damage to houses",
+   "claims": {
+    "date": "1944-03-20",
+    "place": "Mannheim",
+    "force": "Eighth AF",
+    "tons": 81,
+    "target": "city area"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "US chronology, museum mission data and German bomb counts agree on day and city.",
+ "searched": [
+  "Eighth Air Force 20 March 1944 Frankfurt Mannheim B-17 mission 1st Bomb Division bombed Mannheim PFF failure bomb group"
+ ],
+ "researched": "2026-12-29"
+}

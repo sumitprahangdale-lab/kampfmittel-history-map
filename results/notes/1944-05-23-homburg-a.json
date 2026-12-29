@@ -1,0 +1,83 @@
+{
+ "eventIds": [
+  "thor-1944-05-23-6440"
+ ],
+ "date": "1944-05-23",
+ "place": "Homburg (Saar)",
+ "short": "THOR has 35 B-17s on the marshalling yard at Homburg on 23 May 1944 with 105 t of high explosive. KAMI shows it in southern Baden, but the bombers were over the Saar region. The US chronology names neighbouring Neunkirchen instead of Homburg.",
+ "long": "KAMI shows this event at 47.93 north, 8.93 east, in southern Baden. Nothing found supports that. The US chronology has 580 B-17s sent against railways and airfields in France. As secondary targets in Germany it names only the marshalling yard at Saarbrücken (139) and the town of Neunkirchen (37) [2]. Both are in the Saar region, where Homburg (Saar) also lies.\n\nTHOR has 35 B-17s with 105 t of high explosive on the marshalling yard at Homburg [1]. It has no entry for Neunkirchen on this day in KAMI. The 35 aircraft of THOR and the 37 of the chronology may well be the same formation, booked once as Homburg and once as Neunkirchen. This is our reading; no source says so. The American Air Museum's page for the day names neither town [3].\n\nSo the region is clear, the town is not. The suggested point is Homburg (Saar), because THOR is the only record with a target type. The article on the station there mentions its destruction in an air raid without a date [4]. No local source for the day was found.\n\nFor ordnance: THOR has high explosive only. No source names bomb types or fuzes.",
+ "disagreements": [
+  "Town: Homburg in THOR, Neunkirchen in the US chronology.",
+  "Place: southern Baden in KAMI's position, the Saar region in the chronology."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 49.3278,
+   "lon": 7.3369,
+   "precision": "area",
+   "why": "The bombers' other German targets were Saarbrücken and Neunkirchen, so THOR's Homburg is the one in the Saar region. The point is the main station; Neunkirchen is also possible.",
+   "sources": [
+    1,
+    2,
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-05-23-6440",
+   "supports": "35 B-17s on the marshalling yard at Homburg, 105 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1219",
+   "page": "1219",
+   "supports": "Saarbrücken 139 and Neunkirchen 37; Homburg not named"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Eighth Air Force mission of 23 May 1944",
+   "publisher": "American Air Museum in Britain",
+   "origin": "Eighth Air Force mission database of the American Air Museum",
+   "url": "https://americanairmuseum.com/mission/72",
+   "supports": "1,045 bombers sent, mainly to France; Homburg not listed",
+   "claims": {
+    "date": "1944-05-23",
+    "force": "Eighth AF"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Homburg (Saar) Hauptbahnhof",
+   "publisher": "Wikipedia, read on Wikiwand",
+   "origin": "Wikipedia",
+   "url": "https://wikiwand.com/de/Homburg_(Saar)_Hauptbahnhof",
+   "supports": "coordinates of the station; station building destroyed in an undated air raid",
+   "claims": {
+    "place": "Homburg (Saar) main station",
+    "lat": 49.3278,
+    "lon": 7.3369
+   }
+  }
+ ],
+ "rating": "disputed",
+ "why": "THOR says Homburg, the US chronology Neunkirchen; both point to the Saar region, not to Baden.",
+ "searched": [
+  "Homburg Saar Luftangriffe 23. Mai 1944 27. Dezember 1944 28. Dezember 1944 Bahnhof Bomben Stadtgeschichte Erbach",
+  "8th Air Force 364 mission 23 May 1944 Homburg marshalling yard Saarbrucken Neunkirchen B-17 bomb group",
+  "Homburg Germany marshalling yard 23 May 1944 B-17 3rd Bomb Division \"Homburg\" 34th OR 385th OR 447th OR 94th bomb group mission"
+ ],
+ "researched": "2026-12-29"
+}

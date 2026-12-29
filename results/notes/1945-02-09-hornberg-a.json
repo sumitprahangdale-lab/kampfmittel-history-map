@@ -1,0 +1,65 @@
+{
+ "eventIds": [
+  "thor-1945-02-09-9520"
+ ],
+ "date": "1945-02-09",
+ "place": "Hornberg (Black Forest railway)",
+ "short": "On 9 February 1945 B-26s bombed the railway bridge at Hornberg in the Black Forest, one day after a first attack on the same bridge. The 320th Bombardment Group alone sent 31 aircraft. THOR has 124 t of high explosive.",
+ "long": "Two records agree on day and target. THOR has B-26s on a bridge at Hornberg with 124 t of high explosive and gives no number of aircraft [1]. The mission list of the 320th Bombardment Group has mission 453 on this day: Hornberg railroad bridge, 31 aircraft, with a strike photograph on file [2].\n\nIt was the second attack in two days. The same list has 25 aircraft on the bridge on 8 February [2], and THOR has a separate entry with 96 t for that day [3]. Both loads together make about 220 t of high explosive on one railway bridge in a narrow target area.\n\nThe US chronology does not mention Hornberg on 9 February. It covers the Ninth Air Force's bombers on that day, which attacked targets in the Rhineland [4].\n\nNot known are the result of the attack, the damage in the town and whether a second group took part. No local report was found, and the page of the railway company about the viaduct could not be opened. The sources do not name bomb types or fuzes. The bridge is not placed exactly in KAMI: the point is the town.",
+ "disagreements": [],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-09-9520",
+   "supports": "B-26s on a bridge at Hornberg, 124 t of high explosive"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "B-26 320th Bomb Group 1945 Missions",
+   "publisher": "320th B.G. Reunion Association",
+   "origin": "mission records of the 320th Bombardment Group",
+   "url": "https://www.320thbg.org/1945_missions.html",
+   "supports": "mission 453 with 31 aircraft; mission 452 with 25 aircraft on 8 February",
+   "claims": {
+    "date": "1945-02-09",
+    "place": "Hornberg",
+    "force": "320th Bombardment Group",
+    "aircraftCount": 31,
+    "target": "railroad bridge"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "THOR entry for 8 February 1945, Hornberg",
+   "supports": "first attack on the bridge, 96 t"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 492",
+   "page": "492",
+   "supports": "Ninth Air Force targets of the day; Hornberg not named"
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the list of the 320th Bombardment Group agree on day and target.",
+ "searched": [
+  "Hornberg Schwarzwaldbahn Viadukt Luftangriff 9. Februar 1945 Marauder B-26 Bomben Hornberg",
+  "320th Bomb Group B-26 1945 missions list Hornberg railroad bridge February 9 1945 Munderkingen Laupheim",
+  "Hornberg Eisenbahnviadukt Bombardierung Februar 1945 Schwarzwaldbahn Viadukt zerstört Reichenbach Stadtgeschichte Hornberg Luftangriffe"
+ ],
+ "researched": "2026-12-29"
+}

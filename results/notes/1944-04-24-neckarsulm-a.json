@@ -1,0 +1,66 @@
+{
+ "eventIds": [
+  "thor-1944-04-24-6325",
+  "carter-1944-04-24-366-16"
+ ],
+ "date": "1944-04-24",
+ "place": "Neckarsulm",
+ "short": "On 24 April 1944 B-17s of the 3rd Bomb Division bombed Neckarsulm because their first target at Friedrichshafen was hidden by smoke. The US chronology counts 15 aircraft. THOR names the NSU works as the target and has only incendiaries.",
+ "long": "The 3rd Bomb Division was sent against the aircraft industry at Friedrichshafen. The US chronology has 243 B-17s for this force, with 15 bombing industrial areas at Neckarsulm [2], and the shorter chronology names Neckarsulm among the places of the day [3]. The American Air Museum says why: part of the division attacked Neckarsulm because smoke covered the first target [4].\n\nTHOR names the works, \"Nsu Light Tank Werke\", and has 60 B-17s with 88 t of incendiaries [1]. That is four times the chronology's number of aircraft. With 15 aircraft 88 t is not plausible, so either the number is too low or the load too high. The museum's page gives loads only for the whole division, 423 tons of high explosive and 163 tons of incendiaries, and so does not decide it [4].\n\nNeither the museum nor the chronologies name the NSU works; this rests on THOR. The papers of the Heilbronn city archive opened in this run have nothing on this day in the parts that could be read, and no report on damage or dead was found.\n\nFor ordnance: according to THOR only incendiaries were dropped, no high explosive. No source names the bomb type.",
+ "disagreements": [
+  "Number: 60 B-17s in THOR, 15 in the US chronology.",
+  "Target: NSU works in THOR, industrial areas in the chronology."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-04-24-6325",
+   "supports": "60 B-17s on the NSU works, 88 t of incendiaries"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 76",
+   "page": "76",
+   "supports": "15 B-17s on industrial areas at Neckarsulm"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "Center for Air Force History",
+   "origin": "USAAF chronology",
+   "kami": "carter-1944-04-24-366-16",
+   "page": "366",
+   "supports": "Neckarsulm among the targets of the day"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Eighth Air Force mission 315",
+   "publisher": "American Air Museum in Britain",
+   "origin": "Eighth Air Force mission database of the American Air Museum",
+   "url": "https://www.americanairmuseum.com/mission/18?page=2",
+   "supports": "3rd Bomb Division attacked Neckarsulm because smoke hid the first target",
+   "claims": {
+    "date": "1944-04-24",
+    "place": "Neckarsulm",
+    "force": "Eighth AF"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, the US chronology and the museum's mission page agree on day and town; the number is open.",
+ "searched": [
+  "Neckarsulm NSU Werke Luftangriff 24. April 1944 B-17 Brandbomben 384th 379th bomb group"
+ ],
+ "researched": "2026-12-29"
+}

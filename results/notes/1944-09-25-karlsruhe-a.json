@@ -1,0 +1,69 @@
+{
+ "eventIds": [
+  "thor-1944-09-25-7477",
+  "thor-1944-09-25-7478"
+ ],
+ "date": "1944-09-25",
+ "place": "Karlsruhe",
+ "short": "THOR has 36 B-17s on Karlsruhe on 25 September 1944, most of them on the marshalling yard. No other source opened names Karlsruhe for this day. The city chronicle has no entry, and the main target was nearby Ludwigshafen.",
+ "long": "THOR has two entries: 30 B-17s with 89 t on the marshalling yard and 6 B-17s with 6 t on the city [1]. The US chronology does not name Karlsruhe. It has 534 B-17s sent to Ludwigshafen and Oppau, 400 of which bombed there with radar, and 46 more that hit targets of opportunity [2]. Those 46 leave room for an attack on Karlsruhe.\n\nThe American Air Museum's page for the mission lists targets of opportunity with 6 tons and an unnamed marshalling yard with 128 tons, but not Karlsruhe [3]. The 6 tons match THOR's smaller entry. The city chronicle, which lists the large raids, has nothing for 25 September. Its next entry is the heavy incendiary raid of 27 September with 52 dead [4].\n\nThe attack is possible and would have been small compared with that of 27 September. Damage from this day, if any, may have been counted with the later raid; this is our reading, not a statement of the sources. Which groups took part, what they carried and where the bombs fell is not known. THOR has only high explosive.",
+ "disagreements": [
+  "Karlsruhe is a target in THOR only; the museum's target list and the city chronicle do not have it."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-25-7477, thor-1944-09-25-7478",
+   "supports": "30 B-17s on the yard with 89 t, 6 on the city with 6 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1585",
+   "page": "1585",
+   "supports": "46 B-17s on targets of opportunity, Karlsruhe not named"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Eighth Air Force mission 647",
+   "publisher": "American Air Museum in Britain",
+   "origin": "Eighth Air Force mission database of the American Air Museum",
+   "url": "https://americanairmuseum.com/mission/354?page=0",
+   "supports": "targets of the day with 6 tons on targets of opportunity; Karlsruhe not listed",
+   "claims": {
+    "date": "1944-09-25",
+    "place": "Ludwigshafen",
+    "force": "Eighth AF"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Karlsruher Stadtchronik, 1940 to 1949",
+   "publisher": "Stadt Karlsruhe",
+   "origin": "city chronicle of Karlsruhe",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/epoche.php?suchstring=194",
+   "supports": "no entry for 25 September; raid of 27 September with 52 dead",
+   "claims": {
+    "date": "1944-09-27",
+    "place": "Karlsruhe"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR names Karlsruhe on this day; the other sources leave room for it but do not confirm it.",
+ "searched": [
+  "Stadtchronik Karlsruhe Luftangriff 9. August 1944 25. September 1944 Güterbahnhof Bomben",
+  "bomb group mission 25 September 1944 Karlsruhe marshalling yard B-17 instead of Ludwigshafen bombed"
+ ],
+ "researched": "2026-12-29"
+}

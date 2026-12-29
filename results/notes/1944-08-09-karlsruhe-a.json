@@ -1,0 +1,86 @@
+{
+ "eventIds": [
+  "thor-1944-08-09-7015"
+ ],
+ "date": "1944-08-09",
+ "place": "Karlsruhe",
+ "short": "On 9 August 1944 B-17s that had been turned back by bad weather bombed Karlsruhe. The railway yards, carriage shops and roundhouse were partly gutted. The city chronicle names this day as the start of a series of daylight raids.",
+ "long": "The bombers were on their way to targets in south-west Germany when a weather front stopped them, and most units took other targets. The US chronology has 41 B-17s on Karlsruhe [2], THOR 47 with 91 t of high explosive and 28 t of incendiaries [1]. The American Air Museum lists Karlsruhe as a target of opportunity, an industrial complex, with 125.5 tons, close to THOR's total [4].\n\nWhat was hit is known from the caption of a US Air Force photograph: marshalling yards, carriage shops, roundhouse, and wagon and machine shops, partly gutted by the attack of 9 August [3]. This supports THOR's target, the marshalling yard.\n\nThe city chronicle has an entry for the day as the beginning of a lasting series of daylight air raids, continued on 5, 8 and 15 September and later. It gives no dead and no damage for this day [5].\n\nThe load was mixed, high explosive and incendiaries, so both kinds may be found around the railway installations of the time. No source names bomb types or fuzes, and none says how much missed the yards.",
+ "disagreements": [
+  "Number: 47 B-17s in THOR, 41 in the US chronology.",
+  "Target: marshalling yard in THOR and the photograph caption, industrial complex in the museum's list."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-08-09-7015",
+   "supports": "47 B-17s on the marshalling yard, 91 t and 28 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 217",
+   "page": "217",
+   "supports": "41 B-17s hit Karlsruhe, weather front"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Photograph 342-FH-3A21680-53978AC, railway yards at Karlsruhe",
+   "publisher": "US National Archives, RG 342, on Forces War Records",
+   "origin": "US Air Force photograph caption",
+   "url": "https://nz.forceswarrecords.com/document/50804305",
+   "supports": "yards, carriage shops, roundhouse and machine shops damaged",
+   "claims": {
+    "date": "1944-08-09",
+    "place": "Karlsruhe",
+    "force": "Eighth AF",
+    "target": "rail marshalling yards and shops"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Eighth Air Force mission 533",
+   "publisher": "American Air Museum in Britain",
+   "origin": "Eighth Air Force mission database of the American Air Museum",
+   "url": "https://americanairmuseum.com/mission/240",
+   "supports": "Karlsruhe as target of opportunity, 125.5 tons",
+   "claims": {
+    "date": "1944-08-09",
+    "place": "Karlsruhe",
+    "force": "Eighth AF",
+    "tons": 125.5,
+    "target": "industrial complex"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Karlsruher Stadtchronik, 9 August 1944",
+   "publisher": "Stadt Karlsruhe",
+   "origin": "city chronicle of Karlsruhe",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/detail.php?id=1190",
+   "supports": "start of a series of daylight raids",
+   "claims": {
+    "date": "1944-08-09",
+    "place": "Karlsruhe"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, the chronology, a dated photograph and the city chronicle agree on day and place.",
+ "searched": [
+  "Stadtchronik Karlsruhe Luftangriff 9. August 1944 25. September 1944 Güterbahnhof Bomben",
+  "8th Air Force 533 9 August 1944 Karlsruhe marshalling yard B-17 bomb group mission target of opportunity"
+ ],
+ "researched": "2026-12-29"
+}

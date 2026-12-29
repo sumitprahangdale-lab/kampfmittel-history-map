@@ -1,0 +1,78 @@
+{
+ "eventIds": [
+  "thor-1945-04-18-11420"
+ ],
+ "date": "1945-04-18",
+ "place": "Danube river, place not certain",
+ "short": "THOR has B-26s on an oil storage at the \"Danube River\" on 18 April 1945. The oil storage named in the US chronology for this day is at Neuburg an der Donau in Bavaria. KAMI's point near Ehingen has no other support.",
+ "long": "THOR gives no town, only \"Danube River\", with 116 t of high explosive on an oil storage and a point near Ehingen [1]. No page opened in this run mentions an oil storage or an attack there on this day; an article about the end of the war in this area does not mention one either [5].\n\nThe US chronology has about 590 B-26s, A-26s and A-20s of the Ninth Air Force on this day, and as their first target the oil storage at Neuburg an der Donau [2]. Neuburg lies in Bavaria, on the same river but far downstream. THOR also has two entries of its own for Neuburg on this day, an oil storage and a storage area, both with B-26s [3]. The entry \"Danube River\" may be another part of that attack, booked without the town, or a separate attack elsewhere on the river. No source decides this.\n\nThe other B-26 groups in the area do not help. The list of the 320th Bombardment Group has only the landing ground at Bad Schussenried on this day [4].\n\nUntil a unit record is found, the position near Ehingen should not be used as evidence of bombs in the ground there, and it should not be ruled out either.",
+ "disagreements": [
+  "Place: a point near Ehingen in THOR; the chronology's oil storage on the Danube is at Neuburg an der Donau, for which THOR also has its own entries."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-18-11420",
+   "supports": "B-26s on an oil storage at the Danube river, 116 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 129",
+   "page": "129",
+   "supports": "oil storage at Neuburg an der Donau attacked by the Ninth Air Force"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-18-11427, thor-1945-04-18-11428",
+   "supports": "separate entries for Neuburg on the same day"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "B-26 320th Bomb Group 1945 Missions",
+   "publisher": "320th B.G. Reunion Association",
+   "origin": "mission records of the 320th Bombardment Group",
+   "url": "https://www.320thbg.org/1945_missions.html",
+   "supports": "only target of the group on this day was Bad Schussenried landing ground, 63 aircraft",
+   "claims": {
+    "date": "1945-04-18",
+    "place": "Bad Schussenried",
+    "force": "320th Bombardment Group",
+    "aircraftCount": 63,
+    "target": "landing ground"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "So sah das Kriegsende in Untermarchtal aus",
+   "publisher": "Schwäbische Zeitung",
+   "origin": "local press report on Untermarchtal",
+   "url": "https://www.schwaebische.de/regional/ulm-alb-donau/untermarchtal/so-sah-das-kriegsende-in-untermarchtal-aus-186339",
+   "supports": "Danube bridges blown on 22 April; no air raid on an oil storage mentioned",
+   "claims": {
+    "place": "Untermarchtal"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR has the event, without a town; the chronology names an oil storage at Neuburg.",
+ "searched": [
+  "Laupheim Fliegerhorst Luftangriff 18. April 1945 B-26 Splitterbomben Ehingen Tanklager Donau",
+  "42nd Bomb Wing B-26 17th Bomb Group 18 April 1945 Ehingen oil storage Laupheim airdrome fragmentation bombs"
+ ],
+ "researched": "2026-12-29"
+}

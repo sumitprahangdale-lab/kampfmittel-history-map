@@ -1,0 +1,105 @@
+{
+ "eventIds": [
+  "thor-1944-07-12-6732"
+ ],
+ "date": "1944-07-12",
+ "place": "Engstingen, south of Reutlingen",
+ "short": "On the way back from Munich on 12 July 1944, B-17s bombed Engstingen, about 15 km south of Reutlingen, through a hole in the clouds. The bombs were scattered over a wide area. THOR books the attack under Reutlingen and with more aircraft.",
+ "long": "THOR lists 51 B-17s on an unidentified target at Reutlingen, with 51 t of high explosive and 78 t of incendiaries [1]. The US chronology does not name Reutlingen. It has 1,124 bombers on Munich and 16 on \"Enstingen\" [2].\n\nThe history of the 457th Bombardment Group explains the name. After the group had left Munich, a hole in the clouds showed the small town of Engstingen, and the low box aimed at it. The bombs were scattered over a wide area [3]. The American Air Museum repeats this account and lists small loads of 25 and 40 tons beside the attack on Munich, without tying them to a place [4].\n\nEngstingen lies about 15 km south of Reutlingen. The present municipality was formed in 1975 from Großengstingen, Kleinengstingen and Kohlstetten; the sources of 1944 do not say which village was hit. The ammunition works Muna Haid stood about 4 km south of Großengstingen, but no source says that it was the target on this day [5].\n\nWhether a second formation also bombed Reutlingen itself stays open, because THOR's number is three times that of the chronology. For ordnance: THOR has both high explosive and incendiaries, and the wide scatter means that open country around the villages may have been hit. No source names bomb types or fuzes.",
+ "disagreements": [
+  "Place: Reutlingen in THOR, Engstingen (written Enstingen) in the chronology and the group history.",
+  "Number: 51 B-17s in THOR, 16 in the chronology."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 48.3869,
+   "lon": 9.2856,
+   "precision": "town",
+   "why": "Two sources name Engstingen; the point is the municipality, the exact village is not known.",
+   "sources": [
+    2,
+    3,
+    5
+   ]
+  },
+  {
+   "field": "aircraftCount",
+   "to": 16,
+   "why": "Number in the US chronology for this place.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-07-12-6732",
+   "supports": "51 B-17s at Reutlingen, unidentified target, 51 t and 78 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 796",
+   "page": "796",
+   "supports": "16 bombers hit Enstingen, 1,124 hit Munich"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Mission No. 87, Allach aero engine works, Munich",
+   "publisher": "457th Bomb Group Association",
+   "origin": "history of the 457th Bombardment Group",
+   "url": "https://457thbombgroupassoc.org/mission-no-87/",
+   "supports": "low box bombed Engstingen after leaving Munich, bombs scattered",
+   "quote": "They were scattered over a wide area.",
+   "claims": {
+    "date": "1944-07-12",
+    "place": "Engstingen",
+    "force": "457th Bombardment Group"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Eighth Air Force mission 469",
+   "publisher": "American Air Museum in Britain",
+   "origin": "Eighth Air Force mission database of the American Air Museum",
+   "url": "https://americanairmuseum.com/mission/176?page=0",
+   "supports": "repeats the 457th's account; loads of 25 and 40 tons on other targets",
+   "claims": {
+    "date": "1944-07-12",
+    "place": "Engstingen",
+    "force": "Eighth AF"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Engstingen",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Engstingen",
+   "supports": "position, distance to Reutlingen, villages, Muna Haid",
+   "claims": {
+    "place": "Engstingen",
+    "lat": 48.3869,
+    "lon": 9.2856
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The chronology and the group history agree on day and place; THOR has only the nearest larger town.",
+ "searched": [
+  "Reutlingen Haid Engstingen Luftangriff 12. Juli 1944 B-17 Bomben Muna Haid Großengstingen"
+ ],
+ "researched": "2026-12-29"
+}

@@ -1,0 +1,65 @@
+{
+ "eventIds": [
+  "thor-1942-02-11-4000"
+ ],
+ "date": "1942-02-11",
+ "place": "Mannheim",
+ "short": "In the night of 11 to 12 February 1942 the RAF attacked Mannheim. Between 50 and 75 high-explosive bombs were counted in the city. The Lanz works, railway installations and an anti-aircraft position were hit, and in Ludwigshafen two sheds of I.G. Farben.",
+ "long": "THOR has 63 aircraft on the city area with 110 t of high explosive [1]. The attack list for the Mannheim region has 37 aircraft with 71 short tons and quotes German records [2].\n\nAccording to one of them 50 high-explosive and 50 incendiary bombs fell in Mannheim, with damage in the works of Lanz A.G. and hits on railway installations. Another speaks of 20 to 30 aircraft and 75 high-explosive bombs on industrial, harbour and military installations; the anti-aircraft position Mühlfeld was badly hit. In Ludwigshafen, across the Rhine, 20 high-explosive bombs were counted, and two storage sheds of I.G. Farben were hit [2].\n\nThe Wikipedia article on the bombing of Mannheim has the raid under the same date, from The Times of 13 February 1942, which called it the heaviest on a German target since 10 January [3]. The article gives no numbers.\n\nGerman counts are well below the load that THOR has for this night. Part of the bombs must therefore have fallen outside the city or were not counted. The sources name works and installations but no streets. They do not name bomb types, fuzes or duds.",
+ "disagreements": [
+  "Number: 63 aircraft in THOR, 37 in the Mannheim list, 20 to 30 in a German record quoted there.",
+  "Load: 110 t in THOR, 71 short tons in the Mannheim list.",
+  "THOR has high explosive only; the German record also counts 50 incendiary bombs."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1942-02-11-4000",
+   "supports": "63 aircraft on the city area, 110 t"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim (list by Mull & Partner, 2012)",
+   "origin": "Mannheim attack list (Mull & Partner, from several German and Allied sources)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "page": "annex, attack list",
+   "supports": "37 aircraft; German bomb counts, Lanz works, railway, harbour, flak position; hits at I.G. Farben in Ludwigshafen",
+   "claims": {
+    "date": "1942-02-11",
+    "place": "Mannheim",
+    "force": "RAF",
+    "aircraftCount": 37,
+    "tons": 71,
+    "target": "city area"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bombing of Mannheim in World War II",
+   "publisher": "Wikipedia",
+   "origin": "The Times, 13 February 1942, as cited by Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Mannheim_in_World_War_II",
+   "supports": "raid of 11 February 1942",
+   "claims": {
+    "date": "1942-02-11",
+    "place": "Mannheim",
+    "force": "RAF"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the German records in the regional attack list agree on night and city.",
+ "searched": [
+  "Bomber Command 11/12 February 1942 Mannheim 49 aircraft raid Wellingtons Hampdens",
+  "Mannheim Luftbildauswertung Kampfmittelvorerkundung Spinelli Barracks Angriffsliste Mannheim 1941 1942 Luftangriffe Liste"
+ ],
+ "researched": "2026-12-29"
+}

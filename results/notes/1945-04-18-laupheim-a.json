@@ -1,0 +1,75 @@
+{
+ "eventIds": [
+  "thor-1945-04-18-11426"
+ ],
+ "date": "1945-04-18",
+ "place": "Laupheim airfield",
+ "short": "On 18 April 1945 B-26s attacked the airfield at Laupheim with 110 t of fragmentation bombs, according to THOR. An article on the base also has attacks on 18 and 19 April, with one soldier killed, and a heavy one by French bombers on 20 April.",
+ "long": "THOR has B-26s on the airfield at Laupheim with 110 t of fragmentation bombs and no number of aircraft [1]. The Wikipedia article on the air base says that it was attacked on 18 and 19 April 1945 and that one soldier was killed. On the following day French bombers with escort destroyed or badly damaged all aircraft on the field; French troops arrived on 23 April [3]. The article names no aircraft type for 18 April, and the passage could not be followed to its own source.\n\nThe list of the 320th Bombardment Group, one of the B-26 groups in the south-west, does not have Laupheim. On 18 April it sent 63 aircraft to the landing ground at Bad Schussenried, some 30 km away [2]. THOR has no entry for Bad Schussenried in KAMI, so it is possible that THOR's entry means that field. A second group or a French unit at Laupheim is just as possible. The sources opened do not decide this.\n\nFor ordnance the type matters: THOR names fragmentation bombs only, no large high-explosive bombs. The other attacks on the airfield used other loads. No source names the exact bomb model or fuzes.",
+ "disagreements": [
+  "The 320th Bombardment Group attacked Bad Schussenried landing ground on this day; THOR has only Laupheim."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 48.2203,
+   "lon": 9.91,
+   "precision": "site",
+   "why": "Coordinates of the airfield, which THOR names as the target.",
+   "sources": [
+    1,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-18-11426",
+   "supports": "B-26s on the airfield, 110 t of fragmentation bombs"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "B-26 320th Bomb Group 1945 Missions",
+   "publisher": "320th B.G. Reunion Association",
+   "origin": "mission records of the 320th Bombardment Group",
+   "url": "https://www.320thbg.org/1945_missions.html",
+   "supports": "63 aircraft on Bad Schussenried landing ground; Laupheim not in the list",
+   "claims": {
+    "date": "1945-04-18",
+    "place": "Bad Schussenried",
+    "force": "320th Bombardment Group",
+    "aircraftCount": 63,
+    "target": "landing ground"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Laupheim Air Base",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Laupheim_Air_Base",
+   "supports": "attacks on 18, 19 and 20 April 1945, coordinates",
+   "claims": {
+    "date": "1945-04-18",
+    "place": "Laupheim",
+    "lat": 48.2203,
+    "lon": 9.91,
+    "target": "airfield"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "THOR has day, place and load; the only support is an article without a source for the passage.",
+ "searched": [
+  "Laupheim Fliegerhorst Luftangriff 18. April 1945 B-26 Splitterbomben Ehingen Tanklager Donau",
+  "42nd Bomb Wing B-26 17th Bomb Group 18 April 1945 Ehingen oil storage Laupheim airdrome fragmentation bombs"
+ ],
+ "researched": "2026-12-29"
+}

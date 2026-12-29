@@ -1,0 +1,81 @@
+{
+ "eventIds": [
+  "thor-1943-12-01-5486"
+ ],
+ "date": "1943-12-01",
+ "place": "Ludwigshafen (doubtful)",
+ "short": "This attack on Ludwigshafen on 1 December 1943 is doubtful. The Eighth Air Force was sent to Leverkusen and Solingen on this day and bombed Solingen. The attack list for the Mannheim region, which covers Ludwigshafen, has nothing for this date.",
+ "long": "THOR has B-17s on the city area of Ludwigshafen with 114 t of high explosive and no number of aircraft [1]. The other sources speak against it.\n\nThe US chronology has one bomber mission on this day, number 145, with Solingen as the target: 206 B-17s, 69 B-24s and 5 B-17s with radar bombed there between 11:59 and 12:12 [2]. The American Air Museum's page explains that Leverkusen was the first target of the 1st Bomb Division, that cloud hid it and that the division turned to Solingen, with about 530 tons from the B-17s and 172 tons from the B-24s. Ludwigshafen is not on the page [3].\n\nThe attack list for the Mannheim region, which also covers Ludwigshafen, goes from the raid of 18 November straight to that of 20 December [4].\n\nA mix-up of Ludwigshafen with Leverkusen in the data is possible, because both names begin alike and both cities had I.G. Farben works. No source says so. Unless a unit record turns up, this event should not be used as evidence of bombs in Ludwigshafen. The city was attacked on many other days, so this does not lower its general risk.",
+ "disagreements": [
+  "Place: Ludwigshafen in THOR, Solingen in the US chronology and the museum's mission page.",
+  "The regional attack list has no attack on this date."
+ ],
+ "suggestions": [
+  {
+   "field": "summary",
+   "to": "Doubtful: THOR has B-17s with 114 t on Ludwigshafen, but the Eighth Air Force's only bomber mission of this day bombed Solingen after cloud hid Leverkusen.",
+   "why": "Three sources have no attack on Ludwigshafen on this day.",
+   "sources": [
+    2,
+    3,
+    4
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1943-12-01-5486",
+   "supports": "B-17s on the city area of Ludwigshafen, 114 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force chronology, KAMI document",
+   "origin": "USAAF chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 346",
+   "page": "346",
+   "supports": "mission 145, all bombers on Solingen"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "VIII Bomber Command mission 145",
+   "publisher": "American Air Museum in Britain",
+   "origin": "Eighth Air Force mission database of the American Air Museum",
+   "url": "https://americanairmuseum.com/mission/1543",
+   "supports": "Leverkusen as first target hidden by cloud, Solingen bombed; Ludwigshafen not listed",
+   "claims": {
+    "date": "1943-12-01",
+    "place": "Solingen",
+    "force": "VIII Bomber Command",
+    "aircraft": "B-17, B-24",
+    "tons": 702.45
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim (list by Mull & Partner, 2012)",
+   "origin": "Mannheim attack list (Mull & Partner, from several German and Allied sources)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "page": "annex, attack list",
+   "supports": "no line between 18 November and 20 December 1943",
+   "claims": {
+    "place": "Mannheim region with Ludwigshafen"
+   }
+  }
+ ],
+ "rating": "disputed",
+ "why": "THOR stands alone against the chronology, the museum's mission page and the regional attack list.",
+ "searched": [
+  "Eighth Air Force 1 December 1943 Solingen Leverkusen B-17 mission target bombed Ludwigshafen OR Leverkusen bomb group"
+ ],
+ "researched": "2026-12-29"
+}
