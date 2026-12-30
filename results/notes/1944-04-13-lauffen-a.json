@@ -1,0 +1,99 @@
+{
+ "eventIds": [
+  "thor-1944-04-13-6246"
+ ],
+ "date": "1944-04-13",
+ "place": "Lauffen",
+ "short": "29 B-24s bombed Lauffen am Neckar on 13 April 1944. A Wikipedia text gives 59 dead. KAMI shows the wrong place, about 100 km further south.",
+ "long": "The place is clear. The US chronology names 'Lauffen am Neckar' among the targets hit by bombers that had been sent to Bavaria that day [1]. The town's own historical guide speaks of the devastating bombing raid of 13 April 1944 [3]. THOR has 29 B-24s with 28 t of high explosive and 41 t of fragmentation bombs, but puts Lauffen far to the south [2]. A page of the 445th Bombardment Group also gives 29 B-24s for Lauffen, and the town centre as secondary target of the mission to Oberpfaffenhofen [4].\n\nWhy the town was hit is told in different ways. THOR has industry as the target [2]. An older print of the Wikipedia article says that the formation was attacked by a German fighter on its way back and jettisoned its bombs. It names Sonnenstraße, Brückenstraße, the old cemetery, the surroundings of the cement works and St Martin's church as places hit, and says that most bombs fell in fields and in the Neckar. It gives 59 dead, forced labourers among them [5]. These details come from a source that is only a lead; a local study in the Zabergäu journal could not be opened.\n\nFor ordnance two points matter: fragmentation bombs are recorded, and bombs are said to have fallen into fields and the river. No source names fuzes or duds.",
+ "disagreements": [
+  "Place: KAMI and THOR have a point in the south of Württemberg; the chronology and the town guide name Lauffen am Neckar.",
+  "Target: industry in THOR, town centre on the 445th Group's page, bombs jettisoned under fighter attack in the Wikipedia text."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 49.0744,
+   "lon": 9.1469,
+   "precision": "town",
+   "why": "The US chronology names Lauffen am Neckar and the town's guide confirms the raid (coordinates from KAMI's own place list).",
+   "sources": [
+    1,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "Center for Air Force History",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 356",
+   "page": "356",
+   "supports": "Lauffen am Neckar among the targets of 183 bombers"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-04-13-6246",
+   "supports": "29 B-24s, industry, 28 t of high explosive and 41 t of fragmentation bombs"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Historischer Stadtführer Lauffen am Neckar",
+   "publisher": "Stadt Lauffen am Neckar",
+   "origin": "Town history of Lauffen am Neckar",
+   "url": "https://www.lauffen.de/resources/20031112_historischer_stadtfuehrer.pdf",
+   "supports": "devastating bombing raid on 13 April 1944",
+   "claims": {
+    "date": "1944-04-13",
+    "place": "Lauffen am Neckar"
+   },
+   "quote": "durch den verheerenden Bombenangriff am 13. April 1944"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Mission 52, 13 April 1944",
+   "publisher": "445th Bomb Group",
+   "origin": "445th Bombardment Group mission page, citing 8th Air Force mission 301",
+   "url": "https://445bg.org/mission-52.html",
+   "supports": "Lauffen town centre as secondary target; 29 B-24s on Lauffen",
+   "claims": {
+    "date": "1944-04-13",
+    "place": "Lauffen",
+    "force": "Eighth AF",
+    "aircraft": "B-24",
+    "aircraftCount": 29,
+    "target": "city centre"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Lauffen am Neckar, town history (print of the Wikipedia article, 2007)",
+   "publisher": "ZUM Landeskunde",
+   "origin": "Wikipedia",
+   "url": "https://www.zum.de/Faecher/G/BW/Landeskunde/schwaben/staedte/lauffen/stadtgeschichte.pdf",
+   "supports": "bombs jettisoned after a fighter attack, places hit, 59 dead",
+   "claims": {
+    "date": "1944-04-13",
+    "place": "Lauffen am Neckar"
+   },
+   "quote": "59 Menschen, darunter auch Zwangsarbeiter, kamen ums Leben"
+  }
+ ],
+ "rating": "strong",
+ "why": "The US chronology, THOR and the town's own guide agree on the day, and two of them name Lauffen am Neckar.",
+ "searched": [
+  "Lauffen am Neckar Luftangriff 13. April 1944 Bomben",
+  "American Air Museum mission 301 13 April 1944 Lauffen"
+ ],
+ "researched": "2026-12-30"
+}

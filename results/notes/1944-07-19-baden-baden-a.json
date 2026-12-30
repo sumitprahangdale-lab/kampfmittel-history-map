@@ -1,0 +1,69 @@
+{
+ "eventIds": [
+  "thor-1944-07-19-6776"
+ ],
+ "date": "1944-07-19",
+ "place": "Baden Baden",
+ "short": "B-24s bombed Baden-Baden as a target of opportunity on 19 July 1944. The American Air Museum gives 22.5 tons, about a third of THOR's figure. Local lists of raids do not mention it.",
+ "long": "The attack is in two US records. THOR has 27 B-24s with 69 t of high explosive on the city area [2]. The American Air Museum lists Baden-Baden for mission 482 as a target of opportunity with 22.5 tons [3]. The US chronology describes the same mission to western and south-western Germany, with more than 1,000 bombers over many targets, but names no town [1].\n\nTHOR's load is about three times that of the museum. KAMI has found the same factor in several other THOR entries of 1944, so THOR probably counted the attack three times. In that case about 9 aircraft took part. This is a calculation, not a figure from a source. THOR also names the Ninth Air Force, while the mission belonged to the Eighth.\n\nAn encyclopedia article on the bombing of Baden-Baden lists raids on 11 March 1943, 17 and 30 December 1944 and 2 January 1945, but none in July 1944 [4]. The damage was perhaps small, or the bombs fell outside the town. A river dam was another target of the mission, and THOR has a dam at Forbach in the hills to the south-east.\n\nThe point in the middle of the town is not confirmed as a place of impact. No source names bomb types or fuzes.",
+ "disagreements": [
+  "Load: 69 t in THOR, 22.5 tons at the American Air Museum.",
+  "Force: Ninth Air Force in THOR, Eighth Air Force in the mission list."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 807",
+   "page": "807",
+   "supports": "mission 482 to western and south-western Germany; towns not named"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-07-19-6776",
+   "supports": "27 B-24s, city area, 69 t"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "8th Air Force mission 482",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://americanairmuseum.com/mission/189?page=4",
+   "supports": "Baden-Baden, opportunistic target, 22.5 tons",
+   "claims": {
+    "date": "1944-07-19",
+    "place": "Baden-Baden",
+    "force": "Eighth AF",
+    "tons": 22.5
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bombing of Baden-Baden in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia, after Baden-Baden town histories",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Baden-Baden_in_World_War_II",
+   "supports": "list of raids without 19 July 1944",
+   "claims": {
+    "place": "Baden-Baden"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the Eighth Air Force mission list agree on day and place.",
+ "searched": [
+  "Baden-Baden Luftangriff 19. Juli 1944 Bomben Oos",
+  "B-24 bomb group 19 July 1944 Baden-Baden target of opportunity"
+ ],
+ "researched": "2026-12-30"
+}

@@ -1,0 +1,62 @@
+{
+ "eventIds": [
+  "thor-1941-08-27-3383"
+ ],
+ "date": "1941-08-27",
+ "place": "Mannheim",
+ "short": "33 Wellingtons are recorded over the city of Mannheim on the night of 27 August 1941, besides 39 aircraft on the marshalling yard. A German record counts only 15 high-explosive and 100 incendiary bombs and mentions duds.",
+ "long": "THOR has 33 Wellingtons on the city with 60 t of high explosive and 7 t of incendiaries [1]. A separate KAMI event of the same day has 39 Wellingtons and Whitleys on the marshalling yard, with 43 t and 5 t. The attack list made for the City of Mannheim adds the two together: 72 aircraft and 115 short tons, which are THOR's own figures [2].\n\nThe same list quotes a German damage record for this day: 15 high-explosive bombs at Mannheim, some of them not exploded, and 100 incendiary bombs. The number of duds is missing in the text that could be read [2]. So at least one source speaks of unexploded bombs from this raid, but does not say where they fell or whether they were removed.\n\nA press dispatch from Britain of 31 August says that Mannheim was heavily attacked on three nights of the week, without naming the nights [3].\n\nThe gap between 115 tons recorded and 15 bombs counted is large. Many bombs probably fell outside the city or were not reported. KAMI's point in the city centre is therefore only a general mark. No source opened names districts, bomb types or fuzes.",
+ "disagreements": [
+  "Effect: 115 short tons recorded for city and yard, but the German record counts 15 high-explosive and 100 incendiary bombs."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1941-08-27-3383",
+   "supports": "33 Wellingtons on the city, 60 t and 7 t"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim",
+   "origin": "Allied attack statistics and German damage reports (list for Mannheim)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "72 aircraft, 115 short tons; German record of 15 high-explosive bombs, some not exploded, and 100 incendiaries",
+   "claims": {
+    "date": "1941-08-27",
+    "place": "Mannheim",
+    "aircraftCount": 72,
+    "tons": 115,
+    "target": "marshalling yard and city area"
+   },
+   "quote": "15 Sprengbomben, davon nicht zerknallt, 100 Brandbomben"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Week of Continuous Raids, Manawatu Times, 2 September 1941, page 5",
+   "publisher": "Papers Past, National Library of New Zealand",
+   "origin": "British press dispatch, Rugby, 31 August 1941",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/MT19410902.2.68",
+   "supports": "Mannheim heavily attacked on three nights of the week before 31 August; nights not named",
+   "claims": {
+    "place": "Mannheim",
+    "force": "RAF Bomber Command"
+   },
+   "quote": "the industrial town of Mannheim was heavily attacked"
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and a German damage record quoted for the city agree on day and place.",
+ "searched": [
+  "Bomber Command August 1941 27/28 August Mannheim",
+  "mannheim.de Luftbildauswertung Spinelli Barracks Luftangriffe Liste"
+ ],
+ "researched": "2026-12-30"
+}

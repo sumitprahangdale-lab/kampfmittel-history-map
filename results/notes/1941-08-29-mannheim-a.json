@@ -1,0 +1,79 @@
+{
+ "eventIds": [
+  "thor-1941-08-29-3410",
+  "thor-1941-08-29-3411"
+ ],
+ "date": "1941-08-29",
+ "place": "Mannheim",
+ "short": "Mannheim was attacked on the night of 29 August 1941 in bad weather. THOR has 43 aircraft on city and airfield, besides 35 on the marshalling yard. A German record speaks of a light attack with few bombs.",
+ "long": "THOR splits the raid: 40 aircraft on the city with 33 t of high explosive and 17 t of incendiaries, and 3 Wellingtons on an airfield with 2 t [1]. A separate KAMI event of the same day has 35 Wellingtons on the marshalling yard. The attack list made for the City of Mannheim adds yard and city together: 75 aircraft with 98 short tons, plus one aircraft on the airfield [2]. These figures agree with THOR's for yard and city.\n\nOn the ground little was noticed. A German record quoted in the same list calls it a light attack with 20 high-explosive and 75 stick incendiary bombs [2]. A press dispatch from Britain of 31 August says that Mannheim was heavily attacked on three nights of that week, without naming them [3].\n\nA private copy of a Bomber Command diary fits this night, though its page shows no date: 94 Wellingtons, two lost, bad weather, scattered damage and one person injured. The same entry has a raid on Frankfurt [4], which THOR also has on 29 August.\n\nMost of the recorded load was therefore not found in the city. Bombs may lie widely scattered around Mannheim. No source names the airfield, bomb types beyond stick incendiaries, or fuzes.",
+ "disagreements": [
+  "Aircraft: 78 in THOR for city, airfield and yard; 76 in the city's list; 94 sent out according to the diary copy.",
+  "Effect: 98 short tons recorded, but the German record counts 20 high-explosive and 75 incendiary bombs."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1941-08-29-3411, thor-1941-08-29-3410",
+   "supports": "40 aircraft on the city, 3 on an airfield"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim",
+   "origin": "Allied attack statistics and German damage reports (list for Mannheim)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "75 aircraft on yard and city, 98 short tons, one aircraft on the airfield; German bomb count",
+   "claims": {
+    "date": "1941-08-29",
+    "place": "Mannheim",
+    "aircraftCount": 75,
+    "tons": 98,
+    "target": "marshalling yard and city area"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Week of Continuous Raids, Manawatu Times, 2 September 1941, page 5",
+   "publisher": "Papers Past, National Library of New Zealand",
+   "origin": "British press dispatch, Rugby, 31 August 1941",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/MT19410902.2.68",
+   "supports": "Mannheim heavily attacked on three nights of the week before 31 August; nights not named",
+   "claims": {
+    "place": "Mannheim",
+    "force": "RAF Bomber Command"
+   },
+   "quote": "the industrial town of Mannheim was heavily attacked"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bomber Command missions day by day, entry 0538",
+   "publisher": "Fred Vogels, Back to Normandy",
+   "origin": "Bomber Command diary, copied without naming the source",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/249440-bombercommand0538.html",
+   "supports": "94 Wellingtons, two lost, bad weather, scattered damage; date not shown",
+   "claims": {
+    "place": "Mannheim",
+    "force": "RAF Bomber Command",
+    "aircraft": "Wellington",
+    "aircraftCount": 94
+   },
+   "quote": "Bad weather prevented accurate bombing"
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and German records quoted for the city agree on day and place.",
+ "searched": [
+  "Bomber Command August 1941 Mannheim 29/30 August 94 Wellingtons",
+  "mannheim.de Luftbildauswertung Spinelli Barracks Luftangriffe Liste"
+ ],
+ "researched": "2026-12-30"
+}

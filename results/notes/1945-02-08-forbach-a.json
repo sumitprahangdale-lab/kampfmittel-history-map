@@ -1,0 +1,68 @@
+{
+ "eventIds": [
+  "thor-1945-02-08-9490"
+ ],
+ "date": "1945-02-08",
+ "place": "Forbach",
+ "short": "Only THOR has this attack: B-26s with 68 t of high explosive on a railway at Forbach. The Forbach in the Murg valley is not confirmed. The town of the same name in Lorraine lay at the front that month.",
+ "long": "THOR has B-26s on a railway target at Forbach with 68 t of high explosive and gives no number of aircraft [2]. KAMI shows the place in the Murg valley in the Black Forest.\n\nNo second source confirms it. The 320th Bombardment Group flew two missions on 8 February 1945, to Löffingen and Lahr and to Hornberg, not to Forbach; the name does not appear on its list for 1945 at all [3]. The US chronology has more than 320 medium and light bombers of the Ninth Air Force over a road junction, a marshalling yard, three defended areas and other targets, but names no place [4]. The War Department summary only says that the tactical air forces hit defended areas, communications centres and bridges from Holland to southern Alsace [1].\n\nThere is a second Forbach, in Lorraine, near Saarbrücken. The same War Department summary reports fighting by the Seventh Army in that town later in the month [1]. A railway target there, just behind the German front, would be plausible. On the other hand B-26s did attack railways in the Black Forest on this day [3]. The opened sources do not decide between the two.\n\nUntil a unit report is found, the event should not be taken as proof of bombs in the Murg valley. No source names bomb types or fuzes.",
+ "disagreements": [
+  "Place: Forbach in the Murg valley in KAMI; Forbach in Lorraine, at the front, is also possible."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Operational Summary Feb 45",
+   "publisher": "US War Department",
+   "origin": "US War Department Operational Summary",
+   "kami": "Operational Summary Feb 45, pages 83 and 268",
+   "page": "83, 268",
+   "supports": "tactical air forces on 8 February without place names; Seventh Army fighting in Forbach, Lorraine, later in February"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-08-9490",
+   "supports": "B-26s on a railway at Forbach, 68 t"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "1945 Missions",
+   "publisher": "320th Bombardment Group reunion association",
+   "origin": "320th Bombardment Group mission records",
+   "url": "https://www.320thbg.org/1945_missions.html",
+   "supports": "missions to Löffingen, Lahr and Hornberg on 8 February; Forbach not on the list for 1945",
+   "claims": {
+    "date": "1945-02-08",
+    "place": "Hornberg",
+    "force": "320th Bombardment Group",
+    "aircraft": "B-26",
+    "aircraftCount": 25,
+    "target": "railway bridge"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 489",
+   "page": "489",
+   "supports": "more than 320 medium and light bombers on 8 February, places not named"
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR names Forbach, and it is not certain which of two towns is meant.",
+ "searched": [
+  "Forbach Murgtal 8. Februar 1945 Fliegerangriff Murgtalbahn",
+  "17th Bomb Group B-26 February 1945 missions Forbach Rastatt"
+ ],
+ "researched": "2026-12-30"
+}
