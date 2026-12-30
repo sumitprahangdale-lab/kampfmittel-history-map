@@ -1,0 +1,78 @@
+{
+ "eventIds": [
+  "thor-1944-09-04-7233",
+  "carter-1944-09-04-485-28"
+ ],
+ "date": "1944-09-04",
+ "place": "Karlsruhe",
+ "short": "Two raids are mixed here. THOR has a night raid by 42 light RAF bombers on the city on 4 September 1944. The heavy US attack on the marshalling yard belongs to 5 September, where KAMI already has it.",
+ "long": "This event joins two different attacks.\n\nThe first is a night raid: THOR has 42 light aircraft of Bomber Command on the city with 63 t of high explosive [1]. No second source for it was found. A file of comments on Bomber Command night raids has no entry for this night, but it covers only some nights of the month [5]. The city chronicle does not list it either [4].\n\nThe second is the attack of the Eighth Air Force on the marshalling yard. Carter and Mueller print it under 4 September [2]. The expanded edition of the same chronology has no bomber mission of the Eighth on 4 September and gives 183 of 218 B-24s on the Karlsruhe yard as part of mission 605 on 5 September [3]. The city chronicle also has 5 September, not 4 September, in its list of daylight raids [4]. The record from Carter should therefore move to 5 September; it is a double of an event that KAMI already has.\n\nWhat remains for 4 September is the night raid alone, with high explosive according to THOR. No source says where its bombs fell, or names bomb types or fuzes.",
+ "disagreements": [
+  "Date of the US raid: 4 September in Carter and Mueller, 5 September in the expanded chronology and the city chronicle.",
+  "Force: light RAF aircraft by night in THOR, US heavy bombers by day in Carter and Mueller. These are two attacks."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-04-7233",
+   "supports": "42 light aircraft on the city, 63 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Carter & Mueller 1991, Combat Chronology 1941-45",
+   "publisher": "Center for Air Force History",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 485",
+   "page": "485",
+   "supports": "yard at Karlsruhe under the heading 4 September"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1544-1546",
+   "page": "1544-1546",
+   "supports": "no Eighth Air Force bomber mission on 4 September; mission 605 on 5 September with 183 B-24s on the yard"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "Karlsruher Stadtchronik, 1940 to 1949",
+   "publisher": "Stadt Karlsruhe",
+   "origin": "Karlsruhe city chronicle",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/epoche.php?suchstring=194",
+   "supports": "daylight raid on 5 September; no entry for 4 September",
+   "claims": {
+    "date": "1944-09-05",
+    "place": "Karlsruhe"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Bomber Command Night Raid Reports, comments",
+   "publisher": "Bomber Command Museum of Canada",
+   "origin": "Bomber Command Night Raid Reports",
+   "url": "https://bombercommandmuseumarchives.ca/nightraidreports/raidreportscomments.pdf",
+   "supports": "no entry for the night of 4 September 1944; it covers four other September nights",
+   "claims": {
+    "date": "1944-09-07"
+   }
+  }
+ ],
+ "rating": "disputed",
+ "why": "The two editions of the US chronology contradict each other on the date of the heavy raid; the night raid rests on THOR alone.",
+ "searched": [
+  "RAF Mosquito raid Karlsruhe 4/5 September 1944",
+  "Mosquito squadron 4 September 1944 Karlsruhe"
+ ],
+ "researched": "2026-12-30"
+}

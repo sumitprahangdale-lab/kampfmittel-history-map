@@ -1,0 +1,97 @@
+{
+ "eventIds": [
+  "thor-1945-02-22-9911",
+  "1945-02-22-schwenningen-villingen-schwenningen-marshalling-yard"
+ ],
+ "date": "1945-02-22",
+ "place": "Schwenningen",
+ "short": "22 B-17s bombed the marshalling yard at Schwenningen on 22 February 1945 during Operation CLARION. It was a target of opportunity. The day, target and number of aircraft are well supported; local damage is not described in any source opened.",
+ "long": "The attack is well supported. The US chronology lists the Schwenningen yard with 22 B-17s among the targets of opportunity of mission 841, whose first force had been sent against yards at Bamberg, Zwickau and Kitzingen [2]. THOR has the same 22 B-17s with 64 t of high explosive and no incendiaries [1]. The American Air Museum also lists Schwenningen as a marshalling yard [3].\n\nNeighbouring 'Villgen', surely Villingen, was hit on the same mission by 11 B-17s [2]. A study on Villingen says that its station area and power station were badly hit in raids on 19 and 22 February, with eight dead, but the pages read say nothing on Schwenningen [4]. The two towns should not be confused.\n\nThe chronology says that most attacks of the day were visual, from about 10,000 feet [2]. An article on Schwenningen station only says that it was attacked repeatedly in the war [5]. Its coordinates are the best available point for the railway target; KAMI's present point lies about 3 km away from it. No source names bomb types, fuzes or streets hit.",
+ "disagreements": [],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 48.06,
+   "lon": 8.5356,
+   "precision": "site",
+   "why": "The target was the railway yard; these are the published coordinates of Schwenningen (Neckar) station.",
+   "sources": [
+    2,
+    5
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-22-9911",
+   "supports": "22 B-17s, marshalling yard, 64 t of high explosive"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 517",
+   "page": "517",
+   "supports": "mission 841: Schwenningen yard with 22 B-17s, target of opportunity"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "8th Air Force mission 841",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://americanairmuseum.com/mission/555?page=4",
+   "supports": "Schwenningen, marshalling yards",
+   "claims": {
+    "date": "1945-02-22",
+    "place": "Schwenningen",
+    "force": "Eighth AF",
+    "aircraftCount": 22,
+    "target": "marshalling yards"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Villingen in der Nachkriegszeit (Wolfgang Heitner)",
+   "publisher": "Badische Landesbibliothek, Regionalia",
+   "origin": "Local study by Wolfgang Heitner",
+   "url": "https://regionalia.blb-karlsruhe.de/files/17262/BLB_Heitner_Villingen_Nachkriegszeit.pdf",
+   "supports": "raids on neighbouring Villingen on 19 and 22 February, eight dead",
+   "claims": {
+    "date": "1945-02-22",
+    "place": "Villingen",
+    "target": "station area and electricity works"
+   },
+   "page": "82"
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Schwenningen (Neckar) station",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Schwenningen_(Neckar)_station",
+   "supports": "coordinates of the station; repeated air raids, no dates",
+   "claims": {
+    "place": "Schwenningen station",
+    "lat": 48.06,
+    "lon": 8.5356
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the US chronology agree on day, target and number of aircraft.",
+ "searched": [
+  "Schwenningen Luftangriff 22. Februar 1945 Bahnhof",
+  "B-17 mission 22 February 1945 Schwenningen marshalling yard Clarion"
+ ],
+ "researched": "2026-12-30"
+}

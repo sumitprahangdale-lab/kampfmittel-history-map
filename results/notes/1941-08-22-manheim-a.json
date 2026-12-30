@@ -1,0 +1,65 @@
+{
+ "eventIds": [
+  "thor-1941-08-22-3357"
+ ],
+ "date": "1941-08-22",
+ "place": "Manheim",
+ "short": "67 aircraft are recorded against the marshalling yard, 78 against Mannheim in all, on the night of 22 August 1941. German reports counted only a few bombs in the city. Others fell at Heddesheim and Mannheim-Rheinau.",
+ "long": "THOR splits the raid: 67 aircraft on the marshalling yard with 75 t of high explosive and 7 t of incendiaries, and 11 on the city [1]. An attack list made for the City of Mannheim gives 78 aircraft and 102 short tons for yard and city together, which is the sum of the THOR entries [2]. A page on a lost Hampden has 97 aircraft sent out, 41 Hampdens and 56 Wellingtons, against three targets in Mannheim [3].\n\nVery little hit the target. According to that page, German reports counted six high-explosive bombs in the city, one badly damaged house and one injured air raid worker [3]. The list for the city quotes German damage records for the same day: one bomb on the road in front of the Giulini alumina works; six high-explosive and 50 incendiary bombs at Heddesheim, with two large fires; four high-explosive bombs at Mannheim-Rheinau, where points and lines in the outer station were destroyed [2].\n\nFor ordnance work this matters more than the recorded target. Most of the load of this night is not accounted for in the city and must lie elsewhere, partly in the villages around it. The Hampden that was lost came down near Plankstadt, about ten kilometres south-east of Mannheim [3]. No source names bomb types or fuzes.\n\nThe page numbers of the list could not be read, and its figures come from an extract of a long document.",
+ "disagreements": [
+  "Aircraft: 67 plus 11 in THOR, 78 in the city's list, 97 sent out according to Aircrew Remembered.",
+  "Effect: 102 short tons recorded, but German reports count only a few bombs in the city."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1941-08-22-3357",
+   "supports": "67 aircraft on the marshalling yard; a second entry has 11 on the city"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim",
+   "origin": "Allied attack statistics and German damage reports (list for Mannheim)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "78 aircraft, 102 short tons; German damage records for Heddesheim, Rheinau and the Giulini works",
+   "claims": {
+    "date": "1941-08-22",
+    "place": "Mannheim",
+    "aircraftCount": 78,
+    "tons": 102,
+    "target": "marshalling yard and city area"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "P/O Allan McGruer, Hampden AE220",
+   "publisher": "Aircrew Remembered",
+   "origin": "Aircrew Remembered research page",
+   "url": "https://aircrewremembered.com/mcgruer-allan.html",
+   "supports": "41 Hampdens and 56 Wellingtons; one loss near Plankstadt; few bombs on the city",
+   "claims": {
+    "date": "1941-08-22",
+    "place": "Mannheim",
+    "force": "RAF Bomber Command",
+    "aircraft": "Hampden/Wellington",
+    "aircraftCount": 97
+   },
+   "quote": "only six high explosive bombs fell on the city"
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and German damage records quoted for the city agree on day and place.",
+ "searched": [
+  "Bomber Command August 1941 22/23 August Mannheim",
+  "mannheim.de Luftbildauswertung Spinelli Barracks Luftangriffe Liste"
+ ],
+ "researched": "2026-12-30"
+}

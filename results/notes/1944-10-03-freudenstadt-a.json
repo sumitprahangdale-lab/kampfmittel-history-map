@@ -1,0 +1,54 @@
+{
+ "eventIds": [
+  "thor-1944-10-03-7602"
+ ],
+ "date": "1944-10-03",
+ "place": "Freudenstadt",
+ "short": "Only THOR has this attack: 33 B-17s with 81 t of high explosive on an unidentified target at Freudenstadt. The detailed lists of the Eighth Air Force for 3 October 1944 do not name the town. The event is not confirmed.",
+ "long": "THOR gives 33 B-17s and 81 t of high explosive, and marks the target as unidentified [2]. It names the First Tactical Air Force, but also does so for Gaggenau on the same day, a raid that the chronology gives to the Eighth.\n\nThe US chronology describes mission 662 of the Eighth Air Force in detail. The B-17s went to Giebelstadt, Nuremberg, Ludwigshafen, Ulm, Oettingen, Wesseling and Cologne. Freudenstadt is not named; 24 B-17s of the first force hit 'other' targets [1]. The American Air Museum's page for the mission does not name the town either, but it has several entries without a place name, among them one of 26 tons and one of 25 tons [3].\n\nTHOR's figures of this day are often a multiple of those in other sources; for Speyer and Lachen it is about three times. A third of 33 aircraft and 81 t would be 11 aircraft with 27 t. That would fit one squadron among the unnamed targets. This is a calculation, not a finding.\n\nA small attack on or near Freudenstadt is therefore possible, but no German report was found. The point in KAMI is only the town. This raid should not be mixed up with the fighting in April 1945. No source names bomb types or fuzes.",
+ "disagreements": [
+  "Place: Freudenstadt appears only in THOR, not in the US chronology or the American Air Museum list.",
+  "Force: First Tactical Air Force in THOR; the B-17s of the day belonged to the Eighth Air Force in the chronology."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1443-1444",
+   "page": "1443-1444",
+   "supports": "mission 662: targets of the B-17s, Freudenstadt not named, 24 on other targets"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-10-03-7602",
+   "supports": "33 B-17s, unidentified target, 81 t"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "8th Air Force mission 662",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://www.americanairmuseum.com/mission/371?page=6",
+   "supports": "target list without Freudenstadt; entries without a name",
+   "claims": {
+    "date": "1944-10-03",
+    "force": "Eighth AF"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR names the town; two detailed lists of the mission do not.",
+ "searched": [
+  "Freudenstadt Luftangriff 3. Oktober 1944 B-17 Bomben"
+ ],
+ "researched": "2026-12-30"
+}

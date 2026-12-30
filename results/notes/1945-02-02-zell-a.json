@@ -1,0 +1,77 @@
+{
+ "eventIds": [
+  "thor-1945-02-02-9400"
+ ],
+ "date": "1945-02-02",
+ "place": "Zell",
+ "short": "B-26s set fire to a fuel depot in the forest near Zell am Harmersbach around 13:00 on 2 February 1945. KAMI shows the wrong Zell: it stands almost 40 km further north, near Bühl.",
+ "long": "The mission list of the 320th Bombardment Group names the target: 'Zell am Hamersbach Fuel Pump', mission 450, with 18 aircraft and a strike photograph [2]. 'Pump' is probably a slip for 'dump'. THOR has B-26s on a supply dump at Zell on the same day, with 36 t of high explosive and 48 t of incendiaries [1].\n\nA study of the town in the Nazi period describes the same raid from the ground. Around 13:00 low-flying aircraft set the fuel store on fire. It lay in the Alter Wald, a forest in the direction of Unterentersbach, and had been laid out in autumn 1944. One man was killed [3].\n\nKAMI's point is near Bühl. The right place is Zell am Harmersbach in the Kinzig area. The depot itself was outside the town, so bombs and incendiaries are to be expected in the forest towards Unterentersbach rather than in the streets. The exact spot of the depot is not given.\n\nTwo other events should be kept apart from this one: an air attack on a factory office in Zell on 21 February, and an ammunition store in the Schottenhöfe that German troops blew up on 19 April 1945 [3]. No source names bomb types or fuzes.",
+ "disagreements": [
+  "Place: KAMI shows Zell near Bühl; the mission list and the local study name Zell am Harmersbach.",
+  "Target: 'supply dump' in THOR, 'fuel pump' in the mission list, fuel store in the local study."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 48.35,
+   "lon": 8.0667,
+   "precision": "town",
+   "why": "Mission list and local study name Zell am Harmersbach (coordinates of the town from KAMI's own place list). The depot lay in the forest towards Unterentersbach, south of the town.",
+   "sources": [
+    2,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-02-9400",
+   "supports": "B-26s on a supply dump at Zell, 36 t and 48 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "1945 Missions",
+   "publisher": "320th Bombardment Group reunion association",
+   "origin": "320th Bombardment Group mission records",
+   "url": "https://www.320thbg.org/1945_missions.html",
+   "supports": "mission 450 on 2 February with 18 aircraft, strike photograph",
+   "claims": {
+    "date": "1945-02-02",
+    "place": "Zell am Harmersbach",
+    "force": "320th Bombardment Group",
+    "aircraft": "B-26",
+    "aircraftCount": 18,
+    "target": "fuel dump (written 'Fuel Pump')"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Die Schwarzen sind da, der Krieg ist aus! Anfang und Ende des Dritten Reiches in Zell am Harmersbach (Ulrich Spitzmüller)",
+   "publisher": "Badische Landesbibliothek, Regionalia",
+   "origin": "Local study by Ulrich Spitzmüller",
+   "url": "https://regionalia.blb-karlsruhe.de/files/18323/BLB_Spitzmueller_Zell_am_Harmersbach.pdf",
+   "supports": "fuel store in the Alter Wald set on fire, about 13:00, one dead",
+   "claims": {
+    "date": "1945-02-02",
+    "place": "Zell am Harmersbach, Alter Wald towards Unterentersbach",
+    "target": "fuel store"
+   },
+   "page": "480",
+   "quote": "Die Fliegerbomben setzen das Brennstofflager in Richtung Unterentersbach"
+  }
+ ],
+ "rating": "strong",
+ "why": "The unit's mission list, THOR and a local study agree on day, target and place.",
+ "searched": [
+  "320th Bombardment Group 1945 missions Zell am Harmersbach dump",
+  "Zell am Harmersbach 2. Februar 1945 Fliegerangriff Treibstofflager"
+ ],
+ "researched": "2026-12-30"
+}
