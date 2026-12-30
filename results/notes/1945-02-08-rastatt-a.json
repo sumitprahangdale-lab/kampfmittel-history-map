@@ -1,0 +1,56 @@
+{
+ "eventIds": [
+  "thor-1945-02-08-9504"
+ ],
+ "date": "1945-02-08",
+ "place": "Rastatt",
+ "short": "THOR has B-26s with 96 t of high explosive on a bridge at Rastatt on 8 February 1945. No other source for this raid was found. The 320th Bombardment Group attacked a railway bridge at Rastatt in January, but was elsewhere on this day.",
+ "long": "THOR is the only record that names Rastatt on this day: B-26s on a bridge, 96 tons of high explosive, no number of aircraft [2]. The tonnage is exactly the same as in THOR's entry for the bridge at Hornberg on the same day. That may be chance, or it may point to a copying error; it cannot be decided from the pages opened.\n\nThe 320th Bombardment Group flew two missions on 8 February 1945, to Löffingen and Lahr and to Hornberg, and none to Rastatt. Its list has the Rastatt railway bridge on 16 January 1945, with 46 aircraft [3]. Another group may have flown the February raid, but no list of such a group could be read. A War Department summary only confirms that the tactical air forces attacked bridges and communications from Holland to southern Alsace on this day [1].\n\nWhich bridge was meant is open. Rastatt has crossings of the Murg, and the THOR position is only the town. No source gives bomb sizes, fuzes or damage. The date should be treated with care, but a bridge at Rastatt was certainly a target of medium bombers in this winter.",
+ "disagreements": [
+  "The 320th Bombardment Group has Rastatt on 16 January 1945, not on 8 February."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Operational Summary Feb 45",
+   "publisher": "US War Department",
+   "origin": "War Department operational summaries",
+   "kami": "Operational Summary Feb 45, page 268",
+   "supports": "tactical air forces on bridges on 8 February; Rastatt not named"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-08-9504",
+   "supports": "B-26s on a bridge, 96 t of high explosive"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "1945 Missions",
+   "publisher": "320th Bomb Group Association",
+   "origin": "320th Bombardment Group mission list",
+   "url": "https://320thbg.org/1945_missions.html",
+   "supports": "no mission to Rastatt on 8 February; Rastatt railway bridge on 16 January with 46 aircraft",
+   "claims": {
+    "date": "1945-01-16",
+    "place": "Rastatt",
+    "force": "320th Bombardment Group",
+    "aircraftCount": 46,
+    "target": "railway bridge"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR names Rastatt on this day.",
+ "searched": [
+  "Rastatt Murgbrücke Eisenbahnbrücke 8. Februar 1945 Bombenangriff B-26 Marauder",
+  "17th Bomb Group B-26 February 8 1945 Rastatt railroad bridge mission"
+ ],
+ "researched": "2026-12-30"
+}

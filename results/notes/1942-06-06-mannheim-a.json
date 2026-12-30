@@ -1,0 +1,73 @@
+{
+ "eventIds": [
+  "thor-1942-06-06-4264"
+ ],
+ "date": "1942-06-06",
+ "place": "Mannheim",
+ "short": "THOR has Lancasters with 93 t of high explosive on Mannheim on 6 June 1942. The accounts found for that night name Emden as the main target, for 233 aircraft including 20 Lancasters, and no raid on Mannheim. The entry is probably an error.",
+ "long": "THOR's entry gives Lancasters on the city of Mannheim with 93 tons of high explosive, without a number of aircraft [1]. The accounts of the night of 6 to 7 June 1942 tell a different story. Bomber Command sent 233 aircraft to Emden: Wellingtons, Stirlings, Halifaxes, 20 Lancasters, Hampdens and Manchesters. Nine were lost, about 300 houses were destroyed and 17 people killed. Apart from this they list only small intruder flights to airfields [3][4]. Mannheim is not mentioned.\n\nThe attack list in a report for the city of Mannheim also has, as far as it could be read, no raid in June 1942; it goes from 19 May to 25 July [2]. The end of that document was not read, so this is not proof.\n\nTHOR itself has an entry for Emden on this day with only 10 aircraft and 25 tons, far too little for such a raid. It is therefore possible that the 93 tons belong to Emden and were filed under the wrong city. That is a conclusion from the numbers; no source says it.\n\nThe two accounts of the Emden raid are private or popular pages that seem to go back to the same history of Bomber Command, so they count as one lead. Still, no source supports Mannheim. The event should not be used as evidence of bombs in Mannheim until an original record is seen.",
+ "disagreements": [
+  "Place: THOR Mannheim; the accounts of the night name Emden.",
+  "The Mannheim attack list shows no raid in June 1942 in the part that was read."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1942-06-06-4264, thor-1942-06-06-4263",
+   "supports": "Lancasters on Mannheim, 93 t; a separate small entry for Emden"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftbildauswertung und Kampfmittelvorerkundung Spinelli Barracks",
+   "publisher": "Stadt Mannheim",
+   "origin": "Attack list in the Spinelli report (figures match THOR)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "no raid in June 1942 in the part that was read",
+   "claims": {
+    "place": "Mannheim"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bomber Command report, 6/7 June 1942",
+   "publisher": "Back to Normandy",
+   "origin": "Bomber Command campaign diary",
+   "url": "https://backtonormandy.org/the-history/air-force-operations/airplanes-allies-and-axis-lost/stirling/43737-RAF25999.html",
+   "supports": "233 aircraft to Emden, losses and damage; no Mannheim",
+   "claims": {
+    "date": "1942-06-06",
+    "place": "Emden",
+    "force": "RAF Bomber Command",
+    "aircraftCount": 233
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Timeline of Emden",
+   "publisher": "World War II Database",
+   "origin": "Bomber Command campaign diary",
+   "url": "https://ww2db.com/event/timeline/place/Germany/Weser-Ems_Emden",
+   "supports": "raid on Emden on 6 June 1942 with 20 Lancasters",
+   "claims": {
+    "date": "1942-06-06",
+    "place": "Emden",
+    "force": "RAF",
+    "aircraftCount": 233
+   }
+  }
+ ],
+ "rating": "disputed",
+ "why": "THOR names Mannheim; the accounts of the night name Emden as the only large target.",
+ "searched": [
+  "Bomber Command campaign diary June 1942 6/7 June 1942 Emden 233 aircraft minor operations Lancasters Mannheim"
+ ],
+ "researched": "2026-12-30"
+}

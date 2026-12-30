@@ -1,0 +1,62 @@
+{
+ "eventIds": [
+  "thor-1945-02-08-9496"
+ ],
+ "date": "1945-02-08",
+ "place": "Hornberg",
+ "short": "On 8 February 1945 B-26s bombed the railway bridge at Hornberg in the Black Forest. The 320th Bombardment Group lists 25 aircraft for its mission 452; THOR has 96 t of high explosive. The bridge was attacked again the next day.",
+ "long": "The mission list of the 320th Bombardment Group has the railway bridge at Hornberg as target of mission 452 on 8 February 1945, with 25 aircraft [3]. THOR has B-26s on a bridge at Hornberg on the same day with 96 tons of high explosive, but no number of aircraft [2]. If all 96 tons came from the 25 aircraft, each would have carried nearly 4 short tons, which is more than one would expect of a medium bomber. Either a second group took part or THOR's tonnage is too high; no source settles this.\n\nThe same list shows mission 453 with 31 aircraft against the same bridge on 9 February [3]. The first attack therefore probably did not put the bridge out of use, although the pages opened do not say so.\n\nTHOR and the group's list both say railway bridge or bridge, but neither says which one. Hornberg lies on the Black Forest railway and may have more than one bridge or viaduct. A War Department summary confirms heavy attacks by the tactical air forces on bridges and communications from Holland to southern Alsace that day, without naming Hornberg [1].\n\nThe group's list says a strike photograph exists. It was not opened, and it would be the best way to place the bombs. No source gives bomb sizes or fuzes.",
+ "disagreements": [],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 25,
+   "why": "Number in the group's mission list; other groups may have taken part.",
+   "sources": [
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Operational Summary Feb 45",
+   "publisher": "US War Department",
+   "origin": "War Department operational summaries",
+   "kami": "Operational Summary Feb 45, page 268",
+   "supports": "tactical air forces on bridges and communications on 8 February; Hornberg not named"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-08-9496",
+   "supports": "B-26s on a bridge, 96 t of high explosive"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "1945 Missions",
+   "publisher": "320th Bomb Group Association",
+   "origin": "320th Bombardment Group mission list",
+   "url": "https://320thbg.org/1945_missions.html",
+   "supports": "mission 452 on 8 February with 25 aircraft; mission 453 on 9 February with 31",
+   "claims": {
+    "date": "1945-02-08",
+    "place": "Hornberg",
+    "force": "320th Bombardment Group",
+    "aircraftCount": 25,
+    "target": "railway bridge"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the bomb group's own mission list agree on day, place and target.",
+ "searched": [
+  "320th Bomb Group 1945 missions February 1945 Hornberg railroad bridge Rastatt railroad bridge"
+ ],
+ "researched": "2026-12-30"
+}

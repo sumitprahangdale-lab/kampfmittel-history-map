@@ -1,0 +1,96 @@
+{
+ "eventIds": [
+  "thor-1945-03-04-10292",
+  "thor-1945-03-04-10293",
+  "carter-1945-03-04-637-71"
+ ],
+ "date": "1945-03-04",
+ "place": "Offenburg",
+ "short": "On 4 March 1945 B-24s bombed Offenburg in bad weather. The short US chronology names the marshalling yard; THOR has 14 aircraft on the yard and 12 on an unidentified target, with 31 t of high explosive and 28 t of incendiaries. No local report was found.",
+ "long": "Bad weather kept many Eighth Air Force bombers from their targets on 4 March 1945. The short edition of the US chronology names the Offenburg marshalling yard among the yards bombed [2]. THOR gives two entries: 14 B-24s on the yard with 13 tons of high explosive and 19 tons of incendiaries, and 12 B-24s on an unidentified target at Offenburg with 18 and 9 tons [1]. Together that is 26 aircraft.\n\nThe longer edition of the chronology does not list Offenburg. It says that the 274 B-24s could not reach their primary targets, names several towns bombed instead, and adds 36 aircraft on 'other' targets, using radar with some visual bombing [3]. The Offenburg aircraft may be among these. The parts of the American Air Museum entry that were read do not name Offenburg either [4].\n\nThe weather caused serious mistakes: a report of the 392nd Bombardment Group says aircraft of this force released near Zurich and on Basel [5]. The position of bombs credited to Offenburg is therefore uncertain too.\n\nThe German article on the railway repair works at Offenburg names 6 September 1943 and 27 November 1944 as the heaviest raids and does not mention March 1945 [6]. No source gives bomb sizes or fuzes.",
+ "disagreements": [
+  "The longer edition of the US chronology does not name Offenburg, the shorter one does.",
+  "THOR has two targets, the yard and an unidentified one."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-04-10292, thor-1945-03-04-10293",
+   "supports": "14 B-24s on the yard, 12 on an unidentified target; 31 t and 28 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology 1941-1945 (Carter & Mueller 1991)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Carter & Mueller 1991, Combat Chronology 1941-45, page 637",
+   "supports": "Offenburg marshalling yard among the targets"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1086",
+   "supports": "274 B-24s, primaries not reached, 36 on other targets; Offenburg not named"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force 863, 4 March 1945",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission entry",
+   "url": "https://www.americanairmuseum.com/mission/577?page=0",
+   "supports": "target list without Offenburg",
+   "claims": {
+    "date": "1945-03-04",
+    "force": "Eighth AF"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Mission #251, 4 March 1945",
+   "publisher": "392nd Bomb Group Memorial Association",
+   "origin": "392nd Bombardment Group records",
+   "url": "https://www.b24.net/MM030445.htm",
+   "supports": "aircraft of the force bombed near Zurich and Basel by mistake",
+   "claims": {
+    "date": "1945-03-04",
+    "place": "Pforzheim",
+    "force": "392nd Bombardment Group"
+   }
+  },
+  {
+   "n": 6,
+   "tier": "D",
+   "title": "Ausbesserungswerk Offenburg",
+   "publisher": "German Wikipedia",
+   "origin": "Wikipedia article on the works",
+   "url": "https://de.wikipedia.org/wiki/Ausbesserungswerk_Offenburg",
+   "supports": "heaviest raids on the works; March 1945 not named",
+   "claims": {
+    "place": "Offenburg",
+    "lat": 48.482068,
+    "lon": 7.953286,
+    "force": "USAAF",
+    "target": "railway repair works"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the US chronology agree on day, town and yard.",
+ "searched": [
+  "Offenburg Luftangriff 4. März 1945 Bomben Bahnhof Liberator",
+  "B-24 group 4 March 1945 Aschaffenburg recall Offenburg marshalling yard",
+  "Offenburg Rangierbahnhof Luftangriffe 1944 1945 Chronik"
+ ],
+ "researched": "2026-12-30"
+}

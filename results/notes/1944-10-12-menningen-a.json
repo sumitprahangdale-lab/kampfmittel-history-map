@@ -1,0 +1,56 @@
+{
+ "eventIds": [
+  "thor-1944-10-12-7755"
+ ],
+ "date": "1944-10-12",
+ "place": "Menningen (place doubtful)",
+ "short": "THOR has B-26s with 94 t of high explosive on a bridge at 'Menningen' on 12 October 1944. KAMI's point near Meßkirch is doubtful: the US records name only bridges west of the Rhine for that day. The true place could not be found.",
+ "long": "THOR gives a bridge at 'Menningen', attacked by B-26s with 94 tons of high explosive [1]. KAMI has placed this at a village near Meßkirch in southern Baden. The other records do not support that place. The US chronology says that almost 250 B-26s and A-20s of the Ninth Air Force bombed a camp in Lorraine, rail bridges at Grevenbroich and Ahrweiler, the towns of Langerwehe and Aldenhoven, Venray in the Netherlands, and various targets of opportunity [2]. All the named German places are in the Rhineland.\n\nA report of the 416th Bombardment Group confirms Langerwehe as a target on this morning, with smoke and haze that stopped most of its flights from bombing [3].\n\nTHOR has entries for Ahrweiler and Aldenhoven on this day but none for the rail bridge at Grevenbroich. 'Menningen' could therefore stand for that bridge, or for another place in the west. This is only a possibility; no source says it. In a different record, of 9 April 1945, KAMI's notes found that THOR's 'Menningen' meant Memmingen, but no source has medium bombers there in October 1944.\n\nUntil the place is found, this event should not be used as evidence of bombs near Meßkirch. No source gives bomb sizes or fuzes.",
+ "disagreements": [
+  "Place: THOR 'Menningen'; the US chronology names rail bridges only at Grevenbroich and Ahrweiler."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-10-12-7755",
+   "supports": "B-26s on a bridge at 'Menningen', 94 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1459",
+   "supports": "targets of the Ninth Air Force; rail bridges at Grevenbroich and Ahrweiler; Menningen not named"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Mission 155, 12 October 1944",
+   "publisher": "416th Bomb Group Archive",
+   "origin": "416th Bombardment Group records",
+   "url": "https://416th.com/missions/mission155.html",
+   "supports": "Langerwehe as target; smoke and haze",
+   "claims": {
+    "date": "1944-10-12",
+    "place": "Langerwehe",
+    "force": "416th Bombardment Group",
+    "aircraft": "A-20",
+    "aircraftCount": 41,
+    "target": "town"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR names the place, and the other records of the day point to the Rhineland.",
+ "searched": [
+  "12 October 1944 B-26 Marauder bomb group mission railroad bridge Ahrweiler Grevenbroich mission list"
+ ],
+ "researched": "2026-12-30"
+}
