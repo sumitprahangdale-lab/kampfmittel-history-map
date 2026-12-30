@@ -1,0 +1,90 @@
+{
+ "name": "Schwarzwälder Apparate-Bau-Anstalt August Schwer Söhne (SABA), Villingen",
+ "what": "Radio factory that made radio sets for tanks and field telephones for the Wehrmacht.",
+ "today": "Old works being demolished in 2021",
+ "short": "Radio factory with 1,000 workers in 1938. In 1944 it made radio sets for tanks and field telephones, with many forced labourers. A bombing raid on 19 April 1945 destroyed important parts of the works. The old buildings were being pulled down in 2021.",
+ "long": "The firm came from Triberg to Villingen after the First World War and began making radios in 1923. It had 850 workers in 1935 and 1,000 in 1938 [2]. The British guide reports 1,200 workers and radio sets for the forces, and puts the factory in the north-west of the town [1].\n\nLocal studies agree on tank radios [2][4]. One adds that ground radio sets for tanks and field telephones made up about 70 per cent of the work in 1944 [4]. About a fifth of the staff were women from abroad [2]. Forced labourers worked twelve hours a day. The prisoner-of-war camp Stalag V B lay near the works [3].\n\nBombing from February to April 1945 was aimed mainly at SABA and the railway [3]. An attack on 19 April 1945 destroyed important parts of the factory. Dismantling after the war took more [2]. The type and number of bombs are not given.\n\nThomson-Brandt bought SABA in 1980 [2]. Demolition on the site was under way in July 2021 [5].",
+ "attacks": [
+  {
+   "date": "1945-04-19",
+   "text": "A bombing raid destroyed important parts of the SABA works. Force and bombs are not named.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "positionNote": "The guide says north-western quarter of the town. The studies and the newspaper teaser opened give no street or coordinates.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 692",
+   "page": "692",
+   "supports": "Workforce, products, north-western quarter"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Die SABA – Vom Familienbetrieb zum Spielball der Konzerne (Annemarie Conradt-Mach)",
+   "publisher": "Badische Landesbibliothek, regionalia",
+   "origin": "Conradt-Mach, SABA",
+   "url": "https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/16846/file/BLB_Conradt-Mach_SABA.pdf",
+   "supports": "Workforce, tank radios, foreign workers, raid of 19 April 1945, sale",
+   "claims": {
+    "date": "1945-04-19",
+    "place": "Villingen, SABA works"
+   },
+   "page": "44-55"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Erinnerung, Verantwortung und Zukunft. Die Geschichte der Fremdarbeiter in Villingen (Wilfried Strohmeier)",
+   "publisher": "Badische Landesbibliothek, regionalia",
+   "origin": "Strohmeier, Fremdarbeiter Villingen",
+   "url": "https://regionalia.blb-karlsruhe.de/files/16567/BLB_Strohmeier_Fremdarbeiter_Villingen.pdf",
+   "supports": "Bombing aimed at SABA and railway, forced labour, camp near the works",
+   "claims": {
+    "place": "Villingen"
+   },
+   "page": "96-98"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Das Villinger Werk der Vereinigten Aluminium-Gießereien Singen-Teningen GmbH 1939–1946 (Joachim Sturm)",
+   "publisher": "Badische Landesbibliothek, regionalia",
+   "origin": "Sturm, Villinger Rüstungsunternehmen",
+   "url": "https://regionalia.blb-karlsruhe.de/files/17314/BLB_Sturm_Villingen_Ruestungsunternehmen.pdf",
+   "supports": "Tank radios and field telephones in 1944",
+   "claims": {
+    "place": "Villingen"
+   },
+   "page": "89-102"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Industriegeschichte in Trümmern: Auf Gelände des TV-Herstellers Saba läuft Abriss (2021)",
+   "publisher": "Schwäbische Zeitung",
+   "origin": "Schwäbische Zeitung 2021",
+   "url": "https://www.schwaebische.de/regional/tuttlingen/villingen-schwenningen/saba-verschwindet-stueck-fuer-stueck-133839?lid=true",
+   "supports": "Demolition on the SABA site in 2021 (teaser only)",
+   "claims": {
+    "place": "Villingen, SABA site"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "Three independent local studies agree on the war work and two on bombing of the works.",
+ "searched": [
+  "Villingen Luftangriffe 1944 1945 SABA Kienzle Apparate Kaiser-Uhren Binder Magnete Messingwerk Reichsbahnausbesserungswerk Rüstungsindustrie Zwangsarbeiter",
+  "SABA Villingen Schwarzwälder Apparate-Bau-Anstalt Werk Geschichte zerstört 1945 Luftangriff",
+  "SABA Villingen Peterzeller Straße ehemaliges SABA-Gelände Villingen"
+ ],
+ "researched": "2026-12-30"
+}

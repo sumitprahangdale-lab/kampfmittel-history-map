@@ -1,0 +1,55 @@
+{
+ "name": "Paul Hartmann AG, Verbandstofffabrik, Heidenheim",
+ "what": "Factory for cotton wool, bandages and surgical dressings, with some 800 workers in 1939.",
+ "period": "since 1867",
+ "today": "Head office of the Hartmann group is still in Heidenheim",
+ "short": "Maker of cotton wool and dressings, begun by Paul Hartmann in 1867 and making dressing cotton since 1873. The British guide gives 800 workers in 1939. The company still has its head office in Heidenheim. No raid on the works was found.",
+ "long": "Paul Hartmann bought a bleaching ground in Heidenheim in 1867 and founded a bleaching and finishing firm. From 1873 it made cotton wool for dressings, and in 1912 it became a public company [3]. The town's page also counts Hartmann among its historic industries [2].\n\nThe British guide lists cotton wool, woven bandages and surgical dressings and some 800 workers in 1939 [1]. A maker of dressings was of direct use to the medical service, but no page opened describes deliveries or forced labour.\n\nWikipedia speaks of rebuilding from 1945 after wartime destruction and of plants lost abroad. It does not say that the Heidenheim works was damaged [3]. KAMI has no raid on Heidenheim. The head office is still in the town [3].",
+ "attacks": [],
+ "positionNote": "The pages opened name only the town, without street or coordinates.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 345",
+   "page": "345",
+   "supports": "Products and workforce 1939"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Geschichte des Wirtschaftsstandorts",
+   "publisher": "Stadt Heidenheim",
+   "origin": "Stadt Heidenheim",
+   "url": "https://www.heidenheim.de/wirtschaft/wirtschaftsstandort/geschichte",
+   "supports": "Industrial history of the town; names Erhard-Waldenmaier and Hartmann",
+   "claims": {
+    "place": "Heidenheim an der Brenz"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Hartmann Gruppe",
+   "publisher": "Wikipedia (German)",
+   "origin": "Wikipedia, Hartmann Gruppe",
+   "url": "https://de.wikipedia.org/wiki/Hartmann_Gruppe",
+   "supports": "Company history, rebuilding after 1945, head office",
+   "claims": {
+    "place": "Heidenheim an der Brenz"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Company history from Wikipedia; nothing certain on the war years in Heidenheim.",
+ "searched": [
+  "Heidenheim Zwangsarbeit Rüstungsbetriebe Voith Erhard Ziegler Piltz WCM Gummi-Becker Hartmann Zweiter Weltkrieg Luftangriff",
+  "Heidenheim an der Brenz Industriegeschichte Voith WCM Hartmann Kulturdenkmal Fabrik",
+  "Paul Hartmann AG Heidenheim Geschichte Zweiter Weltkrieg Zwangsarbeiter Werk Paul-Hartmann-Straße"
+ ],
+ "researched": "2026-12-30"
+}

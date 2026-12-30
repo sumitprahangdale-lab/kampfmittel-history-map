@@ -1,0 +1,65 @@
+{
+ "name": "Reichsbahn-Werkstätten am Bahnhof Villingen",
+ "what": "Medium-sized railway workshops that repaired goods wagons, right beside the station according to the British guide.",
+ "short": "Workshops for goods wagons beside Villingen station, known from the British guide. A railway history confirms a locomotive depot, but no repair works of its own. The station yard was the target of 13 B-17s on 22 February 1945. Hits on the workshops are not recorded.",
+ "long": "The British guide of 1944 describes medium-sized workshops for goods wagons next to the railway station [1]. A history of the station by two local railway enthusiasts does not name such a works. It mentions a locomotive depot, Bw Villingen, and places the old Württemberg tracks and engine shed in the south-east of the station grounds. A depot engine went to Nuremberg for major repair [4]. The British may therefore have meant a smaller wagon workshop or the depot.\n\nTHOR lists 13 B-17s with 38 tons of high explosive on the Villingen marshalling yard on 22 February 1945 [2]. A local study says that the bombing from February to April 1945 was aimed mainly at the SABA works and the railway lines [3]. No source opened says whether the workshops were hit.",
+ "attacks": [],
+ "positionNote": "The guide puts the workshops beside the station. The station pages opened print no coordinates and do not name the workshops.",
+ "disagreements": [
+  "The guide speaks of wagon repair shops; the station history names only a locomotive depot."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 691",
+   "page": "691",
+   "supports": "Workshops for goods wagons beside the station"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-22-9923",
+   "supports": "13 B-17s, Villingen marshalling yard, 38 t"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Erinnerung, Verantwortung und Zukunft. Die Geschichte der Fremdarbeiter in Villingen (Wilfried Strohmeier)",
+   "publisher": "Badische Landesbibliothek, regionalia",
+   "origin": "Strohmeier, Fremdarbeiter Villingen",
+   "url": "https://regionalia.blb-karlsruhe.de/files/16567/BLB_Strohmeier_Fremdarbeiter_Villingen.pdf",
+   "supports": "Railway lines among the main targets, February to April 1945",
+   "claims": {
+    "place": "Villingen"
+   },
+   "page": "96-98"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Villingen als Grenzbahnhof zwischen Württemberg und Baden (Jörg-Dieter Klatt, Wolfgang Riedel)",
+   "publisher": "Badische Landesbibliothek, regionalia",
+   "origin": "Klatt/Riedel, Grenzbahnhof",
+   "url": "https://regionalia.blb-karlsruhe.de/files/16753/BLB_Klatt-Riedel_Villingen_Grenzbahnhof.pdf",
+   "supports": "Depot, old engine shed in the south-east, no repair works named",
+   "claims": {
+    "place": "Villingen station"
+   },
+   "page": "55-62"
+  }
+ ],
+ "rating": "weak",
+ "why": "The raid on the yard is sure, but the workshops themselves appear only in the British guide.",
+ "searched": [
+  "Villingen Luftangriffe 1944 1945 SABA Kienzle Apparate Kaiser-Uhren Binder Magnete Messingwerk Reichsbahnausbesserungswerk Rüstungsindustrie Zwangsarbeiter",
+  "Eisenbahnausbesserungswerk Villingen Bahnbetriebswerk Schwarzwaldbahn Wagenwerkstatt Bahnhof Villingen Geschichte Luftangriff Februar 1945"
+ ],
+ "researched": "2026-12-30"
+}

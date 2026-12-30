@@ -1,0 +1,50 @@
+{
+ "name": "Messingwerk Schwarzwald AG, Villingen",
+ "what": "Brass foundry and metal works owned by Wieland of Ulm, in the south of Villingen.",
+ "short": "Brass and non-ferrous metal works with some 300 workers before the war, owned by Wieland of Ulm. The British guide puts it in the south of the town between railway and Brigach. No other source on it could be opened.",
+ "long": "The British guide of 1944 says that Messingwerk Schwarzwald A.G. belonged to Wieland Werke A.G. of Ulm, a supplier of light alloy parts to the aircraft industry. The works cast brass and processed non-ferrous metals. It had some 300 workers before the war and stood in the south of Villingen between the railway and the river Brigach, which the guide spells Brizach [1].\n\nIt should not be mixed up with the Swiss-owned aluminium foundry in Villingen, an arms works of its own that worked there from 1939 [3].\n\nTHOR lists 13 B-17s with 38 tons of high explosive on the Villingen marshalling yard on 22 February 1945 [2]. The brass works stood beside the railway according to the guide, but no source opened says whether it was hit.",
+ "attacks": [],
+ "positionNote": "The guide gives only the south of Villingen between railway and Brigach. No page opened names a street or coordinates.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 691",
+   "page": "691",
+   "supports": "Owner, products, workforce, location"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-22-9923",
+   "supports": "13 B-17s, Villingen marshalling yard, 38 t"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Das Villinger Werk der Vereinigten Aluminium-Gießereien Singen-Teningen GmbH 1939–1946 (Joachim Sturm)",
+   "publisher": "Badische Landesbibliothek, regionalia",
+   "origin": "Sturm, Villinger Rüstungsunternehmen",
+   "url": "https://regionalia.blb-karlsruhe.de/files/17314/BLB_Sturm_Villingen_Ruestungsunternehmen.pdf",
+   "supports": "The aluminium foundry was a separate arms works in Villingen",
+   "claims": {
+    "place": "Villingen"
+   },
+   "page": "89-102"
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the wartime British guide describes the works.",
+ "searched": [
+  "Villingen Luftangriffe 1944 1945 SABA Kienzle Apparate Kaiser-Uhren Binder Magnete Messingwerk Reichsbahnausbesserungswerk Rüstungsindustrie Zwangsarbeiter",
+  "Messingwerk Schwarzwald AG Villingen Wieland-Werke Werk Villingen Lantwattenstraße Geschichte"
+ ],
+ "researched": "2026-12-30"
+}

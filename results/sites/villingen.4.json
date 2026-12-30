@@ -1,0 +1,81 @@
+{
+ "name": "Kienzle Apparate AG, Villingen",
+ "what": "Precision instrument factory that made regulators for aircraft and tanks and tachographs for the Wehrmacht.",
+ "short": "Maker of tachographs and taximeters that turned to regulators for aircraft and tanks in the war. The staff grew to 1,450 including foreign workers. The factory on the Benediktinerring escaped major damage. Dismantling followed after the war.",
+ "long": "Kienzle of Schwenningen took over the Werner clock factory in Villingen in 1913 [4]. In 1928 its successor Kienzle Apparate became an independent firm under Herbert Kienzle [2]. The Werner building of 1895 stood on the western ring road, now Benediktinerring, with a wing of 1908 along Nepomukstraße [4].\n\nThe firm won arms orders early, and its buildings were enlarged in the war. The staff rose from about 300 to 1,450, foreign workers included [2]. The air force was the main customer. The firm made regulators for aircraft and tanks, and units for submarines were still being developed at the end [3]. The British guide reports high-pressure regulators for aircraft and a device for submarines that it calls Schausender [1].\n\nThe works escaped major war damage [2]. Local rumour credits the camouflage paint and window blinds [3]. Dismantling after the war caused losses [2].",
+ "attacks": [],
+ "positionNote": "The streets are known (Benediktinerring, wing along Nepomukstraße), but no page opened prints coordinates, and the streets could not be placed on a map in this run.",
+ "disagreements": [
+  "Sale of the Werner factory to Kienzle: 1913 in Hermle and Wikipedia, 1912 in Conradt-Mach.",
+  "Workforce: about 1,000 in 1943 in the guide; 1,450 at the end of the war in Conradt-Mach."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 692",
+   "page": "692",
+   "supports": "Products and workforce in 1943"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Kienzle Apparate – Chronik eines Niedergangs (Annemarie Conradt-Mach)",
+   "publisher": "Badische Landesbibliothek, regionalia",
+   "origin": "Conradt-Mach, Kienzle Apparate",
+   "url": "https://regionalia.blb-karlsruhe.de/files/16750/BLB_Conradt-Mach_Kienzle_Apparate.pdf",
+   "supports": "Site, arms orders, workforce, no major damage, dismantling",
+   "claims": {
+    "place": "Villingen, Benediktinerring"
+   },
+   "page": "91-103"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Erinnerung, Verantwortung und Zukunft. Die Geschichte der Fremdarbeiter in Villingen (Wilfried Strohmeier)",
+   "publisher": "Badische Landesbibliothek, regionalia",
+   "origin": "Strohmeier, Fremdarbeiter Villingen",
+   "url": "https://regionalia.blb-karlsruhe.de/files/16567/BLB_Strohmeier_Fremdarbeiter_Villingen.pdf",
+   "supports": "Air force as main customer, regulators, camouflage",
+   "claims": {
+    "place": "Villingen"
+   },
+   "page": "96-98"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Der Werdegang der Werner'schen Uhrenfabrik (Lambert Hermle)",
+   "publisher": "Badische Landesbibliothek, regionalia",
+   "origin": "Hermle, Werner'sche Uhrenfabrik",
+   "url": "https://regionalia.blb-karlsruhe.de/files/16651/BLB_Hermle_Wernersche_Uhrenfabrik.pdf",
+   "supports": "Werner factory of 1895, its streets and sale to Kienzle",
+   "claims": {
+    "place": "Villingen, Benediktinerring"
+   },
+   "page": "24-27"
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Kienzle Apparate",
+   "publisher": "Wikipedia (German)",
+   "origin": "Wikipedia, Kienzle Apparate",
+   "url": "https://de.wikipedia.org/wiki/Kienzle_Apparate",
+   "supports": "Founding, regulators for aircraft engines, forced labour",
+   "claims": {
+    "place": "Villingen"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "Three local studies agree on the works; the guide fits them on aircraft regulators.",
+ "searched": [
+  "Villingen Luftangriffe 1944 1945 SABA Kienzle Apparate Kaiser-Uhren Binder Magnete Messingwerk Reichsbahnausbesserungswerk Rüstungsindustrie Zwangsarbeiter"
+ ],
+ "researched": "2026-12-30"
+}
