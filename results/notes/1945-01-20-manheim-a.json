@@ -1,0 +1,70 @@
+{
+ "eventIds": [
+  "thor-1945-01-20-9238"
+ ],
+ "date": "1945-01-20",
+ "place": "Mannheim",
+ "short": "Part of the same raid as KAMI's other record for this day: B-17s attacked the Mannheim marshalling yard and the Rhine bridge by radar. THOR books 39 aircraft with 99 t on the yard and 156 on the bridge. Where the bombs fell is not known.",
+ "long": "THOR splits the raid of 20 January 1945 into two entries: 39 B-17s with 99 tons of high explosive on the marshalling yard, filed under the misspelt name 'Manheim', and 156 on the bridge at Mannheim [1]. The US chronology describes one force: 170 of 230 B-17s hit the Mannheim marshalling yard and rail bridge, and another 21 bombed Mannheim as a target of opportunity. All targets of the day were attacked with H2X radar [2]. The two sources differ by only four aircraft in total, 195 against 191, so the 39 are not an extra raid.\n\nThe 398th Bombardment Group lists the bridge at Mannheim as its target [3]. A crew diary from this group says the aircraft brought its bombs back because the formation was not seen dropping, and calls the flak light and inaccurate [4]. The aircraft counted as attacking therefore did not all release over the city.\n\nWhat is certain is the day, the city and that the aim was railway targets. What is not certain is how many bombs went to the yard and how many to the bridge. With radar bombing the spread was probably wide. No source opened gives bomb sizes, fuzes or damage on the ground.",
+ "disagreements": [
+  "Aircraft: THOR 39 on the yard and 156 on the bridge; the chronology 170 on both together and 21 more on the city.",
+  "Target: the 398th Bombardment Group names only the bridge."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-20-9238, thor-1945-01-20-9239",
+   "supports": "39 B-17s on the yard with 99 t; 156 on the bridge"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 703",
+   "supports": "170 of 230 B-17s on yard and rail bridge, 21 more as target of opportunity, H2X radar"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "398th Combat Mission, 20 January 1945",
+   "publisher": "398th Bomb Group Memorial Association",
+   "origin": "398th Bombardment Group records",
+   "url": "https://398th.org/Missions/Dates/1945/January/MIS_450120.html",
+   "supports": "bridge at Mannheim as target",
+   "claims": {
+    "date": "1945-01-20",
+    "place": "Mannheim",
+    "force": "398th Bombardment Group",
+    "target": "bridge"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Diary, 20 January 1945, 601st Squadron",
+   "publisher": "Private page on the 398th Bomb Group",
+   "origin": "Crew diary, 398th Bombardment Group",
+   "url": "https://davejordan.powweb.com/History/Diaries/Dee/Dee_450120.html",
+   "supports": "bridge as target; bombs carried back; light flak",
+   "claims": {
+    "date": "1945-01-20",
+    "place": "Mannheim",
+    "target": "bridge"
+   },
+   "quote": "We carried the bombs back."
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the US chronology agree on day, city and target.",
+ "searched": [
+  "B-17 group mission 20 January 1945 Mannheim marshalling yard or railroad bridge Ludwigshafen PFF results"
+ ],
+ "researched": "2026-12-30"
+}

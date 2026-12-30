@@ -1,0 +1,78 @@
+{
+ "eventIds": [
+  "thor-1944-07-19-6785"
+ ],
+ "date": "1944-07-19",
+ "place": "Forbach (Murg valley)",
+ "short": "THOR has 42 B-24s with 102 t of high explosive on a dam at Forbach on 19 July 1944. The US chronology confirms that a river dam was among that day's targets, but does not name it. Which structure was meant, and what was hit, is not known.",
+ "long": "THOR records 42 B-24s attacking a dam at Forbach with 102 tons of high explosive [2]. The US chronology for the same day lists a river dam among the targets of more than 1,000 Eighth Air Force bombers in western and south-western Germany, without giving its name or place [3]. The American Air Museum repeats the river dam in its description of mission 482, but none of the target entries read there names Forbach [4].\n\nA dam target at Forbach in the Murg valley makes sense. The British guide of 1944 describes a hydro-electric scheme with two main stations, Murg and Schwarzenbach, two reservoirs, and weirs built across the rivers [1]. The best-known structure is the Schwarzenbach dam, south of the village [5]. THOR does not say whether this dam, the reservoir on the Murg or a weir was the aim, and the chronology's words 'river dam' would fit the Murg better than the side valley. This stays open.\n\nNo German account of bombs at Forbach on this day was found. The position in KAMI is the village, so the true bombing area can lie several kilometres away. No source gives bomb sizes or fuzes.",
+ "disagreements": [
+  "Place: only THOR names Forbach; the chronology and the American Air Museum speak of a river dam without a name."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "The Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, 2nd edition (1944), page 224",
+   "supports": "hydro-electric scheme at Forbach with two reservoirs and weirs; no word on attacks"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-07-19-6785",
+   "supports": "42 B-24s, dam at Forbach, 102 t"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 807",
+   "supports": "a river dam among the targets, place not named"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force 482, 19 July 1944",
+   "publisher": "American Air Museum in Britain",
+   "origin": "USAAF combat chronology",
+   "url": "https://americanairmuseum.com/mission/189?page=1",
+   "supports": "a river dam in the description; no entry for Forbach",
+   "claims": {
+    "date": "1944-07-19",
+    "force": "Eighth AF",
+    "target": "river dam (not named)"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Schwarzenbach Dam",
+   "publisher": "Structurae",
+   "origin": "Structurae database",
+   "url": "https://structurae.net/en/structures/schwarzenbach-dam",
+   "supports": "position and size of the dam; no war history",
+   "claims": {
+    "place": "Forbach",
+    "lat": 48.6547,
+    "lon": 8.3298
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "THOR names Forbach; the chronology confirms a river dam as a target that day but not the place.",
+ "searched": [
+  "Forbach Murgtal 19. Juli 1944 Bombenangriff Schwarzenbachtalsperre Murgwerk",
+  "B-24 bomb group mission 19 July 1944 Forbach hydroelectric dam",
+  "Forbach Baden 1944 Bomben auf Forbach Murgtal Kraftwerk Stauwehr"
+ ],
+ "researched": "2026-12-30"
+}

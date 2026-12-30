@@ -1,0 +1,87 @@
+{
+ "eventIds": [
+  "thor-1944-12-24-8635"
+ ],
+ "date": "1944-12-24",
+ "place": "Pforzheim",
+ "short": "On 24 December 1944 about 37 B-17s of the 486th Bombardment Group bombed the Pforzheim marshalling yard as a secondary target. The group's sheet lists 559 high-explosive bombs of 250 lb and 159 incendiary bombs of 500 lb, and calls the result poor.",
+ "long": "The US chronology has 37 B-17s on the Pforzheim marshalling yard, as a secondary target of the very large Christmas Eve operation against airfields in western Germany [2]. THOR has 36 B-17s with 63 tons of high explosive and 36 tons of incendiaries [1]. The 486th Bombardment Group's own mission sheet names the same target. The group turned to it after interference at its primary target, and bombed from 22,000 feet. The sheet appears to show 40 aircraft attacking, with 559 bombs of 250 lb general purpose and 159 incendiary bombs of 500 lb, about 110 tons in all. It rates the result as poor [3]. The American Air Museum confirms that the group should have bombed Gross Ostheim and went to the Pforzheim yard instead [4].\n\nFor a desk study two points matter. The load was mixed: many fairly small high-explosive bombs and heavy incendiary containers. And 'poor' means that much of it probably missed the yard, so bombs may lie outside the railway land. No source says where they fell. Fuzes are not named.\n\nA general article on the air war against the town calls the raid the largest of the US attacks that followed April 1944, without details [5]. No local damage report was found.",
+ "disagreements": [
+  "Aircraft: THOR 36, US chronology 37, group sheet about 40 (the table is hard to read).",
+  "Tonnage: THOR 99 t in all, group sheet about 110 tons."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-24-8635",
+   "supports": "36 B-17s, marshalling yard, 63 t and 36 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 424",
+   "supports": "37 B-17s on the Pforzheim marshalling yard, secondary target"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Flimsy 118, 24 Dec 44",
+   "publisher": "486th Bomb Group Association",
+   "origin": "486th Bombardment Group mission record",
+   "url": "https://486th.org/Mssn/M101t150/F118.htm",
+   "supports": "secondary target, bombs, height, result",
+   "claims": {
+    "date": "1944-12-24",
+    "place": "Pforzheim",
+    "force": "486th Bombardment Group",
+    "aircraftCount": 40,
+    "tons": 109.5,
+    "target": "marshalling yard"
+   },
+   "quote": "Secondary target (Pforzheim M/Y) attacked due to interference at the primary"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force 760, 24 December 1944",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission entry",
+   "url": "https://americanairmuseum.com/mission/470?page=2",
+   "supports": "486th Bombardment Group diverted from Gross Ostheim to Pforzheim",
+   "claims": {
+    "date": "1944-12-24",
+    "place": "Pforzheim",
+    "force": "Eighth AF",
+    "target": "marshalling yards"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Bombing of Pforzheim in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia article on the raids",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Pforzheim_in_World_War_II",
+   "supports": "raid of 24 December named as the largest US attack",
+   "claims": {
+    "date": "1944-12-24",
+    "place": "Pforzheim",
+    "force": "USAAF"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, the chronology and the bomb group's own sheet agree on day, place and target.",
+ "searched": [
+  "Pforzheim Luftangriff 24. Dezember 1944 Heiligabend Bomben Bahnhof Tote B-17"
+ ],
+ "researched": "2026-12-30"
+}

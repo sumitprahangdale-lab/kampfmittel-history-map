@@ -1,0 +1,92 @@
+{
+ "eventIds": [
+  "thor-1945-02-23-9983"
+ ],
+ "date": "1945-02-23",
+ "place": "Schwäbisch Hall",
+ "short": "THOR's 'Schwabisch' is Schwäbisch Hall. On 23 February 1945 B-17s bombed the marshalling yard there as a target of opportunity. The US chronology counts 24 aircraft, THOR 36 with 105 t of high explosive. KAMI's THOR point lies about 17 km too far east.",
+ "long": "On the second day of Operation Clarion the Eighth Air Force sent B-17s against marshalling yards in southern Germany. The US chronology lists Schwäbisch Hall among the targets of opportunity, hit by 24 B-17s [2]. THOR gives 36 B-17s on the marshalling yard at 'Schwabisch', with 105 tons of high explosive and no incendiaries [1]. The American Air Museum also lists Schwäbisch Hall for mission 843, described as marshalling yards [3]. So the day, the town and the kind of target are certain; the number of aircraft is not.\n\nThe THOR position is east of the town. KAMI already holds the same attack in a second record at the right place, so the two should be read as one event.\n\nAn unsourced wiki article also has 24 American bombers over the town on this day, but calls them Liberators [4]. The chronology says B-17s. The heavier loss of life it reports belongs to 25 February, not to this raid.\n\nNo local account of the damage on 23 February could be opened. No source gives bomb sizes or fuzes, or says where in the station area the bombs fell. The town has more than one station, and none of the sources says which yard was meant.",
+ "disagreements": [
+  "Aircraft: THOR 36, US chronology 24.",
+  "Type: the wiki says Liberators, the US records B-17s.",
+  "Position: KAMI's THOR point is about 17 km east of the town."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 49.1058,
+   "lon": 9.7342,
+   "precision": "town",
+   "why": "The chronology and the American Air Museum name Schwäbisch Hall. The coordinates are the town position KAMI already uses for Schwäbisch Hall.",
+   "sources": [
+    2,
+    3
+   ]
+  },
+  {
+   "field": "aircraftCount",
+   "to": 24,
+   "why": "The US chronology gives 24; THOR's 36 is not supported elsewhere.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-23-9983",
+   "supports": "36 B-17s, marshalling yard, 105 t of high explosive"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 519",
+   "supports": "24 B-17s on Schwäbisch Hall as a target of opportunity"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "8th Air Force 843, 23 February 1945",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission entry",
+   "url": "https://www.americanairmuseum.com/mission/557?page=5",
+   "supports": "Schwäbisch Hall listed as marshalling yards",
+   "claims": {
+    "date": "1945-02-23",
+    "place": "Schwäbisch Hall",
+    "force": "Eighth AF",
+    "target": "marshalling yards"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bombing of Schwäbisch Hall in World War II",
+   "publisher": "Military Wiki",
+   "origin": "Wiki article without references",
+   "url": "https://military-history.fandom.com/wiki/Bombing_of_Schw%C3%A4bisch_Hall_in_World_War_II",
+   "supports": "24 bombers on this day (lead only)",
+   "claims": {
+    "date": "1945-02-23",
+    "place": "Schwäbisch Hall",
+    "aircraft": "Liberator",
+    "aircraftCount": 24
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the US chronology agree on day, aircraft type and town.",
+ "searched": [
+  "Schwäbisch Hall 23. Februar 1945 Luftangriff Bahnhof Bomben Tote Stadtarchiv",
+  "23 February 1945 B-17 bomb group mission Schwäbisch Hall marshalling yard target of opportunity"
+ ],
+ "researched": "2026-12-30"
+}
