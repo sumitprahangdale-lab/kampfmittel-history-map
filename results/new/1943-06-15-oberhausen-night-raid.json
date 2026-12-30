@@ -1,0 +1,107 @@
+{
+ "date": "1943-06-15",
+ "place": "Oberhausen",
+ "lat": 51.4966,
+ "lon": 6.8514,
+ "locPrecision": "town",
+ "plusMinusM": 5000,
+ "confidence": 80,
+ "missionClass": "heavy",
+ "targetType": "city area",
+ "aircraftCount": 203,
+ "force": "RAF Bomber Command",
+ "summary": "197 Lancasters and 6 Oboe Mosquitoes attacked Oberhausen through cloud in the night of 14 to 15 June 1943; 267 buildings reported destroyed.",
+ "short": "In the night of 14 to 15 June 1943, 197 Lancasters led by 6 Mosquitoes bombed Oberhausen through cloud, using sky markers. Bombs fell after 01:00 on 15 June. 267 buildings were reported destroyed and 85 people killed. KAMI had no record of this raid.",
+ "long": "The records of 9 Squadron, copied in the IBCC archive, show 13 Lancasters sent to Oberhausen on the evening of 14 June 1943. One crew attacked at 01:22 from 18,000 feet and saw a huge orange explosion a minute later. The load in the log book includes a figure of 4,000, which fits a 4,000 lb bomb, together with smaller loads; the note is not explained on the page [1]. The IBCC list of the Ruhr campaign has the raid under 14 and 15 June [2].\n\nThe Canadian Warplane Heritage Museum gives 197 Lancasters led by 6 Oboe Mosquitoes. The target was under cloud, but the sky markers were accurate; 17 aircraft were lost [3]. A press dispatch of 15 June reports the raid of the past night [4]. An aircrew history page puts the bombing between 01:13 and 01:46 and passes on Oberhausen reports of 267 buildings destroyed, 584 badly damaged, 85 dead and 258 injured [5].\n\nThe date here is 15 June, the day on which the bombs fell. No source names the streets or districts hit, so the point stands for the whole town.",
+ "disagreements": [
+  "Sources that go by the evening of departure list the raid under 14 June 1943.",
+  "One page names the synthetic oil plants as the target; the others name the town."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Record of Flying Officer Kenneth Gill DFC",
+   "publisher": "IBCC Digital Archive",
+   "origin": "9 Squadron operations record (Forms 540 and 541) and log book, transcript",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/35651",
+   "supports": "aircraft sent by 9 Squadron, time and height of attack, load, explosion seen",
+   "claims": {
+    "date": "1943-06-14",
+    "place": "Oberhausen",
+    "force": "9 Squadron RAF",
+    "aircraft": "Lancaster",
+    "aircraftCount": 13
+   },
+   "quote": "Primary attacked 0122hrs 18000ft."
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "The Ruhr Campaign in detail",
+   "publisher": "IBCC Digital Archive",
+   "origin": "Middlebrook and Everitt, Bomber Command War Diaries, with IBCC research",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/omeka/the-ruhr-campaign-in-detail",
+   "supports": "raid listed under 14 and 15 June 1943",
+   "claims": {
+    "date": "1943-06-14",
+    "place": "Oberhausen",
+    "force": "RAF Bomber Command"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "49 Squadron, 15 June 1943",
+   "publisher": "Canadian Warplane Heritage Museum",
+   "origin": "Middlebrook and Everitt, Bomber Command War Diaries",
+   "url": "https://caspir.warplane.com/eventdetail/eventid/3003012381943-06-15",
+   "supports": "number of aircraft, sky marking, cloud, losses",
+   "claims": {
+    "date": "1943-06-15",
+    "place": "Oberhausen",
+    "force": "RAF Bomber Command",
+    "aircraft": "Lancaster, Mosquito",
+    "aircraftCount": 203
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Another Ruhr City",
+   "publisher": "Wairarapa Times-Age, 16 June 1943 (Papers Past)",
+   "origin": "press dispatch from London, 15 June 1943",
+   "url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/WAITA19430616.2.28",
+   "supports": "raid in the night before 15 June",
+   "claims": {
+    "place": "Oberhausen",
+    "force": "RAF",
+    "aircraft": "Lancaster"
+   },
+   "quote": "Last night it struck at Oberhausen",
+   "page": "3"
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Sgt Peter James Shearman, Lancaster W4949",
+   "publisher": "Aircrew Remembered",
+   "origin": "Aircrew Remembered, compiled from several books",
+   "url": "https://aircrewremembered.com/shearman-peter.html",
+   "supports": "bombing times and damage reported in Oberhausen",
+   "claims": {
+    "place": "Oberhausen",
+    "aircraft": "Lancaster",
+    "aircraftCount": 197,
+    "target": "synthetic oil plants"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "A squadron record, the IBCC list and a press report of the next day agree on the night and the town.",
+ "searched": [
+  "Oberhausen Luftangriffe Zweiter Weltkrieg Liste Stadtarchiv Oberhausen",
+  "Oberhausen raid 14/15 June 1943 197 Lancasters"
+ ],
+ "researched": "2026-12-30"
+}

@@ -1,0 +1,41 @@
+{
+ "date": "1942-02-02",
+ "place": "Oberhausen, old town hall on the Galgenberg",
+ "lat": 51.4966,
+ "lon": 6.8514,
+ "locPrecision": "town",
+ "plusMinusM": 4000,
+ "confidence": 55,
+ "missionClass": "other",
+ "targetType": "city",
+ "force": "unknown, presumably RAF",
+ "summary": "Bombs badly damaged the old Oberhausen town hall on the Galgenberg on 2 February 1942; it was pulled down in 1946.",
+ "short": "The city yearbook says that bombs badly hit the old town hall on the Galgenberg on 2 February 1942. The building was pulled down in 1946. The entrance of the neighbouring new town hall on Schwartzstraße was damaged too.",
+ "long": "The Oberhausen yearbook for 1984, published by the city, tells the history of the first town hall, built in 1873 and 1874 on the Galgenberg. It says that bombs hit the building badly on 2 February 1942 and that it was pulled down in 1946. An extension along Schwartzstraße survived until 1957. When the old town hall was hit, the Schwartzstraße entrance of the new town hall next to it was damaged as well [1].\n\nThis is the only source for the day. KAMI has no raid on Oberhausen or its neighbours on or next to this date, and the yearbook does not say who dropped the bombs, how many there were or of what kind. The day should therefore be checked in the city archive. The map point is the town point of KAMI, not the site of the town hall, because no page opened gives its coordinates.",
+ "disagreements": [
+  "KAMI has no bombing record for Oberhausen on or near 2 February 1942."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Oberhausen Jahrbuch 1984, article on the town hall",
+   "publisher": "City of Oberhausen",
+   "origin": "City of Oberhausen, local history of the town hall",
+   "url": "https://www.oberhausen.de/de/index/leben-in-oberhausen/jahrbuch/pdf-material/1984_oberhausen_jahrbuch.pdf",
+   "supports": "day and damage of the old town hall, damage to the new one",
+   "claims": {
+    "date": "1942-02-02",
+    "place": "Oberhausen, old town hall, Galgenberg"
+   },
+   "quote": "am 2. Februar 1942 durch Bomben schwer getroffen",
+   "page": "36, 39"
+  }
+ ],
+ "rating": "moderate",
+ "why": "One city publication names the exact day and building, but no second source confirms it.",
+ "searched": [
+  "Oberhausen Luftangriffe Zweiter Weltkrieg Liste Stadtarchiv Oberhausen"
+ ],
+ "researched": "2026-12-30"
+}

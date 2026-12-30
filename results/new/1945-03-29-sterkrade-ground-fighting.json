@@ -1,0 +1,41 @@
+{
+ "date": "1945-03-29",
+ "place": "Oberhausen-Sterkrade",
+ "lat": 51.5257,
+ "lon": 6.8514,
+ "locPrecision": "town",
+ "plusMinusM": 2500,
+ "confidence": 75,
+ "missionClass": "ground",
+ "targetType": "ground combat",
+ "force": "US Ninth Army, 79th Infantry Division and 89th Chemical Mortar Battalion",
+ "summary": "US infantry with heavy mortars entered Sterkrade at 07:00 on 29 March 1945; German artillery fire stopped one platoon in the town for the day.",
+ "short": "On 29 March 1945 US infantry and mortar crews entered Sterkrade at about 07:00. One mortar platoon was stopped by a German artillery barrage and gained only one block that day. On 1 April the roads into Sterkrade were again under heavy artillery fire.",
+ "long": "The unit history of the US 89th Chemical Mortar Battalion describes the advance from Dinslaken to the canals. Its B Company fought with the 314th Infantry. On 29 March 1945 the second platoon of the company entered Sterkrade at 07:00. The third platoon was stopped in the town by an artillery barrage and gained only one block during the day. C Company moved to Biefang and fired on a strong point with anti-aircraft guns and 88 mm guns, again at 06:00 on 30 March [1].\n\nOn 30 March the mortars covered the advance to the bank of the Rhine-Herne Canal. On 1 April the battalion staff moved into Sterkrade, while the roads were under heavy German artillery fire that night. From 1 to 5 April the companies stood between the two canals and fired on gun positions and houses [1].\n\nThe battalion used high explosive and white phosphorus shells in these days [1]. So both American mortar and German artillery ammunition is possible in the area. The history names no streets in Sterkrade.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Unit History of the 89th Chemical Mortar Battalion, chapter 5",
+   "publisher": "4point2.org, chemical mortar battalion veterans",
+   "origin": "89th Chemical Mortar Battalion, unit history",
+   "url": "https://www.4point2.org/hist-89-p2.htm",
+   "supports": "entry into Sterkrade, artillery barrage, later shelling, ammunition used",
+   "claims": {
+    "date": "1945-03-29",
+    "place": "Sterkrade",
+    "force": "89th Chemical Mortar Battalion, US Army"
+   },
+   "quote": "stopped by an artillery barrage",
+   "page": "chapter 5"
+  }
+ ],
+ "rating": "moderate",
+ "why": "One unit history gives day, hour and town; no second source was found.",
+ "searched": [
+  "79th Infantry Division Rhine-Herne Canal Hamborn Sterkrade 27 28 29 March 1945",
+  "Oberhausen März 1945 Artilleriebeschuss Einmarsch Amerikaner"
+ ],
+ "researched": "2026-12-30"
+}

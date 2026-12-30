@@ -1,0 +1,72 @@
+{
+ "date": "1944-11-01",
+ "place": "Oberhausen",
+ "lat": 51.4966,
+ "lon": 6.8514,
+ "locPrecision": "town",
+ "plusMinusM": 6000,
+ "confidence": 76,
+ "missionClass": "heavy",
+ "targetType": "city area",
+ "aircraftCount": 288,
+ "force": "RAF Bomber Command",
+ "summary": "288 aircraft bombed Oberhausen through cloud in the night of 1 to 2 November 1944; the bombing was scattered and 36 houses were destroyed.",
+ "short": "In the night of 1 to 2 November 1944, 202 Halifaxes, 74 Lancasters and 12 Mosquitoes were sent to Oberhausen. Cloud covered the target and the bombing was scattered. 36 houses were destroyed and 4 people killed. Bombs may also have fallen in neighbouring towns.",
+ "long": "The Canadian Warplane Heritage Museum, quoting the Bomber Command War Diaries, gives 288 aircraft for this raid: 202 Halifaxes, 74 Lancasters and 12 Mosquitoes. Three Halifaxes and one Lancaster were lost. In Oberhausen 36 houses were destroyed and 4 people killed [2]. The memoir of Frank Dennis of 419 Squadron has a chapter and an appendix on the operation to Oberhausen of 1 and 2 November 1944 [1]. A day by day list says that cloud covered the target, that the bombing was not concentrated and that other places in the Ruhr may have been hit [3].\n\nThis matters for the wider area: with so many aircraft and so little damage reported in Oberhausen itself, much of the load may have fallen outside the town. That is a conclusion from the reports, not a statement of a source. No source gives the tonnage, the bomb types or the districts hit.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Frank Dennis' memoir",
+   "publisher": "IBCC Digital Archive",
+   "origin": "Frank Dennis, 419 Squadron RCAF, memoir",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/47552",
+   "supports": "contents list a chapter and an appendix on the Oberhausen operation of 1/2 November 1944; the chapter itself was not read in full",
+   "claims": {
+    "date": "1944-11-01",
+    "place": "Oberhausen",
+    "force": "RAF Bomber Command"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "431 Squadron, 1 November 1944, Lancaster KB817",
+   "publisher": "Canadian Warplane Heritage Museum",
+   "origin": "Middlebrook and Everitt, Bomber Command War Diaries",
+   "url": "https://caspir.warplane.com/eventdetail/eventid/3001631031944-11-01",
+   "supports": "number of aircraft, losses, damage",
+   "claims": {
+    "date": "1944-11-01",
+    "place": "Oberhausen",
+    "force": "RAF Bomber Command",
+    "aircraft": "Halifax, Lancaster, Mosquito",
+    "aircraftCount": 288
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bomber Command missions day by day, 1612",
+   "publisher": "Back to Normandy",
+   "origin": "Middlebrook and Everitt, Bomber Command War Diaries",
+   "url": "https://www.backtonormandy.org/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250514-bombercommand1612.html",
+   "supports": "cloud, scattered bombing, other places possibly hit; the text shows no date",
+   "claims": {
+    "place": "Oberhausen",
+    "aircraft": "Halifax, Lancaster, Mosquito",
+    "aircraftCount": 288
+   },
+   "quote": "cloud-covered and the bombing was not concentrated"
+  }
+ ],
+ "rating": "moderate",
+ "why": "A memoir of a squadron member and a museum page quoting the War Diaries agree on night and town; no original record was opened.",
+ "searched": [
+  "Oberhausen Luftangriffe Zweiter Weltkrieg Liste Stadtarchiv Oberhausen",
+  "Oberhausen 1/2 November 1944 raid 288 aircraft",
+  "log book Oberhausen 1 November 1944 IBCC"
+ ],
+ "researched": "2026-12-30"
+}

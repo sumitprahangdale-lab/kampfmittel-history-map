@@ -1,0 +1,89 @@
+{
+ "date": "1944-12-04",
+ "place": "Oberhausen",
+ "lat": 51.4966,
+ "lon": 6.8514,
+ "locPrecision": "town",
+ "plusMinusM": 5000,
+ "confidence": 80,
+ "missionClass": "heavy",
+ "targetType": "railway",
+ "force": "RAF Bomber Command, 3 Group",
+ "summary": "RAF Lancasters with fighter escort attacked Oberhausen through cloud on the afternoon of 4 December 1944, aimed at the railways.",
+ "short": "On the afternoon of 4 December 1944 escorted RAF Lancasters attacked Oberhausen as part of a series of raids on the Ruhr railways. A target photograph of 75 Squadron shows cloud and smoke and notes one 4,000 lb bomb and smaller high explosive bombs.",
+ "long": "A target photograph in the IBCC archive is marked Oberhausen and 4.12.44. It was taken by 75 Squadron from Mepal and shows cloud and smoke from fires which the first wave had started. The caption gives the load of the aircraft: one 4,000 lb high capacity bomb, 500 lb bombs and other high explosive bombs in short code [1]. A navigation log and chart of Martin Catty for an operation to Oberhausen has the same date [2]. A dispatch of 4 December says that Lancasters escorted by Spitfires and Mustangs attacked Oberhausen that afternoon, the fifth big attack on the Ruhr railways within a week [3].\n\nA day by day list has an undated entry that seems to belong to this raid: 160 Lancasters of 3 Group bombing by radio aid, with 472 houses destroyed and 483 badly damaged. Its number of dead covers a larger district and not Oberhausen alone [4]. No source gives fuzes, total tonnage or the districts hit.",
+ "disagreements": [
+  "The only source with aircraft and damage figures shows no date next to its Oberhausen entry."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Oberhausen (target photograph)",
+   "publisher": "IBCC Digital Archive, Robinson collection",
+   "origin": "75 Squadron target photograph, 4 December 1944",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/46400",
+   "supports": "date, place, cloud and fires, bomb load of one aircraft",
+   "claims": {
+    "date": "1944-12-04",
+    "place": "Oberhausen",
+    "force": "75 Squadron, RAF Bomber Command"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "A",
+   "title": "Oberhausen (navigation log and chart)",
+   "publisher": "IBCC Digital Archive, Catty collection",
+   "origin": "Martin Catty, navigation log and chart",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/16205",
+   "supports": "operation to Oberhausen on this day",
+   "claims": {
+    "date": "1944-12-04",
+    "place": "Oberhausen",
+    "aircraft": "Lancaster"
+   },
+   "quote": "a chart for an operation to Oberhausen"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "War news of 6 December 1944",
+   "publisher": "Evening Post, 6 December 1944 (Papers Past)",
+   "origin": "British official wireless, Rugby, 4 December 1944",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/EP19441206.2.47",
+   "supports": "afternoon attack by escorted Lancasters on the Ruhr railways",
+   "claims": {
+    "date": "1944-12-04",
+    "place": "Oberhausen",
+    "force": "RAF",
+    "aircraft": "Lancaster",
+    "target": "railways"
+   },
+   "quote": "a concentrated attack on Oberhausen",
+   "page": "5"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bomber Command missions day by day, 1643",
+   "publisher": "Fred Vogels",
+   "origin": "day by day list, source not named",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250545-bombercommand1643.html",
+   "supports": "number of aircraft and houses destroyed; the text shows no date",
+   "claims": {
+    "place": "Oberhausen",
+    "force": "3 Group, RAF Bomber Command",
+    "aircraft": "Lancaster",
+    "aircraftCount": 160
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Two original papers from different crews and an official dispatch agree on day and town.",
+ "searched": [
+  "Oberhausen Luftangriffe Zweiter Weltkrieg Liste Stadtarchiv Oberhausen",
+  "Oberhausen 4 December 1944 raid 160 Lancasters 3 Group"
+ ],
+ "researched": "2026-12-30"
+}
