@@ -1,0 +1,74 @@
+{
+ "eventIds": [
+  "thor-1941-05-12-2556",
+  "thor-1941-05-12-2557"
+ ],
+ "date": "1941-05-12",
+ "place": "Ludwigshafen",
+ "short": "Hampdens attacked the chemical works at Ludwigshafen on the night of 12 May 1941. THOR's 50 aircraft and 54 t are exactly double the figures of another list. A local report suggests that few bombs fell on the two cities.",
+ "long": "THOR has 50 Hampdens on industry at Ludwigshafen with 54 t of high explosive and 4 t of incendiaries, and one Whitley on the city [1]. The attack list for the Mannheim region gives 25 aircraft on the chemical works at Ludwigshafen, with 27 short tons of high explosive and 2 of incendiaries [2]. THOR's figures are exactly twice these. It probably counted the raid double. THOR also carries the same load a third time under Mannheim, as an earlier KAMI note on that city shows.\n\nA private copy of a Bomber Command diary describes a night that fits, though its page shows no date: 105 aircraft, 40 of them meant for Ludwigshafen, and haze that hid the targets. The local report suggested that no more than ten aircraft bombed the two cities. Five people died. Some of the others bombed Cologne [3].\n\nA German record quoted in the list for Mannheim speaks of 20 high-explosive and 300 stick incendiary bombs, on anti-aircraft positions and other targets [2]. This is far less than the recorded load.\n\nSo the raid on Ludwigshafen is well supported, but only a small part of the load probably fell on the works. No source names fuzes or duds.",
+ "disagreements": [
+  "Aircraft: 50 in THOR, 25 in the list for Mannheim, 40 sent out according to the diary copy.",
+  "Load: 58 t in THOR, 29 short tons in the list for Mannheim."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 25,
+   "why": "The list for the Mannheim region has 25 aircraft and 29 short tons; THOR has exactly double, 50 aircraft and 58 t.",
+   "sources": [
+    1,
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1941-05-12-2557, thor-1941-05-12-2556",
+   "supports": "50 Hampdens on industry, one Whitley on the city"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim",
+   "origin": "Allied attack statistics and German damage reports (list for Mannheim)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "25 aircraft on the chemical works, 29 short tons; German bomb count",
+   "claims": {
+    "date": "1941-05-12",
+    "place": "Ludwigshafen",
+    "aircraftCount": 25,
+    "tons": 29,
+    "target": "chemical plant"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bomber Command missions day by day, entry 0434",
+   "publisher": "Fred Vogels, Back to Normandy",
+   "origin": "Bomber Command diary, copied without naming the source",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/249336-bombercommand0434.html",
+   "supports": "40 aircraft meant for Ludwigshafen, haze, at most ten bombed the two cities",
+   "claims": {
+    "place": "Ludwigshafen",
+    "force": "RAF Bomber Command",
+    "aircraftCount": 40
+   },
+   "quote": "Haze made identification of targets difficult"
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the list with German records made for Mannheim agree on day and target.",
+ "searched": [
+  "Bomber Command May 1941 Mannheim Ludwigshafen 105 aircraft",
+  "mannheim.de Luftbildauswertung Spinelli Barracks Luftangriffe Liste"
+ ],
+ "researched": "2026-12-30"
+}

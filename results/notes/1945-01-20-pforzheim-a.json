@@ -1,0 +1,56 @@
+{
+ "eventIds": [
+  "thor-1945-01-20-9240",
+  "1945-01-20-pforzheim-marshalling-yard"
+ ],
+ "date": "1945-01-20",
+ "place": "Pforzheim",
+ "short": "B-17s sent to Heilbronn bombed the marshalling yard at Pforzheim as their secondary target on 20 January 1945. Day and target are well supported. The number of aircraft is 8 in the chronology and 19 in THOR.",
+ "long": "The US chronology describes the raid as part of mission 801. Of 223 B-17s sent to the Heilbronn marshalling yard, 187 bombed there, and 8 bombed the secondary target, the marshalling yard at Pforzheim. H2X radar was used on this mission [1]. THOR has 19 B-17s on the same yard with 56 t of high explosive and no incendiaries [2]. The American Air Museum also lists the Pforzheim marshalling yards for the mission [3].\n\nThe two numbers do not agree and no source explains the gap. THOR's load of 56 t fits 19 aircraft at about 3 t each, so its entry is consistent in itself. Eight aircraft at that rate would have carried about 24 t. Both figures should be kept as a range.\n\nThe raid is easily confused with that of the next day, 21 January, when Pforzheim was a target of opportunity; KAMI has it as a separate event.\n\nBecause the bombing was done by radar, hits outside the railway area are possible. No source opened names streets, damage, dead, bomb types or fuzes. A Wikipedia article on the raids on Pforzheim could not be opened in this run.",
+ "disagreements": [
+  "Aircraft: 8 in the US chronology, 19 in THOR."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 703",
+   "page": "703",
+   "supports": "mission 801: 8 B-17s on the Pforzheim yard as secondary target, H2X radar"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-20-9240",
+   "supports": "19 B-17s, marshalling yard, 56 t"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "8th Air Force mission 801",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://www.americanairmuseum.com/mission/511?page=0",
+   "supports": "Pforzheim, marshalling yards",
+   "claims": {
+    "date": "1945-01-20",
+    "place": "Pforzheim",
+    "force": "Eighth AF",
+    "target": "marshalling yards"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The US chronology and THOR agree on day, place, aircraft type and target.",
+ "searched": [
+  "8th Air Force mission 20 January 1945 Heilbronn Pforzheim marshalling yard"
+ ],
+ "researched": "2026-12-30"
+}

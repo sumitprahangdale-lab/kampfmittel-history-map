@@ -1,0 +1,68 @@
+{
+ "eventIds": [
+  "thor-1945-04-11-11318"
+ ],
+ "date": "1945-04-11",
+ "place": "48 20 N 009 40 E",
+ "short": "The unnamed dump of 11 April 1945 was very probably the fuel dump at Geislingen, attacked by 18 B-26s of the 320th Bombardment Group. The point in KAMI is only a rounded grid position.",
+ "long": "THOR gives a dump at 48 20 N, 009 40 E, B-26s and 78 t of high explosive [1]. The mission list of the 320th Bombardment Group has two missions for this day: 542 to the 'Geislingen Fuel Dump' with 18 aircraft, and 543 to the ammunition dump Straß/Bühl with 36 aircraft [2]. An earlier KAMI note linked Straß/Bühl to THOR's second dump of the day, at 48 20 N, 010 00 E. That leaves Geislingen for this entry.\n\nThe odd positions can be explained. THOR seems to cut coordinates down to steps of 20 minutes. Geislingen an der Steige lies at about 48 37 N, 9 50 E, which becomes 48 20 N, 9 40 E. Straß becomes 48 20 N, 10 00 E in the same way. The other Geislingen, near Balingen, would become 48 00 N, 8 40 E and does not fit. This is our reasoning, not a statement of a source.\n\nThe town is therefore a far better point than the present one, which stands about 34 km to the south-west. Where the fuel dump lay is not known; it may have been in a wood or side valley outside the town. No German account of the raid was found. The list gives no strike photograph for this mission. No source names bomb types or fuzes.",
+ "disagreements": [
+  "Place: THOR's position lies about 34 km south-west of Geislingen an der Steige; it looks like a rounded grid value."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 48.6242,
+   "lon": 9.8274,
+   "precision": "town",
+   "why": "The mission list names the Geislingen fuel dump for this day, and THOR's position is that of Geislingen an der Steige cut down to steps of 20 minutes (town coordinates from KAMI's own place list). The dump itself is not located.",
+   "sources": [
+    1,
+    2
+   ]
+  },
+  {
+   "field": "aircraftCount",
+   "to": 18,
+   "why": "Mission 542 of the 320th Bombardment Group had 18 aircraft; THOR gives no number.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-11-11318",
+   "supports": "B-26s on a dump at rounded coordinates, 78 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "1945 Missions",
+   "publisher": "320th Bombardment Group reunion association",
+   "origin": "320th Bombardment Group mission records",
+   "url": "https://www.320thbg.org/1945_missions.html",
+   "supports": "mission 542, Geislingen fuel dump, 18 aircraft; mission 543, Straß/Bühl",
+   "claims": {
+    "date": "1945-04-11",
+    "place": "Geislingen",
+    "force": "320th Bombardment Group",
+    "aircraft": "B-26",
+    "aircraftCount": 18,
+    "target": "fuel dump"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The unit's list names a fuel dump on the same day, and the rounded position fits Geislingen an der Steige; the link is an inference.",
+ "searched": [
+  "320th Bombardment Group 1945 missions",
+  "Geislingen an der Steige 11. April 1945 Luftangriff B-26 Treibstofflager"
+ ],
+ "researched": "2026-12-30"
+}

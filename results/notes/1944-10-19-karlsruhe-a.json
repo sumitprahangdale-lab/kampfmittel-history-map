@@ -1,0 +1,69 @@
+{
+ "eventIds": [
+  "thor-1944-10-19-7821"
+ ],
+ "date": "1944-10-19",
+ "place": "Karlsruhe",
+ "short": "About 32 B-17s bombed Karlsruhe on 19 October 1944 as a target of opportunity, while the main force attacked Mannheim. Day and place are well supported. Whether the marshalling yard was the aim is less clear.",
+ "long": "Karlsruhe was not the main target of this day. The US chronology says that 374 B-17s of mission 683 were sent to an artillery tractor plant at Mannheim; 257 bombed Mannheim as secondary target and 32 bombed Karlsruhe as a target of opportunity. The mission used radar methods [1]. THOR has 33 B-17s with 52 t of high explosive and 28 t of incendiaries [2]. The two numbers of aircraft fit well.\n\nThe chronicle of the city lists 19 October 1944 in a series of daylight raids that began on 9 August [3]. It gives no dead or damage for this single day.\n\nThe sources differ on the target. THOR names the marshalling yard [2]. The American Air Museum calls the target at Karlsruhe an industrial complex [4]. The chronology names only the town [1]. As this was a target of opportunity on a day of radar bombing, the bombs may lie well away from the yard. That is our reading, not a statement of a source.\n\nNo source opened says which district was hit, or names bomb types or fuzes.",
+ "disagreements": [
+  "Target: marshalling yard in THOR, industrial complex at the American Air Museum, only the town in the chronology.",
+  "Aircraft: 33 in THOR, 32 in the chronology."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1471",
+   "page": "1471",
+   "supports": "mission 683: Karlsruhe with 32 B-17s, target of opportunity, radar methods"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-10-19-7821",
+   "supports": "33 B-17s, marshalling yard, 52 t and 28 t"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Karlsruher Stadtchronik, 1940 to 1949",
+   "publisher": "Stadt Karlsruhe",
+   "origin": "Karlsruhe city chronicle",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/epoche.php?suchstring=194",
+   "supports": "daylight raid on 19 October 1944, in a series from 9 August",
+   "claims": {
+    "date": "1944-10-19",
+    "place": "Karlsruhe"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission 683",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://americanairmuseum.com/mission/393?page=0",
+   "supports": "Karlsruhe, industrial complex",
+   "claims": {
+    "date": "1944-10-19",
+    "place": "Karlsruhe",
+    "force": "Eighth AF",
+    "target": "industrial complex"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The US chronology, THOR and the city chronicle agree on day and place.",
+ "searched": [
+  "American Air Museum 8th Air Force mission 683 19 October 1944 Karlsruhe"
+ ],
+ "researched": "2026-12-30"
+}

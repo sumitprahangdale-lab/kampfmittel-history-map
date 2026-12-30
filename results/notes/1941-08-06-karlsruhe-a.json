@@ -1,0 +1,60 @@
+{
+ "eventIds": [
+  "thor-1941-08-06-3193",
+  "thor-1941-08-06-3194"
+ ],
+ "date": "1941-08-06",
+ "place": "Karlsruhe",
+ "short": "THOR records 49 RAF bombers against Karlsruhe on 6 August 1941. The well-documented raid took place one night earlier, 5 to 6 August. No second source for another raid was found, so this entry is not confirmed.",
+ "long": "THOR has two entries for 6 August 1941: 15 aircraft on the city with 15 t of high explosive and 3 t of incendiaries, and 34 Hampdens on the railway workshops with 36 t and 4 t [1]. Under the same day it also has raids on Frankfurt and Mannheim, so a second night of attacks on the three cities is possible.\n\nThe other sources describe only the night before. The city chronicle has a single raid for 1941, in the night before 6 August, with 27 dead and 9 injured [2]. A Mannheim newspaper of 7 August prints the German military report of 6 August, which names Karlsruhe and Mannheim as targets of the last night, with dead and injured among the population [3]. KAMI has that raid as its own event of 5 August 1941.\n\nTwo readings remain. Either a smaller raid followed in the night of 6 to 7 August and left no mark in the chronicle, or THOR entered part of the first raid under the next day. The numbers in THOR differ from those of 5 August, which speaks rather for the first reading. The opened pages do not decide it.\n\nThe point on the railway workshops is THOR's target, not a proven place of impact. No source names bomb types or fuzes.",
+ "disagreements": [
+  "Date: 6 August in THOR; the city chronicle and the German military report have the night of 5 to 6 August and name no second raid."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1941-08-06-3194, thor-1941-08-06-3193",
+   "supports": "34 Hampdens on the railway workshops, 15 aircraft on the city"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Karlsruher Stadtchronik, 1940 to 1949",
+   "publisher": "Stadt Karlsruhe",
+   "origin": "Karlsruhe city chronicle",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/epoche.php?suchstring=194",
+   "supports": "only one raid in 1941, in the night before 6 August",
+   "claims": {
+    "date": "1941-08-05",
+    "place": "Karlsruhe"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Hakenkreuzbanner, Mannheim, 7 August 1941",
+   "publisher": "MARCHIVUM Druckschriften digital",
+   "origin": "German armed forces report of 6 August 1941",
+   "url": "https://druckschriften-digital.marchivum.de/download/pdf/85614.pdf",
+   "supports": "Karlsruhe and Mannheim attacked in the night of 5 to 6 August, dead and injured",
+   "claims": {
+    "date": "1941-08-05",
+    "place": "Karlsruhe",
+    "force": "RAF"
+   },
+   "quote": "vor allem in Karlsruhe und Mannheim"
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR has a raid on this day; the dated local sources describe the night before.",
+ "searched": [
+  "R.A.F. night raid 6/7 August 1941 Frankfurt Mannheim Karlsruhe",
+  "Karlsruher Stadtchronik 1941 Luftangriff August"
+ ],
+ "researched": "2026-12-30"
+}
