@@ -1,0 +1,61 @@
+{
+ "eventIds": [
+  "thor-1944-07-21-6875"
+ ],
+ "date": "1944-07-21",
+ "place": "Lachen (Lachen-Speyerdorf)",
+ "short": "On 21 July 1944 B-17s bombed Lachen, where the airfield of Lachen-Speyerdorf lay. The US chronology has 12 aircraft, THOR 36 with 90 t of high explosive, exactly three times as many. No local account was found.",
+ "long": "THOR has 36 B-17s on the airfield at Lachen with 90 tons of high explosive [1]. The US chronology agrees on the day, the aircraft type and the place, but counts only 12 B-17s, out of a force of 340 sent mainly against Schweinfurt [2]. THOR's figure is exactly three times higher. The same factor was found in KAMI's note on the attack of 3 October 1944 on this airfield, so THOR probably counts the aircraft, and with them the tons, three times. If so, the real load was about 30 tons. This is a conclusion from the numbers, not a statement in a source.\n\nThe American Air Museum's list for mission 486 does not show Lachen among its named targets; several entries there have no name [3].\n\nLachen was not a planned main target of the day, and the attack was small. No source opened says how well the bombs fell or gives their sizes or fuzes. The chronology says only 'Lachen', without the word airfield; the target type comes from THOR alone.",
+ "disagreements": [
+  "Aircraft: THOR 36, US chronology 12 (exactly one third)."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 12,
+   "why": "The US chronology gives 12; THOR's number is exactly three times as high, as in its entry of 3 October 1944.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-07-21-6875",
+   "supports": "36 B-17s, airfield at Lachen, 90 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 811",
+   "supports": "12 of 340 B-17s on Lachen"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "8th Air Force 486, 21 July 1944",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission entry",
+   "url": "https://americanairmuseum.com/mission/193",
+   "supports": "target list without Lachen; several unnamed entries",
+   "claims": {
+    "date": "1944-07-21",
+    "force": "Eighth AF"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the US chronology agree on day, aircraft type and place.",
+ "searched": [
+  "bomb group mission 21 July 1944 Tauberbischofsheim target of opportunity B-17 Schweinfurt Lachen airfield Speyerdorf"
+ ],
+ "researched": "2026-12-30"
+}

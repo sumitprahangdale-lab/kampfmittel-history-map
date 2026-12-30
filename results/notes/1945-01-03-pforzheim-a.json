@@ -1,0 +1,59 @@
+{
+ "eventIds": [
+  "thor-1945-01-03-8936",
+  "1945-01-03-pforzheim-marshalling-yard"
+ ],
+ "date": "1945-01-03",
+ "place": "Pforzheim",
+ "short": "On 3 January 1945, 25 B-17s bombed the Pforzheim marshalling yard as a target of opportunity. THOR and the US chronology give the same number. THOR adds 65 t of high explosive and 7 t of incendiaries. No local report was found.",
+ "long": "The two US records agree. THOR has 25 B-17s on the marshalling yard at Pforzheim, with 65 tons of high explosive and 7 tons of incendiaries [1]. The US chronology lists the yard as a target of opportunity for 25 aircraft, in a force whose main targets were communications centres near the Belgian border and yards further north [2]. KAMI's second record comes from a copy of this chronology, so it is not a separate witness [3].\n\n'Target of opportunity' means that Pforzheim was not the planned aim. The aircraft turned to it when they could not or did not bomb elsewhere. Such attacks were less well prepared, and bombs could fall well away from the yard. No source opened says how the aiming was done in this case, or what was hit.\n\nThe yard was a repeated target: KAMI has further attacks on it on 24 December 1944 and on 20 and 21 January 1945. Damage or finds near the railway can therefore not be tied to 3 January alone. The general article on the raids against Pforzheim does not mention this attack [4]. No source gives bomb sizes or fuzes.",
+ "disagreements": [],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-03-8936",
+   "supports": "25 B-17s, marshalling yard, 65 t and 7 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 669",
+   "supports": "25 aircraft on the Pforzheim yard, target of opportunity"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "USAAF Combat Operations, January 1945",
+   "publisher": "Aircrew Remembered",
+   "origin": "USAAF combat chronology",
+   "kami": "1945-01-03-pforzheim-marshalling-yard",
+   "supports": "same figures as the chronology"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bombing of Pforzheim in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia article on the raids",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Pforzheim_in_World_War_II",
+   "supports": "does not mention 3 January 1945",
+   "claims": {
+    "place": "Pforzheim"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the US chronology agree on day, place, target and number.",
+ "searched": [
+  "B-17 bomb group mission 3 January 1945 Pforzheim marshalling yard target of opportunity mission 778"
+ ],
+ "researched": "2026-12-30"
+}

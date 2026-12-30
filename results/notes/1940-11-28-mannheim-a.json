@@ -1,0 +1,51 @@
+{
+ "eventIds": [
+  "thor-1940-11-28-1772",
+  "thor-1940-11-28-1773",
+  "thor-1940-11-28-1774",
+  "thor-1940-11-28-1775",
+  "thor-1940-11-28-1776"
+ ],
+ "date": "1940-11-28",
+ "place": "Mannheim",
+ "short": "A small RAF raid on Mannheim in the night of 28 November 1940. THOR has eight aircraft with about 8 t of high explosive on five different targets, from the harbour to an engine works. An attack list for the city has seven aircraft and no damage or deaths.",
+ "long": "THOR splits this raid into five entries: single Wellingtons on a bridge, on the city and on a power station, two Hampdens on the inland port and three Hampdens on a diesel engine works. Together that is eight aircraft with about eight tons of high explosive [1]. The attack list in a report for the city of Mannheim has seven aircraft and seven short tons on this day, on the city and several other targets. It adds a note that bombs were dropped on Koblenz, Mannheim and Mainz, and records no damage and no deaths [2].\n\nThe figures of the two lists are so close that they probably go back to the same Bomber Command returns. They are therefore counted as one witness here. THOR has further aircraft on Ludwigshafen on the other bank in the same night, so this was one scattered operation against both cities.\n\nThe main point for a desk study is the uncertainty of place. Single aircraft attacked at night, each with its own target, and the city noticed no damage in the list. The bombs may have fallen in open country or in the rivers. The targets in THOR are what the crews were aiming at, not where the bombs landed. No source opened gives bomb sizes or fuzes.",
+ "disagreements": [
+  "Aircraft: THOR 8, Mannheim list 7."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-11-28-1772 to -1776",
+   "supports": "eight aircraft on five targets, about 8 t"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftbildauswertung und Kampfmittelvorerkundung Spinelli Barracks",
+   "publisher": "Stadt Mannheim",
+   "origin": "Attack list in the Spinelli report (figures match THOR)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "seven aircraft, seven short tons, no damage listed",
+   "claims": {
+    "date": "1940-11-28",
+    "place": "Mannheim",
+    "force": "RAF",
+    "aircraftCount": 7,
+    "tons": 7.0,
+    "target": "city area and others"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "THOR and the city's list agree on day and place, but probably share one origin.",
+ "searched": [
+  "Bomber Command campaign diary 28/29 November 1940 Düsseldorf Mannheim Wellington Hampden"
+ ],
+ "researched": "2026-12-30"
+}

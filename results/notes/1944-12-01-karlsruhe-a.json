@@ -1,0 +1,54 @@
+{
+ "eventIds": [
+  "thor-1944-12-01-8338"
+ ],
+ "date": "1944-12-01",
+ "place": "Karlsruhe",
+ "short": "In the night of 1 to 2 December 1944 RAF Mosquitos bombed Karlsruhe. A US War Department summary counts 78 Mosquitos over Karlsruhe and other targets; THOR has 70 light bombers with 90 t of high explosive on the city. The city chronicle does not mention the raid.",
+ "long": "The War Department's summary of the time says that 78 RAF Mosquitos attacked Karlsruhe and other targets in Germany in the night of 1 to 2 December 1944 [1]. THOR has 70 light bombers of RAF Bomber Command on the city area of Karlsruhe, with 90 tons of high explosive and no incendiaries [2]. The two fit together well: about 70 of the 78 went to Karlsruhe, the rest elsewhere.\n\nThe city's own chronicle has no entry for this night. For the weeks around it, it names the first fighter-bomber attack on 28 November and the great raid of 4 December 1944, which began in Durlach and was worst over the Weststadt and Mühlburg [3]. The heavy raid came only three days later, so the damage of 1 December may have been counted with it or been lost sight of.\n\nWhat is certain is the night, the city and the type of force. Which districts were hit is not known. A load of high explosive only, from fast aircraft at night, is consistent with a spread over the whole city area, but no source describes the pattern. Bomb sizes and fuzes are not given in the sources opened.",
+ "disagreements": [
+  "Aircraft: 78 in the summary for Karlsruhe and other targets, 70 in THOR for Karlsruhe alone.",
+  "The city chronicle has no entry for this night."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Operational Summary Dec 44",
+   "publisher": "US War Department",
+   "origin": "War Department operational summaries",
+   "kami": "Operational Summary Dec 44, page 387",
+   "supports": "78 RAF Mosquitos on Karlsruhe and other targets, night of 1 to 2 December"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-01-8338",
+   "supports": "70 light bombers, city area, 90 t"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Karlsruher Stadtchronik, 1940s",
+   "publisher": "Stadt Karlsruhe, Stadtarchiv",
+   "origin": "Karlsruhe city chronicle",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/epoche.php?suchstring=194",
+   "supports": "entries for 28 November and 4 December 1944, none for 1 December",
+   "claims": {
+    "date": "1944-12-04",
+    "place": "Karlsruhe"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "A War Department summary of the time and THOR agree on night, city and force.",
+ "searched": [
+  "Bomber Command 1/2 December 1944 81 Mosquitos Karlsruhe campaign diary",
+  "Stadtchronik Karlsruhe Dezember 1944 Luftangriff 1. Dezember 1944 Mosquito"
+ ],
+ "researched": "2026-12-30"
+}

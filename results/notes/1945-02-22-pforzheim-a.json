@@ -1,0 +1,67 @@
+{
+ "eventIds": [
+  "thor-1945-02-22-9899"
+ ],
+ "date": "1945-02-22",
+ "place": "Pforzheim",
+ "short": "THOR has 30 B-17s with 87 t of high explosive on an unidentified target at Pforzheim on 22 February 1945. The US chronology and the American Air Museum do not name Pforzheim for this day. The raid is possible but not confirmed.",
+ "long": "The 22nd of February 1945 was the first day of Operation Clarion, when thousands of Allied aircraft attacked the German railways. THOR books 30 B-17s with 87 tons of high explosive on an 'unidentified target' at Pforzheim [1].\n\nThe US chronology gives a long list of places bombed by B-17s in southern Germany on this day, among them Ansbach, Ulm, Reutlingen, Freiburg, Aalen and Donaueschingen. Pforzheim is not on it. It does have 42 aircraft on 'other' targets, and THOR's 30 could be among them [2]. The American Air Museum's list for mission 841 does not have Pforzheim either [3]. The general article on the raids against Pforzheim goes from 21 January straight to the great RAF raid of 23 February [4].\n\nThat raid, only one day later, destroyed most of the town. Any damage from 22 February was probably covered by it, and a later report could easily have mixed the two.\n\nWhat remains is a single entry whose own target field is unclear. The bombs may have fallen in the town, near it, or at a railway point in the surroundings. No source gives bomb sizes, fuzes or a place.",
+ "disagreements": [
+  "Place: THOR Pforzheim; the chronology and the American Air Museum do not list it for this day."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-22-9899",
+   "supports": "30 B-17s, unidentified target, 87 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 516",
+   "supports": "long list of B-17 targets without Pforzheim; 42 aircraft on other targets"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "8th Air Force 841, 22 February 1945",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission entry",
+   "url": "https://americanairmuseum.com/mission/555?page=1",
+   "supports": "target list without Pforzheim",
+   "claims": {
+    "date": "1945-02-22",
+    "force": "Eighth AF"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bombing of Pforzheim in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia article on the raids",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Pforzheim_in_World_War_II",
+   "supports": "no raid on 22 February; RAF raid on 23 February",
+   "claims": {
+    "date": "1945-02-23",
+    "place": "Pforzheim",
+    "force": "RAF Bomber Command",
+    "aircraftCount": 379
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR names Pforzheim, and it calls the target unidentified.",
+ "searched": [
+  "Eighth Air Force 22 February 1945 Operation Clarion B-17 Pforzheim target of opportunity mission 841"
+ ],
+ "researched": "2026-12-30"
+}

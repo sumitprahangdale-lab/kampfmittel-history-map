@@ -1,0 +1,68 @@
+{
+ "eventIds": [
+  "thor-1944-07-21-6892"
+ ],
+ "date": "1944-07-21",
+ "place": "Tauberbischofsheim",
+ "short": "THOR has 36 B-17s with 90 t of high explosive on Tauberbischofsheim on 21 July 1944. No other source names the town for this day. It lies near the route to Schweinfurt, so a small attack of opportunity is possible, but it is not confirmed.",
+ "long": "Only THOR names Tauberbischofsheim: 36 B-17s on the city area with 90 tons of high explosive [1]. The US chronology names many places hit by the 340 B-17s sent towards Schweinfurt on this day, down to small towns such as Simmern and Neckargemünd, but not Tauberbischofsheim. It has 13 aircraft on further targets of opportunity without names [2]. The American Air Museum does not show the town either, although it lists several opportunity targets without a name [3]. The 457th Bombardment Group reports that aircraft bombed Beerfelden on the way back; that shows such attacks took place in the wider region [4].\n\nTHOR's number is probably too high. Its entry for Lachen on the same day has the same figures, 36 aircraft and 90 tons, where the chronology counts only 12 aircraft. If the same error applies here, about 12 aircraft with some 30 tons would remain, which would fit the 13 unnamed ones. This is a conclusion from the numbers only.\n\nNo German account of bombs on the town in July 1944 was found. The place where the bombs fell, their sizes and fuzes are unknown. A city or district archive would be the next step.",
+ "disagreements": [
+  "Place: only THOR names Tauberbischofsheim; the chronology, which lists even small targets, does not."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-07-21-6892",
+   "supports": "36 B-17s, city area, 90 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 811",
+   "supports": "targets of the 340 B-17s; the town is not named; 13 on unnamed targets of opportunity"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "8th Air Force 486, 21 July 1944",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission entry",
+   "url": "https://americanairmuseum.com/mission/193",
+   "supports": "target list without the town; several unnamed entries",
+   "claims": {
+    "date": "1944-07-21",
+    "force": "Eighth AF"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Mission No. 93",
+   "publisher": "457th Bomb Group Association",
+   "origin": "457th Bombardment Group records",
+   "url": "https://457thbombgroupassoc.org/mission-no-93/",
+   "supports": "Beerfelden bombed as target of opportunity",
+   "claims": {
+    "date": "1944-07-21",
+    "place": "Schweinfurt",
+    "force": "457th Bombardment Group",
+    "target": "ball bearing works"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR names the town.",
+ "searched": [
+  "Tauberbischofsheim 21. Juli 1944 Bombenangriff B-17",
+  "Tauberbischofsheim Zweiter Weltkrieg Bomben 1944 Stadtgeschichte"
+ ],
+ "researched": "2026-12-30"
+}

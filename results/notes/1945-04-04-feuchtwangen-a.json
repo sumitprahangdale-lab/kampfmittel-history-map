@@ -1,0 +1,55 @@
+{
+ "eventIds": [
+  "thor-1945-04-04-11173"
+ ],
+ "date": "1945-04-04",
+ "place": "Feuchtwangen",
+ "short": "THOR has B-26s with 90 t of high explosive on a communications centre at Feuchtwangen on 4 April 1945. The US chronology does not name the town, only Crailsheim, Ellwangen and others nearby. The attack is plausible but not confirmed, and no local report was found.",
+ "long": "THOR books B-26s on a communications centre at Feuchtwangen with 90 tons of high explosive, without a number of aircraft [1]. It gives the Eighth Air Force, but B-26s belonged to the Ninth; the same slip occurs in THOR's entries for Crailsheim and Ellwangen on this day.\n\nThe US chronology says that more than 330 medium and light bombers of the Ninth Air Force attacked the Ebrach oil depot, the Crailsheim yard and barracks, a depot at Grossaspach, the town of Ellwangen, the junction at Backnang and two targets of opportunity [2]. Feuchtwangen is not named. It lies between these places, and could be one of the two unnamed targets, but nothing opened proves it.\n\nA detailed account of the year 1945 in nearby Wassertrüdingen mentions no air raid on Feuchtwangen and nothing around 4 April; it describes low-level attacks on its own railway from 8 April on [3]. As this text is about another town, its silence says little.\n\nNo town history or archive page on Feuchtwangen could be found. Where the bombs fell, their sizes and fuzes are unknown. The town or district archive would be the next step.",
+ "disagreements": [
+  "Place: only THOR names Feuchtwangen; the chronology lists other towns nearby.",
+  "Force: THOR has the Eighth Air Force, but the chronology assigns the medium bombers to the Ninth."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-04-11173",
+   "supports": "B-26s, communications centre, 90 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 97",
+   "supports": "targets of the Ninth Air Force on 4 April; Feuchtwangen not named; two unnamed targets of opportunity"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Wassertrüdingen im Jahr 1945",
+   "publisher": "Stadt Wassertrüdingen",
+   "origin": "Local history of Wassertrüdingen",
+   "url": "https://www.wassertruedingen.de/wassertruedingen-im-jahr-1945",
+   "supports": "no raid on Feuchtwangen mentioned; attacks on Wassertrüdingen from 8 April",
+   "claims": {
+    "date": "1945-04-08",
+    "place": "Wassertrüdingen",
+    "target": "railway station"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR names the town.",
+ "searched": [
+  "Feuchtwangen April 1945 Bombenangriff 4. April 1945 Marauder communications center",
+  "Feuchtwangen Kriegsende 1945 Bomben Altstadt Luftangriff Stadtgeschichte"
+ ],
+ "researched": "2026-12-30"
+}

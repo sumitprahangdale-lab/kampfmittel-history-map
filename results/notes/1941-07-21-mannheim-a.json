@@ -1,0 +1,62 @@
+{
+ "eventIds": [
+  "thor-1941-07-21-3076",
+  "thor-1941-07-21-3077"
+ ],
+ "date": "1941-07-21",
+ "place": "Mannheim",
+ "short": "RAF raid in the night of 21 to 22 July 1941, flown together with a raid on Frankfurt. THOR has 39 aircraft with 60 t of high explosive and 7 t of incendiaries. A newspaper of the time says industrial areas of Mannheim and Ludwigshafen were bombed and fires seen.",
+ "long": "THOR has 38 Halifaxes and Wellingtons on the city area of Mannheim with 56 tons of high explosive and 7 tons of incendiaries, and one Halifax on a factory with 4 tons [1]. The attack list in a report for the city of Mannheim gives 39 aircraft and 67 short tons, the same totals, and no deaths [2].\n\nAn independent account comes from the Air Ministry, printed in a New Zealand newspaper on 24 July 1941. It says that a strong force attacked industrial buildings in Frankfurt and Mannheim on Monday night, which was 21 July. The industrial areas of Mannheim and of Ludwigshafen across the Rhine were bombed, the river helped the crews to find their way, and good fires were burning [3]. Such reports were written to encourage the public, so the claim of success needs care.\n\nTHOR and the city's list have further raids on Mannheim on the following two nights. Damage and finds from this week can therefore hardly be tied to one date. The name of the factory that the single Halifax attacked is not given. No source says which districts were hit or gives bomb sizes or fuzes.",
+ "disagreements": [],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1941-07-21-3076, thor-1941-07-21-3077",
+   "supports": "39 aircraft, 60 t and 7 t"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftbildauswertung und Kampfmittelvorerkundung Spinelli Barracks",
+   "publisher": "Stadt Mannheim",
+   "origin": "Attack list in the Spinelli report (figures match THOR)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "39 aircraft, 67 short tons, no deaths",
+   "claims": {
+    "date": "1941-07-21",
+    "place": "Mannheim",
+    "force": "RAF",
+    "aircraftCount": 39,
+    "tons": 67.0,
+    "target": "city area"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Growing Power",
+   "publisher": "Manawatu Standard, 24 July 1941 (Papers Past)",
+   "origin": "Air Ministry News Service, July 1941",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/MS19410724.2.41",
+   "supports": "raid on Monday night on Frankfurt and Mannheim, fires",
+   "claims": {
+    "date": "1941-07-21",
+    "place": "Mannheim and Ludwigshafen",
+    "force": "RAF Bomber Command",
+    "target": "industrial areas"
+   },
+   "page": "7"
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and an Air Ministry report of the time agree on night and city.",
+ "searched": [
+  "21/22 July 1941 Mannheim 36 Wellingtons 8 Halifaxes campaign diary"
+ ],
+ "researched": "2026-12-30"
+}
