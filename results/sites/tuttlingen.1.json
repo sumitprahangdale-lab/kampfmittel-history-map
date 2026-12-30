@@ -1,0 +1,104 @@
+{
+ "name": "Aktiengesellschaft für Feinmechanik vormals Jetter & Scheerer (Aesculap), Tuttlingen",
+ "what": "Surgical instrument factory that turned almost entirely to arms work, such as bayonets, aircraft weapon parts and engine parts.",
+ "nameToday": "Aesculap AG",
+ "period": "factory since 1899",
+ "today": "Head office and works of Aesculap AG (B. Braun)",
+ "short": "The largest maker of surgical instruments in Tuttlingen, known as Aesculap. From 1939 it made bayonets, then parts for aircraft and vehicles. Forced labourers from the Mühlau camp worked here. The camouflaged main building stands opposite the station. A raid in March 1945 hit its staff housing.",
+ "long": "The firm goes back to Gottfried Jetter's workshop of 1867. Its factory on the western edge of the town was built in 1898 and 1899 and still stands [5]. The British guide knew it as a maker of surgical, dental and laboratory instruments with 1,700 workers before the war [1].\n\nIt was in fact an arms works. From 1939 it made bayonets, then mainly parts for the aircraft and motor industries. Surgical instruments soon fell to 5 per cent of their sales of 1938. Forced labourers and prisoners from the Mühlau camp replaced men called up [2]. Wikipedia adds parts for aircraft guns and engines [5].\n\nThe main building opposite the station wore camouflage paint until the 1970s [2]. The raid of 4 March 1945 killed 17 people. Bombs destroyed a house for the firm's staff and the founder's villa. One factory building, not named, was lightly damaged [4]. Fighter-bombers had struck the station on 9 February 1945 [3].\n\nThe French took more than 400 machine tools in 1946 [2]. The works is now the head office of Aesculap AG [5].",
+ "attacks": [],
+ "position": {
+  "lat": 47.98086,
+  "lon": 8.80317,
+  "plusMinusM": 300,
+  "confidence": "medium",
+  "confidencePct": 78,
+  "basis": "coordinates",
+  "why": "Wikipedia prints these coordinates for the Aesculap works without saying which building they mark. The newspaper confirms that the main building stands opposite the station. The plus/minus covers about half of the large grounds.",
+  "sources": [
+   2,
+   5
+  ]
+ },
+ "disagreements": [
+  "The guide lists only medical and laboratory instruments; later sources show mainly arms work.",
+  "4 March 1945: eleven B-24s with 27 tons in the article of 2025, 20 bombers in the article of 2015."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 676",
+   "page": "676",
+   "supports": "Products and workforce before the war"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Von der Chirurgie zur Rüstung (2017)",
+   "publisher": "Schwäbische Zeitung",
+   "origin": "Schwäbische Zeitung, Gerards 2017",
+   "url": "https://www.schwaebische.de/regional/tuttlingen/tuttlingen/von-der-chirurgie-zur-ruestung-509417",
+   "supports": "Arms production, forced labour, camouflage, dismantling, place opposite the station",
+   "claims": {
+    "place": "Tuttlingen"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Selbst am Tag der Befreiung fallen noch Bomben vom Himmel (2025)",
+   "publisher": "Schwäbische Zeitung",
+   "origin": "Schwäbische Zeitung, Kleibauer 2025",
+   "url": "https://www.schwaebische.de/regional/tuttlingen/tuttlingen/selbst-am-tag-der-befreiung-fallen-noch-bomben-vom-himmel-news-3258098",
+   "supports": "Raids of 9 February, 4 March and 21 April 1945",
+   "claims": {
+    "date": "1945-03-04",
+    "place": "Tuttlingen",
+    "force": "446th Bomb Group",
+    "aircraft": "B-24",
+    "aircraftCount": 11,
+    "tons": 27
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Spreng- und Brandbomben töten 17 Menschen (2015)",
+   "publisher": "Schwäbische Zeitung",
+   "origin": "Schwäbische Zeitung, Gerards 2015",
+   "url": "https://www.schwaebische.de/regional/tuttlingen/tuttlingenFALSCH/spreng-und-brandbomben-toeten-17-menschen-710549",
+   "supports": "Damage on 4 March 1945, duds, staff house of the firm hit",
+   "claims": {
+    "date": "1945-03-04",
+    "place": "Tuttlingen",
+    "aircraftCount": 20
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Aesculap-Werke",
+   "publisher": "Wikipedia (German)",
+   "origin": "Wikipedia, Aesculap-Werke",
+   "url": "https://de.wikipedia.org/wiki/Aesculap-Werke",
+   "supports": "Factory of 1898-99, weapon parts, coordinates",
+   "claims": {
+    "place": "Tuttlingen",
+    "lat": 47.98086,
+    "lon": 8.80317
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "Two newspaper studies and Wikipedia agree on the switch to arms; the guide missed it.",
+ "searched": [
+  "Tuttlingen Zweiter Weltkrieg Luftangriff 1945 Aktiengesellschaft für Feinmechanik Jetter & Scheerer Rüstung Zwangsarbeit Schuhfabrik Rieker Henke Stengelin",
+  "Tuttlingen Luftangriff 4. März 1945 Bomben Aesculap Rüstungsbetriebe Kriegsende",
+  "Aesculap Tuttlingen Geschichte 1933-1945 Zwangsarbeiter Rüstungsproduktion Aktiengesellschaft für Feinmechanik Am Aesculap-Platz"
+ ],
+ "researched": "2026-12-30"
+}

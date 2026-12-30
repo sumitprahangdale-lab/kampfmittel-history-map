@@ -1,0 +1,64 @@
+{
+ "name": "Uhrenfabrik Villingen J. Kaiser GmbH (Kaiser-Uhren)",
+ "what": "Clock and precision instrument factory with a believed workforce of about 1,000.",
+ "period": "until 1974",
+ "short": "A well-known maker of clocks and precision instruments. The British guide believes that about 1,000 people worked here. The watch manufacturer Franz Kaiser ran the company behind a joint camp for eastern workers. The firm went bankrupt in 1974. Its site was not found.",
+ "long": "The British guide of 1944 describes the Uhrenfabrik Villingen J. Kaiser G.m.b.H. as a well-known maker of clocks and precision instruments with about 1,000 workers [1]. No page opened says what it made in the war.\n\nA local study names a member of the trade who was probably linked to the firm, though it does not say so in the part read. The watch manufacturer Franz Kaiser headed the company that ran the joint camp for eastern workers of Villingen's industries in Niederwiesen, planned in autumn 1942 for 390 people [3].\n\nTHOR lists 13 B-17s with 38 tons of high explosive on the Villingen marshalling yard on 22 February 1945 [2]. No source opened says whether the clock factory was hit. An article on SABA mentions the Kaiser bankruptcy of 1974 [4].",
+ "attacks": [],
+ "positionNote": "One search for the factory's street. The study on the firm at the Badische Landesbibliothek could not be opened in this run, and the other pages give no address.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 692",
+   "page": "692",
+   "supports": "Products and workforce"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-22-9923",
+   "supports": "13 B-17s, Villingen marshalling yard, 38 t"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Das Villinger Werk der Vereinigten Aluminium-Gießereien Singen-Teningen GmbH 1939–1946 (Joachim Sturm)",
+   "publisher": "Badische Landesbibliothek, regionalia",
+   "origin": "Sturm, Villinger Rüstungsunternehmen",
+   "url": "https://regionalia.blb-karlsruhe.de/files/17314/BLB_Sturm_Villingen_Ruestungsunternehmen.pdf",
+   "supports": "Franz Kaiser as head of the camp company",
+   "claims": {
+    "place": "Villingen"
+   },
+   "page": "89-102"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Die SABA – Vom Familienbetrieb zum Spielball der Konzerne (Annemarie Conradt-Mach)",
+   "publisher": "Badische Landesbibliothek, regionalia",
+   "origin": "Conradt-Mach, SABA",
+   "url": "https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/16846/file/BLB_Conradt-Mach_SABA.pdf",
+   "supports": "Kaiser bankruptcy in 1974",
+   "claims": {
+    "place": "Villingen"
+   },
+   "page": "44-55"
+  }
+ ],
+ "rating": "weak",
+ "why": "The factory itself is described only in the guide; the studies touch it in passing.",
+ "searched": [
+  "Villingen Luftangriffe 1944 1945 SABA Kienzle Apparate Kaiser-Uhren Binder Magnete Messingwerk Reichsbahnausbesserungswerk Rüstungsindustrie Zwangsarbeiter",
+  "Kaiser-Uhren Villingen Uhrenfabrik Josef Kaiser Fabrik Klosterring OR Niedere OR Straße Areal heute"
+ ],
+ "researched": "2026-12-30"
+}

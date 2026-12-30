@@ -1,0 +1,55 @@
+{
+ "name": "Explosives plant near Villingen (British report)",
+ "what": "A reported new, partly underground explosives plant near Villingen; no German source found confirms it.",
+ "short": "The British heard of a new explosives plant near Villingen, partly underground, with 2,000 workers from May 1941. No German source found confirms it. The large new arms works known from local research is an aluminium foundry. The report may be wrong.",
+ "long": "The British guide of 1944 passes on a report of a new explosives plant near Villingen. It was said to have opened in May 1941, to employ some 2,000 people, to be well camouflaged and partly underground [1]. The guide itself presents this only as a report and gives no exact place.\n\nTwo local studies on forced labour and on the arms industry of Villingen, as far as they could be read, name no explosives plant [2][3]. The arms works newly set up there in 1939 was the Swiss-owned aluminium foundry. It had 437 employees in April 1945, 249 of them foreign [2]. Nothing opened shows that the British mixed up the two.\n\nSo the existence of the plant is unproven. It also cannot be ruled out from the pages read.",
+ "attacks": [],
+ "positionNote": "The guide says only in the vicinity of Villingen. The local studies opened name no such plant.",
+ "disagreements": [
+  "The guide reports an explosives plant; the local studies read do not mention one."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 692",
+   "page": "692",
+   "supports": "Report on the plant"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Erinnerung, Verantwortung und Zukunft. Die Geschichte der Fremdarbeiter in Villingen (Wilfried Strohmeier)",
+   "publisher": "Badische Landesbibliothek, regionalia",
+   "origin": "Strohmeier, Fremdarbeiter Villingen",
+   "url": "https://regionalia.blb-karlsruhe.de/files/16567/BLB_Strohmeier_Fremdarbeiter_Villingen.pdf",
+   "supports": "Arms firms and camps of the town; no explosives plant named",
+   "claims": {
+    "place": "Villingen"
+   },
+   "page": "96-98"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Das Villinger Werk der Vereinigten Aluminium-Gießereien Singen-Teningen GmbH 1939–1946 (Joachim Sturm)",
+   "publisher": "Badische Landesbibliothek, regionalia",
+   "origin": "Sturm, Villinger Rüstungsunternehmen",
+   "url": "https://regionalia.blb-karlsruhe.de/files/17314/BLB_Sturm_Villingen_Ruestungsunternehmen.pdf",
+   "supports": "Aluminium foundry as new arms works; no explosives plant named in the part read",
+   "claims": {
+    "place": "Villingen"
+   },
+   "page": "89-102"
+  }
+ ],
+ "rating": "weak",
+ "why": "A single wartime rumour without any confirmation.",
+ "searched": [
+  "Villingen Luftangriffe 1944 1945 SABA Kienzle Apparate Kaiser-Uhren Binder Magnete Messingwerk Reichsbahnausbesserungswerk Rüstungsindustrie Zwangsarbeiter"
+ ],
+ "researched": "2026-12-30"
+}

@@ -1,0 +1,60 @@
+{
+ "name": "Schuhfabrik Carl Henke, Tuttlingen",
+ "what": "Shoe factory in Möhringer Straße, one of the Tuttlingen firms known to supply military footwear.",
+ "short": "Shoe factory in Möhringer Straße, named by the British guide among firms that supplied footwear to the forces. Bombs fell in this street on 4 March and 21 April 1945. Whether the factory was hit is not known.",
+ "long": "The British guide of 1944 lists Carl Henke in Möhringer Straße. It says that the shoe factories of Tuttlingen made all kinds of boots and shoes, ski boots among them, and that they were known to supply military footwear [1]. No page opened tells the history of the firm.\n\nThe street itself was in the danger zone. An eyewitness letter on the raid of 4 March 1945 names damaged houses in Möhringer Straße. That raid left 19 unexploded high-explosive bombs and 50 unexploded incendiaries by the count of the time, spread over the whole area hit [3]. On 21 April 1945 fighter-bombers caused heavy damage in Zeughausstraße and Möhringer Straße [2]. Neither article names the Henke factory.",
+ "attacks": [],
+ "positionNote": "The guide names Möhringer Straße without a number. No page opened gives a number or coordinates.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 676",
+   "page": "676",
+   "supports": "Street; military footwear from the town's shoe factories"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Selbst am Tag der Befreiung fallen noch Bomben vom Himmel (2025)",
+   "publisher": "Schwäbische Zeitung",
+   "origin": "Schwäbische Zeitung, Kleibauer 2025",
+   "url": "https://www.schwaebische.de/regional/tuttlingen/tuttlingen/selbst-am-tag-der-befreiung-fallen-noch-bomben-vom-himmel-news-3258098",
+   "supports": "Damage in Möhringer Straße on 21 April 1945",
+   "claims": {
+    "date": "1945-03-04",
+    "place": "Tuttlingen",
+    "force": "446th Bomb Group",
+    "aircraft": "B-24",
+    "aircraftCount": 11,
+    "tons": 27
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Spreng- und Brandbomben töten 17 Menschen (2015)",
+   "publisher": "Schwäbische Zeitung",
+   "origin": "Schwäbische Zeitung, Gerards 2015",
+   "url": "https://www.schwaebische.de/regional/tuttlingen/tuttlingenFALSCH/spreng-und-brandbomben-toeten-17-menschen-710549",
+   "supports": "Damage in Möhringer Straße on 4 March 1945; duds",
+   "claims": {
+    "date": "1945-03-04",
+    "place": "Tuttlingen",
+    "aircraftCount": 20
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "The guide stands alone on the firm; the newspapers cover only the street.",
+ "searched": [
+  "Tuttlingen Zweiter Weltkrieg Luftangriff 1945 Aktiengesellschaft für Feinmechanik Jetter & Scheerer Rüstung Zwangsarbeit Schuhfabrik Rieker Henke Stengelin",
+  "Tuttlingen Luftangriff 4. März 1945 Bomben Aesculap Rüstungsbetriebe Kriegsende",
+  "Carl Henke Schuhfabrik Tuttlingen Skistiefel Henke Möhringer Straße Fabrik Geschichte"
+ ],
+ "researched": "2026-12-30"
+}

@@ -1,0 +1,72 @@
+{
+ "name": "Wilhelm Binder, Maschinen- und Elektro-Apparatefabrik, Villingen",
+ "what": "Factory for electromagnets that developed a hydraulic magnet for aircraft in the war.",
+ "nameToday": "Kendrion Binder",
+ "period": "since 1911",
+ "today": "Kendrion still works in Villingen-Schwenningen",
+ "short": "Factory for electromagnets and electrical devices, founded in 1911. In the war it developed a hydraulic magnet for aircraft, and its patent was taken by order in 1940. The French dismantled about 80 per cent of the machines. It lives on as Kendrion Binder.",
+ "long": "Wilhelm Binder and Rudolf Moog founded the firm in 1911. In 1913 it rented rooms at Benediktinerring 9 and later bought a factory of 2,000 square metres with about 400 staff [2]. A study of the Werner clock factory places the later Binder works on the Amtsmannwiese, now Kendrion Binder [4].\n\nThe British guide believed that the firm specialised in parts for searchlights [1]. The company study does not mention these. It says that the younger Wilhelm Binder was released from the army to develop a hydraulic magnet for aircraft. In 1940 the firm's cone patent was taken by order, and six other firms received licences without payment [2]. The elder Binder held the title of a leader of the war economy [3].\n\nWhen the French took Villingen, they removed about 80 per cent of the machines [2]. No page opened mentions bomb damage or forced labour here. The firm was sold in 1997 and is now part of Kendrion [2].",
+ "attacks": [],
+ "positionNote": "Benediktinerring 9 is the rented address of 1913, not surely the wartime works. The Amtsmannwiese is named without coordinates.",
+ "disagreements": [
+  "The guide believes in searchlight parts; the company study names a hydraulic magnet for aircraft."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 692",
+   "page": "692",
+   "supports": "Believed searchlight parts"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "100 Jahre Kendrion Binder Magnete (Claudia Hoffmann)",
+   "publisher": "Badische Landesbibliothek, regionalia",
+   "origin": "Hoffmann, Kendrion Binder",
+   "url": "https://regionalia.blb-karlsruhe.de/files/16488/BLB_Hoffmann_Kendrion_Binder_Magnete.pdf",
+   "supports": "Founding, sites, aircraft magnet, patent, dismantling, sale",
+   "claims": {
+    "place": "Villingen, Benediktinerring 9"
+   },
+   "page": "46-50"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Erinnerung, Verantwortung und Zukunft. Die Geschichte der Fremdarbeiter in Villingen (Wilfried Strohmeier)",
+   "publisher": "Badische Landesbibliothek, regionalia",
+   "origin": "Strohmeier, Fremdarbeiter Villingen",
+   "url": "https://regionalia.blb-karlsruhe.de/files/16567/BLB_Strohmeier_Fremdarbeiter_Villingen.pdf",
+   "supports": "Wilhelm Binder senior as Wehrwirtschaftsführer",
+   "claims": {
+    "place": "Villingen"
+   },
+   "page": "96-98"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Der Werdegang der Werner'schen Uhrenfabrik (Lambert Hermle)",
+   "publisher": "Badische Landesbibliothek, regionalia",
+   "origin": "Hermle, Werner'sche Uhrenfabrik",
+   "url": "https://regionalia.blb-karlsruhe.de/files/16651/BLB_Hermle_Wernersche_Uhrenfabrik.pdf",
+   "supports": "Amtsmannwiese as the later Binder site",
+   "claims": {
+    "place": "Villingen, Benediktinerring"
+   },
+   "page": "24-27"
+  }
+ ],
+ "rating": "moderate",
+ "why": "A detailed company study, supported on single points by two other local studies.",
+ "searched": [
+  "Villingen Luftangriffe 1944 1945 SABA Kienzle Apparate Kaiser-Uhren Binder Magnete Messingwerk Reichsbahnausbesserungswerk Rüstungsindustrie Zwangsarbeiter",
+  "Wilhelm Binder Villingen Magnete Fabrik Geschichte Mönchweiler Straße Werk Krieg Scheinwerfer"
+ ],
+ "researched": "2026-12-30"
+}
