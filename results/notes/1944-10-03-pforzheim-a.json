@@ -1,0 +1,76 @@
+{
+ "eventIds": [
+  "thor-1944-10-03-7615",
+  "thor-1944-10-03-7616"
+ ],
+ "date": "1944-10-03",
+ "place": "Pforzheim",
+ "short": "B-24s bombed Pforzheim by day on 3 October 1944 as a secondary target. Two sources name an airfield as the aim, THOR names the marshalling yard. THOR also has a small raid by three light RAF aircraft.",
+ "long": "The day raid is certain, its target is not. The US chronology has 338 B-24s of mission 662 sent to Gaggenau and Lachen-Speyerdorf; 19 of them bombed 'Pforzheim Airfield' as a secondary target [1]. The American Air Museum also calls the target at Pforzheim an airfield, with 52.5 tons [3]. THOR has 16 B-24s and 46 t of incendiaries on the marshalling yard [2]. Aircraft and load are close to each other, so all three surely mean the same attack.\n\nThe chronology and the museum may draw on the same Eighth Air Force records, so two against one does not settle the matter. Neither says which airfield is meant, and none of the opened pages describes one at Pforzheim. The present point should be read as the town only.\n\nTHOR's second entry has three light aircraft of Bomber Command with 6 t of high explosive [2]. A private copy of a Bomber Command diary mentions six Mosquitos each to Aschaffenburg and Pforzheim in one night of early October 1944, without a readable date [4]. THOR also has six light aircraft on Aschaffenburg on 3 October, so this is probably the same night.\n\nOnly incendiaries are recorded for the day raid, only high explosive for the night raid. No source names fuzes or places of impact.",
+ "disagreements": [
+  "Target: airfield in the US chronology and at the American Air Museum, marshalling yard in THOR.",
+  "Aircraft by day: 19 in the chronology, 16 in THOR.",
+  "Aircraft by night: 3 in THOR, 6 in the diary copy."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1444",
+   "page": "1444",
+   "supports": "19 of 338 B-24s on Pforzheim airfield, secondary target"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-10-03-7615, thor-1944-10-03-7616",
+   "supports": "16 B-24s with 46 t of incendiaries on the marshalling yard; three light RAF aircraft with 6 t"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "8th Air Force mission 662",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://www.americanairmuseum.com/mission/371?page=6",
+   "supports": "Pforzheim, secondary target, airfield, 52.5 tons",
+   "claims": {
+    "date": "1944-10-03",
+    "place": "Pforzheim",
+    "force": "Eighth AF",
+    "tons": 52.5,
+    "target": "airfield"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bomber Command missions day by day, entry 1584",
+   "publisher": "Fred Vogels, Back to Normandy",
+   "origin": "Bomber Command diary, copied without naming the source",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250486-bombercommand1584.html",
+   "supports": "six Mosquitos each to Aschaffenburg and Pforzheim; date not shown",
+   "claims": {
+    "place": "Pforzheim",
+    "force": "RAF Bomber Command",
+    "aircraft": "Mosquito",
+    "aircraftCount": 6
+   },
+   "quote": "6 each to Aschaffenburg and Pforzheim"
+  }
+ ],
+ "rating": "disputed",
+ "why": "Day and place are well supported, but the sources contradict each other on the target: airfield or marshalling yard.",
+ "searched": [
+  "Mosquitos Pforzheim October 1944 Bomber Command diary",
+  "Freudenstadt Luftangriff 3. Oktober 1944 (mission 662 pages)"
+ ],
+ "researched": "2026-12-30"
+}

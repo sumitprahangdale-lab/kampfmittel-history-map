@@ -1,0 +1,68 @@
+{
+ "eventIds": [
+  "thor-1944-10-03-7618"
+ ],
+ "date": "1944-10-03",
+ "place": "Ulm",
+ "short": "B-17s bombed Ulm on 3 October 1944 as a target of opportunity, after their force had been sent to Giebelstadt airfield. The day and place are well supported. THOR's 30 aircraft are too high; the chronology has 11.",
+ "long": "Ulm was not a planned target. The US chronology says that 380 B-17s of mission 662 were sent to Giebelstadt airfield. Of these, 49 bombed it; most others attacked Nuremberg, and 11 bombed Ulm as a target of opportunity [1]. The American Air Museum also lists Ulm as an opportunistic target, with 32.5 tons, and calls it an industrial complex [3].\n\nTHOR has 30 B-17s with 75 t of high explosive on a depot [2]. Eleven aircraft with 32.5 tons means about 3 tons each, which is a normal load. THOR's entry is more than twice as large. For Speyer and Lachen on the same day KAMI found the same kind of excess, about threefold. The lower figures should be used.\n\nThe kind of target stays open: a depot in THOR, an industrial complex at the museum, no detail in the chronology. The chronology says that the mission bombed partly by radar and partly by sight, without saying which applied at Ulm [1].\n\nNo German account of this small raid was found, and the raid is easily overlooked beside the large one of 17 December 1944. No source opened names the part of the town that was hit, or bomb types or fuzes.",
+ "disagreements": [
+  "Aircraft: 30 in THOR, 11 in the US chronology.",
+  "Load: 75 t in THOR, 32.5 tons at the American Air Museum.",
+  "Target: depot in THOR, industrial complex at the American Air Museum."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 11,
+   "why": "The chronology counts 11 B-17s, and 32.5 tons at the American Air Museum fit that number.",
+   "sources": [
+    1,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1443-1444",
+   "page": "1443-1444",
+   "supports": "mission 662: 11 B-17s on Ulm, target of opportunity"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-10-03-7618",
+   "supports": "30 B-17s, depot, 75 t"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "8th Air Force mission 662",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://www.americanairmuseum.com/mission/371?page=6",
+   "supports": "Ulm, opportunistic, industrial complex, 32.5 tons",
+   "claims": {
+    "date": "1944-10-03",
+    "place": "Ulm",
+    "force": "Eighth AF",
+    "tons": 32.5,
+    "target": "industrial complex"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The US chronology and THOR agree on day, place and aircraft type.",
+ "searched": [
+  "Freudenstadt Luftangriff 3. Oktober 1944 B-17 Bomben (mission 662 pages)"
+ ],
+ "researched": "2026-12-30"
+}

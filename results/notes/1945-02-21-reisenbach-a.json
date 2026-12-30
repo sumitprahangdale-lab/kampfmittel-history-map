@@ -1,0 +1,73 @@
+{
+ "eventIds": [
+  "thor-1945-02-21-9788"
+ ],
+ "date": "1945-02-21",
+ "place": "Reisenbach",
+ "short": "Only THOR has this attack: B-26s with 72 t of high explosive on Reisenbach in the Odenwald. Other sources place the medium bombers of that day at Bad Münster, in the Ruhr and in Alsace. The place name is doubtful.",
+ "long": "THOR records B-26s on the town area of Reisenbach with 72 t of high explosive, without a number of aircraft [2]. No other source was found that names the place on this day. A small village in the Odenwald, far behind the front, would be an unusual target for medium bombers.\n\nThe other records point elsewhere. The War Department summary says that medium bombers struck communications in the Ruhr and in Alsace on 21 February [1]. The 320th Bombardment Group flew four missions, all to the railway bridge or the yards at Bad Münster [3]. A gunner of the 17th Bombardment Group has the Bad Münster railway bridge in his mission list, but noted a railway bridge at 'Obersteinbach' in his flight log for the same flight [4].\n\nTHOR has a bridge at Bad Münster on the same day with exactly the same 72 t. The entry for Reisenbach may therefore be a doubled or wrongly named record. This is a suspicion, not a proof. A misread name such as Reichenbach is also possible, but nothing opened supports a certain place.\n\nThe event should not be used as evidence of bombs at Reisenbach until a unit report or a local source confirms it. No source names bomb types or fuzes for this place.",
+ "disagreements": [
+  "Place: Reisenbach in THOR; the mission lists of two B-26 groups have Bad Münster on this day."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Operational Summary Feb 45",
+   "publisher": "US War Department",
+   "origin": "US War Department Operational Summary",
+   "kami": "Operational Summary Feb 45, page 99",
+   "page": "99",
+   "supports": "medium bombers against communications in the Ruhr and Alsace on 21 February; Reisenbach not named"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-21-9788",
+   "supports": "B-26s on the town area of Reisenbach, 72 t"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "1945 Missions",
+   "publisher": "320th Bombardment Group reunion association",
+   "origin": "320th Bombardment Group mission records",
+   "url": "https://www.320thbg.org/1945_missions.html",
+   "supports": "four missions on 21 February, all to Bad Münster",
+   "claims": {
+    "date": "1945-02-21",
+    "place": "Bad Münster",
+    "force": "320th Bombardment Group",
+    "aircraft": "B-26",
+    "target": "railway bridge and marshalling yards"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Delbert F. Kretschmar, 17th Bomb Group",
+   "publisher": "B26.com",
+   "origin": "Mission list and flight log of a 17th Bomb Group gunner",
+   "url": "https://b26.com/marauderman/delbert_f._kretschmar.htm",
+   "supports": "mission of 21 February to the Bad Münster bridge; the flight log says Obersteinbach",
+   "claims": {
+    "date": "1945-02-21",
+    "place": "Bad Münster",
+    "force": "17th Bombardment Group",
+    "aircraft": "B-26",
+    "target": "railroad bridge"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR names the place, and the other records of the day point to other targets.",
+ "searched": [
+  "Reisenbach Mudau Odenwald 21. Februar 1945 Luftangriff",
+  "17th Bomb Group B-26 February 1945 missions"
+ ],
+ "researched": "2026-12-30"
+}

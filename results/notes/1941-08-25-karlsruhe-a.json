@@ -1,0 +1,75 @@
+{
+ "eventIds": [
+  "thor-1941-08-25-3369",
+  "thor-1941-08-25-3370"
+ ],
+ "date": "1941-08-25",
+ "place": "Karlsruhe",
+ "short": "Wellingtons and Stirlings attacked the centre of Karlsruhe on the night of 25 August 1941. Storms and thick cloud prevented accurate bombing, so the bombs may lie far outside the city. The city chronicle has no entry for this night.",
+ "long": "THOR has 35 Wellingtons and Stirlings on the city with 41 t of high explosive and 9 t of incendiaries, and one Hampden with 5 t on an airfield [1]. Five tons is more than one would expect of a single Hampden, so the second entry should be treated with care.\n\nA private copy of a Bomber Command diary has 37 Wellingtons and 12 Stirlings sent to the city centre, with three lost. Storms and thick cloud prevented accurate bombing. The page shows no date [4]. The date can still be fixed: the attack list for the Mannheim region quotes the same words about storms and cloud under 25 August 1941 [3], and THOR has raids on Karlsruhe and Mannheim on this day [1].\n\nThe city chronicle names only one raid in 1941, that of the night before 6 August, and has nothing for this night [2]. That fits the weather: the damage in the city was probably slight. How many of the bombs fell inside the city is unknown.\n\nFor ordnance this means that the load recorded here cannot be tied to the city centre. No source names bomb types, fuzes or places of impact.",
+ "disagreements": [
+  "Aircraft: 35 in THOR, 49 sent out according to the diary copy.",
+  "Effect: the city chronicle has no raid on this night."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1941-08-25-3370, thor-1941-08-25-3369",
+   "supports": "35 aircraft on the city, one Hampden on an airfield"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Karlsruher Stadtchronik, 1940 to 1949",
+   "publisher": "Stadt Karlsruhe",
+   "origin": "Karlsruhe city chronicle",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/epoche.php?suchstring=194",
+   "supports": "no entry for this night; only one raid in 1941",
+   "claims": {
+    "date": "1941-08-05",
+    "place": "Karlsruhe"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim",
+   "origin": "Allied attack statistics and German damage reports (list for Mannheim)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "weather remark for the night of 25 August 1941; the list covers Mannheim only",
+   "claims": {
+    "date": "1941-08-25",
+    "place": "Mannheim"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bomber Command missions day by day, entry 0534",
+   "publisher": "Fred Vogels, Back to Normandy",
+   "origin": "Bomber Command diary, copied without naming the source",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/249436-bombercommand0534.html",
+   "supports": "37 Wellingtons and 12 Stirlings on the city centre, storms, three lost; no date shown",
+   "claims": {
+    "place": "Karlsruhe city centre",
+    "force": "RAF Bomber Command",
+    "aircraft": "Wellington/Stirling",
+    "aircraftCount": 49
+   },
+   "quote": "storms and thick cloud prevented accurate bombing"
+  }
+ ],
+ "rating": "moderate",
+ "why": "THOR gives day and place; the date of the matching diary text had to be inferred, and the city chronicle is silent.",
+ "searched": [
+  "Bomber Command August 1941 Karlsruhe 25/26 August Stirlings",
+  "Karlsruher Stadtchronik 1941 Luftangriff 25. August 1941"
+ ],
+ "researched": "2026-12-30"
+}

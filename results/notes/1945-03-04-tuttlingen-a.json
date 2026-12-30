@@ -1,0 +1,95 @@
+{
+ "eventIds": [
+  "thor-1945-03-04-10301",
+  "1945-03-04-tuttlingen-city-area"
+ ],
+ "date": "1945-03-04",
+ "place": "Tuttlingen",
+ "short": "B-24s bombed Tuttlingen as a target of opportunity on 4 March 1945, when bad weather kept them from their planned targets. The chronology has 11 aircraft, THOR twice as many. Where the bombs fell is not known.",
+ "long": "The US chronology describes the day: 274 B-24s of mission 863 were sent out, but weather kept them from their main targets. They bombed other places, among them Tuttlingen with 11 aircraft, mostly by H2X radar and partly by sight [1]. The American Air Museum lists Tuttlingen as a target of opportunity of this mission [3].\n\nTHOR has 22 B-24s, exactly twice as many, with 44 t of high explosive and 10 t of incendiaries on an unidentified target [2]. It may have counted the attack double. If so, the load was about 22 t and 5 t; this is a calculation, not a figure from a source.\n\nPages of two bomb groups show how confused the day was. The 458th had been sent to the airfield at Kitzingen and dropped on the marshalling yard at Stuttgart without seeing the results [4]. The 392nd had been briefed for Aschaffenburg; its aircraft bombed Pforzheim, Stuttgart and Freiburg, and some bombs even fell in Switzerland [5]. Neither page names Tuttlingen, so the group that bombed it is not known.\n\nNo German account was found. An article on Spaichingen, the neighbouring town, lists its own raids without this day. The bombs may have fallen outside the town. No source names bomb types or fuzes for Tuttlingen.",
+ "disagreements": [
+  "Aircraft: 22 in THOR, 11 in the US chronology."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 11,
+   "why": "The chronology counts 11 B-24s; THOR has exactly double.",
+   "sources": [
+    1,
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1086",
+   "page": "1086",
+   "supports": "mission 863: Tuttlingen with 11 B-24s, target of opportunity, bad weather"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-04-10301",
+   "supports": "22 B-24s, unidentified target, 44 t and 10 t"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "8th Air Force mission 863",
+   "publisher": "American Air Museum in Britain",
+   "origin": "8th Air Force missions database (American Air Museum)",
+   "url": "https://www.americanairmuseum.com/mission/577?page=0",
+   "supports": "Tuttlingen, target of opportunity",
+   "claims": {
+    "date": "1945-03-04",
+    "place": "Tuttlingen",
+    "force": "Eighth AF"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "March 1945, mission narratives",
+   "publisher": "458th Bombardment Group",
+   "origin": "458th Bombardment Group records",
+   "url": "https://458bg.com/?p=5073",
+   "supports": "this group bombed Stuttgart by radar; Tuttlingen not named",
+   "claims": {
+    "date": "1945-03-04",
+    "place": "Stuttgart",
+    "aircraftCount": 24,
+    "target": "marshalling yard"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Mission 251, 4 March 1945",
+   "publisher": "392nd Bomb Group (b24.net)",
+   "origin": "392nd Bombardment Group records",
+   "url": "https://www.b24.net/MM030445.htm",
+   "supports": "this group bombed Pforzheim, Stuttgart and Freiburg; Tuttlingen not named",
+   "claims": {
+    "date": "1945-03-04",
+    "place": "Pforzheim",
+    "aircraft": "B-24"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The US chronology and THOR agree on day, place and aircraft type.",
+ "searched": [
+  "Tuttlingen Luftangriff 4. März 1945 Bomben Bahnhof",
+  "B-24 bomb group mission 4 March 1945 Tuttlingen target of opportunity"
+ ],
+ "researched": "2026-12-30"
+}
