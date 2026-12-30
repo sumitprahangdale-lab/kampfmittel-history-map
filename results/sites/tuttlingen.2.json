@@ -1,0 +1,52 @@
+{
+ "name": "New armaments factory north-west of Tuttlingen (British report)",
+ "what": "A reported new factory by the railway to Stuttgart, said to make tank parts for Magirus in Ulm.",
+ "short": "The British heard of a new arms factory north-west of Tuttlingen, beside the railway to Stuttgart, with 2,000 workers making tank parts for Magirus in Ulm. No local source found names it. Four of five raids of early 1945 were aimed at the nearby railway.",
+ "long": "The British guide of 1944 passes on a recent report of a new factory to the north-west of Tuttlingen near the railway to Stuttgart. Some 2,000 people were said to work there, and tank parts for the Magirus works in Ulm were among its products [1].\n\nNo page opened names such a factory. The one arms works that the local newspaper describes is Aesculap, opposite the station in the west of the town [2]. Whether the British report means a separate works or an extension of an existing one stays open.\n\nWikipedia says that four of the five air raids on Tuttlingen in February and March 1945 were aimed mainly at the railway, and that the goods station, engine shed and tracks were badly damaged [3]. No source ties any of these attacks to the reported factory.",
+ "attacks": [],
+ "positionNote": "The guide says only north-west of the town near the railway to Stuttgart. No page opened names the factory or its site.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 676",
+   "page": "676",
+   "supports": "Report on the factory"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Von der Chirurgie zur Rüstung (2017)",
+   "publisher": "Schwäbische Zeitung",
+   "origin": "Schwäbische Zeitung, Gerards 2017",
+   "url": "https://www.schwaebische.de/regional/tuttlingen/tuttlingen/von-der-chirurgie-zur-ruestung-509417",
+   "supports": "Aesculap as the arms works of the town",
+   "claims": {
+    "place": "Tuttlingen"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bahnhof Tuttlingen",
+   "publisher": "Wikipedia (German)",
+   "origin": "Wikipedia, Bahnhof Tuttlingen",
+   "url": "https://de.wikipedia.org/wiki/Bahnhof_Tuttlingen",
+   "supports": "Raids on the railway in February and March 1945",
+   "claims": {
+    "place": "Tuttlingen station"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "A single wartime report without any confirmation.",
+ "searched": [
+  "Tuttlingen Zweiter Weltkrieg Luftangriff 1945 Aktiengesellschaft für Feinmechanik Jetter & Scheerer Rüstung Zwangsarbeit Schuhfabrik Rieker Henke Stengelin",
+  "Tuttlingen Luftangriff 4. März 1945 Bomben Aesculap Rüstungsbetriebe Kriegsende"
+ ],
+ "researched": "2026-12-30"
+}

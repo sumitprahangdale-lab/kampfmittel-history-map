@@ -1,0 +1,81 @@
+{
+ "name": "Gottlieb Gühring, Bohrerfabrik, Ebingen",
+ "what": "Factory for twist drills and other cutting tools, with a reported 800 workers.",
+ "nameToday": "Gühring KG",
+ "period": "since 1898",
+ "today": "Gühring still has its head office in Albstadt-Ebingen",
+ "short": "Tool factory founded by Gottlieb Gühring in 1898 to make twist drills. The British guide reports 800 workers and all kinds of boring tools. The company still has its head office in Ebingen. Nothing was found on its war years or on damage.",
+ "long": "Gottlieb Gühring founded the firm in 1898 with 17 employees to make twist drills. Its home is still Albstadt-Ebingen [4]. The British guide of 1944 reports some 800 workers and the manufacture of all types of boring tools and some other machine tools [1]. No page opened describes war orders or forced labour.\n\nBombs of 11 July 1944 struck the centre of Ebingen, killed 65 people and destroyed 35 houses. On 18 April 1945 an ammunition train blew up in the station and damaged several factories [3]. THOR lists the raid of July 1944 as an attack on the town [2]. The newspaper account does not name Gühring among the works hit.",
+ "attacks": [],
+ "position": {
+  "lat": 48.20953,
+  "lon": 9.0375,
+  "plusMinusM": 500,
+  "confidence": "low",
+  "confidencePct": 45,
+  "basis": "coordinates",
+  "why": "Wikipedia prints these coordinates for today's company. Whether the factory of 1944 stood on the same spot is not stated, hence the low confidence and the wide plus/minus.",
+  "sources": [
+   4
+  ]
+ },
+ "disagreements": [
+  "THOR gives 21 B-24s with 48 tons for 11 July 1944; the newspaper gives seven or eight aircraft and 14.6 to 16.7 tons."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 195",
+   "page": "195",
+   "supports": "Workforce and products"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-07-11-6723",
+   "supports": "21 B-24s, city area of Ebingen, 48 t"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Blick zurück: Im Juli 1944 fielen Bomben auf Ebingen (2019)",
+   "publisher": "Schwäbische Zeitung",
+   "origin": "Schwäbische Zeitung, citing Gerhard Hauser",
+   "url": "https://www.schwaebische.de/regional/zollernalb/albstadt/blick-zurueck-im-juli-1944-fielen-bomben-auf-ebingen-65-menschen-kamen-ums-leben-2213987",
+   "supports": "Raid of 11 July 1944 and explosion of 18 April 1945; Gühring not named",
+   "claims": {
+    "date": "1944-07-11",
+    "place": "Ebingen",
+    "target": "rail installations at the station"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Gühring (Unternehmen)",
+   "publisher": "Wikipedia (German)",
+   "origin": "Wikipedia, Gühring (Unternehmen)",
+   "url": "https://de.wikipedia.org/wiki/G%C3%BChring_(Unternehmen)",
+   "supports": "Founding, head office, coordinates",
+   "claims": {
+    "place": "Albstadt-Ebingen",
+    "lat": 48.20953,
+    "lon": 9.0375
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "The guide stands alone on the war years and Wikipedia on the company.",
+ "searched": [
+  "Ebingen Mauser Werk Zweiter Weltkrieg Albstadt Gühring Luftangriff 1944 Rüstungsbetrieb Zwangsarbeiter Standort",
+  "Gottlieb Gühring Ebingen Bohrerfabrik Geschichte Zweiter Weltkrieg Werk Herderstraße Albstadt"
+ ],
+ "researched": "2026-12-30"
+}

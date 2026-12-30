@@ -1,0 +1,54 @@
+{
+ "name": "Mauser-Werke AG, Zweigwerk Ebingen",
+ "what": "Branch of the Mauser arms works of Oberndorf, believed by the British to make rifles and machine guns.",
+ "short": "Branch of the arms maker Mauser of Oberndorf. The British guide believed that it made rifles and machine guns with some 4,000 workers. No German source found confirms the site or the figures. Bombs hit the town centre in July 1944 and the station in April 1945.",
+ "long": "The British guide of 1944 describes a branch factory of Mauser of Oberndorf in Ebingen. It was believed to specialise in rifles and machine guns and was reported to have some 4,000 workers [1]. No page opened confirms the branch, its size or its place in the town, so the figure should be treated with caution.\n\nEbingen was bombed on 11 July 1944. A newspaper account based on a local historian says that the American aircraft aimed at the railway by the station and hit the centre instead: 65 people died and 35 houses were destroyed [3]. THOR books the same day as an attack on the town [2]. The archivist quoted there says that Ebingen was not a planned target. On 18 April 1945 an ammunition train blew up in the station and damaged several factories nearby [3]. Mauser is not among the works named.",
+ "attacks": [],
+ "positionNote": "Three searches for the branch and its building gave no page that places it in the town.",
+ "disagreements": [
+  "THOR gives 21 B-24s with 48 tons for 11 July 1944; the newspaper gives seven or eight aircraft and 14.6 to 16.7 tons."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 195",
+   "page": "195",
+   "supports": "Branch of Mauser, products, workforce"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-07-11-6723",
+   "supports": "21 B-24s, city area of Ebingen, 48 t"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Blick zurück: Im Juli 1944 fielen Bomben auf Ebingen (2019)",
+   "publisher": "Schwäbische Zeitung",
+   "origin": "Schwäbische Zeitung, citing Gerhard Hauser",
+   "url": "https://www.schwaebische.de/regional/zollernalb/albstadt/blick-zurueck-im-juli-1944-fielen-bomben-auf-ebingen-65-menschen-kamen-ums-leben-2213987",
+   "supports": "Raid of 11 July 1944 and explosion of 18 April 1945; no mention of Mauser",
+   "claims": {
+    "date": "1944-07-11",
+    "place": "Ebingen",
+    "target": "rail installations at the station"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the wartime British guide describes the branch.",
+ "searched": [
+  "Ebingen Mauser Werk Zweiter Weltkrieg Albstadt Gühring Luftangriff 1944 Rüstungsbetrieb Zwangsarbeiter Standort",
+  "Mauser-Werke Zweigwerk Ebingen 1944 Schmiechastraße OR Lautlinger Maschinengewehr Trikotfabrik verlagert Albstadt-Ebingen Bombenangriff 11. Juli 1944",
+  "Mauser Oberndorf Verlagerung Zweigwerk Ebingen Württemberg 1943 1944 Mauser-Werke Ebingen Fabrik Pistole Maschinengewehr Trikotwarenfabrik beschlagnahmt"
+ ],
+ "researched": "2026-12-30"
+}

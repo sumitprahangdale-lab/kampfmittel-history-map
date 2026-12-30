@@ -1,0 +1,83 @@
+{
+ "name": "Schuhfabrik Rieker & Co., Tuttlingen",
+ "what": "Large shoe factory in Bahnhofstraße, one of the Tuttlingen firms known to supply military footwear.",
+ "period": "founded 1874",
+ "today": "District office (Landratsamt), built 1990 to 1993",
+ "short": "Shoe factory founded in 1874, with over 2,000 staff at its peak. The British guide counts it among suppliers of military footwear. The works in Bahnhofstraße was pulled down, and the district office was built on the site from 1990 to 1993.",
+ "long": "Heinrich Rieker and Carl Seitz founded the firm in 1874. At its peak it had over 2,000 employees [2]. The British guide of 1944 places it in Bahnhofstraße and says that the shoe factories of Tuttlingen supplied footwear to the forces [1].\n\nWikipedia says that Rieker was among the German shoe firms whose shoes were tested by prisoners of the Sachsenhausen concentration camp on a walking track [5]. No page opened describes war production or forced labour in Tuttlingen itself.\n\nThe raid of 4 March 1945 reached from Zeughausstraße to the station yard and lightly damaged one factory building, which is not named [4]. No source links it to Rieker.\n\nThe firm was split in 1969, and the holding moved to Switzerland. The old factory was demolished. The district office was built on the empty site in Bahnhofstraße from 1990 to 1993 [2]. A memoir recalls that a department store replaced the Rieker buildings in the same street [3], so the grounds may have had several parts.",
+ "attacks": [],
+ "positionNote": "The site is known as that of today's district office in Bahnhofstraße, but no page opened prints its number or coordinates. Wikipedia's point for Rieker is the holding in Switzerland and was not used.",
+ "disagreements": [
+  "Later use of the site: district office in the article of 2024, department store in the memoir of 2016."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 676",
+   "page": "676",
+   "supports": "Street; military footwear from the town's shoe factories"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Ein Tuttlinger Supermarkt hat eine denkwürdige Vorgeschichte (2024)",
+   "publisher": "Schwäbische Zeitung",
+   "origin": "Schwäbische Zeitung, Kleibauer 2024",
+   "url": "https://www.schwaebische.de/regional/tuttlingen/ein-tuttlinger-supermarkt-hat-eine-denkwuerdige-vorgeschichte-2371770",
+   "supports": "Founding, workforce, demolition, district office on the site",
+   "claims": {
+    "place": "Tuttlingen, Bahnhofstraße"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Fast nichts mehr, wie es einmal war (2016)",
+   "publisher": "Schwäbische Zeitung",
+   "origin": "Memoir by Gisela Spreng",
+   "url": "https://www.schwaebische.de/regional/tuttlingen/tuttlingen/fast-nichts-mehr-wie-es-einmal-war-621864",
+   "supports": "Rieker buildings in Bahnhofstraße replaced by a department store",
+   "claims": {
+    "place": "Tuttlingen, Bahnhofstraße"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Spreng- und Brandbomben töten 17 Menschen (2015)",
+   "publisher": "Schwäbische Zeitung",
+   "origin": "Schwäbische Zeitung, Gerards 2015",
+   "url": "https://www.schwaebische.de/regional/tuttlingen/tuttlingenFALSCH/spreng-und-brandbomben-toeten-17-menschen-710549",
+   "supports": "Area and damage of the raid of 4 March 1945",
+   "claims": {
+    "date": "1945-03-04",
+    "place": "Tuttlingen",
+    "aircraftCount": 20
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Rieker",
+   "publisher": "Wikipedia (German)",
+   "origin": "Wikipedia, Rieker",
+   "url": "https://de.wikipedia.org/wiki/Rieker_Schuhe",
+   "supports": "Founding, shoe tests in Sachsenhausen",
+   "claims": {
+    "place": "Tuttlingen"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide and two newspaper pieces agree on the site in Bahnhofstraße; the war years stay thin.",
+ "searched": [
+  "Tuttlingen Zweiter Weltkrieg Luftangriff 1945 Aktiengesellschaft für Feinmechanik Jetter & Scheerer Rüstung Zwangsarbeit Schuhfabrik Rieker Henke Stengelin",
+  "Tuttlingen Luftangriff 4. März 1945 Bomben Aesculap Rüstungsbetriebe Kriegsende",
+  "Rieker Schuhfabrik Tuttlingen Bahnhofstraße Areal Geschichte Henke Schuhfabrik Möhringer Straße ehemalige Fabrik"
+ ],
+ "researched": "2026-12-30"
+}

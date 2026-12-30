@@ -1,0 +1,43 @@
+{
+ "name": "Schuhfabrik J. G. Stengelin, Tuttlingen",
+ "what": "Shoe factory in Balinger Straße, one of the Tuttlingen firms known to supply military footwear.",
+ "short": "Shoe factory in Balinger Straße, known only from the British guide of 1944. The guide says that the shoe factories of the town, which also made ski boots, supplied the forces. No other source on the firm was found.",
+ "long": "The British guide of 1944 lists J. G. Stengelin in Balinger Straße as one of a large number of shoe firms in Tuttlingen. They made all kinds of boots and shoes, including ski boots, and were known to supply military footwear [1]. No page opened adds anything about this firm.\n\nThe raid of 4 March 1945 struck an area from Zeughausstraße to the station yard and, further north, from Stuttgarter Straße to the woods above the Duttental. One factory building was lightly damaged [2]. The article names neither the factory nor Balinger Straße.",
+ "attacks": [],
+ "positionNote": "The guide names Balinger Straße without a number. No page opened gives a number or coordinates.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 676",
+   "page": "676",
+   "supports": "Street and products"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Spreng- und Brandbomben töten 17 Menschen (2015)",
+   "publisher": "Schwäbische Zeitung",
+   "origin": "Schwäbische Zeitung, Gerards 2015",
+   "url": "https://www.schwaebische.de/regional/tuttlingen/tuttlingenFALSCH/spreng-und-brandbomben-toeten-17-menschen-710549",
+   "supports": "Area and damage of the raid of 4 March 1945",
+   "claims": {
+    "date": "1945-03-04",
+    "place": "Tuttlingen",
+    "aircraftCount": 20
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the wartime British guide describes the firm.",
+ "searched": [
+  "Tuttlingen Zweiter Weltkrieg Luftangriff 1945 Aktiengesellschaft für Feinmechanik Jetter & Scheerer Rüstung Zwangsarbeit Schuhfabrik Rieker Henke Stengelin",
+  "Tuttlingen Luftangriff 4. März 1945 Bomben Aesculap Rüstungsbetriebe Kriegsende",
+  "Tuttlingen Schuhfabrik Rieker Henke Stengelin Geschichte Fabrikgebäude Krieg"
+ ],
+ "researched": "2026-12-30"
+}
