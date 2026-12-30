@@ -1,0 +1,41 @@
+{
+ "name": "Gummiwerke Becker AG, Heidenheim",
+ "what": "Rubber works for rollers and coverings that, by a British report, had switched to gas masks.",
+ "short": "Rubber works that normally made rollers and coverings for paper and textile machines. The British guide reports 1,800 workers in 1942 and gas masks as the main product. No German source on the works, its address or any damage was found.",
+ "long": "The British guide of 1944 says that Gummiwerke Becker A.G. normally made rubber rollers and coverings for the paper and textile industries. It was reported in 1942 to have some 1,800 workers and to concentrate on gas masks [1]. This is intelligence of the time, not confirmed by any page opened in this run.\n\nThe town's page on its industrial history does not name the firm [2]. KAMI has no raid on Heidenheim, and no page read mentions damage at the rubber works.",
+ "attacks": [],
+ "positionNote": "Searched for the works with street and history. No page on its site was found.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 345",
+   "page": "345",
+   "supports": "Products, workforce 1942, gas masks"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Geschichte des Wirtschaftsstandorts",
+   "publisher": "Stadt Heidenheim",
+   "origin": "Stadt Heidenheim",
+   "url": "https://www.heidenheim.de/wirtschaft/wirtschaftsstandort/geschichte",
+   "supports": "Industrial history of the town; names Erhard-Waldenmaier and Hartmann",
+   "claims": {
+    "place": "Heidenheim an der Brenz"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the wartime British guide describes the firm.",
+ "searched": [
+  "Heidenheim Zwangsarbeit Rüstungsbetriebe Voith Erhard Ziegler Piltz WCM Gummi-Becker Hartmann Zweiter Weltkrieg Luftangriff",
+  "Heidenheim an der Brenz Industriegeschichte Voith WCM Hartmann Kulturdenkmal Fabrik",
+  "Gummiwerke Becker AG Heidenheim Gasmasken Geschichte Werk Straße"
+ ],
+ "researched": "2026-12-30"
+}

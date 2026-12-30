@@ -1,0 +1,41 @@
+{
+ "name": "F. Piltz & Sohn KG, Heidenheim",
+ "what": "Maker of equipment for thread grinding and grinding attachments, in Friedrichstraße.",
+ "short": "A maker of thread-grinding equipment and grinding attachments in Friedrichstraße, known only from the British guide of 1944. No other source on its history, its house number or any damage was found.",
+ "long": "The British guide of 1944 lists F. Piltz & Sohn K.G. in Friedrichstraße, Heidenheim, as makers of equipment for thread grinding and of grinding attachments [1]. Such tools were needed for precise screw threads in machine building, but the guide names no customers and no workforce.\n\nThe town's page on its industrial history does not mention the firm [2]. No page opened adds anything on its war years. KAMI has no raid on Heidenheim, and no damage is recorded in the pages read.",
+ "attacks": [],
+ "positionNote": "The guide names Friedrichstraße without a number. No page opened gives a number or coordinates, or says whether the street kept its name.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 345",
+   "page": "345",
+   "supports": "Street and products"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Geschichte des Wirtschaftsstandorts",
+   "publisher": "Stadt Heidenheim",
+   "origin": "Stadt Heidenheim",
+   "url": "https://www.heidenheim.de/wirtschaft/wirtschaftsstandort/geschichte",
+   "supports": "Industrial history of the town; names Erhard-Waldenmaier and Hartmann",
+   "claims": {
+    "place": "Heidenheim an der Brenz"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the wartime British guide describes the firm.",
+ "searched": [
+  "Heidenheim Zwangsarbeit Rüstungsbetriebe Voith Erhard Ziegler Piltz WCM Gummi-Becker Hartmann Zweiter Weltkrieg Luftangriff",
+  "Heidenheim an der Brenz Industriegeschichte Voith WCM Hartmann Kulturdenkmal Fabrik",
+  "Piltz & Sohn Heidenheim Friedrichstraße Gewindeschleifmaschinen Werkzeugfabrik Piltz Geschichte"
+ ],
+ "researched": "2026-12-30"
+}

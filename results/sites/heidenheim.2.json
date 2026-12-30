@@ -1,0 +1,56 @@
+{
+ "name": "Süddeutsche Armaturenfabrik, Bronze- und Eisengießerei Johannes Erhard, Heidenheim",
+ "what": "Foundry and valve factory that made slide valves, fittings and flow meters.",
+ "period": "founded 1871",
+ "short": "Valve factory and foundry founded by Johannes Erhard in 1871. The British guide reports 800 workers in 1939 and some 700 foreign labourers in 1943. The Erhard brand for water valves still exists. Its wartime site and any damage were not found.",
+ "long": "Johannes Erhard founded the firm in 1871 and began with brass taps [3]. The British guide calls it a maker of valves, slide valves, flow meters and indicators with its own bronze and iron foundry. It gives 800 workers in 1939 and reports some 700 foreign labourers in 1943 [1]. That would mean a large share of forced labour, but no German page opened confirms the figure.\n\nThe town's own history of its industry mentions only Erhard-Waldenmaier, as a founding of the early 20th century [2]. How that name relates to the firm in the guide stays open.\n\nErhard later belonged to the Talis group, which was broken up from 2022 [3]. No page opened reports bombs on the works, and KAMI has no raid on Heidenheim.",
+ "attacks": [],
+ "positionNote": "Searched for the works with street names. No page opened gives an address or coordinates for the wartime factory.",
+ "disagreements": [
+  "Founding: 1871 in Wikipedia; the town's page puts Erhard-Waldenmaier in the early 20th century."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 344",
+   "page": "344",
+   "supports": "Products, workforce 1939, foreign labourers 1943"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Geschichte des Wirtschaftsstandorts",
+   "publisher": "Stadt Heidenheim",
+   "origin": "Stadt Heidenheim",
+   "url": "https://www.heidenheim.de/wirtschaft/wirtschaftsstandort/geschichte",
+   "supports": "Industrial history of the town; names Erhard-Waldenmaier and Hartmann",
+   "claims": {
+    "place": "Heidenheim an der Brenz"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Talis Management Holding",
+   "publisher": "Wikipedia (German)",
+   "origin": "Wikipedia, Talis Management Holding",
+   "url": "https://de.wikipedia.org/wiki/Talis_Management_Holding",
+   "supports": "Founding of Erhard in 1871, later owners",
+   "claims": {
+    "place": "Heidenheim an der Brenz"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "The war years rest on the British guide alone.",
+ "searched": [
+  "Heidenheim Zwangsarbeit Rüstungsbetriebe Voith Erhard Ziegler Piltz WCM Gummi-Becker Hartmann Zweiter Weltkrieg Luftangriff",
+  "Heidenheim an der Brenz Industriegeschichte Voith WCM Hartmann Kulturdenkmal Fabrik",
+  "Erhard Armaturen Heidenheim Johannes Erhard Süddeutsche Armaturenfabrik Meeboldstraße Geschichte Krieg"
+ ],
+ "researched": "2026-12-30"
+}

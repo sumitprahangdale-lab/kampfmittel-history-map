@@ -1,0 +1,68 @@
+{
+ "name": "Württembergische Cattunmanufactur AG (WCM), Heidenheim",
+ "what": "Large textile works that printed, bleached and dyed fabrics; the British guide reports parachute production for the government.",
+ "period": "1766 to 1966",
+ "short": "Cotton printing works going back to 1766 and a public company since 1856. The British guide reports 1,800 workers in 1938 and work entirely on government orders, including parachutes. Production ended in 1966. No bomb damage was found.",
+ "long": "The works began in 1766 as a cotton printing house in Heidenheim. It passed to Meebold in 1768 and was dissolved in 1817. The Meebold brothers founded a new works in 1823, and Robert Meebold turned it into a public company in 1856. In the first half of the 20th century it became a subsidiary of I.G. Farben [2]. Wikipedia's article on the town's industry calls it the most important firm of the town in the 19th century [3].\n\nThe British guide describes bleachers, dyers and makers of silk, rayon, wool and cotton goods. It gives some 1,800 workers in 1938 and says that by 1944 the works had only government contracts, including parachutes [1]. No German page opened confirms the parachutes.\n\nProduction ended in 1966. The property went into a holding company in Hamburg that kept the letters WCM [2]. No page opened reports bombs on the works, and KAMI has no raid on Heidenheim.",
+ "attacks": [],
+ "position": {
+  "lat": 48.68332,
+  "lon": 10.15631,
+  "plusMinusM": 400,
+  "confidence": "low",
+  "confidencePct": 55,
+  "basis": "coordinates",
+  "why": "Wikipedia prints these coordinates for the works but does not say which building they mark. No second source was found. The plus/minus allows for the large grounds.",
+  "sources": [
+   2
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 345",
+   "page": "345",
+   "supports": "Products, workforce 1938, parachutes"
+  },
+  {
+   "n": 2,
+   "tier": "D",
+   "title": "Württembergische Cattunmanufaktur",
+   "publisher": "Wikipedia (German)",
+   "origin": "Wikipedia, Württembergische Cattunmanufaktur",
+   "url": "https://de.wikipedia.org/wiki/W%C3%BCrttembergische_Cattunmanufaktur",
+   "supports": "History, owner, end of production, coordinates",
+   "claims": {
+    "place": "Heidenheim an der Brenz",
+    "lat": 48.68332,
+    "lon": 10.15631
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Industrialisierung der Stadt Heidenheim",
+   "publisher": "Wikipedia (German)",
+   "origin": "Wikipedia, Industrialisierung der Stadt Heidenheim",
+   "url": "https://de.wikipedia.org/wiki/Industrialisierung_der_Stadt_Heidenheim",
+   "supports": "Founding as a company in 1856 and its importance",
+   "claims": {
+    "place": "Heidenheim an der Brenz"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "The guide stands alone on the war years and Wikipedia on the rest.",
+ "searched": [
+  "Heidenheim Zwangsarbeit Rüstungsbetriebe Voith Erhard Ziegler Piltz WCM Gummi-Becker Hartmann Zweiter Weltkrieg Luftangriff",
+  "Heidenheim an der Brenz Industriegeschichte Voith WCM Hartmann Kulturdenkmal Fabrik",
+  "Heidenheim Württembergische Cattunmanufactur WCM Areal Ploucquet Standort Geschichte Fabrik heute",
+  "DHBW Heidenheim WCM-Gelände Württembergische Cattunmanufaktur Marienstraße Brenz Koordinaten ehemaliges Elektrizitätswerk Kunstmuseum"
+ ],
+ "researched": "2026-12-30"
+}
