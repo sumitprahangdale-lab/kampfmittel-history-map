@@ -1,0 +1,91 @@
+{
+ "date": "1940-07-02",
+ "place": "Kiel, naval dockyard and town",
+ "lat": 54.33,
+ "lon": 10.15,
+ "locPrecision": "town",
+ "plusMinusM": 3000,
+ "confidence": 80,
+ "missionClass": "medium",
+ "targetType": "harbour",
+ "force": "RAF Bomber Command",
+ "summary": "RAF night raid on the battleship Scharnhorst in the Kiel floating dock just after midnight; bombs also hit buildings, and one 2,000 lb bomb is reported to have fallen in the town.",
+ "short": "In the night of 1 to 2 July 1940, shortly after midnight, RAF bombers attacked the battleship Scharnhorst in a floating dock at Kiel. Civilians were killed. The city register of air raid deaths begins on 2 July 1940.",
+ "long": "A dispatch of 2 July 1940 passes on the British and German reports. The attack on the Kiel naval base began a few minutes after midnight and was aimed mainly at the Scharnhorst in a floating dock. Buildings and storehouses on both sides of the canal were also attacked. The German report speaks of little damage, a few civilians killed and five aircraft shot down [2]. The Kiel city archive holds a register of civilian air raid deaths that starts on 2 July 1940 [1].\n\nTwo aircrew history pages add single aircraft. A Hampden of 83 Squadron was shot down by naval flak at 01:37 and fell at the Schwentine estuary; a 2,000 lb bomb from another Hampden missed the ship and exploded in the town [3]. A Whitley of 58 Squadron also attacked the floating dock [4].\n\nNo source gives the number of aircraft, the total bomb load or the streets hit in the town. The map point is therefore the town point, not the place of a bomb. The British claim of hits on the ship is not confirmed by the German report.",
+ "disagreements": [
+  "The British report claims many hits and fires; the German report speaks of little damage.",
+  "Aircraft lost: four according to the British report, five according to the German report."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Todesopfer durch Luftangriffe (file 55177)",
+   "publisher": "Stadtarchiv Kiel, via Deutsche Digitale Bibliothek",
+   "origin": "City of Kiel, register of civilian air raid deaths",
+   "url": "https://deutsche-digitale-bibliothek.de/item/4BGKTSPGLQZMQDP7LSXYJUZERJN2NXQR",
+   "supports": "the register of deaths from air raids begins on 2 July 1940; the catalogue entry does not describe the raid",
+   "claims": {
+    "date": "1940-07-02",
+    "place": "Kiel"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Attack on Kiel Base",
+   "publisher": "Evening Post, 3 July 1940 (Papers Past)",
+   "origin": "British Air Ministry and German High Command reports of 2 July 1940",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/EP19400703.2.43",
+   "supports": "night, time, target and both sides' reports of the damage",
+   "claims": {
+    "date": "1940-07-02",
+    "place": "Kiel naval base",
+    "force": "RAF",
+    "target": "battleship Scharnhorst in floating dock"
+   },
+   "quote": "The attack began a few minutes after midnight",
+   "page": "7"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Plt Off Douglas Redmayne, Hampden P1171",
+   "publisher": "Aircrew Remembered",
+   "origin": "Aircrew Remembered, citing Nachtjagd Combat Archive",
+   "url": "https://www.aircrewremembered.com/redmayne-douglas.html",
+   "supports": "loss of a Hampden at the Schwentine estuary; a bomb that fell in the town",
+   "claims": {
+    "date": "1940-07-02",
+    "place": "Kiel harbour",
+    "aircraft": "Hampden",
+    "target": "Scharnhorst"
+   },
+   "quote": "overshot the Scharnhorst and exploded in the town of Kiel"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Whitley P4951",
+   "publisher": "Yorkshire Aircraft",
+   "origin": "Yorkshire Aircraft, private research page",
+   "url": "https://www.yorkshire-aircraft.co.uk/aircraft/yorkshire/york40/p4951c.html",
+   "supports": "a 58 Squadron Whitley attacked the floating dock in the same night",
+   "claims": {
+    "place": "Kiel Harbour",
+    "aircraft": "Whitley",
+    "target": "Scharnhorst"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The press report of both sides' statements and the start of the city's register of deaths agree on the day and the town; the exact places hit are not known.",
+ "searched": [
+  "Kiel Luftangriffe Chronologie erster Luftangriff Juli 1940 Stadtarchiv Kiel",
+  "Kiel first RAF raid 1/2 July 1940 Scharnhorst floating dock",
+  "AIR 81/1002 Hampden P1171 Kiel 2 July 1940",
+  "Kiel 3 May 1945 Typhoon attack shipping Hipper scuttled",
+  "T-Force Kiel 5 May 1945"
+ ],
+ "researched": "2026-12-30"
+}
