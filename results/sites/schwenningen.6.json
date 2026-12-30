@@ -1,0 +1,38 @@
+{
+ "name": "Schuhfabrik Jakob Bürk KG, Schwenningen",
+ "what": "One of four factories in Schwenningen that made boots, shoes and leggings, according to the British guide.",
+ "short": "One of four shoe factories that the British guide lists in Schwenningen, making boots, shoes and leggings. Nothing further was found about its history or its address. It should not be confused with the clock factory Bürk.",
+ "long": "The British guide of 1944 says only that Jakob Bürk K.G. was one of four factories in Schwenningen making boots, shoes and leggings [1]. Searches for the firm's history and factory building led to the clock factory Bürk, which is a different works, and to no page on the shoe factory.\n\nTHOR lists 22 B-17s with 64 tons of high explosive on the Schwenningen marshalling yard on 22 February 1945 [2]. No source opened says whether the shoe factory was hit.",
+ "attacks": [],
+ "positionNote": "Searched for the shoe factory with street and building. Results concerned the clock factory Bürk only.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 616",
+   "page": "616",
+   "supports": "Products; one of four shoe factories"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-22-9911",
+   "supports": "22 B-17s, Schwenningen marshalling yard, 64 t"
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the wartime British guide describes the firm.",
+ "searched": [
+  "Schwenningen Uhrenfabrik Thomas Haller Bürk Söhne Müller-Schlenker Zwangsarbeit Rüstung Zünder Standort Straße",
+  "Haller Uhrenfabrik Schwenningen Müller-Schlenker Schuhfabrik Bürk Büdo ehemalige Fabrik Alleenstraße",
+  "Schuhfabrik Jakob Bürk Schwenningen Geschichte Fabrikgebäude Straße"
+ ],
+ "researched": "2026-12-30"
+}

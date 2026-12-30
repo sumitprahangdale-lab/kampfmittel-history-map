@@ -1,0 +1,107 @@
+{
+ "name": "Württembergische Uhrenfabrik Bürk Söhne, Schwenningen",
+ "what": "Factory for watchmen's clocks, time recorders and electric clock systems, listed by the British guide among the town's clockmakers.",
+ "period": "founded 1855, insolvent 1984",
+ "today": "Uhrenindustriemuseum, Bürkstraße 37-41",
+ "short": "Clock factory founded in 1855, known for watchmen's clocks and time recorders. The buildings of 1890 to 1913 still stand at Bürkstraße 37 to 41 and house the clock industry museum. A branch of the prisoner camp Stalag V B was in the works. No bomb hit is recorded.",
+ "long": "Johannes Bürk founded the firm in 1855. It made control clocks for night watchmen, time recorders and, from the 1920s, systems of main and secondary clocks, above all for railways [5].\n\nThe state's building research database names the works Bürk & Söhne and puts it at Bürkstraße 37 to 41. The first building of 1858 gave way to a complex built between 1890 and 1913. An air-raid shelter of 1940 is recorded there too [3].\n\nThe British guide says that the clockmakers of the town together were an important source of clockwork and instruments for the forces [1]. A local study says that the Württembergische Uhrenfabrik held a branch of the prisoner-of-war camp Stalag V B [4]. No page opened says what Bürk itself made for the war.\n\nTHOR lists 22 B-17s with 64 tons of high explosive on the Schwenningen marshalling yard on 22 February 1945 [2]. No source opened reports damage at the works. The firm failed in 1984 [5]. The museum in the old factory opened in 1994 [6].",
+ "attacks": [],
+ "position": {
+  "lat": 48.0646,
+  "lon": 8.5305,
+  "plusMinusM": 100,
+  "confidence": "high",
+  "confidencePct": 92,
+  "basis": "coordinates",
+  "why": "The state building database prints these coordinates and the address Bürkstraße 37-41. Wikipedia gives a point less than 20 m away for the firm. The plus/minus covers the row of buildings.",
+  "sources": [
+   3,
+   5
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 616",
+   "page": "616",
+   "supports": "Lists the firm; importance of the town's clockmakers"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-22-9911",
+   "supports": "22 B-17s, Schwenningen marshalling yard, 64 t"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Ehem. Württembergische Uhrenfabrik Bürk, heute Uhrenindustriemuseum",
+   "publisher": "Datenbank Bauforschung/Restaurierung (Landesamt für Denkmalpflege)",
+   "origin": "Bauforschung Baden-Württemberg",
+   "url": "https://www.bauforschung-bw.de/objekt/id/116112564916/weitere-seite/2/ehem-wuerttembergische-uhrenfabrik-buerk-heute-uhrenindustriemuseum-in-78054-villingen-schwenningen/",
+   "supports": "Address, coordinates, building phases, shelter of 1940",
+   "claims": {
+    "place": "Schwenningen, Bürkstraße 37-41",
+    "lat": 48.0646,
+    "lon": 8.5305
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Erinnerung, Verantwortung und Zukunft. Die Geschichte der Fremdarbeiter in Villingen (Wilfried Strohmeier)",
+   "publisher": "Badische Landesbibliothek, regionalia",
+   "origin": "Strohmeier, Fremdarbeiter Villingen",
+   "url": "https://regionalia.blb-karlsruhe.de/files/16567/BLB_Strohmeier_Fremdarbeiter_Villingen.pdf",
+   "supports": "Branch of Stalag V B at the Württembergische Uhrenfabrik",
+   "claims": {
+    "place": "Schwenningen"
+   },
+   "page": "96-98"
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Württembergische Uhrenfabrik Bürk",
+   "publisher": "Wikipedia (German)",
+   "origin": "Wikipedia, Württembergische Uhrenfabrik Bürk",
+   "url": "https://de.wikipedia.org/wiki/W%C3%BCrttembergische_Uhrenfabrik_B%C3%BCrk",
+   "supports": "History, products, insolvency, coordinates",
+   "claims": {
+    "place": "Schwenningen",
+    "lat": 48.064587,
+    "lon": 8.530605
+   }
+  },
+  {
+   "n": 6,
+   "tier": "D",
+   "title": "Uhrenindustriemuseum Villingen-Schwenningen",
+   "publisher": "Wikipedia (German)",
+   "origin": "Wikipedia, Uhrenindustriemuseum Villingen-Schwenningen",
+   "url": "https://de.wikipedia.org/wiki/Uhrenindustriemuseum_Villingen-Schwenningen",
+   "supports": "Museum in the former factory since 1994",
+   "claims": {
+    "place": "Schwenningen",
+    "lat": 48.06462,
+    "lon": 8.53101
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The state database fixes the works and its buildings; the war years are only touched on.",
+ "searched": [
+  "Schwenningen Uhrenfabrik Thomas Haller Bürk Söhne Müller-Schlenker Zwangsarbeit Rüstung Zünder Standort Straße",
+  "Haller Uhrenfabrik Schwenningen Müller-Schlenker Schuhfabrik Bürk Büdo ehemalige Fabrik Alleenstraße",
+  "Württembergische Uhrenfabrik Bürk Schwenningen Bürkstraße Uhrenindustriemuseum ehemalige Fabrik Villingen-Schwenningen"
+ ],
+ "researched": "2026-12-30"
+}

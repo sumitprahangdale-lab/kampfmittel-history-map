@@ -1,0 +1,78 @@
+{
+ "name": "J. M. Voith, Maschinenfabrik, Heidenheim",
+ "what": "Large engineering works for paper machines, water turbines and ship propellers; the main plant of the Voith company.",
+ "today": "Voith head office and works, St. Pöltener Straße 43",
+ "short": "Main plant of Voith, maker of paper machines, water turbines and the Voith-Schneider ship propeller. The great turbine hall of 1929 survived the war and is a listed building. US troops occupied the town on 24 April 1945. No raid on the works was found.",
+ "long": "Voith grew from a locksmith's shop in Heidenheim. It made paper machines and, from 1870, turbines [5]. The British guide adds the Voith-Schneider ship propulsion system. It reports several thousand workers, many of them foreigners, and research on small combustion engines [1].\n\nWikipedia says that the war took away the firm's normal business and that 600 of its 4,000 employees were killed or missing. Hanns Voith took over the Heidenheim works in 1942 and handed the town to the US Army on 24 April 1945 [4]. The page does not name war products or forced labour.\n\nThe large turbine hall of 1929 is the biggest building of the main plant. The local newspaper says that it survived the war, later served as a workshop for locomotives and is protected as a monument [2].\n\nVoith still has its head office at St. Pöltener Straße 43 [3]. No page opened reports bombs on the works, and KAMI has no raid on Heidenheim. That is not proof that there was none.",
+ "attacks": [],
+ "positionNote": "The company gives its address as St. Pöltener Straße 43, but no page opened prints coordinates for it. The address could not be placed on a map in this run.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 344",
+   "page": "344",
+   "supports": "Products, workforce, foreign workers"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Großturbinenhalle auf dem Voith-Gelände (2024)",
+   "publisher": "Heidenheimer Zeitung",
+   "origin": "Heidenheimer Zeitung",
+   "url": "https://www.hz.de/lokales/heidenheim/grossturbinenhalle-auf-dem-voith-gelaende-wo-fast-100-jahre-lag-das-herz-von-voith-heidenheim-schlug",
+   "supports": "Turbine hall of 1929 in the main plant, survived the war, listed",
+   "claims": {
+    "place": "Heidenheim, Voith main plant"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Voith in Heidenheim",
+   "publisher": "Voith",
+   "origin": "Voith company",
+   "url": "https://voith.com/corp-en/about-us/markets-locations/germany/heidenheim.html",
+   "supports": "Present address and use",
+   "claims": {
+    "place": "Heidenheim, St. Pöltener Straße 43"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Voith (Unternehmen)",
+   "publisher": "Wikipedia (German)",
+   "origin": "Wikipedia, Voith (Unternehmen)",
+   "url": "https://de.wikipedia.org/wiki/Voith_(Unternehmen)",
+   "supports": "Company history, workforce, US occupation on 24 April 1945",
+   "claims": {
+    "place": "Heidenheim an der Brenz"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Industrialisierung der Stadt Heidenheim",
+   "publisher": "Wikipedia (German)",
+   "origin": "Wikipedia, Industrialisierung der Stadt Heidenheim",
+   "url": "https://de.wikipedia.org/wiki/Industrialisierung_der_Stadt_Heidenheim",
+   "supports": "Start of the firm, turbines from 1870",
+   "claims": {
+    "place": "Heidenheim an der Brenz"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide, the newspaper and the company agree on the works; its war production stays open.",
+ "searched": [
+  "Heidenheim Zwangsarbeit Rüstungsbetriebe Voith Erhard Ziegler Piltz WCM Gummi-Becker Hartmann Zweiter Weltkrieg Luftangriff",
+  "Heidenheim an der Brenz Industriegeschichte Voith WCM Hartmann Kulturdenkmal Fabrik",
+  "Voith Heidenheim St. Pöltener Straße Werk Zweiter Weltkrieg Rüstung Getriebe Zwangsarbeiter Fremdarbeiter Geschichte Forschung"
+ ],
+ "researched": "2026-12-30"
+}

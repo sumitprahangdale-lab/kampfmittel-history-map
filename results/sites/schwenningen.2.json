@@ -1,0 +1,38 @@
+{
+ "name": "Müller-Schlenker, Uhrenfabrik, Schwenningen",
+ "what": "Clock and watch factory that, by a British report, assembled small clockwork bombs to be dropped on enemy aircraft.",
+ "short": "A clock and watch maker of Schwenningen. The British guide of 1944 repeats a report that it assembled small bombs with clockwork, meant to be dropped on enemy aircraft. No German source on this was found, nor the address of the works.",
+ "long": "The British guide of 1944 describes Müller-Schlenker as one of several clockmakers in Schwenningen that normally made clocks and watches of all kinds. It repeats a report that the firm assembled a small clockwork bomb intended to be dropped on hostile aircraft [1]. This is what the British had heard, not proof. None of the pages opened in this run names the firm's war work.\n\nTHOR lists 22 B-17s with 64 tons of high explosive on the Schwenningen marshalling yard on 22 February 1945 [2]. No source opened says whether this factory was hit. Because ammunition with clockwork may have been handled here, the firm deserves a look in the city archive.",
+ "attacks": [],
+ "positionNote": "Two searches for the firm's address and factory building gave no page on its site.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 616",
+   "page": "616",
+   "supports": "Products and the report on clockwork bombs"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-22-9911",
+   "supports": "22 B-17s, Schwenningen marshalling yard, 64 t"
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the wartime British guide describes the firm.",
+ "searched": [
+  "Schwenningen Uhrenfabrik Thomas Haller Bürk Söhne Müller-Schlenker Zwangsarbeit Rüstung Zünder Standort Straße",
+  "Haller Uhrenfabrik Schwenningen Müller-Schlenker Schuhfabrik Bürk Büdo ehemalige Fabrik Alleenstraße",
+  "Müller-Schlenker Uhrenfabrik Schwenningen Geschichte Fabrik Adresse"
+ ],
+ "researched": "2026-12-30"
+}
