@@ -1,0 +1,72 @@
+{
+ "eventIds": [
+  "thor-1945-02-22-9923",
+  "1945-02-22-villingen-villingen-schwenningen-marshalling-yard"
+ ],
+ "date": "1945-02-22",
+ "place": "Villingen",
+ "short": "On the morning of 22 February 1945, during Operation CLARION, 11 to 13 B-17s bombed the station area of Villingen. A diary written in the town names the station, Bahnhofstraße and Luisenstraße as hit.",
+ "long": "The attack is certain. THOR has 13 B-17s on the marshalling yard with 38 t of high explosive [1]. The US chronology lists the yard at 'Villgen' with 11 B-17s among the targets of opportunity of mission 841 [2]. The local sources below show that this is Villingen.\n\nA diary kept in Villingen describes bombers passing at about 9:30 and heavy bombs falling on the station, Bahnhofstraße and Luisenstraße. Houses at Bahnhofstraße 6 and 12 and Luisenstraße 2 were destroyed [3]. A study of the town after the war says that raids on 19 and 22 February hit the station area with the streets beside it and the electricity works, with eight dead for both days together [4].\n\nThe diary also has a matter of interest for ordnance work. Under 20 February it describes the first fighter-bomber attack on the station: twelve bombs were dropped and only four exploded, one of them in the town centre and the others around the station [3]. The study gives 19 February for what is probably the same attack [4]. The diary does not say what became of the other eight bombs. For 22 February itself no source opened names duds or fuzes.",
+ "disagreements": [
+  "Number of aircraft: 13 in THOR, 11 in the chronology.",
+  "Date of the earlier fighter-bomber attack: 20 February in the diary, 19 February in the study."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-22-9923",
+   "supports": "13 B-17s, marshalling yard, 38 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 516-517",
+   "page": "516-517",
+   "supports": "Mission 841: yard at 'Villgen', 11 B-17s, target of opportunity"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Das Tagebuch von Thijs Jonker, Teil 4 (Ute Schulze)",
+   "publisher": "Badische Landesbibliothek, Regionalia",
+   "origin": "Diary of Thijs Jonker",
+   "url": "https://regionalia.blb-karlsruhe.de/files/22684/BLB_Schulze_Tagebuch_Thijs_Jonker.pdf",
+   "supports": "Bombs on station, Bahnhofstraße and Luisenstraße; earlier attack with 12 bombs of which 4 exploded",
+   "claims": {
+    "date": "1945-02-22",
+    "place": "Villingen",
+    "target": "station, Bahnhofstraße, Luisenstraße"
+   },
+   "page": "104-105"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Villingen in der Nachkriegszeit (Wolfgang Heitner)",
+   "publisher": "Badische Landesbibliothek, Regionalia",
+   "origin": "Heitner study",
+   "url": "https://regionalia.blb-karlsruhe.de/files/17262/BLB_Heitner_Villingen_Nachkriegszeit.pdf",
+   "supports": "Raids on 19 and 22 February on the station area and the electricity works, eight dead",
+   "claims": {
+    "date": "1945-02-22",
+    "place": "Villingen",
+    "target": "station area, electricity works"
+   },
+   "page": "82"
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, the chronology, a local diary and a local study agree on day, place and target.",
+ "searched": [
+  "Villingen Luftangriff 22. Februar 1945 Bahnhof Bomben Tote"
+ ],
+ "researched": "2026-12-31"
+}

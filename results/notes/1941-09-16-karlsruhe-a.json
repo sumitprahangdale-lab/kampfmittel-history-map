@@ -1,0 +1,71 @@
+{
+ "eventIds": [
+  "thor-1941-09-16-3558"
+ ],
+ "date": "1941-09-16",
+ "place": "Karlsruhe",
+ "short": "In the night of 16 to 17 September 1941 Karlsruhe was the main target of RAF Bomber Command. THOR has 41 Wellingtons with 50 t of high explosive and 5 t of incendiaries. The city chronicle has no entry, so the effect in the city is unknown.",
+ "long": "THOR has 41 Wellingtons on the city area with 50 t of high explosive and 5 t of incendiaries [1]. A London report of 17 September says that Karlsruhe was the principal objective of the previous night and that no bomber was lost [3]. An account of a flying accident confirms the target from a third side: a Wellington of 150 Squadron took off from Snaith at 19:00 on 16 September to bomb Karlsruhe and overran the runway on its return [4].\n\nThe result is unclear. The Karlsruhe chronicle names the raid in the night before 6 August 1941 as the first with deaths, but has nothing for this night in September [2]. The chronicle is a selection and not a full list of raids, so its silence does not prove that no bombs fell in the city. It does suggest that there was no great damage and no large number of deaths.\n\nPart of the load may therefore have fallen outside the city; no source opened says where. None names fuzes or duds.",
+ "disagreements": [],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1941-09-16-3558",
+   "supports": "41 Wellingtons, city area, 50 t and 5 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Karlsruher Stadtchronik, 1940 to 1949",
+   "publisher": "City of Karlsruhe",
+   "origin": "Karlsruhe city chronicle",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/epoche.php?suchstring=194",
+   "supports": "Only raid of 1941 named is that of the night before 6 August; no entry for September",
+   "claims": {
+    "place": "Karlsruhe"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Daylight Attack, Wairarapa Times-Age, 18 September 1941",
+   "publisher": "Papers Past, National Library of New Zealand",
+   "origin": "London press report, 17 September 1941",
+   "url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/WAITA19410918.2.29",
+   "supports": "Karlsruhe as principal objective, no losses",
+   "claims": {
+    "date": "1941-09-16",
+    "place": "Karlsruhe",
+    "force": "RAF"
+   },
+   "page": "5",
+   "quote": "Karlsruhe was the principal objective."
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Wellington R1216, 150 Squadron",
+   "publisher": "Yorkshire Aircraft",
+   "origin": "Yorkshire Aircraft accident research",
+   "url": "https://www.yorkshire-aircraft.co.uk/aircraft/yorkshire/york41/r1216.html",
+   "supports": "Sortie to Karlsruhe in the night of 16 to 17 September 1941",
+   "claims": {
+    "date": "1941-09-16",
+    "place": "Karlsruhe",
+    "force": "RAF Bomber Command",
+    "aircraft": "Wellington"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, the press of the time and a squadron accident account agree on night, place and aircraft.",
+ "searched": [
+  "RAF Bomber Command 16/17 September 1941 Karlsruhe 55 Wellingtons raid railway station"
+ ],
+ "researched": "2026-12-31"
+}

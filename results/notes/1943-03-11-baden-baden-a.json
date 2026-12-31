@@ -1,0 +1,50 @@
+{
+ "eventIds": [
+  "thor-1943-03-11-4856"
+ ],
+ "date": "1943-03-11",
+ "place": "Baden-Baden",
+ "short": "In the night of 11 to 12 March 1943, during the raid on Stuttgart, bombs fell on Baden-Baden. THOR has 23 Lancasters with 56 t. The suburb of Lichtental was hit and the church of St. Bonifatius burned out.",
+ "long": "THOR has 23 Lancasters with 56 t of high explosive on the city area of Baden-Baden [1]. In the same night it has the main attack on Stuttgart, with 79 Lancasters [2]. Baden-Baden was therefore probably not the planned target.\n\nThe Wikipedia article on the bombing of the town agrees. It calls Baden-Baden probably an alternate target for 11 March 1943, says that Lichtental was hit, and that the church of St. Bonifatius was severely damaged and burned out. It cites a booklet of the parish from 2002 [3]. The parish booklet itself could not be opened, so this remains a lead, though it names a definite building.\n\nIt is open whether 23 aircraft really bombed the town or whether THOR's load was spread over the Black Forest edge. If the church was the centre of the damage, the bombs fell in Lichtental and not at KAMI's present point, which stands for the town in general. A burned-out church also suggests incendiaries, which THOR does not list; that is our reading.\n\nThe English collection of comments on the Bomber Command night reports has nothing on where bombs fell in this night. No source opened names fuzes or duds.",
+ "disagreements": [],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1943-03-11-4856",
+   "supports": "23 Lancasters, city area, 56 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1943-03-11-4857",
+   "supports": "79 Lancasters on Stuttgart in the same night"
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bombing of Baden-Baden in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Parish booklet of St. Bonifatius, 2002, cited by Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Baden-Baden_in_World_War_II",
+   "supports": "Lichtental hit on 11 March 1943, church of St. Bonifatius burned out",
+   "claims": {
+    "date": "1943-03-11",
+    "place": "Baden-Baden, Lichtental"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One official database, supported by a lead to a parish history that could not be opened.",
+ "searched": [
+  "Baden-Baden bombardiert 11. März 1943 Lancaster Luftangriff Lichtental Bomben"
+ ],
+ "researched": "2026-12-31"
+}

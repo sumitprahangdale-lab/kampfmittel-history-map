@@ -1,0 +1,76 @@
+{
+ "eventIds": [
+  "thor-1941-08-05-3183"
+ ],
+ "date": "1941-08-05",
+ "place": "Mannheim",
+ "short": "In the night of 5 to 6 August 1941 the RAF attacked Mannheim with about 91 aircraft; this THOR entry has 41 of them on the city. Town centre, industry and northern Ludwigshafen were hit.",
+ "long": "This is the second half of one raid; the other THOR entry has 50 aircraft on the marshalling yard. Here THOR has 41 Wellingtons and Hampdens on the city area with 53 t of high explosive and 11 t of incendiaries [1]. The attack list for the Mannheim region counts the raid once, with 91 aircraft and 128 short tons [2].\n\nThe German report in that list speaks of a major attack on the town centre and industrial works, with 125 high-explosive and 800 stick incendiary bombs [2]. A press report from London confirms Mannheim as an objective in this stormy night, with Karlsruhe and Frankfurt [3].\n\nThe fullest account of damage is in a private copy of a Bomber Command diary: five business premises destroyed, among them a cigar maker, two paper firms, a shoe wholesaler and a railway office; a rubber and celluloid works burning after a bomber crashed on it; 10 dwellings destroyed and 572 damaged; 27 dead and 55 injured [4]. The page prints no date and gives no source that could be checked, so these figures are a lead.\n\nA further, lighter attack is listed for 6 August with 32 aircraft [2]. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Number of aircraft: 91 in THOR (two entries) and the regional list, 98 sent in the diary copy, 30 to 40 in the German report."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1941-08-05-3183, thor-1941-08-05-3182",
+   "supports": "41 aircraft on the city and 50 on the marshalling yard, 53 t and 11 t each"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim",
+   "origin": "Attack list for the Mannheim region",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "91 aircraft on yard and city, 128 short tons; German count of 125 high-explosive and 800 incendiary bombs on the town centre and industry (annex read as a machine extract)",
+   "claims": {
+    "date": "1941-08-05",
+    "place": "Mannheim",
+    "force": "RAF",
+    "aircraftCount": 91,
+    "tons": 128,
+    "target": "marshalling yard and city"
+   },
+   "page": "annex, attack list"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Flight in Gale, Wairarapa Times-Age, 7 August 1941",
+   "publisher": "Papers Past, National Library of New Zealand",
+   "origin": "London press report, 6 August 1941",
+   "url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/WAITA19410807.2.31",
+   "supports": "Mannheim as an objective with Frankfurt and Karlsruhe, in a gale",
+   "claims": {
+    "place": "Mannheim",
+    "force": "RAF"
+   },
+   "page": "5"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bomber Command missions day by day, entry 0513",
+   "publisher": "Fred Vogels",
+   "origin": "Bomber Command day-by-day diary (private copy)",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/249415-bombercommand0513.html",
+   "supports": "98 aircraft, losses, damage in Mannheim and northern Ludwigshafen; page prints no date",
+   "claims": {
+    "place": "Mannheim",
+    "aircraft": "Wellington, Hampden",
+    "aircraftCount": 98
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, the regional list with a German report and the press agree on night and place.",
+ "searched": [
+  "Bomber Command missions day by day Mannheim 5/6 August 1941 Wellingtons Hampdens Karlsruhe Frankfurt"
+ ],
+ "researched": "2026-12-31"
+}

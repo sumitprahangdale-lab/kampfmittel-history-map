@@ -1,0 +1,67 @@
+{
+ "eventIds": [
+  "thor-1945-01-14-9162"
+ ],
+ "date": "1945-01-14",
+ "place": "Rodt (location in doubt)",
+ "short": "THOR has US A-20s on an industrial target at 'Rodt', which KAMI places in the Black Forest. The chronology and the Allied communiqué put the medium and light bombers of that day in the Eifel, the Ardennes and the Palatinate. The Black Forest position is probably wrong.",
+ "long": "THOR books 66 t of high explosive from A-20s on 'Rodt', without a number of aircraft [1]. KAMI's position is near Freudenstadt in the Black Forest.\n\nOther records for the day point elsewhere. The US chronology says that more than 280 A-20s and B-26s struck bridges and communications centres in the base area of the Ardennes salient and in other parts of western Germany [2]. The Allied communiqué of 15 January names Ahrweiler, Mayen, Bullay, Schleiden, Bitburg, Rinnthal and, without naming villages, communications west and south of St. Vith in Belgium [3]. It evidently reports the 14th, because THOR has Ahrweiler, Bullay, Bitburg and Rinnthal under that day. The Black Forest does not appear in either text.\n\nRodt is a frequent place name; KAMI's gazetteer has several in western Germany. The communiqué's targets west and south of St. Vith are the best lead, so a Rodt in that area should be checked first. No page opened names Rodt, so no new position is given here. The headquarters history of the 409th Bomb Group, an A-20 and A-26 unit, describes no mission on this day [4].\n\nUntil the place is settled, this entry should not be used as evidence of bombs near Freudenstadt.",
+ "disagreements": [
+  "Place: KAMI has Rodt near Freudenstadt; the chronology and the communiqué put the attacks in the Ardennes, the Eifel and the Palatinate."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-14-9162",
+   "supports": "A-20s, industry at Rodt, 66 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 689-690",
+   "page": "689-690",
+   "supports": "280+ A-20s and B-26s on bridges and communications centres of the Ardennes base area"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "SHAEF Communiqué 282, 15 January 1945",
+   "publisher": "European Center of Military History",
+   "origin": "SHAEF communiqués",
+   "url": "https://eucmh.com/2021/10/08/shaef-communiques-eto-january-1945/2/",
+   "supports": "Targets of the medium and light bombers; Rodt and the Black Forest are not named",
+   "claims": {
+    "place": "west and south of St. Vith; Schleiden; Bitburg; Ahrweiler; Mayen; Bullay; Rinnthal",
+    "aircraft": "medium and light bombers",
+    "target": "communications and bridges"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "409th Bomb Group (L), headquarters history, January 1945",
+   "publisher": "416th Bomb Group archive",
+   "origin": "409th Bomb Group records",
+   "url": "https://www.416th.com/A-26-ETO-CombatEval/files/www.web-birds.com_409thBG_014_194501-03.pdf",
+   "supports": "Missions of January 1945; none described for 14 January",
+   "claims": {
+    "force": "Ninth AF",
+    "aircraft": "A-20, A-26"
+   }
+  }
+ ],
+ "rating": "disputed",
+ "why": "The day and the type of force fit, but the position in the Black Forest does not fit the area where these bombers flew.",
+ "searched": [
+  "Rodt St. Vith 14 January 1945 A-20 bombers 9th Bombardment Division communications center bombed"
+ ],
+ "researched": "2026-12-31"
+}

@@ -1,0 +1,63 @@
+{
+ "eventIds": [
+  "thor-1944-08-11-7031"
+ ],
+ "date": "1944-08-11",
+ "place": "Schorndorf",
+ "short": "THOR has 28 B-24s on the marshalling yard at Schorndorf. The US chronology and the American Air Museum list the targets of all bombers of this day: they lie in France, Belgium, Alsace and at Saarbrücken. Schorndorf is not among them, and the entry is doubtful.",
+ "long": "Only THOR has this attack, with 28 B-24s and 56 t of high explosive on the marshalling yard [1].\n\nThe US chronology accounts for the B-24s of mission 541 in detail. They bombed airfields and transport targets in France, a fuel dump and yards at Strasbourg, the yard at Saarbrücken and Nivelles airfield in Belgium. Only single aircraft are left for unnamed targets of opportunity [3]. The American Air Museum's list for the day has the same places; its two unnamed targets of opportunity have 2.5 and 3 tons, far from 56 [4]. Neither names Schorndorf or any other target near Stuttgart.\n\nA mix-up of date or place is therefore likely. Schorndorf was a target on another day: on 21 July 1944 the chronology has 9 B-24s there in a mission against Munich, and THOR has the same 9 [3][2]. That does not explain 28 aircraft on 11 August.\n\nNo local account of an attack on this day was found. Until one turns up, the entry should be treated as unproven.",
+ "disagreements": [
+  "Whether the attack took place: THOR has 28 B-24s; the chronology and the American Air Museum have no such target."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-08-11-7031",
+   "supports": "28 B-24s, marshalling yard, 56 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-07-21-6887",
+   "supports": "9 B-24s on the yard at Schorndorf on 21 July 1944"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 220-221; for the July attack 811",
+   "page": "220-221; for the July attack 811",
+   "supports": "Mission 541: all targets, without Schorndorf; 9 B-24s on Schorndorf on 21 July 1944"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "8th Air Force mission 541, 11 August 1944",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission data",
+   "url": "https://americanairmuseum.com/mission/248?page=0",
+   "supports": "Target list without Schorndorf; two unnamed targets of opportunity with 2.5 and 3 tons",
+   "claims": {
+    "date": "1944-08-11",
+    "force": "Eighth AF"
+   }
+  }
+ ],
+ "rating": "disputed",
+ "why": "THOR alone has the attack; the full target lists of the day leave no room for it.",
+ "searched": [
+  "Schorndorf Luftangriff August 1944 Bahnhof Bomben B-24 Zweiter Weltkrieg Stadtarchiv",
+  "8th Air Force mission 541 11 August 1944 B-24 Strasbourg Saarbrucken target of opportunity Schorndorf American Air Museum"
+ ],
+ "researched": "2026-12-31"
+}

@@ -1,0 +1,72 @@
+{
+ "eventIds": [
+  "thor-1945-04-16-11399"
+ ],
+ "date": "1945-04-16",
+ "place": "Wittenberg (on the Elbe)",
+ "short": "The flak positions at 'Wiitenberg' belong to Wittenberg on the Elbe, not to Württemberg. The US chronology names the marshalling yard and gun positions at Wittenberg, and a bomb group that flew there gives coordinates beside the town.",
+ "long": "THOR has B-26s dropping 66 t of fragmentation bombs on flak positions at 'Wiitenberg' [1]. KAMI's position lies in north-eastern Württemberg, which looks like a misreading of the name.\n\nThe US chronology says that about 450 A-20s, A-26s and B-26s of the Ninth Air Force attacked Zerbst, Gunzenhausen, Kempten and, at Wittenberg, the marshalling yard and gun positions [2]. The 416th Bomb Group attacked the yard with A-26s in the evening. It spells the town 'Wittenburg', but its converted map reference is 51.86714 N, 12.66343 E, which is at Wittenberg on the Elbe. Only 7 of 39 aircraft bombed, at 19:38 to 19:39, because cloud, haze and smoke hid the target. The group reports moderate to intense, accurate flak at the target [3]. That fits a separate attack on the guns.\n\nThe exact gun sites are not named. The coordinates are those of the railway yard, so they give the town, not the flak position. KAMI has a second THOR entry of this day, a marshalling yard at 'Wittenburg' in Mecklenburg, which probably has the same error.\n\nFor north-eastern Württemberg this entry is no evidence of an attack.",
+ "disagreements": [
+  "Place: KAMI has a point in Württemberg; the unit record's coordinates and the chronology point to Wittenberg on the Elbe.",
+  "Force: THOR files the attack under the Eighth Air Force, the chronology under the Ninth."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 51.86714,
+   "lon": 12.66343,
+   "precision": "town",
+   "why": "Coordinates of the marshalling yard at Wittenberg from the 416th Bomb Group; the gun positions are named with that yard in the chronology.",
+   "sources": [
+    2,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-16-11399",
+   "supports": "B-26s, flak positions, 66 t of fragmentation bombs"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 123-124",
+   "page": "123-124",
+   "supports": "Wittenberg marshalling yard and gun positions among the targets of about 450 Ninth Air Force bombers"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "416th Bomb Group Mission 274, 16 April 1945",
+   "publisher": "416th Bombardment Group (L) archive",
+   "origin": "416th Bomb Group records",
+   "url": "https://416th.com/missions/mission274.html",
+   "supports": "Yard at 'Wittenburg', coordinates, time, 7 of 39 aircraft bombed, accurate flak",
+   "claims": {
+    "date": "1945-04-16",
+    "place": "Wittenburg",
+    "lat": 51.86714,
+    "lon": 12.66343,
+    "force": "Ninth AF",
+    "aircraft": "A-26",
+    "aircraftCount": 7,
+    "target": "marshalling yard"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Chronology and a unit record with coordinates agree on day and town; only the spelling in THOR led to Württemberg.",
+ "searched": [
+  "416th Bomb Group mission 16 April 1945 Wittenberg marshalling yard gun positions A-26 B-26 9th Bombardment Division Zerbst"
+ ],
+ "researched": "2026-12-31"
+}

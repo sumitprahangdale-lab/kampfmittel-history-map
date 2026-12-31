@@ -1,0 +1,71 @@
+{
+ "eventIds": [
+  "thor-1944-12-09-8421"
+ ],
+ "date": "1944-12-09",
+ "place": "Balingen",
+ "short": "THOR has 33 B-17s on an unidentified target at Balingen. The US chronology lists only 10, at 'Halingen', a target of opportunity of the Stuttgart mission. The same day a heavy raid hit nearby Bisingen, with 13 dead; whether it is the same attack is open.",
+ "long": "THOR has 33 B-17s with 63 t of high explosive on an unidentified target at Balingen [1]. The US chronology for mission 743 against Stuttgart lists 'Halingen' with 10 B-17s as a target of opportunity and 4 aircraft on others [2]. The American Air Museum repeats the spelling 'Halingen' [3]. The two names differ by one letter and the mission flew in this area, so they probably mean the same place; that is our reading.\n\nA newspaper report on Bisingen, about 6 km from Balingen, describes a severe raid there on the same day. A diary speaks of about 150 bombs over a strip some 400 metres wide, probably meant for the oil-shale works in the Kuhloch; 13 people died. The diarist saw fighter-bombers, not heavy bombers [4]. Balingen is not mentioned.\n\nIt is possible that THOR's entry is this raid, booked under the larger neighbouring town. No source says so, and the type of aircraft speaks against it. No local source for bombs in Balingen itself was found.\n\nNumber of aircraft and exact place therefore remain open. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Number of aircraft: THOR has 33, the chronology 10.",
+  "Place: THOR has Balingen, the chronology and the American Air Museum 'Halingen'; a local report has a raid on Bisingen on the same day."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-09-8421",
+   "supports": "33 B-17s, unidentified target, 63 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 399",
+   "page": "399",
+   "supports": "Mission 743: 10 B-17s on 'Halingen', target of opportunity"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "8th Air Force mission of 9 December 1944",
+   "publisher": "American Air Museum in Britain",
+   "origin": "USAAF Combat Chronology",
+   "url": "https://americanairmuseum.com/mission/453?page=4",
+   "supports": "'Halingen' as a target of opportunity",
+   "claims": {
+    "date": "1944-12-09",
+    "place": "Halingen",
+    "force": "Eighth AF",
+    "target": "target of opportunity"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Verheerender Bombenhagel jährt sich zum 80. Mal",
+   "publisher": "Schwäbische Zeitung",
+   "origin": "Local diary, Bisingen",
+   "url": "https://www.schwaebische.de/regional/zollernalb/kriegsschrecken-bombenhagel-auf-bisingen-jaehrt-sich-zum-80-mal-3142629",
+   "supports": "Raid on Bisingen on the same day, about 150 bombs, 13 dead, fighter-bombers seen",
+   "claims": {
+    "date": "1944-12-09",
+    "place": "Bisingen",
+    "aircraft": "fighter-bombers"
+   }
+  }
+ ],
+ "rating": "disputed",
+ "why": "Day and region are supported, but number of aircraft and the exact place differ between the sources.",
+ "searched": [
+  "Balingen Luftangriff 9. Dezember 1944 Bomben Stadtarchiv",
+  "8th Air Force mission 743 9 December 1944 Stuttgart targets of opportunity Balingen Halingen B-17 American Air Museum"
+ ],
+ "researched": "2026-12-31"
+}

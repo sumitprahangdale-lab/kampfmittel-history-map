@@ -1,0 +1,69 @@
+{
+ "eventIds": [
+  "thor-1944-09-29-7549"
+ ],
+ "date": "1944-09-29",
+ "place": "Karlsruhe",
+ "short": "In the night of 29 to 30 September 1944 about 40 RAF Mosquitos dropped 57 to 59 tons of high explosive on Karlsruhe. The War Department summary and THOR both have 39 aircraft. The city chronicle has no entry for this night.",
+ "long": "The attack is well supported. The US War Department's summary of the time says that 39 RAF bombers dropped 57 tons of explosives on Karlsruhe in the night of 29 to 30 September [1]. THOR has 39 light bombers with 59 t of high explosive on the city area and no incendiaries [2]. A campaign diary reproduced on a private site has 40 Mosquitos for Karlsruhe in the same night, with no aircraft lost [4].\n\nThe Karlsruhe chronicle has no entry for this night. It does describe the great incendiary raid of 27 September, two days earlier, with nearly half a million incendiary bombs, mainly on the city centre and the Weststadt, and 52 dead [3]. Damage from the night of the 29th was probably not told apart from that raid.\n\nWhich parts of the city were hit is not known. No source opened names bomb sizes, fuzes or duds.",
+ "disagreements": [
+  "Number of aircraft: 39 in the summary and THOR, 40 in the diary copy.",
+  "Load: 57 tons in the summary, 59 t in THOR."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Operational Summary Sep 44",
+   "publisher": "US War Department",
+   "origin": "US War Department daily summary",
+   "kami": "Operational Summary Sep 44, page 5",
+   "page": "5",
+   "supports": "39 RAF bombers, 57 tons on Karlsruhe, night of 29 to 30 September"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-29-7549",
+   "supports": "39 light bombers, city area, 59 t"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Karlsruher Stadtchronik, 1940 to 1949",
+   "publisher": "City of Karlsruhe",
+   "origin": "Karlsruhe city chronicle",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/epoche.php?suchstring=194",
+   "supports": "Raid of 27 September 1944; no entry for 29 or 30 September",
+   "claims": {
+    "place": "Karlsruhe"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Stirling LJ932, 138 Squadron, with campaign diary for the night",
+   "publisher": "Back to Normandy",
+   "origin": "Bomber Command day-by-day diary (private copy)",
+   "url": "https://www.backtonormandy.org/the-history/air-force-operations/airplanes-allies-and-axis-lost/stirling/90729-RAF72991.html",
+   "supports": "40 Mosquitos to Karlsruhe, none lost",
+   "claims": {
+    "date": "1944-09-29",
+    "place": "Karlsruhe",
+    "force": "RAF Bomber Command",
+    "aircraft": "Mosquito",
+    "aircraftCount": 40
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "A War Department summary of the time and THOR agree on night, place, number and load.",
+ "searched": [
+  "Mosquitos Karlsruhe 29/30 September 1944 raid Bomber Command"
+ ],
+ "researched": "2026-12-31"
+}

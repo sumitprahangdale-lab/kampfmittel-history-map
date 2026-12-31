@@ -1,0 +1,52 @@
+{
+ "eventIds": [
+  "thor-1945-02-22-9902",
+  "1945-02-22-reutlingen-city-area"
+ ],
+ "date": "1945-02-22",
+ "place": "Reutlingen",
+ "short": "On 22 February 1945, during Operation CLARION, B-17s bombed Reutlingen as a target of opportunity. The US chronology has 25 aircraft, THOR only 12 with 36 t on the marshalling yard. No local account of this day was found.",
+ "long": "The US chronology lists Reutlingen with 25 B-17s among the targets of opportunity of mission 841. The force had been sent against the yards at Bamberg, Zwickau and Kitzingen and bombed from about 3,000 metres to be more accurate [2]. THOR has 12 B-17s with 36 t of high explosive on the marshalling yard [1].\n\nThe numbers differ by about half. THOR may hold only one of two squadrons; if the others carried the same load of 3 t each, the total would be about 75 t. This is a calculation, not a statement in a source.\n\nThe targets also differ slightly. The chronology names some places of that day as marshalling yards, but gives Reutlingen without this addition [2]. THOR has the yard. Bombs outside the railway are therefore possible.\n\nReutlingen was bombed on other days as well, and KAMI has separate entries for those. The searches of this run found no local text that describes 22 February, so streets, damage and deaths stay open. No source opened names bomb types, fuzes or duds.",
+ "disagreements": [
+  "Number of aircraft: 12 in THOR, 25 in the chronology.",
+  "Target: marshalling yard in THOR, the town as target of opportunity in the chronology."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 25,
+   "why": "The chronology counts all aircraft over Reutlingen; THOR seems to have only a part.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-22-9902",
+   "supports": "12 B-17s, marshalling yard, 36 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 516",
+   "page": "516",
+   "supports": "Mission 841: 25 B-17s on Reutlingen, target of opportunity"
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the chronology agree on day, place and force; they differ on the number.",
+ "searched": [
+  "Reutlingen Luftangriff 22. Februar 1945 Fliegerangriffe Reutlingen 15. Januar 1. März 1945 Stadtarchiv",
+  "Reutlingen Bombenangriffe 1945 Januar Februar März Tote Stadtgeschichte zerstört Bahnhof Operation Clarion"
+ ],
+ "researched": "2026-12-31"
+}

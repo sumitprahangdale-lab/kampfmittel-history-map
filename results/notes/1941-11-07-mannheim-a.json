@@ -1,0 +1,90 @@
+{
+ "eventIds": [
+  "thor-1941-11-07-3848"
+ ],
+ "date": "1941-11-07",
+ "place": "Mannheim",
+ "short": "In the night of 7 to 8 November 1941 about 50 RAF aircraft were sent to Mannheim. Crews reported a large fire, but Mannheim recorded no bombs in the city. Where the load fell is unknown.",
+ "long": "That Mannheim was a target in this night is certain. THOR has 47 aircraft with 60 t of high explosive and 5 t of incendiaries on the city area [1]. The attack list for the Mannheim region also has 47 aircraft, but no German report on damage [2]. A London report of 8 November names Mannheim among the objectives and counts 37 aircraft missing from all operations [3]. The RAF Memorial Flight Club names Berlin, Cologne and Mannheim as the targets of the night of 7 to 8 November [4].\n\nThe result is the open question. A private copy of a Bomber Command diary has 53 Wellingtons and 2 Stirlings for Mannheim, seven of them lost. 43 crews claimed to have bombed the area and spoke of a large fire. The city, however, recorded no bombs, and the page says it is not known where they fell [5].\n\nFor ordnance work this means that a load of about 65 t may lie outside Mannheim, in an area no source names. The entry should not be read as proof of bombs in the city.",
+ "disagreements": [
+  "Result: THOR counts 65 t on the city; according to the diary copy Mannheim recorded no bombs.",
+  "Number of aircraft: 47 in THOR and the regional list, 55 sent in the diary copy."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1941-11-07-3848",
+   "supports": "47 aircraft, city area, 60 t and 5 t"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim",
+   "origin": "Attack list for the Mannheim region",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "47 aircraft on the city area, no remark on damage (annex read as a machine extract)",
+   "claims": {
+    "date": "1941-11-07",
+    "place": "Mannheim",
+    "force": "RAF",
+    "aircraftCount": 47,
+    "target": "city area"
+   },
+   "page": "annex, attack list"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Effective Bombing, Wairarapa Times-Age, 10 November 1941",
+   "publisher": "Papers Past, National Library of New Zealand",
+   "origin": "British Official Wireless",
+   "url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/WAITA19411110.2.38.2",
+   "supports": "Mannheim among the objectives, 37 aircraft missing in all",
+   "claims": {
+    "place": "Mannheim",
+    "force": "RAF"
+   },
+   "page": "5"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "80 years ago: largest RAF Bomber Command Berlin raid so far",
+   "publisher": "RAF Memorial Flight Club",
+   "origin": "RAF Memorial Flight Club",
+   "url": "https://www.memorialflightclub.com/node/659",
+   "supports": "Mannheim as one of three targets in the night of 7 to 8 November 1941",
+   "claims": {
+    "date": "1941-11-07",
+    "place": "Mannheim",
+    "force": "RAF Bomber Command"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Bomber Command missions day by day, entry 0598",
+   "publisher": "Fred Vogels",
+   "origin": "Bomber Command day-by-day diary (private copy)",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/249500-bombercommand0598.html",
+   "supports": "55 aircraft, 7 lost, no bombs recorded in the city; page prints no date",
+   "claims": {
+    "place": "Mannheim",
+    "aircraft": "Wellington, Stirling",
+    "aircraftCount": 55
+   }
+  }
+ ],
+ "rating": "disputed",
+ "why": "The operation is certain, but crews' claims and the city's own record contradict each other on whether bombs fell in Mannheim.",
+ "searched": [
+  "RAF Bomber Command 7/8 November 1941 Mannheim 53 Wellingtons 2 Stirlings bombs 7 lost"
+ ],
+ "researched": "2026-12-31"
+}

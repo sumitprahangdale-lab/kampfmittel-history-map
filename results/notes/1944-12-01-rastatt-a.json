@@ -1,0 +1,59 @@
+{
+ "eventIds": [
+  "thor-1944-12-01-8339"
+ ],
+ "date": "1944-12-01",
+ "place": "Rastatt",
+ "short": "On 1 December 1944 B-26s attacked the railway bridge at Rastatt. The 320th Bomb Group lists it as mission 417 with 25 aircraft, its first from Dijon and its first over Germany. THOR has 64 t of high explosive.",
+ "long": "THOR has B-26s on a bridge at Rastatt with 64 t of high explosive, without a number of aircraft [1]. The mission list of the 320th Bomb Group confirms day and target: mission 417, Rastatt railway bridge, 25 aircraft, with a strike photograph [2]. A history on the same site says that this was the group's first mission from Dijon and its first over Germany [3].\n\nThe target can therefore be narrowed from 'bridge' to the railway bridge. THOR's load may include a second group; no page opened names one.\n\nThe bridge was attacked more than once. The same list has it again on 5 December, when no bombs were dropped, and has further Rastatt targets on 10 and 26 December 1944 and on 16 January 1945 [2]. Damage of 1 December can thus not be told apart from later attacks without photographs.\n\nThe result of the attack, times and bomb types are not given. The US chronology does not name Rastatt on this day. No source opened names fuzes or duds.",
+ "disagreements": [],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-01-8339",
+   "supports": "B-26s, bridge, 64 t"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "B-26 320th Bomb Group, 1944 missions",
+   "publisher": "320th Bomb Group site",
+   "origin": "320th Bomb Group records",
+   "url": "https://320thbg.org/1944_missions.html",
+   "supports": "Mission 417, Rastatt railway bridge, 25 aircraft; later Rastatt missions",
+   "claims": {
+    "date": "1944-12-01",
+    "place": "Rastatt",
+    "aircraft": "B-26",
+    "aircraftCount": 25,
+    "target": "railroad bridge"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "320th Bomb Group history: Dijon",
+   "publisher": "320th Bomb Group site",
+   "origin": "320th Bomb Group records",
+   "url": "https://320thbg.org/history_dijon.html",
+   "supports": "First mission from Dijon on 1 December, target Rastatt railway bridge",
+   "claims": {
+    "date": "1944-12-01",
+    "place": "Rastatt",
+    "aircraft": "B-26",
+    "target": "railroad bridge"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the mission list of the bomb group agree on day, place, aircraft and target.",
+ "searched": [
+  "320th Bomb Group B-26 missions December 1944 Rastatt railroad bridge 1 December 1944 First Tactical Air Force"
+ ],
+ "researched": "2026-12-31"
+}

@@ -1,0 +1,79 @@
+{
+ "eventIds": [
+  "thor-1944-05-22-6432"
+ ],
+ "date": "1944-05-22",
+ "place": "Mannheim",
+ "short": "In the night of 22 to 23 May 1944 about 25 RAF Mosquitos attacked the Mannheim and Ludwigshafen area. British sources name Ludwigshafen as the target; a local report has hits in Mannheim, at Daimler-Benz, the gas works, an ice factory and the Lüttich barracks.",
+ "long": "THOR has 24 light bombers with 62 t of high explosive on the city area of Mannheim [1]. The attack list for the Mannheim region has the same figures and adds local reports. One names the Daimler-Benz works, with medium damage, the gas works, an ice factory and the Lüttich barracks as hit. Another speaks of a nuisance raid by 10 to 20 Mosquitos at 4,700 to 7,000 metres from the west, dropping 12 mines in clear sight [2].\n\nBritish accounts name the town on the other bank. A London report of 23 May says that Mosquitos attacked Ludwigshafen [3]. A private copy of a Bomber Command diary has 26 Mosquitos for Ludwigshafen in the night of the Dortmund and Brunswick raids [4]. Mannheim and Ludwigshafen face each other across the Rhine, so this is one attack: aimed at Ludwigshafen, with bombs reported in Mannheim.\n\nThe German word for mine stands for heavy blast bombs. Twelve of them would not make up THOR's 62 t, so more bombs fell than the local report counted, perhaps on the Ludwigshafen side; that is our reading. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Target town: THOR and the regional list have Mannheim, the press and the diary copy Ludwigshafen.",
+  "Number of aircraft: 24 in THOR and the regional list, 26 in the diary copy, 10 to 20 in a German report."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-05-22-6432",
+   "supports": "24 light bombers, city area, 62 t"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim",
+   "origin": "Attack list for the Mannheim region",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "24 aircraft, 62 tons; works and barracks hit, 12 mines, height and direction (annex read as a machine extract)",
+   "claims": {
+    "date": "1944-05-22",
+    "place": "Mannheim",
+    "force": "RAF",
+    "aircraft": "Mosquito",
+    "aircraftCount": 24,
+    "tons": 62,
+    "target": "city area"
+   },
+   "page": "annex, attack list"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Raid Strategy of Allies, Dominion, 24 May 1944",
+   "publisher": "Papers Past, National Library of New Zealand",
+   "origin": "London press report, 23 May 1944",
+   "url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/DOM19440524.2.37",
+   "supports": "Mosquitos attacked Ludwigshafen",
+   "claims": {
+    "place": "Ludwigshafen",
+    "force": "RAF Bomber Command",
+    "aircraft": "Mosquito"
+   },
+   "page": "7"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bomber Command missions day by day, entry 1451",
+   "publisher": "Fred Vogels",
+   "origin": "Bomber Command day-by-day diary (private copy)",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/250353-bombercommand1451.html",
+   "supports": "26 Mosquitos to Ludwigshafen; page prints no date",
+   "claims": {
+    "place": "Ludwigshafen",
+    "aircraft": "Mosquito",
+    "aircraftCount": 26
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, a regional list with local reports and the press agree on night and force; only the bank of the Rhine differs.",
+ "searched": [
+  "Mosquitos Ludwigshafen 22/23 May 1944 Bomber Command Dortmund Brunswick night Mosquitoes Mannheim"
+ ],
+ "researched": "2026-12-31"
+}

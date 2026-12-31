@@ -1,0 +1,66 @@
+{
+ "eventIds": [
+  "thor-1945-04-15-11382"
+ ],
+ "date": "1945-04-15",
+ "place": "Tuttlingen",
+ "short": "THOR has B-26s with 56 t of high explosive on the marshalling yard at Tuttlingen. The US chronology fits: that day 258 medium bombers attacked Günzburg, Ulm and other targets, among them three further marshalling yards, which it does not name.",
+ "long": "THOR has B-26s with 56 t of high explosive on the marshalling yard at Tuttlingen, without a number of aircraft [1].\n\nThe US chronology supports this in general terms. On this day 258 B-26s and A-26s of the Ninth Air Force attacked the marshalling yards at Günzburg and Ulm as primary targets, and several others, among them three marshalling yards that it does not name [2]. THOR has B-26s at Donaueschingen and Stockach on the same day, both within some 30 km of Tuttlingen, so bombers were active in the area.\n\nWhich group flew to Tuttlingen could not be found. The 320th Bomb Group, another B-26 unit, can be ruled out: its list has only coastal defences in France for this day [3]. A newspaper article on the air raids around neighbouring Spaichingen lists ten attacks there up to 20 April 1945 and names the railways as their aim, but says nothing on Tuttlingen [4].\n\nDay and town thus rest on THOR, with a fitting frame in the chronology. Hits, damage and deaths are unknown. No source opened names bomb types, fuzes or duds.",
+ "disagreements": [],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-15-11382",
+   "supports": "B-26s, marshalling yard, 56 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 121",
+   "page": "121",
+   "supports": "258 B-26s and A-26s on Günzburg, Ulm and other targets including three marshalling yards"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "B-26 320th Bomb Group, 1945 missions",
+   "publisher": "320th Bomb Group site",
+   "origin": "320th Bomb Group records",
+   "url": "https://www.320thbg.org/1945_missions.html",
+   "supports": "The group attacked coastal defences in France on this day",
+   "claims": {
+    "date": "1945-04-15",
+    "place": "Jaffé defences, France",
+    "aircraft": "B-26"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Bomben läuten das Kriegsende ein",
+   "publisher": "Schwäbische Zeitung",
+   "origin": "Schwäbische Zeitung, local research on Spaichingen",
+   "url": "https://www.schwaebische.de/regional/tuttlingen/spaichingen/bomben-laeuten-das-kriegsende-ein-709776",
+   "supports": "Ten attacks around Spaichingen up to 20 April 1945; Tuttlingen not mentioned",
+   "claims": {
+    "place": "Spaichingen",
+    "target": "railway lines"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "THOR names the town; the chronology only confirms unnamed marshalling yards on that day.",
+ "searched": [
+  "320th Bomb Group B-26 missions 1945 list Tuttlingen marshalling yard 15 April 1945 320thbg.org",
+  "Tuttlingen Bombenangriff April 1945 Bahnhof Marauder 15. April 1945 Fliegerangriff"
+ ],
+ "researched": "2026-12-31"
+}

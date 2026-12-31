@@ -1,0 +1,56 @@
+{
+ "eventIds": [
+  "thor-1944-10-03-7612"
+ ],
+ "date": "1944-10-03",
+ "place": "Nürtingen",
+ "short": "THOR has 24 B-17s with 60 t of incendiaries on industry at Nürtingen. The US chronology has exactly 24 B-17s on unnamed other targets of the same mission, which fits. No source names Nürtingen a second time.",
+ "long": "THOR has 24 B-17s with 60 t of incendiaries on an industrial target at Nürtingen [1].\n\nThe US chronology does not name the town. In mission 662, 380 B-17s were sent to Giebelstadt airfield; most went on to Nuremberg, some to Ludwigshafen and Ulm, and 24 are counted under 'others' [2]. This number equals THOR's. The American Air Museum's list for the mission has no Nürtingen, but an unnamed target of opportunity with 58 tons, close to THOR's 60 t [3]. The two agreements make the attack credible; that they mean Nürtingen is our reading.\n\nOne doubt remains. Nuremberg was the main target of the day and its name is similar in English records. The separate tonnage and the matching number of aircraft speak against a mix-up, but do not rule it out.\n\nThe search found no local account of an attack on this day, and the articles in regional journals that might mention one could not be opened. Works, streets and damage are therefore unknown. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Place: only THOR names Nürtingen; the chronology and the American Air Museum leave the target unnamed."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-10-03-7612",
+   "supports": "24 B-17s, industry, 60 t of incendiaries"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1443-1444",
+   "page": "1443-1444",
+   "supports": "Mission 662: 24 B-17s of the first force on other targets of opportunity"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "8th Air Force mission 662",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission data",
+   "url": "https://www.americanairmuseum.com/mission/371?page=6",
+   "supports": "Unnamed target of opportunity with 58 tons; Nürtingen not listed",
+   "claims": {
+    "date": "1944-10-03",
+    "force": "Eighth AF",
+    "tons": 58,
+    "target": "target of opportunity"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "THOR names the town; the chronology only fits by the number of aircraft and does not name it.",
+ "searched": [
+  "Nürtingen Luftangriff 3. Oktober 1944 B-17 Bomben Stadtarchiv",
+  "Nürtingen Zweiter Weltkrieg Bomben Oktober 1944 Brandbomben Fliegerangriff Nürtinger Zeitung"
+ ],
+ "researched": "2026-12-31"
+}

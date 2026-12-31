@@ -1,0 +1,90 @@
+{
+ "eventIds": [
+  "thor-1942-02-14-4006"
+ ],
+ "date": "1942-02-14",
+ "place": "Mannheim",
+ "short": "In the night of 14 to 15 February 1942 between 44 and 47 RAF aircraft attacked Mannheim through thick cloud. A German report counts only 25 high-explosive bombs, with damage in industrial and harbour installations.",
+ "long": "THOR has 47 aircraft with 60 t of high explosive on the city area [1]. The attack list for the Mannheim region has 44 aircraft and 53 short tons, and quotes a German report: anti-aircraft fire, 25 high-explosive bombs, damage in industrial and harbour installations [2].\n\nA London report of 15 February confirms the raid. It speaks of a force that was not large, of thick cloud and of bomb flashes seen on the target; one bomber was missing [3]. A record of a Hampden of 49 Squadron names Mannheim as its target, with take-off on 14 February [4].\n\nThe Wikipedia article on the bombing of Mannheim has a raid on 11 February 1942 but not this one [5]. THOR has both, so they are two separate attacks.\n\nThe 25 bombs counted in the city are few for a load of 53 to 60 t. Thick cloud makes it likely that a good part fell elsewhere; that is our reading, and no source names the places. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Number of aircraft: 47 in THOR, 44 in the regional list.",
+  "Load: 60 t in THOR, 53 short tons in the regional list."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1942-02-14-4006",
+   "supports": "47 aircraft, city area, 60 t"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim",
+   "origin": "Attack list for the Mannheim region",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "44 aircraft, 53 short tons; German count of 25 high-explosive bombs, damage in industry and harbour (annex read as a machine extract)",
+   "claims": {
+    "date": "1942-02-14",
+    "place": "Mannheim",
+    "force": "RAF",
+    "aircraftCount": 44,
+    "tons": 53,
+    "target": "city area"
+   },
+   "page": "annex, attack list"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Attack on Mannheim, Wairarapa Times-Age, 16 February 1942",
+   "publisher": "Papers Past, National Library of New Zealand",
+   "origin": "London press report, 15 February 1942",
+   "url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/WAITA19420216.2.25",
+   "supports": "Attack through thick cloud, force not large, one bomber missing",
+   "claims": {
+    "place": "Mannheim",
+    "force": "RAF"
+   },
+   "page": "3"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Hampden AT112, 49 Squadron, mission to Mannheim",
+   "publisher": "Back to Normandy",
+   "origin": "Back to Normandy loss database",
+   "url": "https://www.backtonormandy.org/the-history/air-force-operations/airplanes-allies-and-axis-lost/hampden/25940-AT1121942-02-15.html",
+   "supports": "Take-off on 14 February 1942 for Mannheim",
+   "claims": {
+    "date": "1942-02-14",
+    "place": "Mannheim",
+    "force": "RAF Bomber Command",
+    "aircraft": "Hampden"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Bombing of Mannheim in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Mannheim_in_World_War_II",
+   "supports": "Raid of 11 February 1942; this night is missing",
+   "claims": {
+    "place": "Mannheim"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, the regional list with a German report and the press agree on night and place.",
+ "searched": [
+  "RAF Bomber Command 14/15 February 1942 Mannheim 98 aircraft Hampdens Wellingtons Whitleys raid result"
+ ],
+ "researched": "2026-12-31"
+}

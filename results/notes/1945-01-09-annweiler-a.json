@@ -1,0 +1,99 @@
+{
+ "eventIds": [
+  "thor-1945-01-09-9062"
+ ],
+ "date": "1945-01-09",
+ "place": "Annweiler / Rinnthal",
+ "short": "On 9 January 1945 B-26s of the Ninth Air Force bombed the railway bridge at Rinnthal, the village west of Annweiler. The chronology has 15 aircraft. THOR's bridge 'at Annweiler' is very probably this one.",
+ "long": "THOR has B-26s on a railway bridge at Annweiler with 56 t of high explosive, without a number of aircraft [1]. It also has a bridge at Rinnthal on the same day with only 2 t [2].\n\nThe US chronology knows one attack: 15 B-26s of the Ninth Air Force bombed the Rinnthal rail bridge, to cut off three German armoured divisions in the Landau area. Weather prevented all other operations of that air force [3]. Rinnthal lies about 4 km west of Annweiler on the same railway. The two THOR entries are therefore very probably parts of one attack on one bridge. This is our reading; no source says it outright.\n\n15 aircraft for 58 t would be nearly 4 t each. That is high, so THOR's load may be too large.\n\nThe bridge or the embankment beside it was attacked again. An Allied communiqué of 15 January reports medium and light bombers on a railway embankment at Rinnthal, west of Landau [4], and THOR has further attacks there on 14 and 29 January. Traces of 9 January can hardly be told apart from these.\n\nThe suggested point is Rinnthal station [5]. Which of the bridges near the village was hit is not named. No source opened gives results, fuzes or duds.",
+ "disagreements": [
+  "Place: THOR has Annweiler, the chronology Rinnthal, about 4 km further west.",
+  "Force: this THOR entry has the Eighth Air Force, the chronology the Ninth."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 49.2172,
+   "lon": 7.9281,
+   "precision": "town",
+   "why": "The chronology names the Rinnthal rail bridge as the only target of the day; the point is Rinnthal station, the bridge itself is not located.",
+   "sources": [
+    3,
+    5
+   ]
+  },
+  {
+   "field": "aircraftCount",
+   "to": 15,
+   "why": "THOR gives no number; the chronology has 15 B-26s.",
+   "sources": [
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-09-9062",
+   "supports": "B-26s, railway bridge at Annweiler, 56 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-09-9063",
+   "supports": "B-26s, bridge at Rinnthal, 2 t"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 680-681",
+   "page": "680-681",
+   "supports": "15 B-26s on the Rinnthal rail bridge; no other operations"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "SHAEF Communiqué 282, 15 January 1945",
+   "publisher": "European Center of Military History",
+   "origin": "SHAEF communiqués",
+   "url": "https://eucmh.com/2021/10/08/shaef-communiques-eto-january-1945/2/",
+   "supports": "Later attack on a railway embankment at Rinnthal",
+   "claims": {
+    "place": "Rinnthal",
+    "aircraft": "medium and light bombers",
+    "target": "railway embankment"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Bahnhof Rinnthal",
+   "publisher": "Wikiwand (Wikipedia)",
+   "origin": "Wikipedia",
+   "url": "https://wikiwand.com/de/Bahnhof_Rinnthal",
+   "supports": "Coordinates of the station; no word on the war",
+   "claims": {
+    "place": "Rinnthal",
+    "lat": 49.2172,
+    "lon": 7.9281
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The chronology confirms day, force and kind of target, but names the neighbouring village.",
+ "searched": [
+  "Rinnthal railroad bridge 9 January 1945 B-26 bomb group mission Annweiler",
+  "Annweiler Rinnthal Eisenbahnbrücke Luftangriff Januar 1945 Bomben Kriegsende Queichtal"
+ ],
+ "researched": "2026-12-31"
+}

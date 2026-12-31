@@ -1,0 +1,77 @@
+{
+ "eventIds": [
+  "thor-1941-08-05-3182"
+ ],
+ "date": "1941-08-05",
+ "place": "Mannheim",
+ "short": "In the night of 5 to 6 August 1941 the RAF attacked Mannheim with about 91 aircraft. THOR splits the raid: this entry has 50 aircraft on the marshalling yard. A German report counts 125 high-explosive and 800 stick incendiary bombs on the town centre and industry.",
+ "long": "This is one half of a single raid. THOR has 50 Wellingtons and Hampdens on the marshalling yard at 'Manheim' and 41 on the city area, each with 53 t of high explosive and 11 t of incendiaries [1]. The attack list for the Mannheim region has them together: 91 aircraft on the yard and the city with 128 short tons, which is exactly the sum of the two entries [2].\n\nThe list quotes a German report of a major attack, in which 30 to 40 aircraft dropped 125 high-explosive and 800 stick incendiary bombs on the town centre and industrial works [2]. It does not name the railway yard as hit. A press report from London names Mannheim, Frankfurt and Karlsruhe as the objectives of this night, flown in a gale [3].\n\nA private copy of a Bomber Command diary has 65 Wellingtons and 33 Hampdens, three of them lost. It describes serious damage in several parts of Mannheim and in northern Ludwigshafen, a railway office destroyed, and a rubber and celluloid works set on fire by a crashing bomber [4].\n\nWhich yard was meant is not stated, and the bombs were scattered over both banks of the Rhine. No source opened names fuzes or duds.",
+ "disagreements": [
+  "Number of aircraft: 91 in THOR (two entries) and the regional list, 98 sent in the diary copy, 30 to 40 in the German report.",
+  "Target: THOR has the marshalling yard; the German report has town centre and industry."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1941-08-05-3182, thor-1941-08-05-3183",
+   "supports": "50 aircraft on the marshalling yard and 41 on the city, 53 t and 11 t each"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim",
+   "origin": "Attack list for the Mannheim region",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "supports": "91 aircraft on yard and city, 128 short tons; German count of 125 high-explosive and 800 incendiary bombs on the town centre and industry (annex read as a machine extract)",
+   "claims": {
+    "date": "1941-08-05",
+    "place": "Mannheim",
+    "force": "RAF",
+    "aircraftCount": 91,
+    "tons": 128,
+    "target": "marshalling yard and city"
+   },
+   "page": "annex, attack list"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Flight in Gale, Wairarapa Times-Age, 7 August 1941",
+   "publisher": "Papers Past, National Library of New Zealand",
+   "origin": "London press report, 6 August 1941",
+   "url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/WAITA19410807.2.31",
+   "supports": "Mannheim as an objective with Frankfurt and Karlsruhe, in a gale",
+   "claims": {
+    "place": "Mannheim",
+    "force": "RAF"
+   },
+   "page": "5"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bomber Command missions day by day, entry 0513",
+   "publisher": "Fred Vogels",
+   "origin": "Bomber Command day-by-day diary (private copy)",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/249415-bombercommand0513.html",
+   "supports": "98 aircraft, losses, damage in Mannheim and northern Ludwigshafen; page prints no date",
+   "claims": {
+    "place": "Mannheim",
+    "aircraft": "Wellington, Hampden",
+    "aircraftCount": 98
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, the regional list with a German report and the press agree on night and place.",
+ "searched": [
+  "Bomber Command missions day by day Mannheim 5/6 August 1941 Wellingtons Hampdens Karlsruhe Frankfurt"
+ ],
+ "researched": "2026-12-31"
+}

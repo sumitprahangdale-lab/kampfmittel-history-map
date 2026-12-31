@@ -1,0 +1,53 @@
+{
+ "eventIds": [
+  "thor-1944-12-24-8612"
+ ],
+ "date": "1944-12-24",
+ "place": "Heilbronn",
+ "short": "THOR has 21 B-17s on an unidentified target at Heilbronn on 24 December 1944. The detailed study of the Heilbronn city archive lists the attacks after 4 December one by one and has none on this day. The US chronology does not name Heilbronn either.",
+ "long": "The only record for this attack is THOR, with 21 B-17s and 63 t of high explosive on an unidentified target [1].\n\nThe US chronology describes this day as the largest air strike of the war, against airfields and communications in western Germany. It names many targets, but not Heilbronn. There is room for a small attack: 37 B-17s of the first force hit 26 unnamed targets of opportunity, and 20 of the second hit another. One listed secondary target, 'Haildraum' with 60 B-17s, cannot be identified [2].\n\nThe city archive's study of the air war against Heilbronn goes through the attacks from December 1944 on, using US unit records. After the great raid of 4 December it has a cancelled mission on 16 December, then fighter-bombers on 27 and 29 December, then B-17s on 20 January 1945. It has nothing for 24 December [3]. Reconnaissance photographs were taken on the same day at 13:15 for a damage report, also reproduced there, which describes the raid of 4 December.\n\nA load of 63 t on a town that was photographed and closely studied should have left a trace. The entry may belong to open country near Heilbronn or to another place. It should not be used as proof of bombs in the city.",
+ "disagreements": [
+  "Whether the attack took place: THOR has 21 B-17s; the city archive's study lists no attack on this day."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-24-8612",
+   "supports": "21 B-17s, unidentified target, 63 t"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF Combat Chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 423-424",
+   "page": "423-424",
+   "supports": "Mission 760: list of targets without Heilbronn; unnamed targets of opportunity"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Heilbronn 1944/45 (Bläsi/Schrenk), Online-Publikationen 20",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "Stadtarchiv Heilbronn study from US and British unit records",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/20-blaesi-1944.pdf",
+   "supports": "Attacks after 4 December 1944 one by one; none on 24 December",
+   "claims": {
+    "place": "Heilbronn"
+   },
+   "page": "114-115, 186"
+  }
+ ],
+ "rating": "disputed",
+ "why": "THOR alone has the attack; the city archive's detailed list of attacks has nothing on this day.",
+ "searched": [
+  "no search of its own; the study was found with: Balingen Luftangriff 9. Dezember 1944 Bomben Stadtarchiv"
+ ],
+ "researched": "2026-12-31"
+}
