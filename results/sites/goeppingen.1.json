@@ -1,0 +1,79 @@
+{
+ "name": "L. Schuler AG, Göppingen",
+ "what": "Maker of presses for sheet metal. The guide says they were used to make shell and bomb bodies and steel helmets.",
+ "period": "from 1839",
+ "today": "Press maker, today ANDRITZ Schuler",
+ "short": "Press builder near the station of Göppingen, founded in 1839. The 1944 guide counts about 1,200 workers. The town was bombed on 1 March 1945 with industry along the railway as one target; whether the works was hit is not known.",
+ "long": "Louis Schuler bought a house with a locksmith's workshop in Sauerbrunnenstraße, next to the station, in 1839. The firm grew on neighbouring ground, showed its first power-driven presses in 1879 and had 450 workers in 1897. A large building with a dome on the Bahnhofstraße side still carries its name [4]. The 1944 guide says the firm made presses for shell and bomb bodies and steel helmets with about 1,200 workers, and had a branch at Ebersbach [1]. The state archive in Ludwigsburg holds a file of the German Labour Front on the firm [5].\n\nThe heavy raid on Göppingen came on 1 March 1945 at 14:28. A newspaper account says it was aimed at the tracks, the marshalling yard and the war industry along the railway, hit the northern part of the town and killed 293 people; more raids followed on 2, 3 and 12 April [3]. THOR lists 35 B-17s with 70 t of high explosive and 35 t of incendiaries [2]. None of the pages opened says whether this works was hit. The firm stayed in Göppingen and merged with Müller Weingarten in 2007; in 2014 it was being sold to the Andritz group [4].",
+ "attacks": [],
+ "positionNote": "The trade paper places the works beside the station, between Sauerbrunnenstraße and Bahnhofstraße, but no page opened gives coordinates or a house number. The sign of the guide stands at the distance of the branch works in Ebersbach, not at the main works.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 276",
+   "supports": "Listing of the firm",
+   "page": "276"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-01-10155",
+   "supports": "35 B-17s on the marshalling yard, 70 t high explosive and 35 t incendiaries"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Verhängnis für die Göppinger",
+   "publisher": "Schwäbische Post",
+   "origin": "Schwäbische Post",
+   "url": "https://www.schwaebische-post.de/baden-wuerttemberg/stuttgart-remstal/verhaengnis-fuer-die-goeppinger-90665864.html",
+   "supports": "Raid of 1 March 1945 and April raids: target, areas hit, 293 dead",
+   "claims": {
+    "date": "1945-03-01",
+    "place": "Göppingen",
+    "target": "marshalling yard and industry along the railway"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Schuler AG: Tradition aus dem Handwerk",
+   "publisher": "Deutsche Handwerks Zeitung",
+   "origin": "Deutsche Handwerks Zeitung",
+   "url": "https://www.deutsche-handwerks-zeitung.de/schuler-ag-tradition-aus-dem-handwerk-88934/",
+   "supports": "Founding, streets, growth, present firm",
+   "claims": {
+    "place": "Göppingen"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Firma L. Schuler A.G. zu Göppingen, PL 515/13 Bü 83",
+   "publisher": "Landesarchiv Baden-Württemberg, Staatsarchiv Ludwigsburg",
+   "origin": "Staatsarchiv Ludwigsburg",
+   "url": "https://www.archivportal-d.de/item/UPGKNMXPVTCQ3DACOK2RAFT53Z2MLRGP",
+   "supports": "Archive file on the firm, 1934 to 1943",
+   "claims": {
+    "place": "Göppingen"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide and a trade paper agree on the firm; war production rests on the guide alone.",
+ "searched": [
+  "Göppingen Rüstungsindustrie Zweiter Weltkrieg Schuler Böhringer Speiser Bosch Luftangriff 1. März 1945 Zwangsarbeiter Stadtarchiv",
+  "Bombenangriff auf Göppingen 1. März 1945 getroffene Betriebe Tote Zerstörung Bahnhof Industrie",
+  "Wikipedia Schuler Pressen Göppingen Bahnhofstraße Unternehmen Geschichte Koordinaten Werk",
+  "Schuler Göppingen Werk Bahnhofstraße Zweiter Weltkrieg Granatenpressen"
+ ],
+ "researched": "2027-01-01"
+}

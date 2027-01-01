@@ -1,0 +1,52 @@
+{
+ "name": "Württembergische Strickwarenfabrik Volkert & Co. KG, Göppingen",
+ "what": "Small knitwear factory. The guide gives no output, workforce or war role.",
+ "short": "One of several small textile works in Göppingen named in the 1944 guide. It made knitwear. Nothing about its war years, its address or any damage was found.",
+ "long": "The 1944 guide names the firm in one sentence, together with a second knitwear maker, as two of a number of small textile works in Göppingen [1]. It gives no address, no workforce and no war production. One search for Volkert found no page about the firm, so the guide is the only source for it.\n\nThe heavy raid on Göppingen came on 1 March 1945 at 14:28. A newspaper account says it was aimed at the tracks, the marshalling yard and the war industry along the railway, hit the northern part of the town and killed 293 people; more raids followed on 2, 3 and 12 April [3]. THOR lists 35 B-17s with 70 t of high explosive and 35 t of incendiaries [2]. None of the pages opened says whether this works was hit.",
+ "attacks": [],
+ "positionNote": "One search for the firm and its street found nothing.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 277",
+   "supports": "Listing of the firm",
+   "page": "277"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-01-10155",
+   "supports": "35 B-17s on the marshalling yard, 70 t high explosive and 35 t incendiaries"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Verhängnis für die Göppinger",
+   "publisher": "Schwäbische Post",
+   "origin": "Schwäbische Post",
+   "url": "https://www.schwaebische-post.de/baden-wuerttemberg/stuttgart-remstal/verhaengnis-fuer-die-goeppinger-90665864.html",
+   "supports": "Raid of 1 March 1945 and April raids: target, areas hit, 293 dead",
+   "claims": {
+    "date": "1945-03-01",
+    "place": "Göppingen",
+    "target": "marshalling yard and industry along the railway"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "The guide is the only source for this firm.",
+ "searched": [
+  "Göppingen Rüstungsindustrie Zweiter Weltkrieg Schuler Böhringer Speiser Bosch Luftangriff 1. März 1945 Zwangsarbeiter Stadtarchiv",
+  "Bombenangriff auf Göppingen 1. März 1945 getroffene Betriebe Tote Zerstörung Bahnhof Industrie",
+  "Göppingen Industriegeschichte Karela Strickwarenfabrik Volkert & Co. Fabrik Straße"
+ ],
+ "researched": "2027-01-01"
+}

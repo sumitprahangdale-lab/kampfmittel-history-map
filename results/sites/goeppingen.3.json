@@ -1,0 +1,78 @@
+{
+ "name": "Maschinenfabrik Wilhelm Speiser, Göppingen",
+ "what": "Maker of farm machinery with its own iron foundry. The guide reports unspecified arms production in the war.",
+ "period": "1874 to 1970",
+ "short": "Farm machinery works founded by Wilhelm Speiser in 1874. The 1944 guide reports 1,000 workers and arms production, without details. The firm was sold to Claas in 1970. Its exact place was not found.",
+ "long": "Wilhelm Speiser joined a maker of farm machinery in Göppingen in 1864 and founded his own firm with an iron foundry in 1874. It had 500 workers in 1910. His sons took over [5]. The 1944 guide reports 1,000 workers and arms production of an unknown kind [1]. No page opened confirms this or describes the war years.\n\nThe heavy raid on Göppingen came on 1 March 1945 at 14:28. A newspaper account says it was aimed at the tracks, the marshalling yard and the war industry along the railway, hit the northern part of the town and killed 293 people; more raids followed on 2, 3 and 12 April [3]. THOR lists 35 B-17s with 70 t of high explosive and 35 t of incendiaries [2]. None of the pages opened says whether this works was hit. After the war the firm built farm machinery again and presented a small combine harvester around 1953 [4]. It was sold to Claas in 1970 [5].",
+ "attacks": [],
+ "positionNote": "Two searches for the address of the works found none on the pages opened.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 277",
+   "supports": "Listing of the firm",
+   "page": "277"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-01-10155",
+   "supports": "35 B-17s on the marshalling yard, 70 t high explosive and 35 t incendiaries"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Verhängnis für die Göppinger",
+   "publisher": "Schwäbische Post",
+   "origin": "Schwäbische Post",
+   "url": "https://www.schwaebische-post.de/baden-wuerttemberg/stuttgart-remstal/verhaengnis-fuer-die-goeppinger-90665864.html",
+   "supports": "Raid of 1 March 1945 and April raids: target, areas hit, 293 dead",
+   "claims": {
+    "date": "1945-03-01",
+    "place": "Göppingen",
+    "target": "marshalling yard and industry along the railway"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Brochure for a mobile combine harvester of Speiser, about 1953",
+   "publisher": "museum-digital, Mähdrescherarchiv Kühnstetter",
+   "origin": "Mähdrescherarchiv Kühnstetter",
+   "url": "https://agrargeschichte.museum-digital.de/pdf/object/2716.pdf?lang=de",
+   "supports": "The firm built farm machinery in Göppingen again after the war",
+   "claims": {
+    "place": "Göppingen"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Wilhelm Speiser",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://de.wikipedia.org/wiki/Wilhelm_Speiser",
+   "supports": "Founding, 500 workers in 1910, sale to Claas in 1970",
+   "claims": {
+    "place": "Göppingen"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Arms production rests on the guide alone; the history comes from Wikipedia.",
+ "searched": [
+  "Göppingen Rüstungsindustrie Zweiter Weltkrieg Schuler Böhringer Speiser Bosch Luftangriff 1. März 1945 Zwangsarbeiter Stadtarchiv",
+  "Bombenangriff auf Göppingen 1. März 1945 getroffene Betriebe Tote Zerstörung Bahnhof Industrie",
+  "Wilhelm Speiser Göppingen Landmaschinenfabrik Geschichte Fabrik Straße",
+  "Speiser Göppingen Maschinenfabrik ehemaliges Speiser-Areal Zweiter Weltkrieg Rüstung"
+ ],
+ "researched": "2027-01-01"
+}

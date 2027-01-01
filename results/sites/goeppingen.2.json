@@ -1,0 +1,65 @@
+{
+ "name": "Gebrüder Boehringer, Göppingen",
+ "what": "Machine tool works that made lathes and boring, grinding and planing machines.",
+ "today": "Former factory site, planned as a mixed quarter",
+ "short": "Machine tool works on Stuttgarter Straße beside the railway. The 1944 guide estimates about 1,000 workers. The halls still stand and are to become a mixed quarter. Whether the raid of 1 March 1945 hit the works is not known.",
+ "long": "The 1944 guide spells the name Böhringer and estimates about 1,000 workers making lathes and boring, grinding and planing machines [1]. The site lies on Stuttgarter Straße beside a railway line. Its casting hall dates from 1909, and the planners speak of more than 100 years of industrial history there [4]. No page opened describes the war years or forced labour.\n\nThe heavy raid on Göppingen came on 1 March 1945 at 14:28. A newspaper account says it was aimed at the tracks, the marshalling yard and the war industry along the railway, hit the northern part of the town and killed 293 people; more raids followed on 2, 3 and 12 April [3]. THOR lists 35 B-17s with 70 t of high explosive and 35 t of incendiaries [2]. None of the pages opened says whether this works was hit. A plan made after a competition in 2019 keeps the front on Stuttgarter Straße and opens the halls for offices, culture and workshops [4].",
+ "attacks": [],
+ "positionNote": "Stuttgarter Straße beside the railway is confirmed by the planners' page, but no page opened gives coordinates or a house number.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 276",
+   "supports": "Listing of the firm",
+   "page": "276"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-01-10155",
+   "supports": "35 B-17s on the marshalling yard, 70 t high explosive and 35 t incendiaries"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Verhängnis für die Göppinger",
+   "publisher": "Schwäbische Post",
+   "origin": "Schwäbische Post",
+   "url": "https://www.schwaebische-post.de/baden-wuerttemberg/stuttgart-remstal/verhaengnis-fuer-die-goeppinger-90665864.html",
+   "supports": "Raid of 1 March 1945 and April raids: target, areas hit, 293 dead",
+   "claims": {
+    "date": "1945-03-01",
+    "place": "Göppingen",
+    "target": "marshalling yard and industry along the railway"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Boehringer Areal Göppingen",
+   "publisher": "World-Architects, project page of RUSTLER SCHRIEVER",
+   "origin": "Planning project Boehringer Areal",
+   "url": "https://world-architects.com/de/projects/view/boehringer-areal-goppingen",
+   "supports": "Location on Stuttgarter Straße by the railway, hall of 1909, redevelopment plan",
+   "claims": {
+    "place": "Göppingen"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide names the works; an architects' page confirms site and age.",
+ "searched": [
+  "Göppingen Rüstungsindustrie Zweiter Weltkrieg Schuler Böhringer Speiser Bosch Luftangriff 1. März 1945 Zwangsarbeiter Stadtarchiv",
+  "Bombenangriff auf Göppingen 1. März 1945 getroffene Betriebe Tote Zerstörung Bahnhof Industrie",
+  "Boehringer Areal Göppingen Stuttgarter Straße ehemalige Werkzeugmaschinenfabrik Gebrüder Boehringer Geschichte Kulturdenkmal"
+ ],
+ "researched": "2027-01-01"
+}
