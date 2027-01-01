@@ -1,0 +1,63 @@
+{
+ "eventIds": [
+  "thor-1944-10-03-7613"
+ ],
+ "date": "1944-10-03",
+ "place": "Offenburg",
+ "short": "THOR has 19 B-24s over the marshalling yard at Offenburg on 3 October 1944 with 55 t of high explosive. The American Air Museum lists 55 t on a marshalling yard for that day's mission, but the town's name is missing in the copy that could be read. No local report was found.",
+ "long": "THOR records 19 B-24s over the marshalling yard at Offenburg with 55 t of high explosive [1]. The mission page of the American Air Museum for 3 October 1944 has an entry for marshalling yards with exactly 55 t. In the copy that could be read, the name of the town is missing there, so this is a good fit and not proof [2].\n\nThe raid was a side event. The B-24 groups of the 2nd Bomb Division had the Daimler-Benz works at Gaggenau as their main target that day [2]. One of them, the 458th Bomb Group, describes smoke over Gaggenau that hid the aiming point; it does not mention Offenburg [3]. Why some aircraft went on to Offenburg is not stated in any source opened.\n\nThe large and well documented raid on the Offenburg yards came later, on 27 November 1944, and is a different event. Two local newspaper pages could not be opened. Where the bombs of 3 October fell, and what they damaged, remains open. No source names bomb types or fuzes for Offenburg.",
+ "disagreements": [
+  "The American Air Museum page gives the 55 t for a marshalling yard without a readable town name."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-10-03-7613",
+   "supports": "19 B-24, marshalling yard at Offenburg, 55 t high explosive"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "8th Air Force mission 662, 3 October 1944",
+   "publisher": "American Air Museum in Britain",
+   "origin": "Eighth Air Force missions research database",
+   "url": "https://www.americanairmuseum.com/archive/mission/662?page=8",
+   "supports": "An entry of 55 t on marshalling yards, town name missing; Gaggenau as primary target of the 2nd Bomb Division",
+   "claims": {
+    "date": "1944-10-03",
+    "force": "Eighth AF",
+    "tons": 55,
+    "target": "marshalling yards"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Mission narratives, October 1944",
+   "publisher": "458th Bombardment Group (H)",
+   "origin": "458th Bomb Group records",
+   "url": "https://458bg.com/mission-narratives-1944/october-1944/",
+   "supports": "Gaggenau as the target of the day, hidden by smoke; Offenburg not mentioned",
+   "claims": {
+    "date": "1944-10-03",
+    "place": "Gaggenau",
+    "force": "Eighth AF",
+    "aircraftCount": 10,
+    "target": "Daimler-Benz works"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "THOR names the yard, and the museum's page has the same tonnage on an unnamed yard that day.",
+ "searched": [
+  "3 October 1944 Offenburg marshalling yard B-24 Eighth Air Force mission 662",
+  "Offenburg Rangierbahnhof Bombenangriff Oktober 1944 Stadtarchiv",
+  "B-24 bomb group mission 3 October 1944 Gaggenau Offenburg marshalling yard"
+ ],
+ "researched": "2027-01-01"
+}

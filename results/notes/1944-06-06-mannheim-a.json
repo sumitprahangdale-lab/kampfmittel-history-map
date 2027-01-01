@@ -1,0 +1,67 @@
+{
+ "eventIds": [
+  "thor-1944-06-06-6532"
+ ],
+ "date": "1944-06-06",
+ "place": "Mannheim",
+ "short": "RAF Mosquitos made a nuisance raid on the Mannheim and Ludwigshafen area on 6 June 1944. A German report counts 6 mines and 40 high-explosive bombs on the airfield, Wallstadt and Seckenheim. An account of Bomber Command names Ludwigshafen as the target.",
+ "long": "THOR has 32 light aircraft over the city area of Mannheim with 55 t of high explosive and no incendiaries [1]. The attack list made for the City of Mannheim carries the same numbers and adds a German report: 10 to 15 Mosquitos at 7,000 to 8,000 m, coming from the north-west above closed cloud, dropped 6 mines and 40 high-explosive bombs. It names the airfield, Wallstadt and Seckenheim as the places hit [2].\n\nA website on the Normandy landings lists 32 Mosquitos on Ludwigshafen for the night of 6 to 7 June [3]. The number is the same as in THOR, so this is very probably the same raid. The bombs therefore seem to have been meant for the other bank of the Rhine and fell in part on outlying districts of Mannheim.\n\nKAMI's point in the city centre is only a general mark. The German report points to outlying districts instead. No source opened names fuzes or unexploded bombs.",
+ "disagreements": [
+  "Target: THOR and the city list have the city area of Mannheim; the Normandy website has Ludwigshafen; the German report has the airfield, Wallstadt and Seckenheim.",
+  "Number of aircraft: 32 in THOR, 10 to 15 in the German report."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-06-06-6532",
+   "supports": "32 light aircraft, city area, 55 t high explosive"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim (list by Mull & Partner)",
+   "origin": "Allied attack statistics and German damage reports (list for Mannheim)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "page": "annex, attack list",
+   "supports": "Same figures as THOR; German report of 6 mines and 40 high-explosive bombs on the airfield, Wallstadt and Seckenheim",
+   "claims": {
+    "date": "1944-06-06",
+    "place": "Mannheim",
+    "force": "RAF",
+    "aircraftCount": 32,
+    "tons": 55,
+    "target": "city area"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bomber Command, June 6-7, Normandy landing",
+   "publisher": "dday-overlord.com",
+   "origin": "Bomber Command day-by-day account (website copy)",
+   "url": "https://www.dday-overlord.com/?p=140512",
+   "supports": "32 Mosquitos on Ludwigshafen in the night of 6 to 7 June",
+   "claims": {
+    "date": "1944-06-06",
+    "place": "Ludwigshafen",
+    "force": "RAF",
+    "aircraft": "Mosquito",
+    "aircraftCount": 32
+   },
+   "quote": "32 Mosquitos on Ludwigshafen"
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and a German damage report quoted in the city's attack list agree on day and place.",
+ "searched": [
+  "Bomber Command missions day by day 6/7 June 1944 Mosquitos Ludwigshafen",
+  "Mannheim Spinelli Barracks Luftbildauswertung Kampfmittelvorerkundung Luftangriffe Liste"
+ ],
+ "researched": "2027-01-01"
+}

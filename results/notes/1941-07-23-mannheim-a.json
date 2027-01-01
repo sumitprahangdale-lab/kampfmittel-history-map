@@ -1,0 +1,80 @@
+{
+ "eventIds": [
+  "thor-1941-07-23-3092"
+ ],
+ "date": "1941-07-23",
+ "place": "Mannheim",
+ "short": "THOR has 41 Wellingtons over Mannheim on 23 July 1941 with 48 t of high explosive and 6 t of incendiaries. A German report calls it a light attack and counts only 15 high-explosive bombs. Most of the load therefore fell outside the city or was not reported.",
+ "long": "THOR has 41 Wellingtons over the city area with 48 t of high explosive and 6 t of incendiaries [1]. The attack list made for the City of Mannheim also has 41 aircraft, with 64 short tons. One of its sources gives much less: 12 aircraft with about 10 long tons [2].\n\nOn the ground little was noticed. A German report quoted in the list speaks of a light attack with 15 high-explosive bombs [2]. Places and damage are not given.\n\nWikipedia, citing The Times of 25 July 1941, says that all aircraft of a raid on 23 July came back [4].\n\nThe night before, 22 July, had a separate raid that KAMI holds as its own event. Newspaper reports dated London, 23 July, belong to that earlier night [3].\n\nThe gap between the recorded load and the 15 bombs counted is large, so bombs may lie widely scattered around the city. KAMI's point in the centre is only a general mark. No source names fuzes or unexploded bombs.",
+ "disagreements": [
+  "Number of aircraft: 41 in THOR and the city's list, 12 in another source quoted there.",
+  "Load: about 54 t in THOR, 64 short tons in the list; a German report counts only 15 high-explosive bombs."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1941-07-23-3092",
+   "supports": "41 Wellingtons, city area, 48 t high explosive and 6 t incendiaries"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim (list by Mull & Partner)",
+   "origin": "Allied attack statistics and German damage reports (list for Mannheim)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "page": "annex, attack list",
+   "supports": "41 aircraft, 64 short tons; German report of a light attack with 15 high-explosive bombs",
+   "claims": {
+    "date": "1941-07-23",
+    "place": "Mannheim",
+    "force": "RAF",
+    "aircraftCount": 41,
+    "tons": 64,
+    "target": "city area"
+   },
+   "quote": "Leichter Angriff. Abwurf von 15 Sprengbomben."
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Air Onslaught, Wairarapa Times-Age, 24 July 1941",
+   "publisher": "Papers Past, National Library of New Zealand",
+   "origin": "London press report, 23 July 1941",
+   "url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/WAITA19410724.2.27",
+   "supports": "Raid on Frankfurt and Mannheim in the night before, 22 to 23 July",
+   "claims": {
+    "date": "1941-07-22",
+    "place": "Mannheim",
+    "force": "RAF"
+   },
+   "page": "5"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bombing of Mannheim in World War II",
+   "publisher": "Wikipedia",
+   "origin": "The Times, 25 July 1941, as cited by Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Mannheim_in_World_War_II",
+   "supports": "A raid of 23 July without British losses",
+   "claims": {
+    "date": "1941-07-23",
+    "place": "Mannheim",
+    "force": "RAF"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and a German damage report quoted in the city's attack list agree on day and place.",
+ "searched": [
+  "RAF raid Mannheim 23 July 1941 Wellingtons Frankfurt Mannheim air ministry communique",
+  "Mannheim Spinelli Barracks Luftbildauswertung Kampfmittelvorerkundung Luftangriffe Liste"
+ ],
+ "researched": "2027-01-01"
+}

@@ -1,0 +1,67 @@
+{
+ "eventIds": [
+  "thor-1941-08-29-3409"
+ ],
+ "date": "1941-08-29",
+ "place": "Mannheim",
+ "short": "One half of an RAF raid on Mannheim in the night of 29 to 30 August 1941: 35 Wellingtons on the marshalling yard. Bad weather scattered the bombs. A German report counts only 20 high-explosive and 75 incendiary bombs, with damage to industry and railway installations.",
+ "long": "THOR has 35 Wellingtons on the marshalling yard with 37 t of high explosive and 11 t of incendiaries. Two other KAMI events of the day have 40 aircraft on the city and 3 on an airfield [1]. The attack list made for the City of Mannheim has yard and city together: 75 aircraft and 98 short tons [2].\n\nA German report quoted in the list calls it a light attack with 20 high-explosive and 75 incendiary bombs. It names damage to industrial and railway installations [2], which fits the marshalling yard as a target, though no yard is named.\n\nThe story of a lost Wellington of 103 Squadron explains the small result. It speaks of some 94 Wellingtons in extremely bad weather, very scattered bombing and poor results. Five firms reported damage and one civilian was hurt. Three aircraft were lost [3].\n\nMost of the recorded load was not found in the city, so bombs may lie widely scattered in the surroundings. No source names fuzes or unexploded bombs for this night.",
+ "disagreements": [
+  "Number of aircraft: 75 on yard and city in THOR and the list, some 94 in the account of the lost Wellington.",
+  "High-explosive bombs: 20 counted by the German report against 70 short tons recorded for yard and city."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1941-08-29-3409, thor-1941-08-29-3410, thor-1941-08-29-3411",
+   "supports": "35 Wellingtons on the marshalling yard; 40 aircraft on the city, 3 on an airfield"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim (list by Mull & Partner)",
+   "origin": "Allied attack statistics and German damage reports (list for Mannheim)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "page": "annex, attack list",
+   "supports": "75 aircraft, 98 short tons; German report of 20 high-explosive and 75 incendiary bombs, damage to industry and railway",
+   "claims": {
+    "date": "1941-08-29",
+    "place": "Mannheim",
+    "force": "RAF",
+    "aircraftCount": 75,
+    "tons": 98,
+    "target": "marshalling yard and city area"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "103 Squadron Wellington R1213",
+   "publisher": "Aircrew Remembered",
+   "origin": "Aircrew Remembered loss research",
+   "url": "https://aircrewremembered.com/oldfield-william.html",
+   "supports": "Some 94 Wellingtons in very bad weather, scattered bombing, three lost",
+   "claims": {
+    "date": "1941-08-29",
+    "place": "Mannheim",
+    "force": "RAF",
+    "aircraft": "Wellington",
+    "aircraftCount": 94
+   },
+   "quote": "very scattered with poor results"
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, a German report and the account of a lost crew agree on night and city.",
+ "searched": [
+  "RAF Mannheim night raid 27 August 1941 and 29 August 1941 Wellingtons Mannheim goods yard",
+  "Mannheim Spinelli Barracks Luftbildauswertung Kampfmittelvorerkundung Luftangriffe Liste"
+ ],
+ "researched": "2027-01-01"
+}

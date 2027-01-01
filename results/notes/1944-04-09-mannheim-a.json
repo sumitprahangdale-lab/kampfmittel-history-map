@@ -1,0 +1,50 @@
+{
+ "eventIds": [
+  "thor-1944-04-09-6199"
+ ],
+ "date": "1944-04-09",
+ "place": "Mannheim",
+ "short": "Mosquitos attacked Mannheim through cloud on 9 April 1944. THOR has 36 light aircraft with 49 t of high explosive. A German report calls it a heavy attack and counts 7 mines, 70 high-explosive and 10 phosphorus bombs on the city and the works of Brown-Boveri, Lanz and Zellstoff.",
+ "long": "THOR has 36 light aircraft of Bomber Command over the city area with 49 t of high explosive [1]. The attack list made for the City of Mannheim has the same numbers [2].\n\nThe German report quoted there is unusually detailed. It calls the raid a heavy attack by 15 to 20 aircraft at 7,000 to 8,000 m, using target markers above closed cloud. It counts 7 mines, 70 high-explosive bombs and 10 phosphorus bombs on the city and on three large works: Brown, Boveri & Co., Lanz and Zellstoff [2]. THOR has no incendiaries.\n\nWith the city and three works named, the bombs were not all on one spot. KAMI's point in the city centre stands for the town as a whole. The report does not say how many bombs fell on each works.\n\nNo British account of this raid could be opened. No source names fuzes or unexploded bombs.",
+ "disagreements": [
+  "Number of aircraft: 36 in THOR, 15 to 20 in the German report.",
+  "Incendiaries: none in THOR, 10 phosphorus bombs in the German report."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-04-09-6199",
+   "supports": "36 light aircraft, city area, 49 t high explosive"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim (list by Mull & Partner)",
+   "origin": "Allied attack statistics and German damage reports (list for Mannheim)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "page": "annex, attack list",
+   "supports": "Same figures as THOR; German report of 7 mines, 70 high-explosive and 10 phosphorus bombs on the city, Brown-Boveri, Lanz and Zellstoff",
+   "claims": {
+    "date": "1944-04-09",
+    "place": "Mannheim",
+    "force": "RAF",
+    "aircraftCount": 36,
+    "tons": 49,
+    "target": "city area"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and a German damage report quoted in the city's attack list agree on day and place.",
+ "searched": [
+  "Bomber Command day by day minor operations Mosquitos to Mannheim April 1944 9/10 April",
+  "Mannheim Spinelli Barracks Luftbildauswertung Kampfmittelvorerkundung Luftangriffe Liste"
+ ],
+ "researched": "2027-01-01"
+}

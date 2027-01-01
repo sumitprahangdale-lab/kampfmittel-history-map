@@ -1,0 +1,78 @@
+{
+ "eventIds": [
+  "thor-1944-12-31-8820"
+ ],
+ "date": "1944-12-31",
+ "place": "Mannheim",
+ "short": "Mosquitos made a small raid on 31 December 1944. THOR has 24 aircraft with 48 t on the I.G. Farben works; the city's list and a diary copy have 12 aircraft. The diary names Ludwigshafen as the target. In Mannheim one mine fell on ruins in the Neckarstadt.",
+ "long": "THOR has 24 light aircraft on the I.G. Farben chemical works at 'Mannheim' with 48 t of high explosive [1]. The attack list made for the City of Mannheim has exactly half: 12 aircraft and 24 short tons on a chemical works [2]. A private copy of a Bomber Command diary also has 12 Mosquitos, sent to Ludwigshafen in the night of 31 December to 1 January [3]. THOR has probably counted the same raid twice.\n\nThe German report in the city's list speaks of a nuisance raid by 10 aircraft from the west-north-west. In Mannheim one mine fell on an area of ruins in the Neckarstadt, and three women were treated for injuries [2].\n\nThe diary and the target type point to the works in Ludwigshafen, on the other bank of the Rhine. KAMI's point in Mannheim's centre would then be wrong for the target itself. Where the other bombs fell is not stated. No source names fuzes or unexploded bombs.\n\nThis raid is separate from the American attack on Mannheim's railway yards the day before.",
+ "disagreements": [
+  "Number of aircraft: 24 in THOR, 12 in the city's list and the diary copy, 10 in the German report.",
+  "Load: 48 t in THOR, 24 short tons in the city's list.",
+  "Place: Mannheim in THOR and the list, Ludwigshafen in the diary copy."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 12,
+   "why": "The city's attack list and the diary copy both have 12 aircraft; THOR's 24 with 48 t is exactly double the list's 12 with 24 short tons",
+   "sources": [
+    2,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-31-8820",
+   "supports": "24 light aircraft, I.G. Farben chemical works, 48 t high explosive"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim (list by Mull & Partner)",
+   "origin": "Allied attack statistics and German damage reports (list for Mannheim)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "page": "annex, attack list",
+   "supports": "12 aircraft, 24 short tons on a chemical works; German report of 10 aircraft and one mine in the Neckarstadt",
+   "claims": {
+    "date": "1944-12-31",
+    "place": "Mannheim",
+    "force": "RAF",
+    "aircraftCount": 12,
+    "tons": 24,
+    "target": "chemical works"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Mosquito MM225, 1 January 1945, with diary extract",
+   "publisher": "Back to Normandy (private site)",
+   "origin": "Bomber Command day-by-day diary (private copy)",
+   "url": "https://www.backtonormandy.org/the-history/air-force-operations/airplanes-allies-and-axis-lost/mosquito/94363-RAF76625.html",
+   "supports": "12 Mosquitos to Ludwigshafen in the night of 31 December to 1 January",
+   "claims": {
+    "date": "1944-12-31",
+    "place": "Ludwigshafen",
+    "force": "RAF",
+    "aircraft": "Mosquito",
+    "aircraftCount": 12
+   },
+   "quote": "77 Mosquitos to Berlin and 12 to Ludwigshafen"
+  }
+ ],
+ "rating": "disputed",
+ "why": "The day is certain, but THOR has twice as many aircraft and tons as the other sources, and the town differs.",
+ "searched": [
+  "Mosquitos Ludwigshafen 31 December 1944 IG Farben Bomber Command diary",
+  "Mannheim Spinelli Barracks Luftbildauswertung Kampfmittelvorerkundung Luftangriffe Liste"
+ ],
+ "researched": "2027-01-01"
+}

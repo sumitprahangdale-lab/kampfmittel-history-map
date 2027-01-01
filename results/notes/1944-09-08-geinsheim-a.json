@@ -1,0 +1,61 @@
+{
+ "eventIds": [
+  "thor-1944-09-08-7248"
+ ],
+ "date": "1944-09-08",
+ "place": "Geinsheim",
+ "short": "Only THOR names this attack: 39 B-17s dropped 48 t of incendiaries at Geinsheim on 8 September 1944, on a day with heavy raids on Ludwigshafen. The American Air Museum has 48.2 t on targets of opportunity that day, without a place. No local source could be read.",
+ "long": "THOR has 39 B-17s over an unidentified target at Geinsheim with 48 t of incendiaries [1]. KAMI's point is the village in the Palatinate between Neustadt and Speyer, which matches the coordinates of that village [3].\n\nThe American Air Museum's page for the mission of 8 September 1944 does not name Geinsheim. It has an amount of 48.2 tons that seems to belong to targets of opportunity without a place [2]. This fits THOR's weight closely, but the page's layout leaves some doubt.\n\nThe main targets that day were Ludwigshafen, Karlsruhe, Kassel and the works at Gustavsburg [2]. Why Geinsheim was bombed is not stated. THOR calls the target unidentified, so the place name itself may also be uncertain.\n\nA local newspaper article and a local history page were tried; the first could not be opened and the second has no details on a raid. The event should be treated as unconfirmed until a local source is read. No source names the type of incendiary bomb or duds.",
+ "disagreements": [
+  "The American Air Museum page does not name Geinsheim."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-08-7248",
+   "supports": "39 B-17, unidentified target at Geinsheim, 48 t incendiaries"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "8th Air Force mission, 8 September 1944",
+   "publisher": "American Air Museum in Britain",
+   "origin": "Eighth Air Force missions research database",
+   "url": "https://americanairmuseum.com/mission/318",
+   "supports": "Main targets of the day; 48.2 tons, probably on unnamed targets of opportunity",
+   "claims": {
+    "date": "1944-09-08",
+    "force": "Eighth AF",
+    "tons": 48.2,
+    "target": "targets of opportunity"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Geinsheim (Neustadt)",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Geinsheim_(Neustadt)",
+   "supports": "Position of the village in the Palatinate; no word on the war",
+   "claims": {
+    "place": "Geinsheim (Neustadt)",
+    "lat": 49.30444,
+    "lon": 8.25611
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR names the place, and no local source could be read.",
+ "searched": [
+  "Geinsheim Pfalz 8 September 1944 B-17 bombs incendiaries Luftangriff",
+  "Geinsheim Neustadt Weinstraße Bombenangriff 8. September 1944 Brandbomben",
+  "Geinsheim Brandbomben September 1944 Bomberverband Ludwigshafen"
+ ],
+ "researched": "2027-01-01"
+}

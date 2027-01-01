@@ -1,0 +1,65 @@
+{
+ "eventIds": [
+  "thor-1941-08-27-3382"
+ ],
+ "date": "1941-08-27",
+ "place": "Mannheim",
+ "short": "One half of an RAF raid on Mannheim on 27 August 1941: 39 aircraft on the marshalling yard. German reports name hits at Rheinau, in the industrial harbour, near the Loretto barracks and in the centre. One report says that some high-explosive bombs did not explode.",
+ "long": "THOR splits the raid. This entry has 39 Wellingtons and Whitleys on the marshalling yard with 43 t of high explosive and 5 t of incendiaries; a separate KAMI event has 33 Wellingtons on the city [1]. The attack list made for the City of Mannheim has both together: 72 aircraft and 115 short tons [2].\n\nThe list quotes two German reports. One counts 15 high-explosive bombs, some of them unexploded, and 100 incendiaries. It names a damaged warehouse of the firm Strohmeyer, splinter damage to tank wagons in the industrial harbour and at Rheinau station, four bombs on the engineers' park (Pionier-Park) at Rheinau, and several near the Loretto barracks. One unexploded bomb of that night lay in the cellar of a house in square G3 [2]. The other report has a medium attack with 35 high-explosive and 150 incendiary bombs on city, industrial and military installations [2].\n\nA press dispatch says that Mannheim was heavily attacked on three nights of that week, without naming them [3].\n\nNo source says that the marshalling yard itself was hit. The damage lies far apart, from the centre to Rheinau. The list does not say what became of the unexploded bombs, and it names no fuzes.",
+ "disagreements": [
+  "High-explosive bombs counted: 15 in one German report, 35 in the other.",
+  "Target: marshalling yard in THOR; the German reports name harbour, Rheinau, barracks and centre instead."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1941-08-27-3382, thor-1941-08-27-3383",
+   "supports": "39 aircraft on the marshalling yard and 33 on the city"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim (list by Mull & Partner)",
+   "origin": "Allied attack statistics and German damage reports (list for Mannheim)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "page": "annex, attack list",
+   "supports": "72 aircraft, 115 short tons; German reports with places hit and unexploded bombs",
+   "claims": {
+    "date": "1941-08-27",
+    "place": "Mannheim",
+    "force": "RAF",
+    "aircraftCount": 72,
+    "tons": 115,
+    "target": "marshalling yard and city area"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Week of Continuous Raids, Manawatu Times, 2 September 1941",
+   "publisher": "Papers Past, National Library of New Zealand",
+   "origin": "British press dispatch, Rugby, 31 August 1941",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/MT19410902.2.68",
+   "supports": "Mannheim heavily attacked on three nights of the week",
+   "claims": {
+    "place": "Mannheim",
+    "force": "RAF"
+   },
+   "page": "5",
+   "quote": "the industrial town of Mannheim was heavily attacked"
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and a German damage report quoted in the city's attack list agree on day and place.",
+ "searched": [
+  "RAF Mannheim night raid 27 August 1941 and 29 August 1941 Wellingtons Mannheim goods yard",
+  "Mannheim Spinelli Barracks Luftbildauswertung Kampfmittelvorerkundung Luftangriffe Liste"
+ ],
+ "researched": "2027-01-01"
+}

@@ -1,0 +1,49 @@
+{
+ "eventIds": [
+  "thor-1945-02-18-9709"
+ ],
+ "date": "1945-02-18",
+ "place": "Mannheim",
+ "short": "Mannheim was raided in the evening of 18 February 1945, from 19:33 to 19:44. THOR has 31 light aircraft with 55 t of high explosive. A German report counts one mine, 90 high-explosive bombs and 3,000 incendiary bombs, although THOR has no incendiaries at all.",
+ "long": "THOR has 31 light aircraft of Bomber Command over the city area with 55 t of high explosive [1]. The attack list made for the City of Mannheim has the same numbers. It also quotes a report with exact times, 19:33 to 19:44, and a count of 1 mine, 90 high-explosive bombs and 3,000 incendiary bombs. A second German source in the list only notes an air attack on this day [2].\n\nThe difference is important: THOR and the list's own table have no incendiaries, while the report counts thousands. Either another group of aircraft took part, or the bombs of a neighbouring raid were included. No source opened settles this.\n\nDay, city and evening hour are well supported. The districts hit are not named, and KAMI's point in the city centre is only a general mark. Nothing was found on fuzes or unexploded bombs.",
+ "disagreements": [
+  "Incendiaries: none in THOR, 3,000 in the German report."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-18-9709",
+   "supports": "31 light aircraft, city area, 55 t high explosive"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim (list by Mull & Partner)",
+   "origin": "Allied attack statistics and German damage reports (list for Mannheim)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "page": "annex, attack list",
+   "supports": "Same figures as THOR; report with times 19:33 to 19:44, 1 mine, 90 high-explosive and 3,000 incendiary bombs",
+   "claims": {
+    "date": "1945-02-18",
+    "place": "Mannheim",
+    "force": "RAF",
+    "aircraftCount": 31,
+    "tons": 55,
+    "target": "city area"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and a German damage report quoted in the city's attack list agree on day and place.",
+ "searched": [
+  "32 Mosquitos to Mannheim 18/19 February 1945 Bomber Command minor operations",
+  "Mannheim Spinelli Barracks Luftbildauswertung Kampfmittelvorerkundung Luftangriffe Liste"
+ ],
+ "researched": "2027-01-01"
+}

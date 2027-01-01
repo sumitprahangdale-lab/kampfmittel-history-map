@@ -1,0 +1,65 @@
+{
+ "eventIds": [
+  "thor-1944-05-26-6454"
+ ],
+ "date": "1944-05-26",
+ "place": "Mannheim",
+ "short": "Mosquitos made a nuisance raid on Mannheim on 26 May 1944, the night before the heavy American daylight raid. THOR has 30 light aircraft with 51 t of high explosive. A German report counts only 2 mines, 15 high-explosive bombs and 100 liquid incendiary bombs.",
+ "long": "THOR has 30 light aircraft of Bomber Command over the city area with 51 t of high explosive [1]. The attack list made for the City of Mannheim has the same numbers. The German report it quotes calls the attack a nuisance raid with 2 mines, 15 high-explosive bombs and 100 liquid incendiary bombs [2]. THOR has no incendiaries.\n\nA private page on a Mosquito of 692 Squadron says that it took off from Graveley on 26 May for a mission to Ludwigshafen [3]. So the target may have been Ludwigshafen on the other bank of the Rhine, with part of the bombs falling on Mannheim. That would also explain why so few bombs were counted in Mannheim.\n\nOne day later, on 27 May, American bombers hit the city and its railway yards very heavily [2]. Damage of the two raids can hardly be told apart on photographs taken later.\n\nThe districts hit on 26 May are not named. KAMI's point in the city centre is only a general mark. No source names fuzes or unexploded bombs.",
+ "disagreements": [
+  "Target: city area of Mannheim in THOR; Ludwigshafen on a private page about one of the Mosquitos.",
+  "Bombs: 51 t of high explosive in THOR; the German report has 2 mines, 15 high-explosive bombs and 100 liquid incendiaries."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-05-26-6454",
+   "supports": "30 light aircraft, city area, 51 t high explosive"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim (list by Mull & Partner)",
+   "origin": "Allied attack statistics and German damage reports (list for Mannheim)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "page": "annex, attack list",
+   "supports": "Same figures as THOR; German report of 2 mines, 15 high-explosive bombs and 100 liquid incendiaries",
+   "claims": {
+    "date": "1944-05-26",
+    "place": "Mannheim",
+    "force": "RAF",
+    "aircraftCount": 30,
+    "tons": 51,
+    "target": "city area"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Mosquito IV DZ649 on a mission to Ludwigshafen",
+   "publisher": "Back to Normandy (private site)",
+   "origin": "Squadron records, as copied by a private site",
+   "url": "https://backtonormandy.org/the-history/air-force-operations/airplanes-allies-and-axis-lost/mosquito/17215-DZ6501944-12-30/previous-listing.html",
+   "supports": "Mosquito of 692 Squadron, took off 26 May for Ludwigshafen",
+   "claims": {
+    "date": "1944-05-26",
+    "place": "Ludwigshafen",
+    "force": "RAF",
+    "aircraft": "Mosquito"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and a German damage report quoted in the city's attack list agree on day and place.",
+ "searched": [
+  "Mosquitos to Ludwigshafen 26/27 May 1944 Mosquito Mannheim bomber command",
+  "Mannheim Spinelli Barracks Luftbildauswertung Kampfmittelvorerkundung Luftangriffe Liste"
+ ],
+ "researched": "2027-01-01"
+}

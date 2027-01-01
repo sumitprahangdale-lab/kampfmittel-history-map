@@ -1,0 +1,69 @@
+{
+ "eventIds": [
+  "thor-1940-12-11-1839",
+  "thor-1940-12-11-1840",
+  "thor-1940-12-11-1841"
+ ],
+ "date": "1940-12-11",
+ "place": "Mannheim",
+ "short": "About ten RAF bombers attacked Mannheim in the night of 11 to 12 December 1940, aiming at a power station, the inland port and the city. German reports speak of a light attack with bombs on railway installations. One report lists 6 high-explosive bombs, two of them marked 'LZZ', probably long-delay fuzes.",
+ "long": "THOR has three small attacks: 2 Whitleys on the city, 2 Wellingtons on the inland port and 5 Whitleys on a power station, together 12 t of high explosive and 2 t of incendiaries [1]. The attack list made for the City of Mannheim has 10 aircraft and 15 short tons [2].\n\nThe British Air Ministry reported the next day that the main target was a power station near the Rhine. Sticks of high-explosive and many incendiary bombs started fires at once. Earlier aircraft had bombed a railway with sidings, and the inland harbour was attacked as well [3].\n\nTwo German reports are quoted in the list. One calls it a light attack, with 15 high-explosive and 50 stick incendiary bombs on railway installations. The other counts 6 high-explosive bombs and 15 incendiaries, and marks two of the six with 'LZZ' [2]. The list does not explain this; it probably stands for Langzeitzünder, a long-delay fuze. This matters for possible unexploded bombs, but the places are not named.\n\nThe power station is not named in any source opened. KAMI's point in the city centre is only a general mark.",
+ "disagreements": [
+  "Number of aircraft: 9 in THOR, 10 in the city's list.",
+  "High-explosive bombs counted on the ground: 15 in one German report, 6 in the other.",
+  "Target type: THOR's third entry is a power station but is marked as rail in KAMI."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-12-11-1839, thor-1940-12-11-1840, thor-1940-12-11-1841",
+   "supports": "9 aircraft on city, inland port and power station"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim (list by Mull & Partner)",
+   "origin": "Allied attack statistics and German damage reports (list for Mannheim)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "page": "annex, attack list",
+   "supports": "10 aircraft, 15 short tons; German reports of 15 or 6 high-explosive bombs, two marked LZZ, and hits on railway installations",
+   "claims": {
+    "date": "1940-12-11",
+    "place": "Mannheim",
+    "force": "RAF",
+    "aircraftCount": 10,
+    "tons": 15,
+    "target": "inland port"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Luck for R.A.F., Evening Post, 13 December 1940",
+   "publisher": "Papers Past, National Library of New Zealand",
+   "origin": "British Official Wireless, London, 12 December 1940",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/EP19401213.2.69",
+   "supports": "Power station, railway sidings and inland harbour attacked last night",
+   "claims": {
+    "date": "1940-12-11",
+    "place": "Mannheim",
+    "force": "RAF",
+    "target": "power station, railway, inland harbour"
+   },
+   "page": "8"
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, the British press report and German reports agree on night, city and targets.",
+ "searched": [
+  "RAF raids Mannheim power station inland port November 1940 Hampdens December 11 1940",
+  "Mannheim Spinelli Barracks Luftbildauswertung Kampfmittelvorerkundung Luftangriffe Liste"
+ ],
+ "researched": "2027-01-01"
+}

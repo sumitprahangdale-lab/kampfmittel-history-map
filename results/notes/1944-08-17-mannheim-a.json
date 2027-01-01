@@ -1,0 +1,60 @@
+{
+ "eventIds": [
+  "thor-1944-08-17-7104"
+ ],
+ "date": "1944-08-17",
+ "place": "Mannheim",
+ "short": "Mosquitos raided Mannheim and Ludwigshafen on 17 August 1944. THOR puts all 37 aircraft over Mannheim, but the German reports place most bombs in Ludwigshafen: 71 high-explosive bombs and 4 mines, mainly at Oppau. Mannheim itself counted only 2 or 13 high-explosive bombs.",
+ "long": "THOR has 37 light aircraft over the city area of Mannheim with 55 t of high explosive [1]. The attack list made for the City of Mannheim has the same numbers, but quotes two German reports that give another picture [2].\n\nThe first counts only 2 high-explosive bombs on Mannheim, with slight damage to houses. It puts 71 high-explosive bombs and 4 mines on Ludwigshafen, mostly at Oppau, where the I.G. Farben works was partly on fire. The second describes a nuisance raid by 20 Mosquitos at 7,000 m from the west in clear weather, with 13 high-explosive bombs on the city area. It reports damage to the deaconess hospital (Diakonissen) and a party office [2].\n\nSo the main weight of this raid very probably fell on the left bank of the Rhine, in Ludwigshafen-Oppau, and not at KAMI's point in Mannheim. No source opened names fuzes or unexploded bombs, and no British report for this night was found.",
+ "disagreements": [
+  "Place: THOR has Mannheim; a German report puts nearly all bombs in Ludwigshafen, mainly Oppau.",
+  "Bombs on Mannheim: 2 in one German report, 13 in the other.",
+  "Number of aircraft: 37 in THOR, 20 in a German report."
+ ],
+ "suggestions": [
+  {
+   "field": "summary",
+   "to": "RAF Bomber Command: about 37 light aircraft raided Mannheim and Ludwigshafen with 55 t high explosive; German reports place most bombs in Ludwigshafen-Oppau.",
+   "why": "Two German reports quoted in the city's attack list count 2 or 13 bombs in Mannheim; one of them counts 71 bombs and 4 mines in Ludwigshafen",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-08-17-7104",
+   "supports": "37 light aircraft, city area, 55 t high explosive"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim (list by Mull & Partner)",
+   "origin": "Allied attack statistics and German damage reports (list for Mannheim)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "page": "annex, attack list",
+   "supports": "Same figures as THOR; German reports of 2 or 13 bombs on Mannheim and 71 bombs and 4 mines on Ludwigshafen",
+   "claims": {
+    "date": "1944-08-17",
+    "place": "Mannheim",
+    "force": "RAF",
+    "aircraftCount": 37,
+    "tons": 55,
+    "target": "city area"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and German reports agree on the day and the Mannheim-Ludwigshafen area, but the reports place the main weight across the Rhine.",
+ "searched": [
+  "Mosquito Mannheim 17/18 August 1944 34 Mosquitos Mannheim night raid",
+  "Mannheim Spinelli Barracks Luftbildauswertung Kampfmittelvorerkundung Luftangriffe Liste"
+ ],
+ "researched": "2027-01-01"
+}

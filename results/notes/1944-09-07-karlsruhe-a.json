@@ -1,0 +1,61 @@
+{
+ "eventIds": [
+  "thor-1944-09-07-7244"
+ ],
+ "date": "1944-09-07",
+ "place": "Karlsruhe",
+ "short": "Only THOR records this raid: 38 light aircraft over the city area of Karlsruhe with 55 t of high explosive on 7 September 1944. The city's chronicle has no entry for the day, and no second source was found. A raid by 43 Mosquitos three nights earlier is a different event.",
+ "long": "THOR has 38 light aircraft of Bomber Command over the city area of Karlsruhe on 7 September 1944, with 55 t of high explosive [1]. This would fit a night raid by Mosquitos, but THOR does not name the type.\n\nThe chronicle of the City of Karlsruhe has no entry for 7 September. It lists the daylight raids of 5, 8 and 15 September, but small night raids may simply have been left out, as its entry speaks only of attacks by day [2].\n\nA private copy of a Bomber Command diary has 43 Mosquitos over Karlsruhe in the night of 4 to 5 September [3]. This is an earlier raid and should not be mixed up with this one.\n\nWhere the bombs of 7 September fell, and whether there was damage, is not known from any source opened. KAMI's point is only a mark for the city. No source names bomb types or fuzes.",
+ "disagreements": [
+  "The city chronicle does not mention a raid on 7 September 1944."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-07-7244",
+   "supports": "38 light aircraft, city area, 55 t high explosive"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Karlsruher Stadtchronik, 1940 to 1949",
+   "publisher": "Stadt Karlsruhe",
+   "origin": "Karlsruhe city chronicle",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/epoche.php?suchstring=194",
+   "supports": "Daylight raids on 5, 8 and 15 September 1944; no entry for 7 September",
+   "claims": {
+    "place": "Karlsruhe"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Mosquito ML921, 4 September 1944, with diary extract",
+   "publisher": "Fred Vogels (private site)",
+   "origin": "Bomber Command day-by-day diary (private copy)",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/airplanes-allies-and-axis-lost/mosquito/89700-RAF71962.html",
+   "supports": "43 Mosquitos over Karlsruhe in the night of 4 to 5 September, an earlier raid",
+   "claims": {
+    "date": "1944-09-04",
+    "place": "Karlsruhe",
+    "force": "RAF",
+    "aircraft": "Mosquito",
+    "aircraftCount": 43
+   },
+   "quote": "43 Mosquitos to Karlsruhe"
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR has this raid; neither the city chronicle nor another source confirms it.",
+ "searched": [
+  "Mosquito squadron Karlsruhe 7 September 1944 night Mosquitos",
+  "Mosquito 7/8 September 1944 Karlsruhe 139 128 571 608 Squadron",
+  "Stadtchronik Karlsruhe Luftangriff September 1944"
+ ],
+ "researched": "2027-01-01"
+}

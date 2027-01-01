@@ -1,0 +1,62 @@
+{
+ "eventIds": [
+  "thor-1944-07-19-6808"
+ ],
+ "date": "1944-07-19",
+ "place": "Ulm",
+ "short": "Ulm was bombed on 19 July 1944 as a target of opportunity of a large Eighth Air Force mission. THOR has 36 B-17s on a depot with 51 t of incendiaries. The American Air Museum has only 13.6 t, on marshalling yards. Target and tonnage are therefore open.",
+ "long": "On 19 July 1944 the Eighth Air Force sent more than 1,100 heavy bombers against targets in southern Germany. The American Air Museum's page for this mission, number 482, lists Ulm as a target of opportunity: marshalling yards, 13.6 tons [2]. THOR has 36 B-17s on a depot at Ulm with 51 t of incendiaries [1].\n\nThe two agree on day and town, but not on target and weight. THOR also often lists different groups of aircraft separately, so both could describe parts of the same day. No source opened settles this.\n\nGerman Wikipedia says that further raids on Ulm followed from July 1944, and names the goods station and the Magirus works as important targets. It does not mention 19 July, and gives no source for this sentence [3].\n\nThe depot is not named anywhere, so KAMI's point can only stand for the town. If THOR is right, only incendiaries were dropped; the other source does not name bomb types. Nothing was found on fuzes or unexploded bombs. The memorial book of the Ulm city archive could not be opened.",
+ "disagreements": [
+  "Target: depot in THOR, marshalling yards at the American Air Museum.",
+  "Load: 51 t of incendiaries in THOR, 13.6 t at the American Air Museum."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-07-19-6808",
+   "supports": "36 B-17, depot at Ulm, 51 t incendiaries"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "8th Air Force mission 482, 19 July 1944",
+   "publisher": "American Air Museum in Britain",
+   "origin": "Eighth Air Force missions research database",
+   "url": "https://americanairmuseum.com/mission/189?page=1",
+   "supports": "Ulm as target of opportunity, marshalling yards, 13.6 tons",
+   "claims": {
+    "date": "1944-07-19",
+    "place": "Ulm",
+    "force": "Eighth AF",
+    "tons": 13.6,
+    "target": "marshalling yards"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Luftangriffe auf Ulm",
+   "publisher": "German Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://de.wikipedia.org/wiki/Luftangriffe_auf_Ulm",
+   "supports": "Further raids from July 1944, goods station and Magirus works as targets",
+   "claims": {
+    "place": "Ulm",
+    "target": "goods station, Magirus works"
+   }
+  }
+ ],
+ "rating": "disputed",
+ "why": "The sources agree on day and town but differ on the target and on the tonnage.",
+ "searched": [
+  "Ulm 19 July 1944 B-17 Ulm ordnance depot bombed Eighth Air Force",
+  "Stadtarchiv Ulm Chronik Luftangriff 19. Juli 1944",
+  "bomb group mission 19 July 1944 Ulm B-17 incendiaries target of opportunity"
+ ],
+ "researched": "2027-01-01"
+}

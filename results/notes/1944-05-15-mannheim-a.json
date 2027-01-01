@@ -1,0 +1,74 @@
+{
+ "eventIds": [
+  "thor-1944-05-15-6411"
+ ],
+ "date": "1944-05-15",
+ "place": "Mannheim",
+ "short": "Mosquitos raided the Mannheim area on 15 May 1944. THOR has 30 light aircraft over the city with 48 t of high explosive. German reports name other places: the airfield at Mannheim-Sandhofen and Lampertheim, with only 8 high-explosive bombs counted.",
+ "long": "THOR has 30 light aircraft of Bomber Command over the city area with 48 t of high explosive [1]. The attack list made for the City of Mannheim has the same numbers, but the German reports it quotes do not speak of the city [2].\n\nOne says that 20 to 30 Mosquitos were over the area of Koblenz, Mannheim and Luxembourg and attacked the airfield Mannheim-Sandhofen. The other describes a nuisance raid by 15 to 20 Mosquitos from the north-west at 7,000 to 8,000 m with target markers, and 8 high-explosive bombs on the airfield and at Lampertheim [2].\n\nA London report printed on 17 May says that Mosquitos had attacked Ludwigshafen on the night before the report, with many bombs of probably 4,000 lb, and that fires and a large explosion were seen [3]. Its date line can be read as 10 May in the scan text, so it may belong to another night.\n\nKAMI's point in the city centre is therefore doubtful; the bombs counted fell elsewhere. Only a small part of the recorded load was found. No source names fuzes or unexploded bombs.",
+ "disagreements": [
+  "Place: city area in THOR; Sandhofen airfield and Lampertheim in the German reports; Ludwigshafen in a press report that may belong to another night.",
+  "Bombs: 48 t in THOR, 8 high-explosive bombs in the German report."
+ ],
+ "suggestions": [
+  {
+   "field": "summary",
+   "to": "RAF Bomber Command: 30 light aircraft raided the Mannheim area with 48 t high explosive; German reports name Sandhofen airfield and Lampertheim as the places hit.",
+   "why": "Two German reports quoted in the city's attack list name the airfield, one also Lampertheim, and neither names the city centre",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-05-15-6411",
+   "supports": "30 light aircraft, city area, 48 t high explosive"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim (list by Mull & Partner)",
+   "origin": "Allied attack statistics and German damage reports (list for Mannheim)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "page": "annex, attack list",
+   "supports": "Same figures as THOR; German reports of bombs on Sandhofen airfield and Lampertheim",
+   "claims": {
+    "date": "1944-05-15",
+    "place": "Mannheim",
+    "force": "RAF",
+    "aircraftCount": 30,
+    "tons": 48,
+    "target": "city area"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Mosquito Raid on Ludwigshaven, Dominion, 17 May 1944",
+   "publisher": "Papers Past, National Library of New Zealand",
+   "origin": "London press report, May 1944",
+   "url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/DOM19440517.2.48",
+   "supports": "Mosquito raid on Ludwigshafen; the night is uncertain",
+   "claims": {
+    "place": "Ludwigshafen",
+    "force": "RAF",
+    "aircraft": "Mosquito"
+   },
+   "page": "7"
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and German reports agree on day and area, but not on the exact place hit.",
+ "searched": [
+  "Mosquitos to Ludwigshafen May 1944 Mosquito Mannheim bomber command",
+  "Mannheim Spinelli Barracks Luftbildauswertung Kampfmittelvorerkundung Luftangriffe Liste"
+ ],
+ "researched": "2027-01-01"
+}

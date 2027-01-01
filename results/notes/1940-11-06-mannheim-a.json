@@ -1,0 +1,66 @@
+{
+ "eventIds": [
+  "thor-1940-11-06-1485",
+  "thor-1940-11-06-1486",
+  "thor-1940-11-06-1487"
+ ],
+ "date": "1940-11-06",
+ "place": "Mannheim",
+ "short": "Fourteen Hampdens attacked Mannheim in the night of 6 November 1940: the city, the inland port and a power station. The British Air Ministry confirmed the raid and quoted a pilot on five explosions and a large fire. No German damage report was found.",
+ "long": "THOR has three small attacks by Hampdens: 4 on the city with 3 t, 6 on the inland port with 6 t, and 4 on a power station without a tonnage [1]. The attack list made for the City of Mannheim has two entries, 4 aircraft with 3 short tons on the city and 4 aircraft with 4 short tons on the port. It quotes no German report for this day [2].\n\nThe British Air Ministry announced that Duisburg-Ruhrort, Mannheim and Ludwigshafen had been bombed on Wednesday night, which was 6 November. A pilot spoke of five explosions and a big fire at Mannheim. Bad weather hid many results in the Rhineland [3].\n\nNight and city are therefore well supported. The places hit are not: the port covers a large area, and the power station is not named. KAMI's point in the city centre is only a general mark. No source opened names bomb types, fuzes or unexploded bombs.",
+ "disagreements": [
+  "Number of aircraft on the port: 6 with 6 t in THOR, 4 with 4 short tons in the city's list.",
+  "Target type: THOR's third entry is a power station but is marked as rail in KAMI."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-11-06-1485, thor-1940-11-06-1486, thor-1940-11-06-1487",
+   "supports": "14 Hampdens on city, inland port and power station"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim (list by Mull & Partner)",
+   "origin": "Allied attack statistics and German damage reports (list for Mannheim)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "page": "annex, attack list",
+   "supports": "Two entries: 4 aircraft on the city, 4 on the inland port; 7 short tons together",
+   "claims": {
+    "date": "1940-11-06",
+    "place": "Mannheim",
+    "force": "RAF",
+    "target": "city area and inland port"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Exceedingly Heavy, Ashburton Guardian, 9 November 1940",
+   "publisher": "Papers Past, National Library of New Zealand",
+   "origin": "Air Ministry report, London, 8 November 1940",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/AG19401109.2.40",
+   "supports": "Mannheim and Ludwigshafen bombed on Wednesday night; five explosions and a big fire",
+   "claims": {
+    "date": "1940-11-06",
+    "place": "Mannheim",
+    "force": "RAF"
+   },
+   "page": "5",
+   "quote": "Our bombs caused five explosions and a big fire at Mannheim."
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the Air Ministry report in the press agree on night and city.",
+ "searched": [
+  "RAF raids Mannheim power station inland port November 1940 Hampdens",
+  "Mannheim Spinelli Barracks Luftbildauswertung Kampfmittelvorerkundung Luftangriffe Liste"
+ ],
+ "researched": "2027-01-01"
+}

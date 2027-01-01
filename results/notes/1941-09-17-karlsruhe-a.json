@@ -1,0 +1,59 @@
+{
+ "eventIds": [
+  "thor-1941-09-17-3561"
+ ],
+ "date": "1941-09-17",
+ "place": "Karlsruhe",
+ "short": "THOR has 33 Wellingtons over Karlsruhe on 17 September 1941 with 48 t of high explosive and 4 t of incendiaries. A British report confirms an attack on the Rhineland that night but names no city. The city chronicle has no entry, so place and effect remain unconfirmed.",
+ "long": "THOR has 33 Wellingtons of Bomber Command over the city area of Karlsruhe on 17 September 1941, with 48 t of high explosive and 4 t of incendiaries [1].\n\nA British press report dated Rugby, 18 September 1941, says that Bomber Command attacked targets in the Rhineland again in the past night [3]. That supports the night, but the report names no city.\n\nThe chronicle of the City of Karlsruhe has no entry for September 1941. The only raid it lists for that year is the one of 5 to 6 August, which brought the first dead of the air war in the city [2]. This does not disprove the raid, because small or scattered attacks may be missing there.\n\nThe raid should not be mixed up with the one in the night before, 16 to 17 September, which KAMI has as its own event.\n\nWhere the bombs fell is not known from any source opened. KAMI's point is only a mark for the city. No source names bomb types or fuzes.",
+ "disagreements": [
+  "The city chronicle does not mention a raid in September 1941."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1941-09-17-3561",
+   "supports": "33 Wellingtons, city area, 48 t high explosive and 4 t incendiaries"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Karlsruher Stadtchronik, 1940 to 1949",
+   "publisher": "Stadt Karlsruhe",
+   "origin": "Karlsruhe city chronicle",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/epoche.php?suchstring=194",
+   "supports": "No entry for September 1941; the only raid of that year is in August",
+   "claims": {
+    "place": "Karlsruhe"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Attacked by R.A.F., Evening Post, 19 September 1941",
+   "publisher": "Papers Past, National Library of New Zealand",
+   "origin": "British press dispatch, Rugby, 18 September 1941",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/EP19410919.2.50.1",
+   "supports": "Bomber Command over the Rhineland in the night of 17 to 18 September; no city named",
+   "claims": {
+    "date": "1941-09-17",
+    "place": "Rhineland",
+    "force": "RAF"
+   },
+   "page": "5"
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR names Karlsruhe; the press supports the night and the region, not the city.",
+ "searched": [
+  "RAF raid Karlsruhe 17/18 September 1941 38 Wellingtons Karlsruhe railway",
+  "Wellington lost 17/18 September 1941 Karlsruhe squadron",
+  "Stadtchronik Karlsruhe Luftangriff September 1941"
+ ],
+ "researched": "2027-01-01"
+}

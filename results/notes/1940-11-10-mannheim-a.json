@@ -1,0 +1,53 @@
+{
+ "eventIds": [
+  "thor-1940-11-10-1539",
+  "thor-1940-11-10-1540",
+  "thor-1940-11-10-1541"
+ ],
+ "date": "1940-11-10",
+ "place": "Mannheim",
+ "short": "A few Hampdens attacked the inland port, a power station and the city of Mannheim in the night of 10 November 1940. A German report says that ten high-explosive bombs fell on open ground. Another mentions two incendiary bombs, one of them on a benzol tank.",
+ "long": "THOR has three entries: 4 Hampdens on the inland port with 4 t, 3 on a power station with 3 t, and an unknown number on the city [1]. The attack list made for the City of Mannheim has 8 aircraft with 8 short tons, which fits THOR if one aircraft went for the city [2].\n\nThe list quotes two German reports. One describes a night attack with 10 high-explosive bombs on open ground. The other mentions 2 incendiary bombs, one of which hit a benzol tank [2]. So the raid missed its main targets, and the bombs fell outside the built-up area or at its edge.\n\nNeither report says where the open ground or the tank was. That matters, because KAMI's point in the city centre cannot be right for bombs on open ground. The power station is not named either. No source opened names fuzes or unexploded bombs, and no British report for this night was found.",
+ "disagreements": [
+  "Incendiaries: none in THOR, 2 in a German report.",
+  "Target: port, power station and city in THOR; open ground and a benzol tank in the German reports.",
+  "Target type: THOR's third entry is a power station but is marked as rail in KAMI."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-11-10-1539, thor-1940-11-10-1540, thor-1940-11-10-1541",
+   "supports": "Hampdens on city, inland port and power station, 7 t recorded"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Luftbildauswertung Spinelli Barracks, annex: attack list for the Mannheim region",
+   "publisher": "City of Mannheim (list by Mull & Partner)",
+   "origin": "Allied attack statistics and German damage reports (list for Mannheim)",
+   "url": "https://mannheim.de/sites/default/files/2025-03/A09_Luftbildauswertung_Kampfmittelvorerkundung_Spinelli-Barracks.pdf",
+   "page": "annex, attack list",
+   "supports": "8 aircraft, 8 short tons; German reports of 10 bombs on open ground and an incendiary on a benzol tank",
+   "claims": {
+    "date": "1940-11-10",
+    "place": "Mannheim",
+    "force": "RAF",
+    "aircraftCount": 8,
+    "tons": 8
+   },
+   "quote": "Nachtangriff. 10 Sprengbomben in freies Gelände."
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and a German damage report quoted in the city's attack list agree on day and place.",
+ "searched": [
+  "RAF raids Mannheim power station inland port November 1940 Hampdens 10 November 1940",
+  "Mannheim Spinelli Barracks Luftbildauswertung Kampfmittelvorerkundung Luftangriffe Liste"
+ ],
+ "researched": "2027-01-01"
+}
