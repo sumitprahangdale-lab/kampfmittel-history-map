@@ -1,0 +1,39 @@
+{
+ "name": "Süddeutsches Präzisionswerk, Geislingen",
+ "what": "Maker of small precision tools, above all tools and gauges for screw threads.",
+ "short": "Toolmaker named in the 1944 guide. It made precision tools, mainly for cutting and testing screw threads. Nothing else about the firm, its address or its fate was found.",
+ "long": "The 1944 guide says that the firm made small tools, in particular precision tools for making and testing screw threads. It gives no workforce and no address [1]. The guide prints \"vesting\", which is probably a misprint for testing.\n\nOne search for the firm found no page about it. The documentation of the town archive on forced labour in Geislingen names several firms, but not this one [2]. KAMI has no air raid on the town. That is no proof that none happened.",
+ "attacks": [],
+ "positionNote": "One search for the firm and its address found nothing.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 258",
+   "supports": "The firm and its products",
+   "page": "258"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Kleine Dokumentation zur Geschichte der Zwangsarbeit und des KZ-Außenlagers Geislingen an der Steige",
+   "publisher": "Stadtarchiv Geislingen",
+   "origin": "Stadtarchiv Geislingen",
+   "url": "https://www.geislingen.de/pdf/Aussenlager.pdf",
+   "supports": "War production at WMF, camps and streets, mine on Überkinger Straße",
+   "claims": {
+    "place": "Geislingen"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "The guide is the only source for this firm.",
+ "searched": [
+  "Süddeutsche Präzisionswerke Geislingen Steige Gewindeschneidwerkzeuge Firma Geschichte Gewindelehren"
+ ],
+ "researched": "2027-01-01"
+}

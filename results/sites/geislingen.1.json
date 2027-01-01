@@ -1,0 +1,39 @@
+{
+ "name": "Grube Karl, Eisenerzgrube der Gutehoffnungshütte, Geislingen-Altenstadt",
+ "what": "Iron ore mine of the Gutehoffnungshütte of Oberhausen. Prisoners of war and Polish workers were assigned to it.",
+ "short": "Iron ore mine of the Ruhr steel firm Gutehoffnungshütte. The town archive places it on Überkinger Straße. Soviet prisoners of war and, from autumn 1944, 250 Polish workers were assigned to it. No air raid on the mine was found.",
+ "long": "The 1944 guide knows the mine \"Karl\" at Altenstadt as an iron ore mine of the Gutehoffnungshütte of Oberhausen, but has no output and no workforce. It places Altenstadt three miles west of Geislingen [1].\n\nA documentation of the town archive names the mine on Überkinger Straße. From 1942 a barrack was leased for Soviet prisoners of war who worked for the mine and for the firm MAG. In autumn 1944, 250 Polish workers were assigned for a greater war effort. A rental contract with the town for their lodging was signed on 28 October 1944. The gymnasium in Altenstadt is also listed among the camps of the town [2].\n\nNeither source gives the amount of ore, the plan of the tunnels or the date of closure. No air raid on the mine is mentioned, and KAMI has none for the town. Old tunnels matter for building work, but the sources opened do not show where they run.",
+ "attacks": [],
+ "positionNote": "The town archive names Überkinger Straße, without house number or coordinates. One search for the tunnel entrances found no page that could be used.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 258",
+   "supports": "Mine Karl at Altenstadt, owner",
+   "page": "258"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Kleine Dokumentation zur Geschichte der Zwangsarbeit und des KZ-Außenlagers Geislingen an der Steige",
+   "publisher": "Stadtarchiv Geislingen",
+   "origin": "Stadtarchiv Geislingen",
+   "url": "https://www.geislingen.de/pdf/Aussenlager.pdf",
+   "supports": "War production at WMF, camps and streets, mine on Überkinger Straße",
+   "claims": {
+    "place": "Geislingen"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The town archive confirms the mine, its owner and its workers.",
+ "searched": [
+  "Grube Karl Geislingen-Altenstadt Eisenerz Bergwerk Staufenstollen Gutehoffnungshütte Geschichte Stollen Lage"
+ ],
+ "researched": "2027-01-01"
+}

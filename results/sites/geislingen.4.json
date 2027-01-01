@@ -1,0 +1,28 @@
+{
+ "name": "Süddeutsche Baumwolle-Industrie AG, Werk Kuchen",
+ "what": "Cotton mill with 40,000 spindles and 550 looms, the largest of the five factories of its company.",
+ "short": "Large cotton mill at Kuchen, north-west of Geislingen. The 1944 guide gives 40,000 spindles and 550 looms. Local pages on the mill could not be read in this run, so its war years and its exact place are still open.",
+ "long": "The 1944 guide calls this the largest of the five factories of the Süddeutsche Baumwolle-Industrie AG, with 40,000 spindles and 550 looms. It places Kuchen about two miles north-west of Geislingen [1]. The guide says nothing about war work in the mill or about its workforce.\n\nThe guide is the only source that could be used here. Two searches found several pages on the mill and its historic workers' settlement, but those tried in this run could not be opened, and others were left unread because the limit for web calls was reached. KAMI has no air raid on Kuchen. That is no proof that none happened.",
+ "attacks": [],
+ "positionNote": "Two searches were made; the two pages tried did not open. A later run should read the page on SBI Kuchen at industriekultur-filstal.de.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 258",
+   "supports": "Size of the mill and its place at Kuchen",
+   "page": "258"
+  }
+ ],
+ "rating": "weak",
+ "why": "The guide is the only source read.",
+ "searched": [
+  "Süddeutsche Baumwolle-Industrie Kuchen Fabrik Arbeitersiedlung Geschichte Spinnerei Zweiter Weltkrieg Standort Koordinaten",
+  "Historische Arbeitersiedlung Kuchen Spinnerei Staub Süddeutsche Baumwolle-Industrie SBI Fabrik Adresse Stilllegung heute"
+ ],
+ "researched": "2027-01-01"
+}

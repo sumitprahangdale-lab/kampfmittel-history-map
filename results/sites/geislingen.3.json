@@ -1,0 +1,42 @@
+{
+ "name": "Württembergische Metallwarenfabrik (WMF), Geislingen",
+ "what": "Maker of cutlery and metal goods. In the war it made parts for jet engines, including turbine blades.",
+ "short": "The cutlery and metalware works WMF made parts for jet engines during the war, partly with about 800 women of a concentration camp on Heidenheimer Straße. No air raid on the works was found in the source opened.",
+ "long": "The 1944 guide describes a maker of cutlery and kitchen goods that had closed several sections in 1939 and was now reported to make parts for small arms and precision instruments with about 1,000 workers [1]. A documentation of the town archive shows that the war work went further: the factory made accessories for jet aircraft engines. Prisoners worked in the department for turbine blades, in two shifts from 7 to 18 and 18 to 6 o'clock [2].\n\nThe town had about 2,000 foreign workers from 19 nations in 1943, not counting Soviet prisoners of war. The WMF barracks stood on industrial ground on Heidenheimer Straße, between the Tälesbahn railway and the Niederberger works. Inside this camp, a fenced area of about 100 by 100 m became a branch of the Natzweiler concentration camp. The first transport, with 699 Hungarian Jewish women, arrived on 28 July 1944; about 800 prisoners were there at the end. Twelve women died in the camp. In April 1945 the women were taken by train towards Allach near Dachau and freed by Allied troops on the way [2].\n\nThe documentation describes no air raid on the works, and KAMI has none for the town. This does not prove that no bombs fell.",
+ "attacks": [],
+ "positionNote": "The town archive places the WMF camp on Heidenheimer Straße, but gives no street or coordinates for the main works. Pages with the address of the works could not be opened.",
+ "disagreements": [
+  "War production: small arms and instrument parts in the guide, jet engine parts in the town archive's documentation."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 258",
+   "supports": "Products and 1,000 workers as believed in 1944",
+   "page": "258"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Kleine Dokumentation zur Geschichte der Zwangsarbeit und des KZ-Außenlagers Geislingen an der Steige",
+   "publisher": "Stadtarchiv Geislingen",
+   "origin": "Stadtarchiv Geislingen",
+   "url": "https://www.geislingen.de/pdf/Aussenlager.pdf",
+   "supports": "War production at WMF, camps and streets, mine on Überkinger Straße",
+   "claims": {
+    "place": "Geislingen"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The town archive documents the war production and the camp; it corrects the guide.",
+ "searched": [
+  "WMF Geislingen Zweiter Weltkrieg Rüstungsproduktion KZ-Außenlager Geislingen Natzweiler Heidenheimer Straße Luftangriff",
+  "WMF Geislingen Werksgelände Eberhardstraße Denkmal Fabrikgebäude Geschichte"
+ ],
+ "researched": "2027-01-01"
+}
