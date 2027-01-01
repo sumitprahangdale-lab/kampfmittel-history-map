@@ -1,0 +1,92 @@
+{
+ "name": "Lederwerke Sigmund Hirsch GmbH, Weinheim",
+ "what": "Horse leather works by the railway, mainly for shoe leather. It was taken from its Jewish owners in 1938 and then run by Freudenberg.",
+ "period": "from 1868",
+ "today": "Storage and production of the Freudenberg group; listed monument",
+ "short": "Works for horse leather, founded in 1868. In 1938 the Jewish owners had to sell it to their neighbour Freudenberg. The buildings by the railway survive as a listed monument and are still used by the Freudenberg group.",
+ "long": "Sigmund Hirsch took over a tannery in the old town of Weinheim in 1868. From 1900 new buildings went up beside the railway: a warehouse, a water workshop in 1902 and further halls until 1925 [5]. The works made upper and patent leather from horse hides [4].\n\nIn 1938 the firm passed to its neighbour Freudenberg. Regional sources call this a forced \"Aryanisation\" [4][5]; the brochure of Freudenberg speaks of taking over the business of a Jewish firm it was friendly with [3]. After the pogrom of November 1938 four men of the family were held in the Dachau concentration camp, and the families emigrated in early 1939 [5]. The 1944 guide still lists the works as an affiliate of Freudenberg, with some 500 workers before the war [1].\n\nNo page opened says what was made here during the war or mentions bomb damage. The US database has one small raid on the railway yard of Weinheim, five B-17s with 15 t on 22 February 1945 [2]; whether bombs reached the works is not known.\n\nIn 1945 the family got the property back, but Freudenberg went on running it under a lease and bought the shares in 1964. The older factory in the Gerberbach quarter was pulled down in 1982 [5].",
+ "attacks": [],
+ "position": {
+  "lat": 49.555704,
+  "lon": 8.666258,
+  "plusMinusM": 300,
+  "confidence": "medium",
+  "confidencePct": 75,
+  "basis": "coordinates",
+  "why": "Coordinates and address Kapellenstraße 14 on the industrial heritage page. The page says the address is a viewpoint and the buildings stand on the other side of the railway, so 300 m is allowed.",
+  "sources": [
+   5
+  ]
+ },
+ "disagreements": [
+  "The sale of 1938: forced according to Boelcke, a takeover from a friendly firm according to Freudenberg."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 709",
+   "supports": "Products, 500 workers, link to Freudenberg",
+   "page": "709"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-22-9929",
+   "supports": "5 B-17s on the marshalling yard at Weinheim, 15 t, 22 February 1945"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Geschichte der Freudenberg Gruppe (history brochure, 2024)",
+   "publisher": "Freudenberg",
+   "origin": "Freudenberg company history",
+   "url": "https://www.freudenberg.com/fileadmin/01_PDF-FILES/DE/2024_History-brochure_DE.pdf",
+   "supports": "Company history, war production, forced labour, takeover of Hirsch",
+   "claims": {
+    "place": "Weinheim"
+   },
+   "page": "4-12, 22-23"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Vom Werden einer Industriestadt (Willi A. Boelcke, Badische Heimat 2/2005)",
+   "publisher": "Landesverein Badische Heimat",
+   "origin": "Boelcke, Badische Heimat",
+   "url": "https://regionalia.blb-karlsruhe.de/files/49/BLB_Boelcke_Werden_Industriestadt.pdf",
+   "supports": "Industrial history of Weinheim: Freudenberg and Hirsch",
+   "claims": {
+    "place": "Weinheim"
+   },
+   "page": "215-225"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Ehem. Lederwerke Hirsch in Weinheim",
+   "publisher": "Rhein-Neckar-Industriekultur e.V.",
+   "origin": "Rhein-Neckar-Industriekultur",
+   "url": "https://www.rhein-neckar-industriekultur.de/objekte/ehem-lederwerke-hirsch-in-weinheim",
+   "supports": "Address, coordinates, history and present use of the Hirsch works",
+   "claims": {
+    "place": "Weinheim",
+    "lat": 49.555704,
+    "lon": 8.666258
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "An industrial heritage page, a regional article and the buyer's own history agree on the works and on the sale of 1938.",
+ "searched": [
+  "Lederwerke Sigmund Hirsch Weinheim Standort Straße Arisierung 1938 Freudenberg Gelände heute",
+  "Weinheim ehemaliges Hirsch-Gelände Lederfabrik Hirsch Weinheim"
+ ],
+ "researched": "2027-01-01"
+}

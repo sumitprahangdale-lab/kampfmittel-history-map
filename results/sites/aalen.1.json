@@ -1,0 +1,81 @@
+{
+ "name": "Maschinenfabrik Alfing Keßler, Wasseralfingen",
+ "what": "Maker of crankshafts for aircraft, ship, tank and lorry engines. The works employed up to 5,000 people, many of them forced labourers.",
+ "period": "from 1911",
+ "today": "Crankshaft works of Maschinenfabrik Alfing Kessler",
+ "short": "Large crankshaft works at Wasseralfingen, founded in 1911. Up to 5,000 people worked here, many of them forced labourers. Concentration camp prisoners dug tunnels beside the works, which were blasted from 1947. The firm still works on the site. No raid on it was found.",
+ "long": "Karl Kessler and Franz Dopfer founded the firm on 25 April 1911 [4]. In the war it was a key supplier of crankshafts. The 1944 guide believed in 3,500 workers in 1942 and put aircraft engine crankshafts at 30 to 40 per cent of output [1]. A paper of the local history society gives up to 5,000 people on two twelve-hour shifts [2]; a second paper counts more than 5,000 in three plants, including the forge and a hub factory in Ellwangen [3]. Camps with Russians, French and Italians stood north of the works and at Kappelberg [2].\n\nIn 1944 tunnels were begun to protect production from bombs, under the cover name Nephelin. Prisoners of a branch of the Natzweiler concentration camp dug them. The Wiesendorf camp opened on 27 September 1944 with 400 men from Dachau and was closed in February 1945 [2]. The tunnels were never finished. They had several hundred metres of passages and halls; from October 1947 they were blasted with four tonnes of explosive, and a crater opened near the barracks [3].\n\nProduction stopped after US troops arrived on 22 April 1945 and started again in November. The works was on the list for dismantling for a time and was removed from it in February 1948 [3]. About 1,150 people worked for the firm in 2021 [4]. None of the sources describes an air raid on the works itself.",
+ "attacks": [],
+ "position": {
+  "lat": 48.85611,
+  "lon": 10.105,
+  "plusMinusM": 400,
+  "confidence": "low",
+  "confidencePct": 65,
+  "basis": "coordinates",
+  "why": "Coordinates in the Wikipedia article on the firm, 48° 51′ 22″ N, 10° 6′ 18″ E. The local papers confirm the works at Wasseralfingen but give no address. 400 m allows for the size of the works.",
+  "sources": [
+   4
+  ]
+ },
+ "disagreements": [
+  "Workers: 3,500 in the guide for 1942, up to 5,000 or more in the local papers."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 4",
+   "supports": "3,500 workers in 1942, crankshafts",
+   "page": "4"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Ein Außenkommando des Konzentrationslagers Natzweiler in Wasseralfingen (Karlheinz Bauer, Aalener Jahrbuch 1984)",
+   "publisher": "Geschichts- und Altertumsverein Aalen",
+   "origin": "Bauer, Aalener Jahrbuch 1984",
+   "url": "https://www.aalen.de/sixcms/media.php/166/Ein%20Au%C3%9Fenkommando%20des%20Konzentrationslagers%20Natzweiler%20in%20Wasseralfingen.156765.pdf",
+   "supports": "Workforce, camps, tunnels",
+   "claims": {
+    "place": "Wasseralfingen"
+   },
+   "page": "345-384"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Stillstand, Demontage, Sprengung. Die Alfing Keßler Werke 1945-1948 (Martin Grasmannsdorf, 2018)",
+   "publisher": "Geschichtsverein Aalen",
+   "origin": "Grasmannsdorf, Aalener Jahrbuch Online",
+   "url": "https://www.aalen.de/sixcms.php/media.php/166/Martin%20Grasmannsdorf%20-%20Stillstand,%20Demontage,%20Sprengung.pdf",
+   "supports": "End of production, dismantling list, blasting of the tunnels",
+   "claims": {
+    "place": "Wasseralfingen"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Maschinenfabrik Alfing Kessler",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://de.wikipedia.org/wiki/Maschinenfabrik_Alfing_Kessler",
+   "supports": "Coordinates, founding, present firm",
+   "claims": {
+    "place": "Wasseralfingen",
+    "lat": 48.85611,
+    "lon": 10.105
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "Two papers of the local history society agree on workforce, camps and tunnels.",
+ "searched": [
+  "Maschinenfabrik Alfing Keßler Wasseralfingen Geschichte Kurbelwellen Auguste-Keßler-Straße Zweiter Weltkrieg Demontage"
+ ],
+ "researched": "2027-01-01"
+}

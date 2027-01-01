@@ -1,0 +1,117 @@
+{
+ "name": "Lederwerke Carl Freudenberg, Weinheim",
+ "what": "Large leather works that also made seals and synthetic leather. In the war the firm supplied seals for military vehicles and shoe materials for the Wehrmacht.",
+ "period": "from 1849",
+ "today": "Seat and plants of the Freudenberg group",
+ "short": "The largest employer of Weinheim, founded in 1849 as a tannery. In the war it made seals for military vehicles, shoes and synthetic leather for the Wehrmacht, also with forced labour. A company study says Weinheim was spared major bombing. The group still has its seat here.",
+ "long": "The tannery Heintze & Freudenberg started on 9 February 1849 with about 50 people [3]. The first works stood in the suburb Müll on the Grundelbach stream [4]. Around 1900 a new factory was built along the railway [7]; the company calls the site \"Zwischen Dämmen\" its seat today [3].\n\nThe 1944 guide names oil seals, washers and upper leather, a second factory for artificial sausage skins and some 3,000 workers [1]. The company itself gives 4,350 people in 1938 and just under 4,000 in 1945, for the whole group. It says it supplied the arms industry with seals for military vehicles and made shoes and synthetic leather for the Wehrmacht. Between 1940 and 1945 it used 1,845 forced labourers in the plants at Weinheim, Schönau and Schopfheim. It was also one of the firms whose shoe materials were tested by prisoners of the Sachsenhausen concentration camp [3].\n\nA historian's study of the firm says that Weinheim was spared major bombing and was handed to the US Army intact in March 1945 [5]. The US database has one small raid on the railway yard, five B-17s with 15 t on 22 February 1945 [2]; no source opened says that it hit this works. Freudenberg gave up leather in 2002 [3]. No page opened describes the sausage-skin factory.",
+ "attacks": [],
+ "position": {
+  "lat": 49.555704,
+  "lon": 8.666258,
+  "plusMinusM": 1000,
+  "confidence": "medium",
+  "confidencePct": 55,
+  "basis": "district",
+  "why": "The page on the Hirsch works calls Freudenberg its neighbour and gives coordinates for a path at the edge of the Freudenberg site. The works stretch along the railway, so the centre may lie several hundred metres away.",
+  "sources": [
+   6,
+   7
+  ]
+ },
+ "disagreements": [
+  "Workers: about 3,000 in the guide; 4,350 (1938) to under 4,000 (1945) in the company history, which counts the whole group."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 709",
+   "supports": "Products, second factory and 3,000 workers",
+   "page": "709"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-22-9929",
+   "supports": "5 B-17s on the marshalling yard at Weinheim, 15 t, 22 February 1945"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Geschichte der Freudenberg Gruppe (history brochure, 2024)",
+   "publisher": "Freudenberg",
+   "origin": "Freudenberg company history",
+   "url": "https://www.freudenberg.com/fileadmin/01_PDF-FILES/DE/2024_History-brochure_DE.pdf",
+   "supports": "Company history, war production, forced labour, takeover of Hirsch",
+   "claims": {
+    "place": "Weinheim"
+   },
+   "page": "4-12, 22-23"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Vom Werden einer Industriestadt (Willi A. Boelcke, Badische Heimat 2/2005)",
+   "publisher": "Landesverein Badische Heimat",
+   "origin": "Boelcke, Badische Heimat",
+   "url": "https://regionalia.blb-karlsruhe.de/files/49/BLB_Boelcke_Werden_Industriestadt.pdf",
+   "supports": "Industrial history of Weinheim: Freudenberg and Hirsch",
+   "claims": {
+    "place": "Weinheim"
+   },
+   "page": "215-225"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Freudenberg. Ein Familienunternehmen in Kaiserreich, Demokratie und Diktatur (Joachim Scholtyseck), reading sample",
+   "publisher": "C. H. Beck",
+   "origin": "Scholtyseck, Freudenberg study",
+   "url": "https://download.e-bookshelf.de/download/0007/7712/25/L-O-0007771225-0078916177.pdf",
+   "supports": "Weinheim was spared major bombing and handed over intact",
+   "claims": {
+    "place": "Weinheim"
+   },
+   "page": "11-19"
+  },
+  {
+   "n": 6,
+   "tier": "C",
+   "title": "Ehem. Lederwerke Hirsch in Weinheim",
+   "publisher": "Rhein-Neckar-Industriekultur e.V.",
+   "origin": "Rhein-Neckar-Industriekultur",
+   "url": "https://www.rhein-neckar-industriekultur.de/objekte/ehem-lederwerke-hirsch-in-weinheim",
+   "supports": "Address, coordinates, history and present use of the Hirsch works",
+   "claims": {
+    "place": "Weinheim",
+    "lat": 49.555704,
+    "lon": 8.666258
+   }
+  },
+  {
+   "n": 7,
+   "tier": "D",
+   "title": "Industrialisierung in Weinheim",
+   "publisher": "Weinheim Interaktiv",
+   "origin": "Weinheim Interaktiv",
+   "url": "https://weinheim-interaktiv.de/industrialisierung/",
+   "supports": "New Freudenberg factory along the railway; Hirsch works",
+   "claims": {
+    "place": "Weinheim"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "Company history, a historical study and a regional article agree on the main facts; the war years rest mostly on the company's own account.",
+ "searched": [
+  "Carl Freudenberg Weinheim Lederwerk Zweiter Weltkrieg Zwangsarbeiter Simmerring Viledon Naturin Kunstdarm Luftangriff Werk Standort"
+ ],
+ "researched": "2027-01-01"
+}

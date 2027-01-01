@@ -1,0 +1,64 @@
+{
+ "name": "Weinheimer Gummiwarenfabrik Weisbrod & Seifert",
+ "what": "Rubber works that made hoses, conveyor belts and bicycle tyres. In 1939 all its products were declared essential for the war.",
+ "period": "1896 to 1991",
+ "today": "Renovated office building of 1924 and empty ground",
+ "short": "Rubber works at Alte Landstraße 23, founded in 1896. It made hoses, conveyor belts and bicycle tyres. All products counted as essential for the war. The works came through the war without damage, closed in 1991 and was largely pulled down.",
+ "long": "Karl Weisbrod and Melchior Seifert founded the works on 1 October 1896; production began in July 1897. It made hoses, plates, rings and valve flaps, from 1905 fire hoses and from about 1910 bicycle tyres and tubes, later also conveyor belts, roller covers and gloves [3]. The 1944 guide lists conveyor and driving belts, industrial hose and cycle tyres, and about 300 workers in normal times. It spells the second name Seiffert [1].\n\nIn 1939 all products were declared essential for the war, and synthetic materials replaced natural rubber and cotton. The industrial heritage page says plainly that there was no destruction in the Second World War. Work started again at the end of July 1945 [3]. The US database has one small raid on the railway yard of Weinheim, five B-17s with 15 t on 22 February 1945 [2]; according to the heritage page the works was not damaged.\n\nThe works closed at the end of 1991 and the factory hall was pulled down. The administration building of 1924 still stands and has been renovated; part of the ground was lying empty when the page was written [3]. Forced labour is not mentioned on the page.",
+ "attacks": [],
+ "position": {
+  "lat": 49.558343,
+  "lon": 8.66778,
+  "plusMinusM": 150,
+  "confidence": "medium",
+  "confidencePct": 80,
+  "basis": "coordinates",
+  "why": "Coordinates and the address Alte Landstraße 23 on the industrial heritage page; 150 m allows for the size of the works.",
+  "sources": [
+   3
+  ]
+ },
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 709",
+   "supports": "Products and 300 workers",
+   "page": "709"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-02-22-9929",
+   "supports": "5 B-17s on the marshalling yard at Weinheim, 15 t, 22 February 1945"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Weinheimer Gummiwarenfabrik Weisbrod & Seifert",
+   "publisher": "Rhein-Neckar-Industriekultur e.V.",
+   "origin": "Rhein-Neckar-Industriekultur",
+   "url": "https://www.rhein-neckar-industriekultur.de/objekte/weinheimer-gummiwarenfabrik-weisbrod-seifert",
+   "supports": "Address, coordinates, history, no war damage, closure",
+   "claims": {
+    "place": "Weinheim",
+    "lat": 49.558343,
+    "lon": 8.66778
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One detailed page of a regional heritage society, in line with the guide.",
+ "searched": [
+  "Weinheimer Gummiwarenfabrik Weisbrod & Seifert Weinheim Geschichte Standort",
+  "Weisbrod Seifert Gummiwarenfabrik Weinheim Förderbänder Fahrradreifen ehemaliges Gelände"
+ ],
+ "researched": "2027-01-01"
+}

@@ -1,0 +1,56 @@
+{
+ "name": "Schwäbische Zellstoff AG, Ehingen (Donau)",
+ "what": "Pulp mill founded in 1938. The guide credits it with wood pulp and viscose staple fibre. It very probably stood in Ehingen on the Danube, not in Ebingen.",
+ "period": "from 1938",
+ "today": "A Sappi pulp and paper mill works in Ehingen",
+ "short": "The guide puts this pulp mill in Ebingen. A German press archive lists the company of the same name in Ehingen, on the Danube. The guide seems to have mixed up two similar town names, so this sign very probably stands in the wrong town.",
+ "long": "The 1944 guide lists the firm under Ebingen, with wood pulp and about 10,000 tons of viscose staple fibre a year [1]. The press archive of the former Hamburg economics institute, now at the ZBW library, keeps a folder on the Schwäbische Zellstoff-AG. It gives the seat as Ehingen in Baden-Württemberg, 1938 as the founding year, the paper industry as the branch and a Sappi company as successor. Annual reports are kept for 1938 to 1941 and from 1948 [2].\n\nSappi still runs a mill at Ehingen that makes its own sulphite pulp from beech and spruce and turns it into coated paper [3]. The names Ebingen and Ehingen differ by one letter, so a mix-up in the guide is the most likely explanation. This is our conclusion; no page opened says so directly.\n\nNo source opened describes the war years, the staple fibre output or any attack on the mill. Research on Ebingen should not count this works as a target there.",
+ "attacks": [],
+ "positionNote": "No position given for Ebingen, because the works very probably stood in Ehingen (Donau), far outside the area of this sign. The pages opened give no street or coordinates of the mill in Ehingen.",
+ "disagreements": [
+  "Place: the guide says Ebingen, the press archive says Ehingen."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 195",
+   "supports": "The firm, its products and the place Ebingen",
+   "page": "195"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Schwäbische Zellstoff-AG, company folder of the 20th Century Press Archives",
+   "publisher": "ZBW Leibniz Information Centre for Economics",
+   "origin": "ZBW press archives",
+   "url": "https://pm20.zbw.eu/folder/co/019919",
+   "supports": "Seat Ehingen, founded 1938, paper industry, successor Sappi",
+   "claims": {
+    "place": "Ehingen"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Ehingen Mill",
+   "publisher": "Sappi",
+   "origin": "Sappi",
+   "url": "https://www.sappi.com/ehingen-mill",
+   "supports": "Pulp and paper mill working in Ehingen today",
+   "claims": {
+    "place": "Ehingen"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "An archive record places the company in Ehingen; the guide alone says Ebingen.",
+ "searched": [
+  "Schwäbische Zellstoff AG Ebingen Zellstofffabrik Zellwolle Geschichte Standort Ehingen Donau",
+  "Schwäbische Zellstoff AG Ehingen Donau 1938 gegründet Zellstoffwerk Zweiter Weltkrieg Geschichte"
+ ],
+ "researched": "2027-01-01"
+}
