@@ -1,0 +1,97 @@
+{
+ "name": "Daimler-Benz AG, Werk Gaggenau",
+ "what": "Lorry works of Daimler-Benz, known for heavy diesel lorries, buses and fire engines.",
+ "today": "Mercedes-Benz plant Gaggenau",
+ "short": "Lorry works of Daimler-Benz and the main target in Gaggenau. Heavy bombers attacked it on 10 September and 3 October 1944, and about 70 per cent of the town was destroyed. Prisoners of the Rotenfels camp worked here. It is still a Mercedes-Benz plant.",
+ "long": "The works grew out of an ironworks of 1873. It became a car factory in 1905, belonged to Benz from 1907 and to Daimler-Benz from 1926 [5]. The 1944 guide describes heavy lorries, buses, fire engines and ambulances, and 5,000 workers in 1938 [1].\n\nForeign workers and prisoners of war were held in a camp at Rotenfels from April 1942, which was enlarged in 1944 [4]. Prisoners from there worked in the plant [5].\n\nAmerican heavy bombers attacked the works twice. For 10 September 1944 Wikipedia gives 140 B-17s, for 3 October 139 B-24s [5]. THOR names the Daimler-Benz works as target on both days, but with 560 and 584 aircraft and more than 1,600 t each [2][3]. That is about four times as many, so THOR seems to have counted the same raids several times; this is our reading. Both raids also hit the barracks of the camp [4]. About 70 per cent of the town was destroyed [5].\n\nSo many bombs fell on a small town that the works and its surroundings must be regarded as heavily bombed. The pages opened name no fuzes or duds. The plant was rebuilt and is the largest employer of the town [5]. What it made in the last years of the war is not said on these pages.",
+ "attacks": [
+  {
+   "date": "1944-09-10",
+   "text": "Daimler-Benz works attacked by about 140 B-17s according to Wikipedia; THOR has 560, probably counted several times.",
+   "sources": [
+    2,
+    5
+   ]
+  },
+  {
+   "date": "1944-10-03",
+   "text": "Second attack on the works, by 139 B-24s according to Wikipedia; THOR has 584, probably counted several times.",
+   "sources": [
+    3,
+    5
+   ]
+  }
+ ],
+ "positionNote": "No page opened gives the street or coordinates of the works, only those of the town. A later run should read the German Wikipedia article on the Mercedes-Benz-Werk Gaggenau, found too late for the limit of web calls.",
+ "disagreements": [
+  "Aircraft on 10 September 1944: 560 in THOR, 140 in Wikipedia.",
+  "Aircraft on 3 October 1944: 584 in THOR, 139 in Wikipedia.",
+  "Rotenfels camp: from April 1942 on the city's page, from September 1944 in Wikipedia."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 257",
+   "supports": "Products and 5,000 workers in 1938",
+   "page": "257"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-10-7275",
+   "supports": "Daimler-Benz works as target, 10 September 1944"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-10-03-7603",
+   "supports": "Daimler-Benz works as target, 3 October 1944"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "Gefangenen- und Sicherungslager Rotenfels",
+   "publisher": "Stadt Gaggenau",
+   "origin": "Stadt Gaggenau",
+   "url": "https://www.gaggenau.de/gefangenen-und-sicherungslager-rotenfels.17167.htm",
+   "supports": "Camp for foreign workers and prisoners at Rotenfels; barracks hit in both raids",
+   "claims": {
+    "date": "1944-09-10",
+    "place": "Gaggenau-Rotenfels"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Gaggenau",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gaggenau",
+   "supports": "History of the works, both raids, 70 per cent of the town destroyed",
+   "claims": {
+    "date": "1944-09-10",
+    "place": "Gaggenau",
+    "aircraft": "B-17",
+    "aircraftCount": 140,
+    "target": "automobile factory"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the city's page both confirm the two raids, and THOR names the works as target.",
+ "searched": [
+  "Gaggenau Luftangriff 10. September 1944 3. Oktober 1944 Daimler-Benz Werk Zerstörung Lager Rotenfels Stadtarchiv",
+  "Mercedes-Benz Werk Gaggenau Adresse Geschichte Zweiter Weltkrieg Luftangriffe zerstört"
+ ],
+ "researched": "2027-01-01"
+}

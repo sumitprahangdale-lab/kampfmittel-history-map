@@ -1,0 +1,89 @@
+{
+ "name": "Vereinigte Eisenbahn-Signalwerke GmbH, Werk Bruchsal",
+ "what": "Large works for railway signals and signal boxes, behind the station. It belonged mainly to Siemens & Halske.",
+ "period": "from 1869",
+ "today": "Technology park on Werner-von-Siemens-Straße",
+ "short": "One of the main German makers of railway signals, behind the station. In the raid of 1 March 1945 a direct hit on the administration building killed 106 people in its cellar. Siemens later made telephone equipment here.",
+ "long": "Theodor Henning and Adolf Schnabel opened the works on 1 June 1869. Around 1907 it had nearly 900 workers. After several mergers it became part of the Vereinigte Eisenbahn-Signalwerke. Siemens & Halske held 51 per cent and took over the rest in 1941 [4]. The 1944 guide still names AEG as part-owner and calls Bruchsal the main factory [1].\n\nThe works lay behind the station. Erhard Born, a railway engineer who wrote its history in 1955, says that the daytime raid of 1 March 1945 hit it hard while the staff were at work. A direct hit on the administration building killed 106 people in the cellar. The assembly hall was destroyed, while the workshops and the forge survived [3]. The Karlsruhe city wiki says the opposite, that the works stayed largely untouched [4]; Born is closer to the events and much more detailed. THOR gives 114 B-17s on the railway yard, with 228 t of high explosive and 114 t of incendiaries [2].\n\nWork started again in May 1945. Signals were built here until about 1953, telephone equipment from the late 1940s. The site became the Siemens Technopark in 2004 and was sold in 2010 [4]. What exactly was made in the war, and whether forced labourers worked here, is not said.",
+ "attacks": [
+  {
+   "date": "1945-03-01",
+   "text": "Direct hit on the administration building, 106 dead in the cellar; assembly hall destroyed. The raid was aimed at the railway yard next to it.",
+   "sources": [
+    2,
+    3
+   ]
+  }
+ ],
+ "position": {
+  "lat": 49.129,
+  "lon": 8.59,
+  "plusMinusM": 300,
+  "confidence": "medium",
+  "confidencePct": 75,
+  "basis": "coordinates",
+  "why": "Coordinates and the address Werner-von-Siemens-Straße 2-6 in the city wiki; Born's history also places the works behind the station. The site covered over 60,000 square metres, so 300 m is allowed.",
+  "sources": [
+   4,
+   3
+  ]
+ },
+ "disagreements": [
+  "Damage on 1 March 1945: heavy, with 106 dead, according to Born; largely none according to the Stadtwiki.",
+  "Owners in the war: Siemens and AEG in the guide; Siemens alone from 1941 in the Stadtwiki."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 112",
+   "supports": "Main factory, products, owners",
+   "page": "112"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-01-10148",
+   "supports": "114 B-17s on the marshalling yard, 228 t high explosive and 114 t incendiaries"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Die Bruchsaler Signalindustrie und ihr Beitrag zur Entwicklung des Eisenbahn-Signalwesens (Erhard Born, 1955)",
+   "publisher": "stellwerke.info",
+   "origin": "Born 1955",
+   "url": "https://stellwerke.info/artikel/36-themen/100-die-bruchsaler-signalindustrie-und-ihr-beitrag-zur-entwicklung-des-eisenbahn-signalwesens",
+   "supports": "History of the signal works and the station; damage on 1 March 1945",
+   "claims": {
+    "date": "1945-03-01",
+    "place": "Bruchsal"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Siemens in Bruchsal",
+   "publisher": "Stadtwiki Karlsruhe",
+   "origin": "Stadtwiki Karlsruhe",
+   "url": "https://ka.stadtwiki.net/Siemens_in_Bruchsal",
+   "supports": "Address, coordinates, owners, later use",
+   "claims": {
+    "place": "Bruchsal",
+    "lat": 49.129,
+    "lon": 8.59
+   }
+  }
+ ],
+ "rating": "disputed",
+ "why": "A detailed history of 1955 reports heavy damage and 106 dead, the city wiki hardly any damage.",
+ "searched": [
+  "Vereinigte Eisenbahn-Signalwerke Bruchsal Schnabel & Henning Werk Standort Luftangriff 1. März 1945 Siemens Werk Bruchsal Geschichte"
+ ],
+ "researched": "2027-01-01"
+}

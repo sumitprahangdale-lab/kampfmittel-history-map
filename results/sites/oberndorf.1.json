@@ -1,0 +1,57 @@
+{
+ "name": "Mauser-Werke AG, Oberndorf am Neckar",
+ "what": "One of the main German arms works. It made rifles, MG 34 machine guns, MG 151 aircraft guns and anti-aircraft guns.",
+ "period": "from 1872",
+ "today": "The former monastery, first home of the rifle factory, is the town hall",
+ "short": "Mauser was one of the most important German arms works, with about 10,000 people, at the end over half of them forced labourers. Bombs damaged the factory towards the end of the war; no dates were found. French troops took the town on 20 April 1945.",
+ "long": "The Mauser brothers built their own factory in 1872 and took over the royal rifle factory in the former Augustinian monastery in 1874. Arms production started again in 1935, with the MG 34, the MG 151 and anti-aircraft guns [3]. The 1944 guide lists 15 and 20 mm cannon, machine guns, pistols and rifles and speaks of 12,000 workers in 1938. It also reports a new factory in the woods south of the town, in production since 1940 [1]; no page opened confirms that.\n\nAbout 10,000 people worked in the arms industry of the town, at times 11,000; at the end of the war more than half were forced labourers. A memorial of 2007 lists 308 forced labourers who died in Oberndorf. Many anti-aircraft guns protected the works, and in 1942 steel cables were strung across the Neckar valley against low-flying aircraft. Towards the end of the war bombs damaged the factory and parts of the town [3].\n\nFrench troops took the town without a fight on 20 April 1945. Production went on at a lower level, and rifles went to France [2]. In 1946 the works was shut down and dismantling began. Today the monastery is the town hall [3].\n\nNo source opened gives dates or bomb types for the raids, so the damage remains unclear.",
+ "attacks": [],
+ "positionNote": "No page opened gives a street or coordinates for the works. The page on the museum in the Schwedenbau, a building that came up in the searches, could not be opened.",
+ "disagreements": [
+  "Workers: 12,000 in 1938 in the guide, about 10,000 to 11,000 in Wikipedia."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 526",
+   "supports": "Products, 12,000 workers in 1938, new factory south of the town",
+   "page": "526"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "81 Jahre Kriegsende in Oberndorf",
+   "publisher": "Stadt Oberndorf am Neckar",
+   "origin": "Stadt Oberndorf",
+   "url": "https://www.oberndorf.de/nachrichten/81-Jahre-Kriegsende-in-Oberndorf-Historische-Filmaufnahmen-zeigen-Stadt-unter-franzoesischer-Besatzung-article4721",
+   "supports": "French occupation, production after 20 April 1945",
+   "claims": {
+    "place": "Oberndorf am Neckar"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Oberndorf am Neckar",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://de.wikipedia.org/wiki/Oberndorf_(Neckar)",
+   "supports": "History of the works, products, forced labour, defences, damage",
+   "claims": {
+    "place": "Oberndorf am Neckar",
+    "target": "Mauser works"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide and the town's own page support the works and its end; workforce and damage rest on Wikipedia.",
+ "searched": [
+  "Mauser-Werke Oberndorf am Neckar Zweiter Weltkrieg Werk Standort Lindenhof Sprengung französische Besatzung Luftangriff Zwangsarbeiter Schwedenbau",
+  "Mauser Oberndorf Fabrikgebäude Waffenmuseum Schwedenbau Adresse Kulturdenkmal"
+ ],
+ "researched": "2027-01-01"
+}

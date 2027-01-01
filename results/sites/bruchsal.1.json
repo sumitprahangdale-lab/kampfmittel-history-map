@@ -1,0 +1,100 @@
+{
+ "name": "Eisenbahnknoten Bruchsal, Bahnhof und Rangierbahnhof",
+ "what": "Railway junction where the line from Stuttgart meets the Rhine valley line between Karlsruhe and Heidelberg.",
+ "period": "from 1843",
+ "today": "Railway station and junction, in use",
+ "short": "Railway junction on the line between Karlsruhe and Heidelberg, with the branch to Stuttgart. On 1 March 1945 more than 110 B-17s attacked the yard. Station building and tracks were almost completely destroyed. The station is still in use.",
+ "long": "The line between Heidelberg and Karlsruhe opened on 10 April 1843 [5][4]. The Württemberg line to Bietigheim followed in 1853 and made Bruchsal a junction. A new station hall opened in 1900 and an engine shed stood by 1913 [5]. The 1944 guide stresses the route to Stuttgart and Heilbronn and a branch to the line from Karlsruhe to Mannheim [1].\n\nOn 1 March 1945 the US Eighth Air Force attacked the yard. THOR lists 114 B-17s with 228 t of high explosive and 114 t of incendiaries [2], the US chronology 115 aircraft [3]. A railway engineer wrote in 1955 that station building and tracks were almost completely destroyed, but that the tracks were soon repaired. Offices stayed in barracks until a first new building opened in 1952 [4]. The engine shed was also destroyed in 1945, was rebuilt and closed in 1958 [5].\n\nThe signal works behind the station was hit in the same raid [4]. The ground along the railway therefore has to be regarded as bombed with both high explosive and incendiaries. None of these sources names fuzes or duds.",
+ "attacks": [
+  {
+   "date": "1945-03-01",
+   "text": "About 115 B-17s attacked the yard with 228 t of high explosive and 114 t of incendiaries. Station building and tracks were almost completely destroyed.",
+   "sources": [
+    2,
+    3,
+    4,
+    5
+   ]
+  }
+ ],
+ "position": {
+  "lat": 49.12442,
+  "lon": 8.59029,
+  "plusMinusM": 800,
+  "confidence": "medium",
+  "confidencePct": 80,
+  "basis": "coordinates",
+  "why": "Coordinates of the station in the city wiki; KAMI's record of the raid places the yard at almost the same point. The yard is long and its centre is not given, so 800 m is allowed.",
+  "sources": [
+   5,
+   3
+  ]
+ },
+ "disagreements": [
+  "Aircraft on 1 March 1945: 114 in THOR, 115 in the US chronology."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 112",
+   "supports": "Junction and lines",
+   "page": "112"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-01-10148",
+   "supports": "114 B-17s on the marshalling yard, 228 t high explosive and 114 t incendiaries"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, as listed in KAMI",
+   "publisher": "US Air Force",
+   "origin": "USAAF chronology",
+   "kami": "1945-03-01-bruchsal-marshalling-yard",
+   "supports": "115 B-17s assigned to the marshalling yard; coordinates of the yard"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Die Bruchsaler Signalindustrie und ihr Beitrag zur Entwicklung des Eisenbahn-Signalwesens (Erhard Born, 1955)",
+   "publisher": "stellwerke.info",
+   "origin": "Born 1955",
+   "url": "https://stellwerke.info/artikel/36-themen/100-die-bruchsaler-signalindustrie-und-ihr-beitrag-zur-entwicklung-des-eisenbahn-signalwesens",
+   "supports": "History of the signal works and the station; damage on 1 March 1945",
+   "claims": {
+    "date": "1945-03-01",
+    "place": "Bruchsal"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Bruchsal Bahnhof",
+   "publisher": "Stadtwiki Karlsruhe",
+   "origin": "Stadtwiki Karlsruhe",
+   "url": "https://ka.stadtwiki.net/Bruchsal_Bahnhof",
+   "supports": "Coordinates, history, destruction in 1945",
+   "claims": {
+    "date": "1945-03-01",
+    "place": "Bruchsal",
+    "lat": 49.12442,
+    "lon": 8.59029
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR, the US chronology and a railway history of 1955 agree on the raid and the damage.",
+ "searched": [
+  "Bahnhof Bruchsal Luftangriff 1. März 1945 Bahnanlagen Ziel Marshalling yard zerstört Geschichte Bahnhof"
+ ],
+ "researched": "2027-01-01"
+}

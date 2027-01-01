@@ -1,0 +1,74 @@
+{
+ "name": "Gottfried Lindner AG, Zweigwerk Gaggenau",
+ "what": "Branch of a lorry trailer maker from Ammendorf near Halle. It sold, serviced and repaired trailers.",
+ "period": "from about 1934",
+ "short": "Branch of the trailer maker Gottfried Lindner from Ammendorf. It serviced and repaired lorry trailers. Its address was not found. Two raids in 1944 destroyed about 70 per cent of Gaggenau; whether this branch was hit is not known.",
+ "long": "The 1944 guide calls it a repair works for the wagons and trailers built by Gottfried Lindner AG of Ammendorf [1]. Wikipedia confirms that the firm set up several branches from 1933 or 1934 for the sale, maintenance and repair of its lorry trailers, and names Gaggenau among them [4]. Some branches became independent companies in 1938 and 1939; whether Gaggenau was one of them is not said [4].\n\nNothing more about the branch was found. Gaggenau was attacked on 10 September and 3 October 1944. THOR names the Daimler-Benz works as the target both times [2][3], and about 70 per cent of the town was destroyed [5]. No page opened says where the branch stood or whether it was damaged.",
+ "attacks": [],
+ "positionNote": "One search for the branch found no address; the article on the firm names only the town.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 257",
+   "supports": "Repair works for trailers",
+   "page": "257"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-09-10-7275",
+   "supports": "Daimler-Benz works as target, 10 September 1944"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-10-03-7603",
+   "supports": "Daimler-Benz works as target, 3 October 1944"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Gottfried Lindner AG",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://de.wikipedia.org/wiki/Gottfried_Lindner_AG",
+   "supports": "Branches for trailers, one of them in Gaggenau",
+   "claims": {
+    "place": "Gaggenau"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "D",
+   "title": "Gaggenau",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Gaggenau",
+   "supports": "History of the works, both raids, 70 per cent of the town destroyed",
+   "claims": {
+    "date": "1944-09-10",
+    "place": "Gaggenau",
+    "aircraft": "B-17",
+    "aircraftCount": 140,
+    "target": "automobile factory"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "Only the guide and one line in Wikipedia describe this branch.",
+ "searched": [
+  "Gottfried Lindner AG Ammendorf Zweigwerk Gaggenau Anhänger Reparaturwerk"
+ ],
+ "researched": "2027-01-01"
+}
