@@ -1,0 +1,39 @@
+{
+ "date": "1940-06-05",
+ "place": "Between Haunstetten and Bobingen, south of Augsburg",
+ "lat": 48.3122,
+ "lon": 10.9005,
+ "locPrecision": "area",
+ "plusMinusM": 5000,
+ "confidence": 65,
+ "missionClass": "other",
+ "targetType": "open country",
+ "force": "Not named in the source",
+ "summary": "Night aircraft dropped four bombs between Bobingen and Haunstetten at about 02:30; others fell farther south.",
+ "short": "Several aircraft crossed the Augsburg warning area at about 02:30 and were fired on by flak. Four bombs fell between Bobingen and Haunstetten; further bombs fell at Burgwalden and Graben.",
+ "long": "The raid table of the Augsburg city archive records several aircraft over the area at about 02:30 on 5 June 1940, with the Augsburg flak firing. Four bombs fell between Bobingen and Haunstetten, one at Burgwalden and eight at Graben, which both lie farther away [1]. The table names no damage, no bomb type and no nationality. The first bombs in the warning area had fallen a day earlier near Königsbrunn [1]. The point on the map is Haunstetten, the named place nearer to the city; the four bombs fell somewhere between it and Bobingen, so the true spot can be several kilometres away.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Die Stadt ein Feuermeer, Kapitel 3.3: table of air raids on Augsburg",
+   "publisher": "Stadtarchiv Augsburg",
+   "origin": "War diary of the Augsburg air raid warning command, with police and air raid protection reports",
+   "url": "https://www.augsburg.de/fileadmin/user_upload/kultur/stadtarchiv/ausstellungen/Die_Stadt_ein_Feuermeer/PDFs/Kapitel_3_3.pdf",
+   "supports": "bombs between Bobingen and Haunstetten at 02:30",
+   "claims": {
+    "date": "1940-06-05",
+    "place": "between Bobingen and Haunstetten"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One city archive table based on the warning command's war diary; no second source.",
+ "searched": [
+  "Augsburg Luftangriffe Liste Haunstetten Gersthofen Lechhausen Tiefflieger Bomben 1943 1944 1945 Stadtarchiv",
+  "Gersthofen Luftangriff 27. April 1945 Kriegsende",
+  "Augsburg Kriegsende 28. April 1945 Artilleriebeschuss"
+ ],
+ "researched": "2027-01-01"
+}

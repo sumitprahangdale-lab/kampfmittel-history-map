@@ -1,0 +1,57 @@
+{
+ "date": "1940-06-23",
+ "place": "Osnabrück-Schinkel, near the Klöckner works",
+ "lat": 52.2801,
+ "lon": 8.0831,
+ "locPrecision": "area",
+ "plusMinusM": 1500,
+ "confidence": 78,
+ "missionClass": "medium",
+ "targetType": "steel works",
+ "force": "RAF",
+ "summary": "First air raid on Osnabrück: a single Blenheim dropped 12 high-explosive bombs over Schinkel near the Klöckner works.",
+ "short": "First air raid on Osnabrück. At 19:29 a single British Blenheim dropped 12 high-explosive bombs over the Schinkel district near the Klöckner works. Ten houses were damaged.",
+ "long": "A curator of the Museumsquartier Osnabrück gives 23 June 1940 as the day of the first air raid on the city, without details [1]. The timeline of Osnabrücker Bunkerwelten adds them: at 19:29 a single British Bristol Blenheim dropped 12 high-explosive bombs over Schinkel near the Klöckner works, and ten houses were damaged [2]. The timeline names no sources and calls itself incomplete; bomb weights, fuzes and streets are not given. The map point is the Schinkel district. KAMI's own list for Osnabrück begins a month later, on 23 July 1940.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "C",
+   "title": "Luftkrieg (Braune Relikte 27: Geschmolzenes Weckglas)",
+   "publisher": "Kulturabdruck, by the curator of the Museumsquartier Osnabrück",
+   "origin": "Museumsquartier Osnabrück",
+   "url": "https://www.kulturabdruck.de/luftkrieg",
+   "supports": "day of the first raid",
+   "claims": {
+    "date": "1940-06-23",
+    "place": "Osnabrück"
+   },
+   "quote": "Am 23. Juni 1940 erfolgte der erste Luftangriff auf Osnabrück."
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Osnabrück im Zweiten Weltkrieg (timeline)",
+   "publisher": "Osnabrücker Bunkerwelten",
+   "origin": "Osnabrücker Bunkerwelten",
+   "url": "https://www.osnabruecker-bunkerwelten.de/osnabrueck-im-2-weltkrieg.html",
+   "supports": "hour, aircraft, bombs, district and damage",
+   "claims": {
+    "date": "1940-06-23",
+    "place": "Osnabrück-Schinkel, near the Klöckner works",
+    "force": "British",
+    "aircraft": "Bristol Blenheim",
+    "aircraftCount": 1
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "Two separate local sources of tier C agree on the day; the details rest on one of them.",
+ "searched": [
+  "Osnabrück erster Luftangriff 23. Juni 1940 Klöcknerwerk Schinkel",
+  "Blenheim 23 June 1940 daylight raid Osnabrück 2 Group RAF",
+  "Osnabrück April 1945 Einnahme britische Truppen Kämpfe",
+  "12th Parachute Battalion war diary April 1945 Hasbergen"
+ ],
+ "researched": "2027-01-01"
+}

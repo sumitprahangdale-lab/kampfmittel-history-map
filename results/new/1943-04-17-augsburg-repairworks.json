@@ -1,0 +1,57 @@
+{
+ "date": "1943-04-17",
+ "place": "Augsburg, Reichsbahn repair works",
+ "lat": 48.3667,
+ "lon": 10.8833,
+ "locPrecision": "area",
+ "plusMinusM": 2500,
+ "confidence": 70,
+ "missionClass": "other",
+ "targetType": "railway repair works",
+ "force": "RAF",
+ "summary": "A single British aircraft dropped three bombs on the Reichsbahn repair works at 00:50.",
+ "short": "One British aircraft, probably taking part in the attack on Pilsen, dropped three bombs on the Augsburg Reichsbahn repair works at 00:50. Material damage was slight.",
+ "long": "The raid table of the Augsburg city archive lists a single British aircraft at 00:50 on 17 April 1943. It probably belonged to the force attacking Pilsen and dropped three bombs on the Augsburg Reichsbahn repair works, with slight material damage and no casualties listed [1]. A planning brief for the Firnhaberstraße area says that the former repair works stood on the same grounds as the locomotive depot, which it describes as largely spared in the war [2]. Neither source gives bomb types or the exact point of impact. No page that was opened prints coordinates, so the map point is the general Augsburg position with a wide margin.",
+ "disagreements": [
+  "The planning brief calls the neighbouring locomotive depot largely spared in the war; the archive table lists slight damage at the repair works."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Die Stadt ein Feuermeer, Kapitel 3.3: table of air raids on Augsburg",
+   "publisher": "Stadtarchiv Augsburg",
+   "origin": "War diary of the Augsburg air raid warning command, with police and air raid protection reports",
+   "url": "https://www.augsburg.de/fileadmin/user_upload/kultur/stadtarchiv/ausstellungen/Die_Stadt_ein_Feuermeer/PDFs/Kapitel_3_3.pdf",
+   "supports": "three bombs on the repair works at 00:50",
+   "claims": {
+    "date": "1943-04-17",
+    "place": "Augsburg, Reichsbahn-Ausbesserungswerk",
+    "force": "British",
+    "aircraftCount": 1,
+    "target": "railway repair works"
+   },
+   "quote": "Abwurf von drei Bomben auf das Augsburger Reichsbahn-Ausbesserungswerk"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Städtebaulicher Ideenwettbewerb Areal Firnhaberstraße",
+   "publisher": "Deutsche Bahn AG with Stadt Augsburg",
+   "origin": "Planning brief, August 2002",
+   "url": "https://augsburg.de/fileadmin/portale/stadtplanung/Publikationen/Areal_Firnhaberstrasse/pdf/Staedtebaulicher_Ideenwettbewerb.pdf",
+   "supports": "location of the former repair works beside the depot; no raid named",
+   "claims": {
+    "place": "Augsburg, Firnhaberstraße area"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One city archive table based on the warning command's war diary; the second source only helps with the place.",
+ "searched": [
+  "Augsburg Luftangriffe Liste Haunstetten Gersthofen Lechhausen Tiefflieger Bomben 1943 1944 1945 Stadtarchiv",
+  "Gersthofen Luftangriff 27. April 1945 Kriegsende",
+  "Augsburg Kriegsende 28. April 1945 Artilleriebeschuss"
+ ],
+ "researched": "2027-01-01"
+}

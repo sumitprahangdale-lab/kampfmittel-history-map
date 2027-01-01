@@ -1,0 +1,54 @@
+{
+ "date": "1942-03-10",
+ "place": "Remscheid-Vieringhausen",
+ "lat": 51.1758,
+ "lon": 7.1644,
+ "locPrecision": "area",
+ "plusMinusM": 1000,
+ "confidence": 72,
+ "missionClass": "other",
+ "targetType": "town area",
+ "force": "Not named for this raid",
+ "summary": "Bombs fell in Vieringhausen when aircraft could not find their main target.",
+ "short": "Bombs fell in Vieringhausen in Remscheid, dropped by aircraft that had not found their main target. Number of bombs and damage are not given.",
+ "long": "A documentation with text by the head of the Remscheid city press office, printed in the early 1960s and reprinted locally, lists small attacks before the great raid of 31 July 1943. Aircraft that could not find their main target dropped their bombs on Remscheid, among others in Vieringhausen on the night of 10 to 11 March 1942 [1]. It gives no number of bombs, no bomb type, no damage and no casualties for this day. The map point is the district of Vieringhausen in the south-west of Remscheid, with the coordinates printed in an encyclopedia article on the district [2]. The record uses the evening date of the night 10 to 11 March.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "In der Nacht zum 31. Juli 1943 war der Bombenangriff (reprint of 'Die Zerstörung der Stadt Remscheid in Bild-Dokumenten')",
+   "publisher": "Ehrenhain-Stiftung, text by the city press office; reprinted by Waterbölles with permission of the city",
+   "origin": "City of Remscheid, press office, early 1960s",
+   "url": "https://www.waterboelles.de/archives/10209-In-der-Nacht-zum-31.-Juli-1943-war-der-Bombenangriff.html",
+   "supports": "bombs in Vieringhausen on this date",
+   "claims": {
+    "date": "1942-03-10",
+    "place": "Remscheid-Vieringhausen"
+   },
+   "quote": "so am 10./11. März 1942 in Vieringhausen"
+  },
+  {
+   "n": 2,
+   "tier": "D",
+   "title": "Vieringhausen",
+   "publisher": "DeWiki",
+   "origin": "German Wikipedia",
+   "url": "https://dewiki.de/Lexikon/Vieringhausen",
+   "supports": "position of the district only",
+   "claims": {
+    "place": "Remscheid-Vieringhausen",
+    "lat": 51.1758,
+    "lon": 7.1644
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "One publication prepared with the city names day and place; no second source was found.",
+ "searched": [
+  "Remscheid Luftangriffe Zweiter Weltkrieg Chronik Lüttringhausen Lennep Bomben Tiefflieger",
+  "Remscheid Ronsdorf Cronenberg Bomben 1941 1942 1944 Luftkrieg",
+  "Remscheid Freiheitstraße Vieringhausen Koordinaten"
+ ],
+ "researched": "2027-01-01"
+}

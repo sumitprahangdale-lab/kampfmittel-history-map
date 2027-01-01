@@ -1,0 +1,55 @@
+{
+ "date": "1945-04-27",
+ "place": "Augsburg",
+ "lat": 48.3667,
+ "lon": 10.8833,
+ "locPrecision": "town",
+ "plusMinusM": 6000,
+ "confidence": 72,
+ "missionClass": "ground",
+ "targetType": "city",
+ "force": "US Army",
+ "summary": "US artillery shelled Augsburg and leaflets called for surrender on the day before the city was handed over.",
+ "short": "US artillery shelled Augsburg on 27 April 1945 and leaflets demanded surrender. The city was handed over without a fight on 28 April.",
+ "long": "The reconstruction atlas of the Haus der Bayerischen Geschichte, prepared with help from the Augsburg city archive, states that US artillery shelled the city on 27 April 1945 and that leaflets demanding surrender were dropped. A resistance group formed to prevent a defence, and the city was handed over without a fight on 28 April [1]. The raid table of the city archive confirms that American ground troops were advancing on Augsburg that afternoon, but does not mention shelling [2]. Neither source names the districts hit, the number of shells or the calibre, so the record applies to the city as a whole.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Augsburg - Wiederaufbauatlas",
+   "publisher": "Haus der Bayerischen Geschichte",
+   "origin": "Haus der Bayerischen Geschichte, Augsburg",
+   "url": "https://hdbg.eu/wiederaufbau/orte/detail/augsburg/71",
+   "supports": "artillery fire on the city on 27 April, handover on 28 April",
+   "claims": {
+    "date": "1945-04-27",
+    "place": "Augsburg",
+    "force": "US artillery"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Die Stadt ein Feuermeer, Kapitel 3.3: table of air raids on Augsburg",
+   "publisher": "Stadtarchiv Augsburg",
+   "origin": "War diary of the Augsburg air raid warning command, with police and air raid protection reports",
+   "url": "https://www.augsburg.de/fileadmin/user_upload/kultur/stadtarchiv/ausstellungen/Die_Stadt_ein_Feuermeer/PDFs/Kapitel_3_3.pdf",
+   "supports": "advance of US ground troops on Augsburg that afternoon",
+   "claims": {
+    "date": "1945-04-27",
+    "place": "Augsburg",
+    "force": "American ground troops"
+   },
+   "quote": "Anmarsch amerikanischer Bodentruppen auf die Stadt Augsburg"
+  }
+ ],
+ "rating": "moderate",
+ "why": "One state history institute names the shelling; the city archive only confirms the advance that day.",
+ "searched": [
+  "Augsburg Luftangriffe Liste Haunstetten Gersthofen Lechhausen Tiefflieger Bomben 1943 1944 1945 Stadtarchiv",
+  "Gersthofen Luftangriff 27. April 1945 Kriegsende",
+  "Augsburg Kriegsende 28. April 1945 Artilleriebeschuss"
+ ],
+ "researched": "2027-01-01"
+}

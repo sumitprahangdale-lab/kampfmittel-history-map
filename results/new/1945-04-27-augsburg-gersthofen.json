@@ -1,0 +1,54 @@
+{
+ "date": "1945-04-27",
+ "place": "Gersthofen, north of Augsburg",
+ "lat": 48.4167,
+ "lon": 10.8833,
+ "locPrecision": "town",
+ "plusMinusM": 2500,
+ "confidence": 78,
+ "missionClass": "medium",
+ "targetType": "town",
+ "force": "US air forces",
+ "summary": "Twin-engined bombers attacked Gersthofen at about 15:30 while US ground troops approached; about 17 fires, four dead.",
+ "short": "As American ground troops approached Augsburg, twin-engined bombers attacked Gersthofen at about 15:30. It was the last air attack in the area. About 17 fires broke out and four people died.",
+ "long": "The raid table of the Augsburg city archive lists the last air attack of the area at 15:30 on 27 April 1945: twin-engined bombers hit Gersthofen while American ground troops were advancing on Augsburg. Several fires broke out, about 17, and four people died [1]. The reconstruction atlas of the Haus der Bayerischen Geschichte reports heavy low-level attacks shortly before US troops entered Gersthofen on 27 April, and six dead before or on that day. It counts 18 buildings destroyed and 30 badly damaged by air raids, artillery and demolitions together [2]. German troops also blew up three bridges before 27 April, without an exact day [2]. Streets, units and bomb types are not named.",
+ "disagreements": [
+  "The city archive speaks of twin-engined bombers and four dead; the atlas speaks of low-level attacks and six dead before or on 27 April."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Die Stadt ein Feuermeer, Kapitel 3.3: table of air raids on Augsburg",
+   "publisher": "Stadtarchiv Augsburg",
+   "origin": "War diary of the Augsburg air raid warning command, with police and air raid protection reports",
+   "url": "https://www.augsburg.de/fileadmin/user_upload/kultur/stadtarchiv/ausstellungen/Die_Stadt_ein_Feuermeer/PDFs/Kapitel_3_3.pdf",
+   "supports": "last air attack, on Gersthofen, at 15:30",
+   "claims": {
+    "date": "1945-04-27",
+    "place": "Gersthofen",
+    "aircraft": "twin-engined bombers"
+   }
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Gersthofen - Wiederaufbauatlas",
+   "publisher": "Haus der Bayerischen Geschichte",
+   "origin": "Haus der Bayerischen Geschichte, Gersthofen",
+   "url": "https://hdbg.eu/wiederaufbau/orte/detail/gersthofen/100",
+   "supports": "low-level attacks shortly before the US entry on 27 April, damage totals",
+   "claims": {
+    "place": "Gersthofen"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The city archive gives day and hour; the state history institute confirms air attacks just before the entry but not the exact day.",
+ "searched": [
+  "Augsburg Luftangriffe Liste Haunstetten Gersthofen Lechhausen Tiefflieger Bomben 1943 1944 1945 Stadtarchiv",
+  "Gersthofen Luftangriff 27. April 1945 Kriegsende",
+  "Augsburg Kriegsende 28. April 1945 Artilleriebeschuss"
+ ],
+ "researched": "2027-01-01"
+}

@@ -1,0 +1,56 @@
+{
+ "date": "1945-04-03",
+ "place": "Hasbergen and the ridge west of Osnabrück",
+ "lat": 52.2359,
+ "lon": 7.9639,
+ "locPrecision": "area",
+ "plusMinusM": 3500,
+ "confidence": 85,
+ "missionClass": "ground",
+ "targetType": "dug-in infantry positions",
+ "force": "British 6th Airborne Division",
+ "summary": "British paratroops with Churchill tanks fought through German positions on the ridge near Hasbergen and reached the edge of Osnabrück.",
+ "short": "The 12th and 13th Parachute Battalions, with Churchill tanks, met strong resistance on the wooded ridge near Hasbergen from about 04:30. By 15:40 the 13th reached the outskirts of Osnabrück. Mortars, machine guns and anti-tank guns were used or at hand.",
+ "long": "Two battalion war diaries describe the last fighting before Osnabrück. The 12th Parachute Battalion, advancing from Greven with Churchill tanks, found the track crossing in square 1403 held in the early hours of 3 April 1945. One company stayed on the road with mortars and machine guns while two others went round through the fields from 05:30. Its entry is headed Hasbergen and lists 4 dead, 23 wounded and 4 missing among other ranks for 2 and 3 April together [1]. The 13th Parachute Battalion records strong resistance from 04:30 and passed through at 08:30. It overran dug-in positions in hilly, wooded ground and took 70 prisoners, fought again beside a railway line at 11:00, and reached the outskirts of Osnabrück at 15:40, where anti-tank fire stopped a counter-attack [2]. The map point is Hasbergen; the diaries give wartime grid squares north and west of it. Shell and mortar bomb types are not stated.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "War diary, 12th Parachute Battalion, April 1945 (WO 171/5137)",
+   "publisher": "The National Archives; transcript by Pegasus Archive",
+   "origin": "WO 171/5137, 12th Parachute Battalion",
+   "url": "https://www.pegasusarchive.org/varsity/war_12thBatt.htm",
+   "supports": "night attack, flanking move, casualties, entry headed Hasbergen",
+   "claims": {
+    "date": "1945-04-03",
+    "place": "Hasbergen",
+    "force": "12th Parachute Battalion with Grenadier Guards Churchills"
+   },
+   "quote": "the last natural feature before OSNABRUCK"
+  },
+  {
+   "n": 2,
+   "tier": "A",
+   "title": "War diary, 13th Parachute Battalion, April 1945 (WO 171/5138)",
+   "publisher": "The National Archives; transcript by Pegasus Archive",
+   "origin": "WO 171/5138, 13th Parachute Battalion",
+   "url": "https://www.pegasusarchive.org/varsity/war_13thBatt.htm",
+   "supports": "fighting from 04:30 to 15:40 up to the edge of Osnabrück",
+   "claims": {
+    "date": "1945-04-03",
+    "place": "ridge west of Osnabrück, map reference 151041",
+    "force": "13th Parachute Battalion with Grenadier Guards tanks"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Two separate original war diaries agree on the day and the area.",
+ "searched": [
+  "Osnabrück erster Luftangriff 23. Juni 1940 Klöcknerwerk Schinkel",
+  "Blenheim 23 June 1940 daylight raid Osnabrück 2 Group RAF",
+  "Osnabrück April 1945 Einnahme britische Truppen Kämpfe",
+  "12th Parachute Battalion war diary April 1945 Hasbergen"
+ ],
+ "researched": "2027-01-01"
+}

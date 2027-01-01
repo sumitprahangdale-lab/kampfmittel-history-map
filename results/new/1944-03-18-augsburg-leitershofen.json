@@ -1,0 +1,41 @@
+{
+ "date": "1944-03-18",
+ "place": "Leitershofer Wald, west of Augsburg",
+ "lat": 48.35,
+ "lon": 10.8333,
+ "locPrecision": "area",
+ "plusMinusM": 3500,
+ "confidence": 70,
+ "missionClass": "heavy",
+ "targetType": "forest",
+ "force": "US Eighth Air Force",
+ "summary": "Eighth Air Force bombs fell over the Leitershofer Wald during the attack on Oberpfaffenhofen.",
+ "short": "During the attack on Oberpfaffenhofen, bombs of the Eighth Air Force fell over the Leitershofer Wald west of Augsburg. The number of bombs and any damage are not given.",
+ "long": "The raid table of the Augsburg city archive records that on 18 March 1944 aircraft of the US Eighth Air Force dropped bombs over the Leitershofer Wald while attacking Oberpfaffenhofen [1]. It gives no time, no number of bombs or aircraft, no bomb type and no damage. The forest lies by Leitershofen, just west of the city. The map point is the village of Leitershofen, because the source does not say which part of the forest was hit, so the true spot can be some kilometres away.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Die Stadt ein Feuermeer, Kapitel 3.3: table of air raids on Augsburg",
+   "publisher": "Stadtarchiv Augsburg",
+   "origin": "War diary of the Augsburg air raid warning command, with police and air raid protection reports",
+   "url": "https://www.augsburg.de/fileadmin/user_upload/kultur/stadtarchiv/ausstellungen/Die_Stadt_ein_Feuermeer/PDFs/Kapitel_3_3.pdf",
+   "supports": "bombs over the Leitershofer Wald during the Oberpfaffenhofen attack",
+   "claims": {
+    "date": "1944-03-18",
+    "place": "Leitershofer Wald",
+    "force": "Eighth AF"
+   },
+   "quote": "Abwurf von Bomben über dem Leitershofer Wald"
+  }
+ ],
+ "rating": "moderate",
+ "why": "One city archive table; no second source.",
+ "searched": [
+  "Augsburg Luftangriffe Liste Haunstetten Gersthofen Lechhausen Tiefflieger Bomben 1943 1944 1945 Stadtarchiv",
+  "Gersthofen Luftangriff 27. April 1945 Kriegsende",
+  "Augsburg Kriegsende 28. April 1945 Artilleriebeschuss"
+ ],
+ "researched": "2027-01-01"
+}
