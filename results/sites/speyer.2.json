@@ -1,0 +1,69 @@
+{
+ "name": "Flugwerke Saarpfalz GmbH, Speyer",
+ "what": "Aircraft works at Speyer airfield. It assembled Klemm trainers before the war and repaired Messerschmitt fighters from 1940.",
+ "period": "from 1937",
+ "today": "Airfield of Speyer",
+ "short": "Aircraft repair works at the airfield south-east of Speyer. The 1944 guide gives about 1,500 workers and Messerschmitt repairs. THOR names it as the target of a raid on 3 October 1944. Aircraft firms used the airfield again after the war.",
+ "long": "The 1944 guide says the firm assembled Klemm 35B trainers before the war. From 1940 it repaired Messerschmitt fighters, with some 1,500 workers; its capital was raised sharply in 1941 [1]. Wikipedia mentions a firm called Flugwerke Pfalz-Saar that settled at Speyer airfield in 1937, after the end of the older Pfalz aircraft works. The names are so close that this is most likely the same firm, but the page does not say so. The airfield lies in the south-east of the city in a bend of the Rhine, with the Technik Museum to its north [4].\n\nTHOR names \"Saarpfalz\", an aircraft works at Speyer, as the target of 90 B-24s with 213 t of high explosive on 3 October 1944 [2]. The US chronology also has fighters strafing the airfield on 26 August 1944 [3]. No page opened describes the damage at the works.\n\nAfter the war Heinkel came to the airfield; its plant later belonged to VFW, VFW-Fokker, MBB and DASA. Since 1994 a separate company has run the airfield [4]. Forced labour at the works is not mentioned on the pages opened.",
+ "attacks": [
+  {
+   "date": "1944-10-03",
+   "text": "THOR names the works as the target of 90 B-24s with 213 t of high explosive.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "positionNote": "The works was most likely at the airfield in the south-east of Speyer, but no page opened gave coordinates or a street. A slide show of the city archive on early aviation in Speyer could not be opened.",
+ "disagreements": [
+  "Name: Flugzeugwerke Saarpfalz in the guide, Flugwerke Pfalz-Saar in Wikipedia."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 639",
+   "supports": "Products and 1,500 workers",
+   "page": "639"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-10-03-7617",
+   "supports": "Saarpfalz GmbH as target: 90 B-24s, 213 t"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, as listed in KAMI",
+   "publisher": "US Air Force",
+   "origin": "USAAF chronology",
+   "kami": "cart-1944-08-26-1843-5",
+   "supports": "Fighters strafed Speyer airfield on 26 August 1944"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Flugplatz Speyer",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://de.wikipedia.org/wiki/Flugplatz_Speyer",
+   "supports": "Airfield in the south-east; Flugwerke Pfalz-Saar there from 1937; later users",
+   "claims": {
+    "place": "Speyer"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide and THOR both name the works; its place at the airfield rests on Wikipedia.",
+ "searched": [
+  "Flugwerke Saarpfalz Speyer Zweiter Weltkrieg Flugzeugwerk Geschichte Luftangriff Heinkel VFW Standort Flugplatz"
+ ],
+ "researched": "2027-01-01"
+}

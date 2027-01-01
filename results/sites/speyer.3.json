@@ -1,0 +1,53 @@
+{
+ "name": "Schiffswerft Josef Braun, Speyer",
+ "what": "Shipyard for steel river craft at the New Harbour. The guide reports that it built fast attack boats in the war.",
+ "period": "from 1901",
+ "today": "Shipyard for repairs and conversions; part of the old ground belongs to the oil harbour",
+ "short": "Small shipyard at the New Harbour in Speyer, founded in 1901. The 1944 guide reports that it was building E-boats, which no other source opened confirms. The yard still existed when its museum record was written, mainly for repairs.",
+ "long": "Josef Braun founded the yard in October 1901 and specialised in steel ships. It lies at the New Harbour; the western part of the old yard now belongs to the so-called oil harbour. Its best years were from the late 1940s to about 1965. The museum record says the yard still exists and mainly repairs and converts ships [2].\n\nThe 1944 guide says that the yard normally built barges and river craft on a small scale and was now reported to be building E-boats, the British name for German fast attack boats [1]. The museum record says nothing about the war years, so this report stands alone.\n\nThe harbours of Speyer were largely destroyed in the war [3], but no page opened says what happened to the yard. KAMI has no raid that names it.",
+ "attacks": [],
+ "positionNote": "The museum record places the yard at the New Harbour, in Speyer-Süd, without address or coordinates. Newspaper pages on the yard could not be opened.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 639",
+   "supports": "Barges, and reported E-boats",
+   "page": "639"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Schiffswerft Braun in Speyer, photograph HMP_GPN_FH_00017",
+   "publisher": "Historisches Museum der Pfalz",
+   "origin": "Historisches Museum der Pfalz",
+   "url": "https://rlp.museum-digital.de/object/128837",
+   "supports": "Shipyard founded in 1901, place at the New Harbour, warehouses on the west side",
+   "claims": {
+    "place": "Speyer"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Häfen Speyer",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://de.wikipedia.org/wiki/H%C3%A4fen_Speyer",
+   "supports": "Basins by Rhine kilometre, destruction in the war, rebuilding",
+   "claims": {
+    "place": "Speyer"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide and a museum record agree on the yard; the war work rests on the guide alone.",
+ "searched": [
+  "Schiffswerft Braun Speyer Werft Josef Braun Geschichte Hafen Speyer Sturmboote Zweiter Weltkrieg Standort"
+ ],
+ "researched": "2027-01-01"
+}

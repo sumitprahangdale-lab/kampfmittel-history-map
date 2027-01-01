@@ -1,0 +1,52 @@
+{
+ "name": "Rheinhafen Speyer (Neuer Hafen)",
+ "what": "River port on the Rhine with quays and warehouses, extended in 1924 according to the guide.",
+ "today": "Commercial port, mainly for oil products",
+ "short": "Rhine port east of the old town. The 1944 guide says it was extended in 1924 and well equipped. The port was largely destroyed in the war and rebuilt by 1953. It now handles mainly oil products.",
+ "long": "The 1944 guide says that the inland port was extended and rebuilt in 1924 and had good loading and storage facilities [1]. Speyer has had a railway link to its port since 1847. The New Harbour opens to the Rhine at kilometre 399.6, on the left bank; the shipyard harbour shares this entrance, and the old harbour, now for yachts, lies at kilometre 400.5 [3].\n\nThe port was largely destroyed in the Second World War. German troops blew up the nearby Rhine bridge on 23 March 1945. Rebuilding began in 1951 or 1952, and the basins had their present form by 1953 [3]. Around 1960 warehouses stood on the western side of the basin; they later gave way to buildings of aircraft firms [2].\n\nThe source does not say when, or by what, the port was destroyed. KAMI has several raids on Speyer, but none that names the port. Bombs, demolition and ground fighting are all possible, so the water and the quays deserve care; this is our conclusion.",
+ "attacks": [],
+ "positionNote": "Wikipedia gives only Rhine kilometres (399.6, left bank) and no coordinates.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 639",
+   "supports": "Extension in 1924, equipment",
+   "page": "639"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Schiffswerft Braun in Speyer, photograph HMP_GPN_FH_00017",
+   "publisher": "Historisches Museum der Pfalz",
+   "origin": "Historisches Museum der Pfalz",
+   "url": "https://rlp.museum-digital.de/object/128837",
+   "supports": "Shipyard founded in 1901, place at the New Harbour, warehouses on the west side",
+   "claims": {
+    "place": "Speyer"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Häfen Speyer",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://de.wikipedia.org/wiki/H%C3%A4fen_Speyer",
+   "supports": "Basins by Rhine kilometre, destruction in the war, rebuilding",
+   "claims": {
+    "place": "Speyer"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "The destruction of the port rests on Wikipedia alone.",
+ "searched": [
+  "Speyer Alter Hafen Neuer Hafen Floßhafen Geschichte Rheinhafen Speyer 1945 zerstört Hafenstraße Stadtarchiv"
+ ],
+ "researched": "2027-01-01"
+}

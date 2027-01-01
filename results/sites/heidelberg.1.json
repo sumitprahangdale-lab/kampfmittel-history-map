@@ -1,0 +1,53 @@
+{
+ "name": "H. Fuchs Waggonfabrik AG, Heidelberg-Rohrbach",
+ "what": "Wagon works that built railway wagons, tank wagons and trams.",
+ "period": "1862 to 1957, in Rohrbach from 1902",
+ "today": "Residential quarter Quartier am Turm",
+ "short": "Railway wagon works, in Rohrbach since 1902. The 1944 guide names tank and refrigerator wagons. Wagon building ended in 1957. The site is now the residential quarter Quartier am Turm. No raid on the works was found.",
+ "long": "Heinrich Fuchs founded the firm in Darmstadt in 1844 and moved it to Heidelberg in 1862, where it started with 30 workers [3]. In 1902 the works moved to Rohrbach. It built goods wagons, passenger coaches and trams, among others for the railways of Baden and the Berlin underground [2].\n\nThe 1944 guide names tank wagons and refrigerator wagons. It says Fuchs was thought to be the only maker of a new kind of tank wagon without long girders, which was much used by the German railways. It gives several hundred workers in 1939 [1].\n\nThe pages opened do not describe the war years. They mention neither forced labour at the works nor bomb damage. KAMI has raids on the railway yard of Heidelberg, but none that names this works.\n\nIn 1957 the factory was sold to International Harvester, which made building and farm machinery there until 1983. Production ended for good in 1995 under Furukawa. Clearing began in 2001, and the Quartier am Turm was built on the site. Only some of the old fronts survive [2].",
+ "attacks": [],
+ "positionNote": "The heritage page places the site on Franz-Kruckenberg-Straße in 69126 Heidelberg (Quartier am Turm), but the version opened gives no coordinates or house number.",
+ "disagreements": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 343",
+   "supports": "Tank wagons, place in Rohrbach, workforce",
+   "page": "343"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Ehemalige Waggonfabrik Fuchs",
+   "publisher": "Rhein-Neckar-Industriekultur e.V.",
+   "origin": "Rhein-Neckar-Industriekultur",
+   "url": "https://www.rhein-neckar-industriekultur.de/druck/6973",
+   "supports": "Place, products, sale, demolition, present use",
+   "claims": {
+    "place": "Heidelberg-Rohrbach"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Fuchs Waggon",
+   "publisher": "Heidelberger Geschichtsverein",
+   "origin": "Heidelberger Geschichtsverein",
+   "url": "https://haidelberg.de/docs/fuchs-waggon",
+   "supports": "Founding in Darmstadt and move to Heidelberg",
+   "claims": {
+    "place": "Heidelberg"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide and a regional heritage society agree on the works and its place; the war years are not covered.",
+ "searched": [
+  "Waggonfabrik Fuchs Heidelberg Rohrbach Geschichte Standort Zweiter Weltkrieg Zwangsarbeiter Kesselwagen Quartier am Turm"
+ ],
+ "researched": "2027-01-01"
+}

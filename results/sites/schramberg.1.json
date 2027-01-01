@@ -1,0 +1,55 @@
+{
+ "name": "Gebrüder Junghans AG, Uhrenfabriken, Schramberg",
+ "what": "Once the largest clock and watch factory in the world. In the war it mainly made fuzes, including time fuzes for anti-aircraft shells.",
+ "period": "from 1861",
+ "today": "Museum in the terraced building, Lauterbacher Straße 68",
+ "short": "Clock and watch factory founded in 1861. After 1933 it turned to arms work; up to 9,000 people made fuzes here, among them prisoners of war and forced labourers. No air raid on the works was found. One building is now a museum.",
+ "long": "Erhard and Xaver Junghans founded the firm in 1861 as a maker of clock cases. With over 3,000 people it became the largest watch factory in the world. Fuzes were made from 1906. After 1933 the firm turned to arms work, and up to 9,000 people made fuzes; prisoners of war and forced labourers were used [2]. The German clock museum describes time fuzes for 8.8 cm anti-aircraft shells. It says that the general director, Helmut Junghans, led a special committee of the arms ministry from 1942 [3].\n\nThe 1944 guide names three plants in Schramberg and believed in about 13,000 workers, though it doubted that so many really worked in the factories. It put the fuze output of Junghans and the firm Thiel of Ruhla together at 100,000 a day [1].\n\nAfter the war machines were taken to France as reparations, and production started again in 1946. The Diehl group bought the firm in 1956. The fuze business moved to nearby Dunningen. The terraced building of 1916 to 1918 stood empty for a long time, was renovated and now houses a museum [2].\n\nNeither page mentions air raids, and KAMI has none for the town. Because fuzes were made here in large numbers, leftovers of production are conceivable; no source opened reports any.",
+ "attacks": [],
+ "positionNote": "The heritage page gives Lauterbacher Straße 68 for the terraced building, but no coordinates, and no page opened could turn the address into a position. The other plants in Schramberg may have stood elsewhere.",
+ "disagreements": [
+  "Workers: about 13,000 in the guide, up to 9,000 on the heritage page."
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "The Bomber's Baedeker, 2nd edition (1944)",
+   "publisher": "British Ministry of Economic Warfare",
+   "origin": "Bomber's Baedeker",
+   "kami": "The Bomber's Baedeker, page 607",
+   "supports": "Plants, workforce and fuze output as believed in 1944",
+   "page": "607"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Junghans, Schramberg",
+   "publisher": "Industriekultur im Schwarzwald",
+   "origin": "Industriekultur Schwarzwald",
+   "url": "https://industriekultur-schwarzwald.de/portfolio-items/junghans-schramberg",
+   "supports": "Address, history, fuzes, forced labour, after 1945",
+   "claims": {
+    "place": "Schramberg"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Auch für den \"Erzfeind\" interessant",
+   "publisher": "Deutsches Uhrenmuseum Furtwangen",
+   "origin": "Deutsches Uhrenmuseum",
+   "url": "https://blog.deutsches-uhrenmuseum.de/2018/01/04/zuender/",
+   "supports": "Time fuzes for 8.8 cm shells, role of the director",
+   "claims": {
+    "place": "Schramberg"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "The guide, a regional heritage page and a museum agree on the fuze production.",
+ "searched": [
+  "Junghans Schramberg Zweiter Weltkrieg Zünder Produktion Zwangsarbeiter Werk Geißhalde Terrassenbau Luftangriff"
+ ],
+ "researched": "2027-01-01"
+}
