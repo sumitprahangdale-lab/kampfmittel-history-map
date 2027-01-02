@@ -1,0 +1,85 @@
+{
+ "eventIds": [
+  "thor-1945-01-21-9268",
+  "1945-01-21-reutlingen-city-area",
+  "carter-1945-01-21-602-61"
+ ],
+ "date": "1945-01-21",
+ "place": "Reutlingen",
+ "short": "A single B-24 of the Eighth Air Force bombed Reutlingen on 21 January 1945 as a target of opportunity. The US chronology and the Heilbronn city archive both count one aircraft; THOR has three with 6 t of high explosive.",
+ "long": "The Eighth Air Force sent 152 B-24s to the marshalling yard at Heilbronn. The US chronology lists Reutlingen with one B-24 under targets of opportunity bombed by sight, as a communications centre [1]. The Heilbronn city archive's book, which evaluates the American mission reports, has the same single aircraft [3]. The American Air Museum also names Reutlingen for this day [4].\n\nTHOR has three B-24s with 6 t of high explosive [2]. That is exactly three times the number in the other two. THOR has shown the same factor for other targets of this kind, so it probably counted the aircraft more than once; its tonnage would then be too high as well. This is an inference.\n\nDay and town are certain. Where the bombs fell is not known, because no opened local source mentions this small attack. The far heavier raid of 15 January 1945 must not be confused with it. No opened source names fuzes.",
+ "disagreements": [
+  "THOR has three aircraft, the chronology and the city archive's book have one."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 1,
+   "why": "The chronology and the evaluation of the mission reports both have one B-24.",
+   "sources": [
+    1,
+    3
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 705",
+   "page": "705",
+   "supports": "One B-24 on Reutlingen as a target of opportunity, by sight"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-21-9268",
+   "supports": "Three B-24s, 6 t high explosive"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "Heilbronn 1944/45. Leben und Sterben einer Stadt",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "Eighth Air Force mission reports, evaluated by Stadtarchiv Heilbronn",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/20-blaesi-1944.pdf",
+   "supports": "One of the B-24s sent to Heilbronn bombed Reutlingen",
+   "claims": {
+    "date": "1945-01-21",
+    "place": "Reutlingen",
+    "force": "Eighth AF, 2nd Air Division",
+    "aircraft": "B-24",
+    "aircraftCount": 1
+   },
+   "page": "116-117"
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Mission of 21 January 1945",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission list",
+   "url": "https://www.americanairmuseum.com/archive/mission/803?page=6",
+   "supports": "Reutlingen listed as communications centre",
+   "claims": {
+    "date": "1945-01-21",
+    "place": "Reutlingen",
+    "force": "Eighth AF",
+    "target": "communications centre"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Chronology, THOR and the city archive's book agree on day, town and aircraft type; only the number differs.",
+ "searched": [
+  "Eighth Air Force mission 803 21 January 1945 B-24 Heilbronn marshalling yard Reutlingen",
+  "Reutlingen Luftangriff 21. Januar 1945 Bomben Stadtarchiv Reutlingen"
+ ],
+ "researched": "2027-01-02"
+}

@@ -1,0 +1,120 @@
+{
+ "eventIds": [
+  "thor-1945-01-21-9258",
+  "1945-01-21-heilbronn-marshalling-yard",
+  "carter-1945-01-21-602-58"
+ ],
+ "date": "1945-01-21",
+ "place": "Heilbronn",
+ "short": "On 21 January 1945, 68 B-24s bombed Heilbronn by radar, aiming at the marshalling yard. They dropped 531 high-explosive bombs of 500 lb and 89 containers with about 9,800 incendiary sticks. THOR has only two aircraft, which is far too low.",
+ "long": "The Heilbronn city archive's book evaluates the American mission reports. 95 B-24s approached, 27 lost the formation or had radar failures, and 68 bombed between 12:52 and 12:59 from 6,400 to 7,000 metres. They dropped 531 high-explosive bombs of 500 lb and 89 incendiary containers of the 500 lb class with 110 sticks of 4 lb each [1]. The book prints 97,900 sticks; 89 times 110 makes 9,790. The US chronology also has 68 B-24s, bombing by H2X radar [2].\n\nOne group flew 15 of them and reports 202 general-purpose and RDX bombs of 500 lb, results not seen [5]. THOR has two B-24s with 5 t [3] and clearly misses most of the raid.\n\nThe crews hit what they took for the yard on the radar screen. A later damage report saw only a few scattered new hits in the city; 5 % of the yard's tracks were unusable [1]. Bombs may therefore lie well away from the yard.\n\nAnother study of the archive counts 133 dead in Heilbronn on this day, but puts them down to fighter-bombers [4]. No opened source names fuzes.",
+ "disagreements": [
+  "THOR has two aircraft; the chronology and the city archive's book have 68. The 392nd Bomb Group page has 15 for one group alone.",
+  "One archive study blames fighter-bombers for the 133 dead of the day; the other describes a raid by heavy bombers.",
+  "The book prints 97,900 incendiary sticks, but its own figures give 9,790."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 68,
+   "why": "City archive's book and US chronology agree.",
+   "sources": [
+    1,
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Heilbronn 1944/45. Leben und Sterben einer Stadt",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "Eighth Air Force mission reports, evaluated by Stadtarchiv Heilbronn",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/20-blaesi-1944.pdf",
+   "supports": "68 B-24s, times, heights, bomb numbers and types, damage report",
+   "claims": {
+    "date": "1945-01-21",
+    "place": "Heilbronn",
+    "force": "Eighth AF, 2nd Air Division",
+    "aircraft": "B-24",
+    "aircraftCount": 68,
+    "target": "marshalling yard"
+   },
+   "page": "116-117"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 705",
+   "page": "705",
+   "supports": "68 B-24s on the Heilbronn yard, by H2X radar"
+  },
+  {
+   "n": 3,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-21-9258",
+   "supports": "Two B-24s, 5 t"
+  },
+  {
+   "n": 4,
+   "tier": "B",
+   "title": "Aspekte zum Kampf um Heilbronn im April 1945",
+   "publisher": "Stadtarchiv Heilbronn",
+   "origin": "Heilbronn city chronicle, volume 5",
+   "url": "https://stadtarchiv.heilbronn.de/fileadmin/daten/stadtarchiv/online-publikationen/QF24Heilbronn1933ff/Heilbronn_1933ff_Christhard_Schrenk_Kampf.pdf",
+   "supports": "133 dead in Heilbronn on 21 January 1945",
+   "claims": {
+    "date": "1945-01-21",
+    "place": "Heilbronn",
+    "force": "fighter-bombers"
+   },
+   "page": "187"
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Target: Heilbronn, 21 January 1945, Mission #230",
+   "publisher": "392nd Bomb Group website (b24.net)",
+   "origin": "392nd Bomb Group records",
+   "url": "https://b24.net/MM012145.htm",
+   "supports": "15 aircraft of one group over the target, 202 bombs of 500 lb",
+   "claims": {
+    "date": "1945-01-21",
+    "place": "Heilbronn",
+    "force": "392nd Bomb Group",
+    "aircraft": "B-24",
+    "aircraftCount": 15,
+    "target": "marshalling yards"
+   }
+  },
+  {
+   "n": 6,
+   "tier": "C",
+   "title": "Mission of 21 January 1945",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission list",
+   "url": "https://www.americanairmuseum.com/archive/mission/803?page=6",
+   "supports": "Heilbronn marshalling yards listed",
+   "claims": {
+    "date": "1945-01-21",
+    "place": "Heilbronn",
+    "force": "Eighth AF",
+    "target": "marshalling yards"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The mission reports, the US chronology and a group record agree on day, place and target; 68 aircraft are given twice.",
+ "searched": [
+  "Eighth Air Force mission 803 21 January 1945 B-24 Heilbronn marshalling yard",
+  "Heilbronn 21. Januar 1945 Luftangriff Rangierbahnhof Chronik Stadtarchiv"
+ ],
+ "researched": "2027-01-02"
+}

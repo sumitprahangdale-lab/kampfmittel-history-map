@@ -1,0 +1,64 @@
+{
+ "eventIds": [
+  "thor-1945-03-04-10276"
+ ],
+ "date": "1945-03-04",
+ "place": "48 20 N 009 00 E",
+ "short": "THOR has 16 B-24s dropping 46 t of high explosive on an unknown target near 48°20' N, 9°00' E on 4 March 1945. Bad weather had broken up the American raid. The position is rounded, so the true spot can be many kilometres away.",
+ "long": "On this day 274 B-24s were sent to south-west Germany, but weather kept them from their targets. The US chronology lists the places they bombed instead and adds 36 aircraft on 'other' targets, mostly by radar [1]. The 16 B-24s in THOR [2] may belong to these 36; that is an inference.\n\nA study of the same day's mistaken bombing of Zürich shows how unsure positions were. One crew mixed up the minutes of a radio fix and believed it was about 25 miles north of its true place [3].\n\nIn KAMI's THOR data the unidentified targets of this day all lie on full steps of 20 minutes, for example 48°00' N, 8°20' E. The position is therefore a grid value and not a measured place. One step is about 37 km from north to south, so the bombs may have fallen up to some 20 km away. The place mark on the map must not be read as a site.\n\nNo opened source names a village, the bomb types or fuzes for this attack.",
+ "disagreements": [],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 48.33,
+   "lon": 9.0,
+   "precision": "area",
+   "why": "THOR gives a position rounded to 20 minutes, not a site.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1086",
+   "page": "1086",
+   "supports": "274 B-24s prevented by weather; 36 on \"other\" targets"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-04-10276",
+   "supports": "16 B-24s, 46 t high explosive at the rounded position"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Article by J. Helmreich on the bombing of Zürich, 4 March 1945",
+   "publisher": "Defense Technical Information Center",
+   "origin": "study of the court-martial over the bombing of Zürich",
+   "url": "https://apps.dtic.mil/sti/pdfs/ADA523036.pdf",
+   "supports": "Abandoned primary targets, search for targets of opportunity and navigation errors that day",
+   "claims": {
+    "date": "1945-03-04",
+    "force": "Eighth AF, 2nd Air Division",
+    "aircraft": "B-24"
+   },
+   "page": "95-102"
+  }
+ ],
+ "rating": "weak",
+ "why": "Only THOR has this attack, and its position is a rounded grid value.",
+ "searched": [
+  "Eighth Air Force mission 863 4 March 1945 B-24 targets of opportunity Pforzheim Reutlingen Basel Zurich"
+ ],
+ "researched": "2027-01-02"
+}

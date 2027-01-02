@@ -1,0 +1,57 @@
+{
+ "eventIds": [
+  "thor-1944-08-27-7201"
+ ],
+ "date": "1944-08-27",
+ "place": "Mannheim",
+ "short": "THOR has 27 light aircraft over Mannheim on the night of 27 to 28 August 1944 with 39 t of high explosive. A website on lost and flown aircraft records a Mosquito of 608 Squadron that left for Mannheim that evening.",
+ "long": "THOR has 27 light aircraft of Bomber Command over the city area of Mannheim with 39 t of high explosive [1]. It gives no aircraft type and no more exact target.\n\nA private website has the record of one Mosquito XX of 608 Squadron. It took off from near Downham Market at 23:02 on Sunday, 27 August 1944, for a mission to Mannheim dated 28 August [2]. This fits THOR in night, city and type of aircraft, and it shows that the raid came late in the evening or after midnight.\n\nThe website does not say what its entry is based on, so it is only a lead. It gives no bombs, number of aircraft or result. Wikipedia's article on the bombing of Mannheim has no raid for this date [3]. No German report was found, and no district is named. The point in the city centre is only a general mark. No opened source names bomb types or fuzes.",
+ "disagreements": [],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-08-27-7201",
+   "supports": "27 light aircraft, 39 t high explosive, Mannheim"
+  },
+  {
+   "n": 2,
+   "tier": "D",
+   "title": "Mosquito XX (KB212 6T-F) on a mission to Mannheim on 1944-08-28",
+   "publisher": "Back to Normandy",
+   "origin": "squadron record, not named",
+   "url": "https://www.backtonormandy.org/the-history/air-force-operations/airplanes-allies-and-axis-lost/mosquito/21929-KB2101944-09-17/next-listing.html",
+   "supports": "One Mosquito left for Mannheim at 23:02 on 27 August",
+   "claims": {
+    "date": "1944-08-27",
+    "place": "Mannheim",
+    "force": "608 Squadron RAF",
+    "aircraft": "Mosquito"
+   }
+  },
+  {
+   "n": 3,
+   "tier": "D",
+   "title": "Bombing of Mannheim in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Mannheim_in_World_War_II",
+   "supports": "No raid listed for this date",
+   "claims": {
+    "place": "Mannheim"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "THOR is supported only by a lead that fits in night, city and aircraft type.",
+ "searched": [
+  "Bomber Command campaign diary April May 1944 Mosquitos to Mannheim",
+  "RAF Mosquitos bomb Mannheim last night Ludwigshafen paperspast May 1944 Air Ministry",
+  "Bomber Command report on night operations 27/28 August 1944 Mosquitos Mannheim IBCC digital archive"
+ ],
+ "researched": "2027-01-02"
+}

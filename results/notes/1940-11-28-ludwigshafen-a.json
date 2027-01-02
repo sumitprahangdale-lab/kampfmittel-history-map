@@ -1,0 +1,62 @@
+{
+ "eventIds": [
+  "thor-1940-11-28-1767",
+  "thor-1940-11-28-1768",
+  "thor-1940-11-28-1769"
+ ],
+ "date": "1940-11-28",
+ "place": "Ludwigshafen",
+ "short": "Small RAF attack on Ludwigshafen in the night of 28 to 29 November 1940. THOR has five aircraft with about 5 t of high explosive on the city, the inland port and the railway yard. A British report of the next day confirms bombs on the railway sidings.",
+ "long": "THOR splits the attack into three entries: one Wellington on the city, two Hampdens on the inland port and two Wellingtons on the marshalling yard, about 5 t of high explosive together [1].\n\nThe British Official Wireless report sent from Rugby on 29 November says that sidings and goods yards at Koblenz and Ludwigshafen were bombed the night before. It also names a factory for submarine engines at Mannheim [2]. A communiqué of the same day speaks of goods yards, armament factories and gas works in the Düsseldorf and Mannheim areas, with two aircraft missing [3].\n\nDay, city and railway yard are therefore well supported. The attacks on the port and the city rest on THOR alone. KAMI's THOR data has further single aircraft on Mannheim that night, so this was one scattered operation on both banks of the Rhine. No source gives a German bomb count or names the part of the yard that was hit. No opened source names bomb types or fuzes.",
+ "disagreements": [],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-11-28-1767, thor-1940-11-28-1768, thor-1940-11-28-1769",
+   "supports": "Five aircraft on city, inland port and marshalling yard"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "British Bombers (Nelson Evening Mail, 30 November 1940)",
+   "publisher": "Papers Past",
+   "origin": "British Official Wireless, 29 November 1940",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/NEM19401130.2.91",
+   "supports": "Sidings and goods yards at Ludwigshafen bombed",
+   "claims": {
+    "date": "1940-11-28",
+    "place": "Ludwigshafen",
+    "force": "RAF",
+    "target": "sidings and goods yards"
+   },
+   "page": "8"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "British Raids (Ashburton Guardian, 30 November 1940)",
+   "publisher": "Papers Past",
+   "origin": "British Official Wireless, 29 November 1940",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/AG19401130.2.42",
+   "supports": "Goods yards and factories in the Mannheim area; two aircraft missing",
+   "claims": {
+    "date": "1940-11-28",
+    "place": "Mannheim area",
+    "force": "RAF",
+    "target": "goods yards, naval and armament factories, gas works"
+   },
+   "page": "5"
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the British report of the next day agree on day, city and railway yard.",
+ "searched": [
+  "paperspast 30 November 1940 R.A.F. night raid Cologne Mannheim Ludwigshafen Düsseldorf Air Ministry Thursday night"
+ ],
+ "researched": "2027-01-02"
+}

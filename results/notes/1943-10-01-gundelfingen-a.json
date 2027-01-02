@@ -1,0 +1,73 @@
+{
+ "eventIds": [
+  "thor-1943-10-01-5272"
+ ],
+ "date": "1943-10-01",
+ "place": "Gundelfingen",
+ "short": "American B-17s bombed Gundelfingen on the Danube on 1 October 1943, because cloud covered their real target, the aircraft factory at Augsburg. THOR has 39 t of high explosive. An army intelligence report of the time also names the town.",
+ "long": "The B-17s came from the Mediterranean and were to bomb the aircraft factory at Augsburg. The US chronology says that they did not find it and bombed several other targets [4]. A web history of the 5th Bomb Wing gives the reason, closed cloud over the target, and says that bombs fell on a convoy of barges and on Kempten or Gundelfingen, whose names it misspells. It reports 60 to 65 German fighters and one lost B-17 [3].\n\nTHOR has B-17s with 39 t of high explosive on the city area of Gundelfingen, without a number of aircraft [2]. An army intelligence report in KAMI's documents also names Gundelfingen for the day after 30 September, and places it by its bearing from Munich; the scan is hard to read [1]. Together with Augsburg as the real target, this points to Gundelfingen on the Danube and not to places of the same name near Freiburg or on the Lauter; that is an inference.\n\nDay and town are well supported. What was hit is not known, and no local report could be opened. Bombing through cloud makes hits outside the town likely. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "The 5th Bomb Wing page is not sure whether the town was Kempten or Gundelfingen; THOR has both."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "G-2 Reports, Enemy Situation and Operations, July to October 1943",
+   "publisher": "US Army",
+   "origin": "US Army G-2 report",
+   "kami": "Sec 8 G-2 Reports Enemy Sit Op Cap July-Oct43, page 86",
+   "page": "86",
+   "supports": "US heavy bombers attacked Gundelfingen on the day after 30 September"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1943-10-01-5272",
+   "supports": "B-17s on the city area, 39 t"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Missions of the 5th Bomb Wing, October 1943",
+   "publisher": "15thaf.org",
+   "origin": "5th Bomb Wing history",
+   "url": "https://www.15thaf.org/5th_BW/Missions/October%201943/October%201943.html",
+   "supports": "Cloud over Augsburg, bombs on other targets with Kempten or Gundelfingen",
+   "claims": {
+    "date": "1943-10-01",
+    "place": "Kempten or Gundelfingen",
+    "force": "5th Bomb Wing",
+    "aircraft": "B-17",
+    "target": "town, target of opportunity"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "October 1943, Army Air Forces chronology",
+   "publisher": "Army Air Corps Museum",
+   "origin": "USAAF combat chronology",
+   "url": "https://www.armyaircorpsmuseum.org/october-1943-army-air-forces.cfm",
+   "supports": "B-17s did not find Augsburg and bombed alternate targets",
+   "claims": {
+    "date": "1943-10-01",
+    "force": "Twelfth AF",
+    "aircraft": "B-17",
+    "target": "alternate targets"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "A wartime intelligence report and THOR agree on day and town.",
+ "searched": [
+  "Gundelfingen Donau Luftangriff 1. Oktober 1943",
+  "1 October 1943 Twelfth Air Force B-17 Augsburg Messerschmitt mission Gundelfingen",
+  "Gundelfingen Donau Zweiter Weltkrieg Bomben 1943 Chronik"
+ ],
+ "researched": "2027-01-02"
+}

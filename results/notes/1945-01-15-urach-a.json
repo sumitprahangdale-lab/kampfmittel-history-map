@@ -1,0 +1,66 @@
+{
+ "eventIds": [
+  "thor-1945-01-15-9182"
+ ],
+ "date": "1945-01-15",
+ "place": "Urach",
+ "short": "B-24s of the Eighth Air Force bombed Urach on 15 January 1945, by sight, as a target of opportunity of the raid on Reutlingen. The US chronology has 10 aircraft, THOR has 20 with high-explosive and incendiary bombs. The place hit is not known.",
+ "long": "On this day 120 B-24s were sent out and 75 of them bombed the marshalling yard at Reutlingen. The US chronology lists ten more on 'Urich' as a target of opportunity; all attacks of this force were made by sight [1]. THOR has 20 B-24s at Urach with 26 t of high explosive and 16 t of incendiaries [2]. The American Air Museum's page for the mission has 'URICH' too, as an industrial complex [3].\n\nTHOR spells the name Urach. The town lies close to Reutlingen and Tübingen, the other places hit by this force. The two spellings therefore very probably mean the same attack; that is an inference.\n\nTHOR's number is exactly twice that of the chronology. THOR has shown such multiples elsewhere, so its tonnage may be too high as well.\n\nWhich works or part of the town was hit is not known, as no local source could be opened. The load shows that both high-explosive and incendiary bombs must be expected. No opened source names fuzes.",
+ "disagreements": [
+  "THOR has 20 aircraft, the chronology ten.",
+  "The chronology and the museum write \"Urich\", THOR writes Urach."
+ ],
+ "suggestions": [
+  {
+   "field": "aircraftCount",
+   "to": 10,
+   "why": "The chronology has ten B-24s; THOR has exactly twice that.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 693",
+   "page": "693",
+   "supports": "Ten B-24s on \"Urich\" as a target of opportunity, by sight"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-01-15-9182",
+   "supports": "20 B-24s, 26 t high explosive and 16 t incendiaries"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Mission of 15 January 1945",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission list",
+   "url": "https://www.americanairmuseum.com/mission/504",
+   "supports": "\"Urich\" listed as industrial complex",
+   "claims": {
+    "date": "1945-01-15",
+    "place": "Urich",
+    "force": "Eighth AF",
+    "target": "industrial complex"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The US chronology and THOR agree on day, aircraft type and, apart from the spelling, on the place.",
+ "searched": [
+  "Bad Urach Luftangriff 15. Januar 1945 Bomben",
+  "15 January 1945 B-24 bomb group mission Reutlingen Urach target of opportunity"
+ ],
+ "researched": "2027-01-02"
+}

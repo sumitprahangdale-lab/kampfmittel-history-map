@@ -1,0 +1,48 @@
+{
+ "eventIds": [
+  "thor-1944-04-23-6313"
+ ],
+ "date": "1944-04-23",
+ "place": "Mannheim",
+ "short": "Mosquito raid on Mannheim in the night of 23 to 24 April 1944. THOR has 25 light aircraft with 38 t of high explosive. The Air Ministry confirmed Mannheim and the Mosquitoes the next day; the attack lasted only three minutes.",
+ "long": "THOR has 25 light aircraft of Bomber Command over the city area of Mannheim with 38 t of high explosive [1]. It gives no aircraft type and no more exact target.\n\nAn Associated Press report from London of 24 April quotes the Air Ministry: during the night heavy bombers hit a depot at Vilvorde in Belgium, while Mosquitoes attacked the industrial centre of Mannheim. The attack took only three minutes. It was one of three Mosquito raids on the city in April; on 9 April 15 bombs of 4,000 lb had been dropped [2].\n\nDay, city and aircraft type are therefore well supported. The number of aircraft and the load come from THOR alone. The report does not say which bombs were used on 23 April; the 4,000 lb bombs are named only for the raid of 9 April. Districts, damage and fuzes are not named, and no German report was opened. The point in the city centre is only a general mark.",
+ "disagreements": [],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-04-23-6313",
+   "supports": "25 light aircraft, 38 t high explosive, Mannheim"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Evening Star (Washington, D.C.), 24 April 1944",
+   "publisher": "Library of Congress, Chronicling America",
+   "origin": "Air Ministry communiqué, 24 April 1944 (Associated Press)",
+   "url": "https://chroniclingamerica.loc.gov/lccn/sn83045462/1944-04-24/ed-1/seq-1.pdf",
+   "supports": "Mosquitoes on Mannheim in the night of 23 to 24 April, attack of three minutes",
+   "claims": {
+    "date": "1944-04-23",
+    "place": "Mannheim",
+    "force": "RAF",
+    "aircraft": "Mosquito",
+    "target": "industrial centre"
+   },
+   "page": "1",
+   "quote": "lashed at the German industrial center of Mannheim"
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the Air Ministry communiqué agree on night, city and light aircraft.",
+ "searched": [
+  "Bomber Command campaign diary April May 1944 Mosquitos to Mannheim",
+  "RAF Mosquitos bomb Mannheim last night Ludwigshafen paperspast May 1944 Air Ministry",
+  "paperspast April 25 1944 Mosquitoes Mannheim Sunday night"
+ ],
+ "researched": "2027-01-02"
+}

@@ -1,0 +1,77 @@
+{
+ "eventIds": [
+  "thor-1941-10-01-3655",
+  "thor-1941-10-01-3656"
+ ],
+ "date": "1941-10-01",
+ "place": "Karlsruhe",
+ "short": "RAF raid on the night of 1 to 2 October 1941. THOR has 19 aircraft over Karlsruhe with 19 t of high explosive. A copy of the Bomber Command diary says the force was called back because of fog and only three aircraft went on to Karlsruhe.",
+ "long": "THOR has 18 Hampdens and Whitleys on the city with 18 t of high explosive and 2 t of incendiaries, and one Hampden on an airfield with 1 t [1]. It also has a raid on Stuttgart the same night.\n\nThe British report of 2 October says only that heavy bombers attacked targets in south-west Germany the night before, and that Berlin radio admitted some damage there. It names no city [2].\n\nA web copy of a Bomber Command diary describes a night that fits: 44 Hampdens and one Wellington for Karlsruhe, called back because fog was expected at the airfields. Three aircraft went on to Karlsruhe and 22 bombed other targets. Whitleys went to Stuttgart [4]. The page shows no date; it was matched by its content, so it is only a lead.\n\nIf it is right, most of THOR's load did not fall on Karlsruhe. The city's chronicle has no entry for this night either, though it records the deadly raid of August 1941 [3]. Bombs may thus lie scattered over a wide area or elsewhere. The airfield is not named. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "THOR has 19 aircraft over Karlsruhe; the diary copy has three.",
+  "THOR names Hampdens and Whitleys; the diary copy has Hampdens and one Wellington for Karlsruhe.",
+  "The city chronicle has no raid on this date."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1941-10-01-3655, thor-1941-10-01-3656",
+   "supports": "19 aircraft on the city and an airfield"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Targets in Southwest Germany (Dominion, 3 October 1941)",
+   "publisher": "Papers Past",
+   "origin": "British Official Wireless, 2 October 1941",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/DOM19411003.2.40",
+   "supports": "Attack on south-west Germany in the night of 1 to 2 October; no city named",
+   "claims": {
+    "date": "1941-10-01",
+    "place": "south-west Germany",
+    "force": "RAF",
+    "aircraft": "heavy bombers"
+   },
+   "page": "7"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Karlsruher Stadtchronik",
+   "publisher": "Stadt Karlsruhe",
+   "origin": "Stadtarchiv Karlsruhe",
+   "url": "https://web1.karlsruhe.de/db/stadtchronik/epoche.php?suchstring=194",
+   "supports": "No entry for October 1941",
+   "claims": {
+    "place": "Karlsruhe"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bomber Command missions day by day, page 0568",
+   "publisher": "Back to Normandy",
+   "origin": "Bomber Command campaign diary, not named on the page",
+   "url": "https://www.backtonormandy.org/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/249470-bombercommand0568.html",
+   "supports": "45 aircraft sent and recalled, three flew on to Karlsruhe; page without date",
+   "claims": {
+    "place": "Karlsruhe",
+    "force": "RAF Bomber Command",
+    "aircraftCount": 3
+   }
+  }
+ ],
+ "rating": "disputed",
+ "why": "THOR has 19 aircraft over Karlsruhe, the diary copy only three after a recall.",
+ "searched": [
+  "paperspast October 1941 Air Ministry Karlsruhe Stuttgart night raid 1 October 1941",
+  "Karlsruhe Stadtchronik Luftangriff 1./2. Oktober 1941",
+  "Bomber Command diary 1/2 October 1941 Karlsruhe"
+ ],
+ "researched": "2027-01-02"
+}

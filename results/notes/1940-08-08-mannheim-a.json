@@ -1,0 +1,47 @@
+{
+ "eventIds": [
+  "thor-1940-08-08-302",
+  "thor-1940-08-08-303",
+  "thor-1940-08-08-304"
+ ],
+ "date": "1940-08-08",
+ "place": "Mannheim",
+ "short": "THOR has Hampdens over Mannheim on the night of 8 August 1940: one on the city, seven on an oil plant and an unknown number on the inland port. No opened source confirms Mannheim for this night.",
+ "long": "THOR records three small attacks by Hampdens: one aircraft on the city with 1 t, seven on a synthetic oil refinery with 4 t, and an unknown number on the inland port without a tonnage [1]. KAMI's THOR data also has 14 Hampdens with 12 t on industry at Ludwigshafen, across the Rhine, on the same night.\n\nAn index of the August raids, compiled at the time from Air Ministry communiqués, does not list Mannheim for the 8th. It names Cologne, Hamm, Soest and Hamburg in Germany. Ludwigshafen appears under the 9th [2]. The index may have moved a raid by a day, because nights run over two dates, but this cannot be shown.\n\nThe oil plant is not named. A plant on the Ludwigshafen side cannot be ruled out, as THOR sometimes files targets there under Mannheim; that is an inference. The point in the city centre is therefore only a general mark. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "The index of communiqués has no Mannheim entry for 8 August and lists Ludwigshafen under 9 August."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-08-08-302, thor-1940-08-08-303, thor-1940-08-08-304",
+   "supports": "Hampdens on city, inland port and oil refinery"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "What the RAF Did to Germany in August (The War Illustrated, 13 September 1940)",
+   "publisher": "TracesOfWar",
+   "origin": "Air Ministry communiqués, August 1940",
+   "url": "https://www.tracesofwar.com/thewarillustrated/54/What-the-RAF-Did-to-Germany-in-August.asp",
+   "supports": "Lists other towns for 8 August and Ludwigshafen for 9 August; no Mannheim entry",
+   "claims": {
+    "date": "1940-08-08",
+    "force": "RAF",
+    "place": "Cologne, Hamm, Soest, Hamburg"
+   },
+   "page": "262-263"
+  }
+ ],
+ "rating": "weak",
+ "why": "THOR stands alone for Mannheim; the index of communiqués has Ludwigshafen one day later.",
+ "searched": [
+  "paperspast August 1940 R.A.F. raids Mannheim Ludwigshafen night 8 August 1940 Hampden oil Air Ministry"
+ ],
+ "researched": "2027-01-02"
+}

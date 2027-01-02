@@ -1,0 +1,55 @@
+{
+ "eventIds": [
+  "thor-1944-12-24-8647"
+ ],
+ "date": "1944-12-24",
+ "place": "Winden",
+ "short": "THOR has 20 B-17s dropping 38 t of high explosive at Winden on 24 December 1944, the day of the Eighth Air Force's largest raid. The US chronology has 20 B-17s on one unnamed target of opportunity. No opened source names Winden.",
+ "long": "THOR gives 20 B-17s with 38 t of high explosive on an unidentified target at Winden, at a position in the southern Palatinate [1]. The raid belongs to the large operation against airfields and communications in western Germany that day.\n\nThe US chronology does not name Winden. For the force of 542 B-17s it says that 20 aircraft hit a target of opportunity, without naming it [2]. The number is the same as in THOR, so both may mean this attack; that is an inference. The American Air Museum's target list for the mission, which was read on one page, does not have Winden either [3].\n\nOther entries of KAMI's THOR data for this day lie nearby, for example six B-17s at Bergzabern. That makes the Winden in the Palatinate plausible, but there are other places of this name.\n\nWinden has a railway station, which might have been the target. No opened source says so, and no local report could be opened. The point on the map stands for the village only. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "THOR names Winden; the chronology and the museum's list do not."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-12-24-8647",
+   "supports": "20 B-17s, 38 t high explosive at Winden"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 424",
+   "page": "424",
+   "supports": "20 B-17s of the second force hit an unnamed target of opportunity"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Mission 760, 24 December 1944",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission list",
+   "url": "https://americanairmuseum.com/mission/470?page=2",
+   "supports": "Target list of the mission without Winden",
+   "claims": {
+    "date": "1944-12-24",
+    "force": "Eighth AF",
+    "aircraft": "B-17"
+   }
+  }
+ ],
+ "rating": "moderate",
+ "why": "Only THOR names the place; the chronology fits in day, aircraft type and number.",
+ "searched": [
+  "Winden Pfalz Bahnhof Luftangriff 24. Dezember 1944",
+  "Eighth Air Force mission 760 24 December 1944 B-17 targets of opportunity Winden"
+ ],
+ "researched": "2027-01-02"
+}

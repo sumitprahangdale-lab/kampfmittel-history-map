@@ -1,0 +1,72 @@
+{
+ "eventIds": [
+  "thor-1944-05-03-6359"
+ ],
+ "date": "1944-05-03",
+ "place": "Mannheim",
+ "short": "THOR has 27 light aircraft over Mannheim on the night of 3 to 4 May 1944 with 41 t of high explosive. Bomber Command's own night report says the Mosquitoes went to Ludwigshafen, across the Rhine, while the main raid went to France.",
+ "long": "THOR has 27 light aircraft of Bomber Command over the city area of Mannheim with 41 t of high explosive [2]. It gives no aircraft type and no more exact target.\n\nBomber Command's report for this night deals with the heavy raid on the camp at Mailly in France. Its heading lists Ludwigshafen among the other targets, and the text says that the Mosquitoes going there strengthened the German belief in an attack on Germany [1]. It gives no number, load or result for them.\n\nA London report of 4 May also describes an attack on the chemical and explosives industry at Ludwigshafen, with heavy flak and many searchlights, but without naming the night or the aircraft [3]. THOR has no Ludwigshafen entry for 3 May in KAMI's data. It therefore very probably files the same raid under Mannheim.\n\nThe aircraft were therefore Mosquitoes. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "THOR has Mannheim; the Bomber Command night report has Ludwigshafen."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 49.47,
+   "lon": 8.45,
+   "precision": "town",
+   "why": "The Bomber Command report names Ludwigshafen; the point is the town only.",
+   "sources": [
+    1
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "A",
+   "title": "Bomber Command report on night operations - night 3/4 May 1944",
+   "publisher": "IBCC Digital Archive",
+   "origin": "Bomber Command night operations report",
+   "url": "https://ibccdigitalarchive.lincoln.ac.uk/collections/document/31034",
+   "supports": "Mosquitoes went to Ludwigshafen that night",
+   "claims": {
+    "date": "1944-05-03",
+    "place": "Ludwigshafen",
+    "force": "RAF Bomber Command",
+    "aircraft": "Mosquito"
+   },
+   "quote": "was enhanced by the Mosquitoes going to Ludwigshafen"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-05-03-6359",
+   "supports": "27 light aircraft, 41 t high explosive, Mannheim"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Tanks and Trucks (Dominion, 6 May 1944)",
+   "publisher": "Papers Past",
+   "origin": "London press report, 4 May 1944",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/DOM19440506.2.44",
+   "supports": "Attack on the chemical and explosives industry at Ludwigshafen; night not stated",
+   "claims": {
+    "place": "Ludwigshafen",
+    "target": "chemical and explosive industry"
+   },
+   "page": "7"
+  }
+ ],
+ "rating": "disputed",
+ "why": "Bomber Command's own report names Ludwigshafen where THOR has Mannheim; the night agrees.",
+ "searched": [
+  "Bomber Command campaign diary April May 1944 Mosquitos to Mannheim",
+  "RAF Mosquitos bomb Mannheim last night Ludwigshafen paperspast May 1944 Air Ministry"
+ ],
+ "researched": "2027-01-02"
+}

@@ -1,0 +1,79 @@
+{
+ "eventIds": [
+  "thor-1941-10-22-3767"
+ ],
+ "date": "1941-10-22",
+ "place": "Manheim",
+ "short": "Part of the RAF raid on Mannheim in the night of 22 to 23 October 1941. THOR has 30 Whitleys and Hampdens on the marshalling yard. A diary copy quotes Mannheim's records: a very light attack with 25 high-explosive and about 30 incendiary bombs.",
+ "long": "THOR has 30 Whitleys and Hampdens on the marshalling yard with 29 t of high explosive and 4 t of incendiaries [1]. This is one part of the raid. KAMI's THOR data has a further 62 aircraft over the city and an airfield on the same night, filed under the usual spelling of the name.\n\nThe Air Ministry reported that bombers attacked the Rhineland on Wednesday night, 22 October, among the targets the industrial centre of Mannheim. Five aircraft were missing from all operations of the night [2][3].\n\nA web copy of a Bomber Command diary gives 123 aircraft in thick cloud and icing. Only 58 crews claimed to have reached the Mannheim area, and 42 bombed other targets. Mannheim counted 25 high-explosive and about 30 incendiary bombs, one house destroyed, 35 damaged and six dead [4]. The page shows no date and was matched by its content, so it is only a lead.\n\nIf these figures are right, only a small part of the load fell in the city, and the rest may lie scattered around it. Nothing shows that the yard was hit. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "THOR has 92 aircraft over Mannheim in all its entries; in the diary copy only 58 crews claimed to have reached the area.",
+  "The press report has five aircraft missing for the whole night, the diary copy four lost on Mannheim."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1941-10-22-3767",
+   "supports": "30 Whitleys and Hampdens on the marshalling yard, 29 t and 4 t"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "British Air Offensive (New Zealand Herald, 24 October 1941)",
+   "publisher": "Papers Past",
+   "origin": "Air Ministry, 23 October 1941",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/NZH19411024.2.83",
+   "supports": "Mannheim attacked on Wednesday night, five bombers missing",
+   "claims": {
+    "date": "1941-10-22",
+    "place": "Mannheim",
+    "force": "RAF",
+    "target": "industrial centre"
+   },
+   "page": "7"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Partial Picture (Nelson Evening Mail, 24 October 1941)",
+   "publisher": "Papers Past",
+   "origin": "Air Ministry, 23 October 1941",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/NEM19411024.2.54",
+   "supports": "Same report: Rhineland with Mannheim, five aircraft missing",
+   "claims": {
+    "date": "1941-10-22",
+    "place": "Mannheim",
+    "force": "RAF Bomber Command",
+    "target": "industrial centre"
+   },
+   "page": "5"
+  },
+  {
+   "n": 4,
+   "tier": "D",
+   "title": "Bomber Command missions day by day, page 0582",
+   "publisher": "fredvogels.com",
+   "origin": "Bomber Command campaign diary, not named on the page",
+   "url": "https://history.fredvogels.com/the-history/air-force-operations/air-missions/bomber-command-missions-day-by-day/249484-bombercommand0582.html",
+   "supports": "123 aircraft, 58 claimed to have reached the area; bomb count and damage in Mannheim; page without date",
+   "claims": {
+    "place": "Mannheim",
+    "force": "RAF Bomber Command",
+    "aircraft": "Wellington/Hampden/Whitley/Halifax",
+    "aircraftCount": 123
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "THOR and the Air Ministry report agree on night and city; the yard as target rests on THOR alone.",
+ "searched": [
+  "paperspast October 1941 Mannheim bombed night 22 October 1941 Air Ministry communique",
+  "Bomber Command 22/23 October 1941 Mannheim 123 aircraft"
+ ],
+ "researched": "2027-01-02"
+}

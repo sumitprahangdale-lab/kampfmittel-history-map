@@ -1,0 +1,42 @@
+{
+ "eventIds": [
+  "thor-1944-05-10-6383"
+ ],
+ "date": "1944-05-10",
+ "place": "Mannheim",
+ "short": "THOR has 27 light aircraft over Mannheim on the night of 10 to 11 May 1944 with 42 t of high explosive. No opened source mentions this raid. On other nights of early May reports name Ludwigshafen where THOR has Mannheim.",
+ "long": "THOR has 27 light aircraft of Bomber Command over the city area of Mannheim with 42 t of high explosive [1]. It gives no aircraft type and no more exact target.\n\nNo other source for this night could be opened. Wikipedia's article on the bombing of Mannheim has no dated raid between April and August 1944 [2]. British newspaper reports of the days around it were read, but none covers this night with Mannheim or Ludwigshafen.\n\nOne warning follows from the neighbouring raids. For the nights of 1, 3 and 6 May 1944 THOR also has Mannheim, while British reports of the time name Ludwigshafen on the other bank of the Rhine; KAMI's notes on those nights give the sources. The same may be true here, but nothing proves it. The point in the city centre is only a general mark. No opened source names bomb types or fuzes.",
+ "disagreements": [],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-05-10-6383",
+   "supports": "27 light aircraft, 42 t high explosive, Mannheim"
+  },
+  {
+   "n": 2,
+   "tier": "D",
+   "title": "Bombing of Mannheim in World War II",
+   "publisher": "Wikipedia",
+   "origin": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Bombing_of_Mannheim_in_World_War_II",
+   "supports": "No dated raid between April and August 1944",
+   "claims": {
+    "place": "Mannheim"
+   }
+  }
+ ],
+ "rating": "weak",
+ "why": "THOR stands alone for this night.",
+ "searched": [
+  "Bomber Command campaign diary April May 1944 Mosquitos to Mannheim",
+  "RAF Mosquitos bomb Mannheim last night Ludwigshafen paperspast May 1944 Air Ministry",
+  "paperspast 12 May 1944 Mosquitoes Ludwigshafen Mannheim night Bomber Command communique"
+ ],
+ "researched": "2027-01-02"
+}

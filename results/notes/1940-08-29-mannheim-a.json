@@ -1,0 +1,62 @@
+{
+ "eventIds": [
+  "thor-1940-08-29-548",
+  "thor-1940-08-29-549",
+  "thor-1940-08-29-550"
+ ],
+ "date": "1940-08-29",
+ "place": "Mannheim",
+ "short": "THOR has three single Whitleys over Mannheim on the night of 29 August 1940, each with 2 t of high explosive. The opened press reports for that night do not name Mannheim, so the raid rests on THOR alone.",
+ "long": "THOR records one Whitley each on the city, on an industrial target and on an oil store at Mannheim, 2 t of high explosive apiece [1]. KAMI's THOR data has two more single aircraft the same night, a Wellington on a marshalling yard at Mannheim and a Whitley on oil stocks at Ludwigshafen.\n\nThe British report sent from Rugby on 30 August names the targets of the night before: Essen, Bottrop, Cologne, Duisburg, the yards at Hamm and oil tanks near St Nazaire. Mannheim is missing [2]. An index of the August raids, compiled from the official communiqués, also has no Mannheim entry for the 29th; it lists Mannheim on the 1st, 22nd, 23rd and 27th [3].\n\nThat does not disprove the THOR entries. Single aircraft that bombed a second choice were often left out of press reports; this is an inference. Which works or oil store the crews meant is not known, so the point in the city centre is only a general mark. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "THOR has three aircraft on Mannheim; the British press report and the index of communiqués name other towns only."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1940-08-29-548, thor-1940-08-29-549, thor-1940-08-29-550",
+   "supports": "Three single Whitleys on city, industry and oil storage"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Havoc in Germany (Manawatu Standard, 31 August 1940)",
+   "publisher": "Papers Past",
+   "origin": "British Official Wireless, 30 August 1940",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/MS19400831.2.46",
+   "supports": "Targets of the night 29/30 August; Mannheim is not among them",
+   "claims": {
+    "date": "1940-08-29",
+    "force": "RAF",
+    "place": "Essen, Bottrop, Cologne, Duisburg, Hamm"
+   },
+   "page": "7"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "What the RAF Did to Germany in August (The War Illustrated, 13 September 1940)",
+   "publisher": "TracesOfWar",
+   "origin": "Air Ministry communiqués, August 1940",
+   "url": "https://www.tracesofwar.com/thewarillustrated/54/What-the-RAF-Did-to-Germany-in-August.asp",
+   "supports": "No Mannheim entry for 29 August",
+   "claims": {
+    "date": "1940-08-29",
+    "force": "RAF",
+    "place": "Bottrop, Cologne, Duisburg, Essen, Gelsenkirchen, Hamm, Soest"
+   },
+   "page": "262-263"
+  }
+ ],
+ "rating": "weak",
+ "why": "THOR stands alone; two reports on the same night list other targets only.",
+ "searched": [
+  "paperspast 31 August 1940 R.A.F. Mannheim Whitley night 29 August 1940 Essen Air Ministry bulletin"
+ ],
+ "researched": "2027-01-02"
+}

@@ -1,0 +1,57 @@
+{
+ "eventIds": [
+  "thor-1944-05-06-6365"
+ ],
+ "date": "1944-05-06",
+ "place": "Mannheim",
+ "short": "THOR has 28 light aircraft over Mannheim on the night of 6 to 7 May 1944 with 45 t of high explosive. A London report of 7 May names Ludwigshafen, across the Rhine, as the city attacked. The true target was probably there.",
+ "long": "THOR has 28 light aircraft of Bomber Command over the city area of Mannheim with 45 t of high explosive [1]. It gives no aircraft type and no more exact target.\n\nA report from London dated 7 May, a Sunday, says that the RAF attacked Ludwigshafen on the Rhine during the night. It does not name Mannheim, and it gives no aircraft type or number [2]. KAMI's THOR data has no Ludwigshafen entry for this night. The two reports therefore very probably mean the same raid, filed under the larger city by THOR; this is an inference.\n\nThe same difference appears on 1 and 3 May 1944. Chemical works on that bank were a usual target, but no opened source says where these bombs fell. For a desk study both banks should be considered. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "THOR has Mannheim; the London report has Ludwigshafen."
+ ],
+ "suggestions": [
+  {
+   "field": "location",
+   "lat": 49.47,
+   "lon": 8.45,
+   "precision": "town",
+   "why": "The London report of 7 May names Ludwigshafen and not Mannheim; the point is the town only.",
+   "sources": [
+    2
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1944-05-06-6365",
+   "supports": "28 light aircraft, 45 t high explosive, Mannheim"
+  },
+  {
+   "n": 2,
+   "tier": "C",
+   "title": "Berlin Again (Dominion, 8 May 1944)",
+   "publisher": "Papers Past",
+   "origin": "RAF announcement, London, 7 May 1944",
+   "url": "https://dynamic-rsnz.natlib.govt.nz/newspapers/DOM19440508.2.56",
+   "supports": "RAF attack on Ludwigshafen in the night before 7 May",
+   "claims": {
+    "date": "1944-05-06",
+    "place": "Ludwigshafen",
+    "force": "RAF"
+   },
+   "page": "5"
+  }
+ ],
+ "rating": "disputed",
+ "why": "The sources agree on the night but name two different cities, Mannheim and Ludwigshafen.",
+ "searched": [
+  "Bomber Command campaign diary April May 1944 Mosquitos to Mannheim",
+  "RAF Mosquitos bomb Mannheim last night Ludwigshafen paperspast May 1944 Air Ministry"
+ ],
+ "researched": "2027-01-02"
+}

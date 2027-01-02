@@ -1,0 +1,70 @@
+{
+ "eventIds": [
+  "thor-1945-03-04-10294",
+  "1945-03-04-pforzheim-city-area"
+ ],
+ "date": "1945-03-04",
+ "place": "Pforzheim",
+ "short": "Eight B-24s bombed Pforzheim on 4 March 1945 as a target of opportunity, after bad weather had kept the Eighth Air Force from its planned targets. The US chronology and THOR agree on the number; THOR has 19 t of high explosive.",
+ "long": "The B-24s of this day were meant for other targets, but weather prevented it. The US chronology lists Pforzheim with eight aircraft among the places bombed instead [1]. THOR has the same number with 19 t of high explosive and gives the marshalling yard as target [2].\n\nThe 392nd Bomb Group's own account confirms the attack. Its briefed target was a tank depot at Aschaffenburg; the main force of the group, led by a major of the 579th Squadron, then bombed Pforzheim. Other aircraft of the group lost their way and bombed near Zürich [3]. The American Air Museum also names Pforzheim for this mission [4].\n\nThe chronology says that radar was mainly used, with some bombing by sight; for Pforzheim it does not say which. So the yard named in THOR was perhaps not hit. No opened source names a district or damage. The city had already been attacked several times in the weeks before, so finds can hardly be assigned to this raid. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "THOR names the marshalling yard; the chronology names only the town."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 1086",
+   "page": "1086",
+   "supports": "Eight B-24s on Pforzheim as a target of opportunity"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-03-04-10294",
+   "supports": "Eight B-24s, 19 t, marshalling yard"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Target: Pforzheim, 4 March 1945, Mission #251",
+   "publisher": "392nd Bomb Group website (b24.net)",
+   "origin": "392nd Bomb Group records",
+   "url": "https://www.b24.net/MM030445.htm",
+   "supports": "Main force of the group bombed Pforzheim instead of Aschaffenburg",
+   "claims": {
+    "date": "1945-03-04",
+    "place": "Pforzheim",
+    "force": "392nd Bomb Group",
+    "aircraft": "B-24"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Mission of 4 March 1945",
+   "publisher": "American Air Museum in Britain",
+   "origin": "American Air Museum mission list",
+   "url": "https://www.americanairmuseum.com/archive/mission/863?page=1",
+   "supports": "Pforzheim listed among the targets",
+   "claims": {
+    "date": "1945-03-04",
+    "place": "Pforzheim",
+    "force": "Eighth AF"
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "Chronology, THOR and the bomb group's own account agree on day, place and aircraft type.",
+ "searched": [
+  "Eighth Air Force mission 863 4 March 1945 B-24 targets of opportunity Pforzheim"
+ ],
+ "researched": "2027-01-02"
+}

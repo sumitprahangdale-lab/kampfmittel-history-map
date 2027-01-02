@@ -1,0 +1,92 @@
+{
+ "eventIds": [
+  "thor-1945-04-12-11355",
+  "cart-1945-04-12-2694-3"
+ ],
+ "date": "1945-04-12",
+ "place": "Goppingen",
+ "short": "American medium and light bombers attacked the marshalling yard at Göppingen on 12 April 1945. THOR has A-26s with 22 t of high explosive. The 167 aircraft in one KAMI record are the total for all targets of the day, not for Göppingen.",
+ "long": "The US chronology says that 167 A-20s, A-26s and B-26s of the Ninth Air Force attacked a rail bridge at Hof, an ordnance depot at Kempten, the marshalling yard at Göppingen, a town and one more target. Over 275 aircraft turned back because of weather [1]. THOR has an unknown number of A-26s on the Göppingen yard with 22 t of high explosive [2]. It files them under the Eighth Air Force, which is very probably an error, since such bombers flew with the Ninth.\n\nDay, town and target are supported by both. The number of aircraft is open, and no opened page names the bomb group. The 416th Bomb Group, which flew A-26s, can be ruled out: its two missions of the day went to Kempten and Hof [3][4].\n\nA Göppingen newsletter on the air raids of 1945 describes only the heavy raid of 1 March, with 35 bombers and 293 dead [5]. It does not mention 12 April. Damage and place of the hits are therefore not known. No opened source names bomb types or fuzes.",
+ "disagreements": [
+  "THOR files the aircraft under the Eighth Air Force, the chronology under the Ninth.",
+  "The 167 aircraft in KAMI's chronology record are the sum for several towns."
+ ],
+ "suggestions": [],
+ "sources": [
+  {
+   "n": 1,
+   "tier": "B",
+   "title": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition)",
+   "publisher": "US Air Force",
+   "origin": "USAAF combat chronology",
+   "kami": "Combat Chronology of the US Army Air Forces, Dec 1941-Aug 1945 (expanded edition), page 115",
+   "page": "115",
+   "supports": "Göppingen marshalling yard among the targets of 167 medium and light bombers"
+  },
+  {
+   "n": 2,
+   "tier": "B",
+   "title": "THOR database",
+   "publisher": "US Air Force",
+   "origin": "THOR",
+   "kami": "thor-1945-04-12-11355",
+   "supports": "A-26s on the marshalling yard, 22 t"
+  },
+  {
+   "n": 3,
+   "tier": "C",
+   "title": "Mission #270, 12 April 1945, Kempten",
+   "publisher": "416th Bomb Group website",
+   "origin": "416th Bomb Group records",
+   "url": "https://416th.com/missions/mission270.html",
+   "supports": "Morning mission of the group went to Kempten",
+   "claims": {
+    "date": "1945-04-12",
+    "place": "Kempten",
+    "force": "416th Bomb Group",
+    "aircraft": "A-26",
+    "aircraftCount": 41,
+    "target": "ordnance depot"
+   }
+  },
+  {
+   "n": 4,
+   "tier": "C",
+   "title": "Mission #271, 12 April 1945, Hof",
+   "publisher": "416th Bomb Group website",
+   "origin": "416th Bomb Group records",
+   "url": "https://416th.com/missions/mission271.html",
+   "supports": "Afternoon mission of the group went to Hof",
+   "claims": {
+    "date": "1945-04-12",
+    "place": "Hof",
+    "force": "416th Bomb Group",
+    "aircraft": "A-26",
+    "aircraftCount": 27,
+    "target": "railroad bridge"
+   }
+  },
+  {
+   "n": 5,
+   "tier": "C",
+   "title": "Geppo, 21 March 2025: commemoration of the bombing",
+   "publisher": "hogy-gp.de",
+   "origin": "City of Göppingen commemoration",
+   "url": "https://www.hogy-gp.de/wp-content/uploads/2025/03/2025-03-21-Geppo-Gedenken-Bombardierung.pdf",
+   "supports": "Describes the raid of 1 March 1945 only",
+   "claims": {
+    "date": "1945-03-01",
+    "place": "Göppingen",
+    "aircraftCount": 35
+   }
+  }
+ ],
+ "rating": "strong",
+ "why": "The US chronology and THOR agree on day, town and target.",
+ "searched": [
+  "Göppingen Luftangriff 12. April 1945 Bahnhof Bomben Stadtarchiv Göppingen",
+  "Ninth Air Force A-26 12 April 1945 Göppingen marshalling yard bomb group",
+  "Göppingen April 1945 Luftangriffe Bahnhof Kriegsende"
+ ],
+ "researched": "2027-01-02"
+}
